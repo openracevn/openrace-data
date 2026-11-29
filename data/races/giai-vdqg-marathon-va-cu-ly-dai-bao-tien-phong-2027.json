@@ -1,0 +1,826 @@
+{
+  "id": "b2a064a6-c7eb-431d-ad86-7c515d20982e",
+  "slug": "giai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong",
+  "name": "Giải VĐQG Marathon và Cự ly dài báo Tiền Phong",
+  "types": [
+    "road_run"
+  ],
+  "date": "2027-03-21",
+  "endDate": null,
+  "mainDate": null,
+  "seriesId": null,
+  "organizerId": "tienphong-marathon",
+  "organizer": "Tienphong Marathon",
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
+  "location": {
+    "venue": "Quảng trường 3/2 phường Bắc Giang",
+    "city": "Bắc Giang"
+  },
+  "geo": {
+    "lat": 21.2796974,
+    "lng": 106.2036552,
+    "source": "nominatim",
+    "precision": "venue",
+    "current": {
+      "province": "24",
+      "ward": "07210"
+    },
+    "legacy": {
+      "province": "24",
+      "district": "213",
+      "ward": "07207"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 1543,
+        "minutes": 1178,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 57.6,
+        "minutes": 52,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 821.8,
+        "minutes": 666,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 1324.3,
+        "minutes": 1052,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 1451.8,
+        "minutes": 1171,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 1654.4,
+        "minutes": 1302,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 98.2,
+        "minutes": 95,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 719.5,
+        "minutes": 583,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 1633.9,
+        "minutes": 1261,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 1132.3,
+        "minutes": 892,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 1330.3,
+        "minutes": 1090,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 342.4,
+        "minutes": 279,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 154.1,
+        "minutes": 115,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
+  "prices": [
+    {
+      "distance": "5km",
+      "tier": "SUPER EARLY BIRD",
+      "kind": "super_early",
+      "audience": null,
+      "price": 450000,
+      "from": "2026-11-29",
+      "to": "2026-11-30",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "5km",
+      "tier": "EARLY BIRD",
+      "kind": "early",
+      "audience": null,
+      "price": 550000,
+      "from": "2026-12-01",
+      "to": "2027-01-15",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "5km",
+      "tier": "REGULAR",
+      "kind": "regular",
+      "audience": null,
+      "price": 750000,
+      "from": "2027-01-16",
+      "to": "2027-02-10",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "5km",
+      "tier": "LATE COMER",
+      "kind": "late",
+      "audience": null,
+      "price": 890000,
+      "from": "2027-02-11",
+      "to": "2027-02-25",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "10km",
+      "tier": "SUPER EARLY BIRD",
+      "kind": "super_early",
+      "audience": null,
+      "price": 550000,
+      "from": "2026-11-29",
+      "to": "2026-11-30",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "10km",
+      "tier": "EARLY BIRD",
+      "kind": "early",
+      "audience": null,
+      "price": 650000,
+      "from": "2026-12-01",
+      "to": "2027-01-15",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "10km",
+      "tier": "REGULAR",
+      "kind": "regular",
+      "audience": null,
+      "price": 850000,
+      "from": "2027-01-16",
+      "to": "2027-02-10",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "10km",
+      "tier": "LATE COMER",
+      "kind": "late",
+      "audience": null,
+      "price": 1080000,
+      "from": "2027-02-11",
+      "to": "2027-02-25",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "21km",
+      "tier": "SUPER EARLY BIRD",
+      "kind": "super_early",
+      "audience": null,
+      "price": 780000,
+      "from": "2026-11-29",
+      "to": "2026-11-30",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "21km",
+      "tier": "EARLY BIRD",
+      "kind": "early",
+      "audience": null,
+      "price": 950000,
+      "from": "2026-12-01",
+      "to": "2027-01-15",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "21km",
+      "tier": "REGULAR",
+      "kind": "regular",
+      "audience": null,
+      "price": 1180000,
+      "from": "2027-01-16",
+      "to": "2027-02-10",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "21km",
+      "tier": "LATE COMER",
+      "kind": "late",
+      "audience": null,
+      "price": 1380000,
+      "from": "2027-02-11",
+      "to": "2027-02-25",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "42km",
+      "tier": "SUPER EARLY BIRD",
+      "kind": "super_early",
+      "audience": null,
+      "price": 850000,
+      "from": "2026-11-29",
+      "to": "2026-11-30",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "42km",
+      "tier": "EARLY BIRD",
+      "kind": "early",
+      "audience": null,
+      "price": 1050000,
+      "from": "2026-12-01",
+      "to": "2027-01-15",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "42km",
+      "tier": "REGULAR",
+      "kind": "regular",
+      "audience": null,
+      "price": 1350000,
+      "from": "2027-01-16",
+      "to": "2027-02-10",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "42km",
+      "tier": "LATE COMER",
+      "kind": "late",
+      "audience": null,
+      "price": 1750000,
+      "from": "2027-02-11",
+      "to": "2027-02-25",
+      "inferred": [],
+      "site": "irace"
+    }
+  ],
+  "currency": "VND",
+  "registrationStatus": "open",
+  "registrations": [
+    {
+      "site": "irace",
+      "url": "https://ticket.irace.vn/giai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://facebook.com/sharer/sharer.php",
+      "kind": "facebook",
+      "foundOn": "ticket.irace.vn"
+    },
+    {
+      "url": "https://fb.com/irace.vn",
+      "kind": "facebook",
+      "foundOn": "ticket.irace.vn"
+    },
+    {
+      "url": "http://online.gov.vn/Home/WebDetails/51414",
+      "kind": "other",
+      "foundOn": "ticket.irace.vn"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/irace-virtual-run-events/id6764525517",
+      "kind": "other",
+      "foundOn": "ticket.irace.vn"
+    },
+    {
+      "url": "https://ifitness.vn/",
+      "kind": "other",
+      "foundOn": "ticket.irace.vn"
+    },
+    {
+      "url": "https://ifitness.vn/collections/gel-dien-giai-phuc-hoi-co",
+      "kind": "other",
+      "foundOn": "ticket.irace.vn"
+    },
+    {
+      "url": "https://ifitness.vn/collections/phu-kien-the-thao",
+      "kind": "other",
+      "foundOn": "ticket.irace.vn"
+    },
+    {
+      "url": "https://instagram.com/irace.vn",
+      "kind": "other",
+      "foundOn": "ticket.irace.vn"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details",
+      "kind": "other",
+      "foundOn": "ticket.irace.vn"
+    },
+    {
+      "url": "https://youtube.com/channel/UC6GLDKj2p99vl30YnNFVoDA",
+      "kind": "other",
+      "foundOn": "ticket.irace.vn"
+    }
+  ],
+  "participants": null,
+  "flags": [],
+  "overrides": {},
+  "sources": [
+    {
+      "site": "irace",
+      "role": "seller",
+      "url": "https://ticket.irace.vn/giai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong",
+      "lastCheckedAt": "2026-11-29T21:03:08.107Z",
+      "lastChangedAt": "2026-11-29T21:03:08.107Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải VĐQG Marathon và Cự ly dài báo Tiền Phong",
+          "venue": "Quảng trường 3/2 phường Bắc Giang",
+          "organizer": "Tienphong Marathon",
+          "prices": [
+            {
+              "distance": "5km",
+              "tier": "SUPER EARLY BIRD",
+              "from": "29/11",
+              "to": "30/11",
+              "price": 450000
+            },
+            {
+              "distance": "5km",
+              "tier": "EARLY BIRD",
+              "from": "01/12",
+              "to": "15/01",
+              "price": 550000
+            },
+            {
+              "distance": "5km",
+              "tier": "REGULAR",
+              "from": "16/01",
+              "to": "10/02",
+              "price": 750000
+            },
+            {
+              "distance": "5km",
+              "tier": "LATE COMER",
+              "from": "11/02",
+              "to": "25/02",
+              "price": 890000
+            },
+            {
+              "distance": "10km",
+              "tier": "SUPER EARLY BIRD",
+              "from": "29/11",
+              "to": "30/11",
+              "price": 550000
+            },
+            {
+              "distance": "10km",
+              "tier": "EARLY BIRD",
+              "from": "01/12",
+              "to": "15/01",
+              "price": 650000
+            },
+            {
+              "distance": "10km",
+              "tier": "REGULAR",
+              "from": "16/01",
+              "to": "10/02",
+              "price": 850000
+            },
+            {
+              "distance": "10km",
+              "tier": "LATE COMER",
+              "from": "11/02",
+              "to": "25/02",
+              "price": 1080000
+            },
+            {
+              "distance": "21km",
+              "tier": "SUPER EARLY BIRD",
+              "from": "29/11",
+              "to": "30/11",
+              "price": 780000
+            },
+            {
+              "distance": "21km",
+              "tier": "EARLY BIRD",
+              "from": "01/12",
+              "to": "15/01",
+              "price": 950000
+            },
+            {
+              "distance": "21km",
+              "tier": "REGULAR",
+              "from": "16/01",
+              "to": "10/02",
+              "price": 1180000
+            },
+            {
+              "distance": "21km",
+              "tier": "LATE COMER",
+              "from": "11/02",
+              "to": "25/02",
+              "price": 1380000
+            },
+            {
+              "distance": "42km",
+              "tier": "SUPER EARLY BIRD",
+              "from": "29/11",
+              "to": "30/11",
+              "price": 850000
+            },
+            {
+              "distance": "42km",
+              "tier": "EARLY BIRD",
+              "from": "01/12",
+              "to": "15/01",
+              "price": 1050000
+            },
+            {
+              "distance": "42km",
+              "tier": "REGULAR",
+              "from": "16/01",
+              "to": "10/02",
+              "price": 1350000
+            },
+            {
+              "distance": "42km",
+              "tier": "LATE COMER",
+              "from": "11/02",
+              "to": "25/02",
+              "price": 1750000
+            }
+          ]
+        },
+        "pages": [
+          {
+            "url": "https://ticket.irace.vn/giai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong",
+            "json": {
+              "pageKind": "sport",
+              "types": [
+                "road_run"
+              ],
+              "name": "Giải VĐQG Marathon và Cự ly dài báo Tiền Phong",
+              "date": "2027-03-21",
+              "endDate": "2027-03-21",
+              "mainDate": "2027-03-21",
+              "distances": [
+                "5km",
+                "10km",
+                "21km",
+                "42km"
+              ],
+              "courses": [
+                {
+                  "distance": "5km",
+                  "type": "road_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "10km",
+                  "type": "road_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "21km",
+                  "type": "road_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "42km",
+                  "type": "road_run",
+                  "elevationGain": 0
+                }
+              ],
+              "edition": 1,
+              "editionQuote": "Giải VĐQG Marathon và Cự ly dài báo Tiền Phong lần thứ nhất",
+              "mapsUrl": "",
+              "venue": "Quảng trường 3/2 phường Bắc Giang",
+              "city": "Bắc Giang",
+              "organizer": "",
+              "currency": "VND",
+              "registrationStatus": "open",
+              "participants": {
+                "count": 0,
+                "quote": ""
+              },
+              "prices": [
+                {
+                  "distance": "5km",
+                  "tier": "SUPER EARLY BIRD",
+                  "audience": "",
+                  "from": "29/11",
+                  "to": "30/11",
+                  "price": 450000
+                },
+                {
+                  "distance": "5km",
+                  "tier": "EARLY BIRD",
+                  "audience": "",
+                  "from": "01/12",
+                  "to": "15/01",
+                  "price": 550000
+                },
+                {
+                  "distance": "5km",
+                  "tier": "REGULAR",
+                  "audience": "",
+                  "from": "16/01",
+                  "to": "10/02",
+                  "price": 750000
+                },
+                {
+                  "distance": "5km",
+                  "tier": "LATE COMER",
+                  "audience": "",
+                  "from": "11/02",
+                  "to": "25/02",
+                  "price": 890000
+                },
+                {
+                  "distance": "10km",
+                  "tier": "SUPER EARLY BIRD",
+                  "audience": "",
+                  "from": "29/11",
+                  "to": "30/11",
+                  "price": 550000
+                },
+                {
+                  "distance": "10km",
+                  "tier": "EARLY BIRD",
+                  "audience": "",
+                  "from": "01/12",
+                  "to": "15/01",
+                  "price": 650000
+                },
+                {
+                  "distance": "10km",
+                  "tier": "REGULAR",
+                  "audience": "",
+                  "from": "16/01",
+                  "to": "10/02",
+                  "price": 850000
+                },
+                {
+                  "distance": "10km",
+                  "tier": "LATE COMER",
+                  "audience": "",
+                  "from": "11/02",
+                  "to": "25/02",
+                  "price": 1080000
+                },
+                {
+                  "distance": "21km",
+                  "tier": "SUPER EARLY BIRD",
+                  "audience": "",
+                  "from": "29/11",
+                  "to": "30/11",
+                  "price": 780000
+                },
+                {
+                  "distance": "21km",
+                  "tier": "EARLY BIRD",
+                  "audience": "",
+                  "from": "01/12",
+                  "to": "15/01",
+                  "price": 950000
+                },
+                {
+                  "distance": "21km",
+                  "tier": "REGULAR",
+                  "audience": "",
+                  "from": "16/01",
+                  "to": "10/02",
+                  "price": 1180000
+                },
+                {
+                  "distance": "21km",
+                  "tier": "LATE COMER",
+                  "audience": "",
+                  "from": "11/02",
+                  "to": "25/02",
+                  "price": 1380000
+                },
+                {
+                  "distance": "42km",
+                  "tier": "SUPER EARLY BIRD",
+                  "audience": "",
+                  "from": "29/11",
+                  "to": "30/11",
+                  "price": 850000
+                },
+                {
+                  "distance": "42km",
+                  "tier": "EARLY BIRD",
+                  "audience": "",
+                  "from": "01/12",
+                  "to": "15/01",
+                  "price": 1050000
+                },
+                {
+                  "distance": "42km",
+                  "tier": "REGULAR",
+                  "audience": "",
+                  "from": "16/01",
+                  "to": "10/02",
+                  "price": 1350000
+                },
+                {
+                  "distance": "42km",
+                  "tier": "LATE COMER",
+                  "audience": "",
+                  "from": "11/02",
+                  "to": "25/02",
+                  "price": 1750000
+                }
+              ]
+            }
+          }
+        ],
+        "links": [
+          {
+            "url": "https://app.irace.vn/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "virtual race"
+          },
+          {
+            "url": "https://irace.vn/ban-ve/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "ban ve su kien"
+          },
+          {
+            "url": "https://irace.vn/myfoto/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "tim hinh su kien"
+          },
+          {
+            "url": "https://irace.vn/doanh-nghiep/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "to chuc su kien"
+          },
+          {
+            "url": "https://irace.vn/affiliate/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "kiem tien cung irace vn"
+          },
+          {
+            "url": "https://irace.vn/thiet-ke-huy-chuong/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "huy chuong"
+          },
+          {
+            "url": "https://irace.vn/san-xuat-qua-tang-phu-kien-the-thao/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "quan ao phu kien"
+          },
+          {
+            "url": "https://irace.vn/about-us/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "ve irace"
+          },
+          {
+            "url": "https://irace.vn/bao-chi/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "bao chi viet"
+          },
+          {
+            "url": "https://irace.vn/hoi-dap/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "hoi dap"
+          },
+          {
+            "url": "https://irace.vn/thong-tin/huong-dan/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "huong dan su dung"
+          },
+          {
+            "url": "https://irace.vn/kien-thuc-tap-luyen/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "kien thuc chay bo"
+          },
+          {
+            "url": "https://tools.irace.vn/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "cong cu tinh toan"
+          },
+          {
+            "url": "https://ifitness.vn/?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "shop the thao"
+          },
+          {
+            "url": "https://ifitness.vn/collections/gel-dien-giai-phuc-hoi-co?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "dinh duong"
+          },
+          {
+            "url": "https://ifitness.vn/collections/phu-kien-the-thao?utm_source=Ticket&utm_medium=Menu&utm_campaign=Menu",
+            "text": "phu kien"
+          },
+          {
+            "url": "https://id.irace.vn/login?callback_url=https%3A%2F%2Fticket.irace.vn%2Fgiai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong",
+            "text": "dang nhap"
+          },
+          {
+            "url": "https://www.facebook.com/sharer/sharer.php?u=https://ticket.irace.vn/giai-vdqg-marathon-va-cu-ly-dai-bao-tien-phong",
+            "text": "chia se tren facebook"
+          },
+          {
+            "url": "http://online.gov.vn/Home/WebDetails/51414",
+            "text": ""
+          },
+          {
+            "url": "https://www.fb.com/irace.vn",
+            "text": ""
+          },
+          {
+            "url": "https://www.instagram.com/irace.vn",
+            "text": ""
+          },
+          {
+            "url": "https://irace.vn/feed/",
+            "text": ""
+          },
+          {
+            "url": "https://www.youtube.com/channel/UC6GLDKj2p99vl30YnNFVoDA",
+            "text": ""
+          },
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.irace.app",
+            "text": ""
+          },
+          {
+            "url": "https://apps.apple.com/us/app/irace-virtual-run-events/id6764525517",
+            "text": ""
+          },
+          {
+            "url": "https://irace.vn/chinh-sach-bao-mat/",
+            "text": "chinh sach bao mat"
+          },
+          {
+            "url": "https://irace.vn/dieu-khoan-thanh-toan/",
+            "text": "dieu khoan thanh toan"
+          },
+          {
+            "url": "https://irace.vn/dieu-khoan-su-dung/",
+            "text": "dieu khoan su dung"
+          },
+          {
+            "url": "https://irace.vn/tuyen-dung/",
+            "text": "tuyen dung"
+          },
+          {
+            "url": "https://irace.vn/lien-he/",
+            "text": "lien he"
+          }
+        ],
+        "organizer": {
+          "id": "tienphong-marathon",
+          "name": "Tienphong Marathon"
+        }
+      }
+    }
+  ],
+  "confidence": "single-sourced",
+  "createdAt": "2026-11-29T21:04:30.624Z",
+  "updatedAt": "2026-11-29T21:04:30.624Z"
+}
