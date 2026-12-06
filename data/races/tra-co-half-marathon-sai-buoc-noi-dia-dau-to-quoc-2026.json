@@ -34,101 +34,97 @@
   ],
   "location": {
     "venue": "Sa Vĩ - Trà Cổ - Phường Móng Cái 1, Quảng Ninh",
-    "city": "Móng Cái"
+    "city": "Quảng Ninh"
   },
   "geo": {
-    "lat": 21.4776993,
-    "lng": 108.0184865,
+    "lat": 20.9562629,
+    "lng": 107.0763212,
     "source": "nominatim",
-    "precision": "ward",
+    "precision": "province",
     "current": {
       "province": "22",
-      "ward": "06712"
+      "ward": null
     },
-    "legacy": {
-      "province": "22",
-      "district": "194",
-      "ward": "06721"
-    },
+    "legacy": null,
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1714.7,
-        "minutes": 1276,
-        "method": "road",
+        "km": 1133.1,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "ha-noi": {
-        "km": 297.1,
-        "minutes": 201,
-        "method": "road",
+        "km": 127.3,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "da-nang": {
-        "km": 993.5,
-        "minutes": 764,
-        "method": "road",
+        "km": 557.7,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "nha-trang": {
-        "km": 1496,
-        "minutes": 1150,
-        "method": "road",
+        "km": 995.3,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "da-lat": {
-        "km": 1623.4,
-        "minutes": 1269,
-        "method": "road",
+        "km": 1013,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "can-tho": {
-        "km": 1825.7,
-        "minutes": 1397,
-        "method": "road",
+        "km": 1222.3,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "hai-phong": {
-        "km": 191.5,
-        "minutes": 131,
-        "method": "road",
+        "km": 42.2,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "hue": {
-        "km": 891.2,
-        "minutes": 681,
-        "method": "road",
+        "km": 502.5,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "vung-tau": {
-        "km": 1805.6,
-        "minutes": 1359,
-        "method": "road",
+        "km": 1179.8,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "quy-nhon": {
-        "km": 1304,
-        "minutes": 990,
-        "method": "road",
+        "km": 830.2,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 1502,
-        "minutes": 1188,
-        "method": "road",
+        "km": 927.4,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "sa-pa": {
-        "km": 605.3,
-        "minutes": 446,
-        "method": "road",
+        "km": 367.6,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "ha-long": {
-        "km": 142.8,
-        "minutes": 106,
-        "method": "road",
-        "near": false
+        "km": 0.6,
+        "minutes": null,
+        "method": "straight_line",
+        "near": true
       }
     }
   },
@@ -367,7 +363,7 @@
       "site": "irace",
       "role": "seller",
       "url": "https://ticket.irace.vn/tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc",
-      "lastCheckedAt": "2026-11-23T21:02:34.158Z",
+      "lastCheckedAt": "2026-12-06T21:04:48.827Z",
       "lastChangedAt": "2026-11-01T21:47:48.146Z",
       "extracted": {
         "facts": {
@@ -495,38 +491,26 @@
               "endDate": "2026-12-19",
               "mainDate": "2026-12-19",
               "distances": [
-                "5km",
-                "10km",
-                "21km"
+                "Half Marathon"
               ],
               "courses": [
                 {
-                  "distance": "5km",
-                  "type": "road_run",
-                  "elevationGain": 0
-                },
-                {
-                  "distance": "10km",
-                  "type": "road_run",
-                  "elevationGain": 0
-                },
-                {
-                  "distance": "21km",
+                  "distance": "Half Marathon",
                   "type": "road_run",
                   "elevationGain": 0
                 }
               ],
               "edition": 1,
-              "editionQuote": "Giải chạy lấn thứ 1",
+              "editionQuote": "Giải chạy TRÀ CỔ lần thứ 1",
               "mapsUrl": "https://www.google.com/maps/place/Sa+Vĩ+-+Trà+Cổ+-+Phường+Móng+Cái+1,+Quảng+Ninh",
               "venue": "Sa Vĩ - Trà Cổ - Phường Móng Cái 1",
-              "city": "Móng Cái",
+              "city": "Quảng Ninh",
               "organizer": "",
               "currency": "VND",
               "registrationStatus": "open",
               "participants": {
                 "count": 0,
-                "quote": ""
+                "quote": "Chưa có thông tin về số người tham gia"
               },
               "prices": [
                 {
@@ -719,6 +703,10 @@
             "text": "phu kien"
           },
           {
+            "url": "https://id.irace.vn/login?callback_url=https%3A%2F%2Fticket.irace.vn%2Ftra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc",
+            "text": "dang nhap"
+          },
+          {
             "url": "https://www.facebook.com/sharer/sharer.php?u=https://ticket.irace.vn/tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc",
             "text": "chia se tren facebook"
           },
@@ -780,5 +768,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-11-01T21:51:13.044Z",
-  "updatedAt": "2026-11-23T21:03:07.543Z"
+  "updatedAt": "2026-12-06T21:05:31.812Z"
 }
