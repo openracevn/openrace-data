@@ -19,6 +19,7 @@ if (process.argv.some((a) => a === "--race" || a === "--series")) {
 import { completeness } from "./lib/completeness-core.ts";
 import { scoreInput } from "./lib/race-gaps.ts";
 import { ORGANIZERS_PATH, OrganizerListSchema, RACES_DIR, RaceSchema, SERIES_PATH, SeriesListSchema, upgradeRace, type Race } from "./lib/schema.ts";
+import { looksMerged } from "./lib/organizer-names.ts";
 import { vietnamDate } from "./lib/state.ts";
 
 const races: Race[] = [];
@@ -44,9 +45,8 @@ for (const r of races) for (const id of [r.organizerId, ...(r.coOrganizerIds ?? 
 const organizers = OrganizerListSchema.parse(JSON.parse(readFileSync(ORGANIZERS_PATH, "utf8")));
 const bySize = (a: { id: string }, b: { id: string }) => (raceCount.get(b.id) ?? 0) - (raceCount.get(a.id) ?? 0) || a.id.localeCompare(b.id);
 // Role text or several bodies packed into one name: should be a primary plus coOrganizerIds.
-const MERGED_NAME = /(đơn vị|ban tổ chức|đồng hành|đồng tổ chức|phối hợp|nhà tài trợ|\s[-–&]\s|,|;|\|)/i;
-const mergedOrganizers = organizers.filter((o) => MERGED_NAME.test(o.name)).sort(bySize);
-const noOrganizerLinks = organizers.filter((o) => !o.links?.length && !MERGED_NAME.test(o.name)).sort(bySize);
+const mergedOrganizers = organizers.filter((o) => looksMerged(o.name)).sort(bySize);
+const noOrganizerLinks = organizers.filter((o) => !o.links?.length && !looksMerged(o.name)).sort(bySize);
 
 const today = new Date().toISOString().slice(0, 10);
 
