@@ -7,7 +7,8 @@
   ],
   "date": "2026-05-17",
   "endDate": null,
-  "seriesId": null,
+  "mainDate": null,
+  "seriesId": "hai-phong-legacy-marathon",
   "organizerId": "cong-ty-zaha-vietnam",
   "organizer": "Công ty Zaha Vietnam",
   "edition": null,
@@ -128,6 +129,7 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +138,11 @@
       ],
       "reason": "inferred from race name/price-tier text (giải chạy); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "seriesId": {
+      "value": "hai-phong-legacy-marathon",
+      "reason": "Same name and organizer (ZAHA Việt Nam) as the 2027 edition.",
+      "at": "2026-12-07T04:37:00.263Z"
     }
   },
   "sources": [
@@ -170,5 +177,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-07T04:37:00.263Z"
 }

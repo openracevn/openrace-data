@@ -14,10 +14,105 @@
   "edition": null,
   "courses": [],
   "location": {
-    "venue": null,
-    "city": null
+    "venue": "Phố đi bộ Bạch Đằng",
+    "city": "Đà Nẵng"
   },
-  "geo": null,
+  "geo": {
+    "lat": 16.0667009,
+    "lng": 108.2248127,
+    "source": "manual",
+    "precision": "venue",
+    "current": {
+      "province": "48",
+      "ward": "20242"
+    },
+    "legacy": {
+      "province": "48",
+      "district": "492",
+      "ward": "20242"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 860.9,
+        "minutes": 650,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 770.1,
+        "minutes": 618,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 1,
+        "minutes": 1,
+        "method": "road",
+        "near": true
+      },
+      "nha-trang": {
+        "km": 503.4,
+        "minutes": 397,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 630.9,
+        "minutes": 516,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 1020.1,
+        "minutes": 777,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 804.2,
+        "minutes": 642,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 96.5,
+        "minutes": 85,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 902.3,
+        "minutes": 691,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 311.4,
+        "minutes": 237,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 522.3,
+        "minutes": 434,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 1113.3,
+        "minutes": 852,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 853.9,
+        "minutes": 675,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
@@ -25,7 +120,116 @@
   "links": [],
   "participants": null,
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "location": {
+      "value": {
+        "venue": "Phố đi bộ Bạch Đằng",
+        "city": "Đà Nẵng"
+      },
+      "reason": "Venue and city from the Báo Đà Nẵng registration article (https://baodanang.vn/da-nang-mo-dang-ky-giai-chay-dem-thap-sang-song-han-chao-nam-moi-2027-3359744.html); the add op's nested location wasn't applied. Point: Nominatim, Đường Bạch Đằng, Phường Hải Châu (the walking street has no OSM entry).",
+      "at": "2026-12-07T04:37:00.263Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 16.0667009,
+        "lng": 108.2248127,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "48",
+          "ward": "20242"
+        },
+        "legacy": {
+          "province": "48",
+          "district": "492",
+          "ward": "20242"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 860.9,
+            "minutes": 650,
+            "method": "road",
+            "near": false
+          },
+          "ha-noi": {
+            "km": 770.1,
+            "minutes": 618,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 1,
+            "minutes": 1,
+            "method": "road",
+            "near": true
+          },
+          "nha-trang": {
+            "km": 503.4,
+            "minutes": 397,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 630.9,
+            "minutes": 516,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 1020.1,
+            "minutes": 777,
+            "method": "road",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 804.2,
+            "minutes": 642,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 96.5,
+            "minutes": 85,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 902.3,
+            "minutes": 691,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 311.4,
+            "minutes": 237,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 522.3,
+            "minutes": 434,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 1113.3,
+            "minutes": 852,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 853.9,
+            "minutes": 675,
+            "method": "road",
+            "near": false
+          }
+        }
+      },
+      "reason": "Venue and city from the Báo Đà Nẵng registration article (https://baodanang.vn/da-nang-mo-dang-ky-giai-chay-dem-thap-sang-song-han-chao-nam-moi-2027-3359744.html); the add op's nested location wasn't applied. Point: Nominatim, Đường Bạch Đằng, Phường Hải Châu (the walking street has no OSM entry).",
+      "at": "2026-12-07T04:37:00.263Z"
+    }
+  },
   "sources": [
     {
       "site": "baodanang-vn",
@@ -61,5 +265,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-12-07T04:33:17.900Z",
-  "updatedAt": "2026-12-07T04:33:17.900Z"
+  "updatedAt": "2026-12-07T04:37:00.263Z"
 }

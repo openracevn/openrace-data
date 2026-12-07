@@ -7,7 +7,8 @@
   ],
   "date": "2026-01-21",
   "endDate": "2026-01-25",
-  "seriesId": null,
+  "mainDate": null,
+  "seriesId": "prenn-trail-summit",
   "organizerId": "cong-ty-tnhh-dau-tu-thuong-mai-dich-vu-unique",
   "organizer": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE",
   "edition": null,
@@ -128,6 +129,7 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +138,11 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "seriesId": {
+      "value": "prenn-trail-summit",
+      "reason": "Same name and organizer (Unique Events & Media).",
+      "at": "2026-12-07T04:37:00.263Z"
     }
   },
   "sources": [
@@ -171,5 +178,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-07T04:37:00.263Z"
 }

@@ -37,7 +37,102 @@
     "venue": "Cầu Đất",
     "city": "Đà Lạt"
   },
-  "geo": null,
+  "geo": {
+    "lat": 11.8829344,
+    "lng": 108.5518537,
+    "source": "manual",
+    "precision": "venue",
+    "current": {
+      "province": "68",
+      "ward": "24805"
+    },
+    "legacy": {
+      "province": "68",
+      "district": "672",
+      "ward": "24811"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 312.5,
+        "minutes": 238,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 1410.4,
+        "minutes": 1128,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 640.7,
+        "minutes": 519,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 147,
+        "minutes": 135,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 22.3,
+        "minutes": 17,
+        "method": "road",
+        "near": true
+      },
+      "can-tho": {
+        "km": 478.1,
+        "minutes": 367,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 1444.5,
+        "minutes": 1152,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 736.8,
+        "minutes": 595,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 324.8,
+        "minutes": 261,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 352.9,
+        "minutes": 298,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 212,
+        "minutes": 194,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 1753.6,
+        "minutes": 1362,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 1494.2,
+        "minutes": 1185,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
   "prices": [
     {
       "distance": "5km",
@@ -79,7 +174,116 @@
   "links": [],
   "participants": null,
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "location": {
+      "value": {
+        "venue": "Cầu Đất",
+        "city": "Đà Lạt"
+      },
+      "reason": "Location as stated by Pace8 and VOH (Cầu Đất, phường Xuân Trường - Đà Lạt). Point: Nominatim, Cầu Đất village, Phường Xuân Trường - Đà Lạt; no stored point for this place.",
+      "at": "2026-12-07T04:37:00.263Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 11.8829344,
+        "lng": 108.5518537,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "68",
+          "ward": "24805"
+        },
+        "legacy": {
+          "province": "68",
+          "district": "672",
+          "ward": "24811"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 312.5,
+            "minutes": 238,
+            "method": "road",
+            "near": false
+          },
+          "ha-noi": {
+            "km": 1410.4,
+            "minutes": 1128,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 640.7,
+            "minutes": 519,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 147,
+            "minutes": 135,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 22.3,
+            "minutes": 17,
+            "method": "road",
+            "near": true
+          },
+          "can-tho": {
+            "km": 478.1,
+            "minutes": 367,
+            "method": "road",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 1444.5,
+            "minutes": 1152,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 736.8,
+            "minutes": 595,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 324.8,
+            "minutes": 261,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 352.9,
+            "minutes": 298,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 212,
+            "minutes": 194,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 1753.6,
+            "minutes": 1362,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 1494.2,
+            "minutes": 1185,
+            "method": "road",
+            "near": false
+          }
+        }
+      },
+      "reason": "Location as stated by Pace8 and VOH (Cầu Đất, phường Xuân Trường - Đà Lạt). Point: Nominatim, Cầu Đất village, Phường Xuân Trường - Đà Lạt; no stored point for this place.",
+      "at": "2026-12-07T04:37:00.263Z"
+    }
+  },
   "sources": [
     {
       "site": "pace8",
@@ -133,5 +337,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-12-07T04:33:17.900Z",
-  "updatedAt": "2026-12-07T04:33:17.900Z"
+  "updatedAt": "2026-12-07T04:37:00.263Z"
 }
