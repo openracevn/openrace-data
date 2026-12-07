@@ -12,7 +12,14 @@
   "organizerId": "vnexpress",
   "organizer": "VnExpress",
   "edition": 4,
-  "courses": [],
+  "courses": [
+    {
+      "label": "1km",
+      "meters": 1000,
+      "type": "other",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Quảng trường Lam Sơn",
     "city": "Thanh Hóa"
@@ -109,14 +116,76 @@
       }
     }
   },
-  "prices": [],
+  "prices": [
+    {
+      "distance": "1km",
+      "tier": "Miễn phí",
+      "kind": "other",
+      "audience": null,
+      "price": 0,
+      "from": null,
+      "to": null,
+      "inferred": [],
+      "site": "vnexpress-marathon"
+    }
+  ],
   "currency": "VND",
   "registrationStatus": "open",
-  "registrations": [],
+  "registrations": [
+    {
+      "site": "vnexpress-marathon",
+      "url": "https://vm.vnexpress.net/long-chau-thanh-hoa-2026/dang-ky-chay"
+    }
+  ],
   "links": [],
   "participants": null,
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "1km",
+          "meters": 1000,
+          "type": "other",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Organizer's own pages: lich-trinh says 'ĐƯỜNG ĐI BỘ 20/12/2026 06:45-07:00 Cả nhà cùng xuất phát thử thách đi bộ 1KM'; dang-ky-chay shows 'ĐĂNG KÝ MIỄN PHÍ' (family teams of 3-6, ages: leader 18+, one under 18, one 50+) so price 0 is stated for this edition; registration page is /dang-ky-chay; seriesId pinned to its current value because any edit re-reconciles the race and the dry run otherwise orphans the series (no races)",
+      "at": "2026-12-07T03:46:50.367Z"
+    },
+    "prices": {
+      "value": [
+        {
+          "distance": "1km",
+          "tier": "Miễn phí",
+          "kind": "other",
+          "audience": null,
+          "price": 0,
+          "from": null,
+          "to": null,
+          "inferred": [],
+          "site": "vnexpress-marathon"
+        }
+      ],
+      "reason": "Organizer's own pages: lich-trinh says 'ĐƯỜNG ĐI BỘ 20/12/2026 06:45-07:00 Cả nhà cùng xuất phát thử thách đi bộ 1KM'; dang-ky-chay shows 'ĐĂNG KÝ MIỄN PHÍ' (family teams of 3-6, ages: leader 18+, one under 18, one 50+) so price 0 is stated for this edition; registration page is /dang-ky-chay; seriesId pinned to its current value because any edit re-reconciles the race and the dry run otherwise orphans the series (no races)",
+      "at": "2026-12-07T03:46:50.367Z"
+    },
+    "registrations": {
+      "value": [
+        {
+          "site": "vnexpress-marathon",
+          "url": "https://vm.vnexpress.net/long-chau-thanh-hoa-2026/dang-ky-chay"
+        }
+      ],
+      "reason": "Organizer's own pages: lich-trinh says 'ĐƯỜNG ĐI BỘ 20/12/2026 06:45-07:00 Cả nhà cùng xuất phát thử thách đi bộ 1KM'; dang-ky-chay shows 'ĐĂNG KÝ MIỄN PHÍ' (family teams of 3-6, ages: leader 18+, one under 18, one 50+) so price 0 is stated for this edition; registration page is /dang-ky-chay; seriesId pinned to its current value because any edit re-reconciles the race and the dry run otherwise orphans the series (no races)",
+      "at": "2026-12-07T03:46:50.367Z"
+    },
+    "seriesId": {
+      "value": "vnexpress-marathon-long-chau-thanh-hoa",
+      "reason": "Organizer's own pages: lich-trinh says 'ĐƯỜNG ĐI BỘ 20/12/2026 06:45-07:00 Cả nhà cùng xuất phát thử thách đi bộ 1KM'; dang-ky-chay shows 'ĐĂNG KÝ MIỄN PHÍ' (family teams of 3-6, ages: leader 18+, one under 18, one 50+) so price 0 is stated for this edition; registration page is /dang-ky-chay; seriesId pinned to its current value because any edit re-reconciles the race and the dry run otherwise orphans the series (no races)",
+      "at": "2026-12-07T03:46:50.367Z"
+    }
+  },
   "sources": [
     {
       "site": "vnexpress-marathon",
@@ -172,5 +241,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-11-22T21:02:16.564Z",
-  "updatedAt": "2026-11-22T21:05:15.116Z"
+  "updatedAt": "2026-12-07T03:46:50.367Z"
 }

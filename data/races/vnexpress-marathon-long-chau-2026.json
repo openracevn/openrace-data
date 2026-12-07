@@ -12,7 +12,14 @@
   "organizerId": "vnexpress",
   "organizer": "VnExpress",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "1km",
+      "meters": 1000,
+      "type": "other",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Quảng trường 2/4 - Nha Trang",
     "city": "Nha Trang"
@@ -127,6 +134,18 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "1km",
+          "meters": 1000,
+          "type": "other",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Khanh Hoa newspaper 15/12/2025: walking race, 1km along Tran Phu street, start/finish 2/4 Square, 10-11/01/2026, free of charge. Date 2026-01-11 confirmed by vm.vnexpress.net/long-chau-2026 (NGAY THI DAU 11/01/2026)",
+      "at": "2026-12-07T03:46:50.367Z"
     }
   },
   "sources": [
@@ -179,5 +198,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-25T05:01:22.419Z",
-  "updatedAt": "2026-09-28T13:50:23.300Z"
+  "updatedAt": "2026-12-07T03:46:50.367Z"
 }

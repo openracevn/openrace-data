@@ -41,13 +41,13 @@
   ],
   "location": {
     "venue": "Hạ Long",
-    "city": null
+    "city": "Hạ Long"
   },
   "geo": {
     "lat": 20.9454443,
     "lng": 107.1073079,
-    "source": "nominatim",
-    "precision": "ward",
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "22",
       "ward": "06688"
@@ -61,73 +61,73 @@
     "fromPlaces": {
       "hcmc": {
         "km": 1579.2,
-        "minutes": 1190,
+        "minutes": 1191,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 161.3,
-        "minutes": 114,
+        "km": 161.6,
+        "minutes": 115,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 856.7,
-        "minutes": 677,
+        "km": 858,
+        "minutes": 682,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1359.3,
-        "minutes": 1063,
+        "km": 1360.6,
+        "minutes": 1069,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1486.7,
-        "minutes": 1181,
+        "km": 1488,
+        "minutes": 1187,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1690.1,
-        "minutes": 1310,
+        "km": 1690.6,
+        "minutes": 1315,
         "method": "road",
         "near": false
       },
       "hai-phong": {
         "km": 56,
-        "minutes": 45,
+        "minutes": 46,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 754.5,
-        "minutes": 594,
+        "km": 755.8,
+        "minutes": 597,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1670.2,
-        "minutes": 1273,
+        "km": 1670.1,
+        "minutes": 1274,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 1167.3,
-        "minutes": 903,
+        "km": 1168.5,
+        "minutes": 908,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 1365.3,
-        "minutes": 1100,
+        "km": 1366.5,
+        "minutes": 1106,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 470.1,
-        "minutes": 360,
+        "km": 469.9,
+        "minutes": 363,
         "method": "road",
         "near": false
       },
@@ -145,7 +145,7 @@
       "tier": "Aquathlon General Entry",
       "kind": "other",
       "audience": null,
-      "price": 980000,
+      "price": 1298000,
       "from": null,
       "to": null,
       "inferred": [],
@@ -156,7 +156,29 @@
       "tier": "Aquathlon General Entry",
       "kind": "other",
       "audience": null,
-      "price": 980000,
+      "price": 1298000,
+      "from": null,
+      "to": null,
+      "inferred": [],
+      "site": "ironman-com"
+    },
+    {
+      "distance": "4075m",
+      "tier": "Triathlon General Entry",
+      "kind": "other",
+      "audience": null,
+      "price": 1298000,
+      "from": null,
+      "to": null,
+      "inferred": [],
+      "site": "ironman-com"
+    },
+    {
+      "distance": "8150m",
+      "tier": "Triathlon General Entry",
+      "kind": "other",
+      "audience": null,
+      "price": 1298000,
       "from": null,
       "to": null,
       "inferred": [],
@@ -212,7 +234,7 @@
           "tier": "Aquathlon General Entry",
           "kind": "other",
           "audience": null,
-          "price": 980000,
+          "price": 1298000,
           "from": null,
           "to": null,
           "inferred": [],
@@ -223,20 +245,150 @@
           "tier": "Aquathlon General Entry",
           "kind": "other",
           "audience": null,
-          "price": 980000,
+          "price": 1298000,
+          "from": null,
+          "to": null,
+          "inferred": [],
+          "site": "ironman-com"
+        },
+        {
+          "distance": "4075m",
+          "tier": "Triathlon General Entry",
+          "kind": "other",
+          "audience": null,
+          "price": 1298000,
+          "from": null,
+          "to": null,
+          "inferred": [],
+          "site": "ironman-com"
+        },
+        {
+          "distance": "8150m",
+          "tier": "Triathlon General Entry",
+          "kind": "other",
+          "audience": null,
+          "price": 1298000,
           "from": null,
           "to": null,
           "inferred": [],
           "site": "ironman-com"
         }
       ],
-      "reason": "ironman.com/races/5150-ha-long-bay/ironkids (fetched 2026-11-19): aquathlon ages 5-10 = 75m swim + 1km run, ages 11-15 = 150m + 2km; triathlon 5-10 = 75m swim, 3km bike, 1km run, 11-15 = 150m, 6km bike, 2km run (meters are the sum of the legs). Only the Aquathlon entry price (980,000, General Entry, phase not stated so kind other) is shown; no triathlon price. ActiUp API start_date = end_date = 2027-03-20.",
-      "at": "2026-11-19T09:46:59.225Z"
+      "reason": "ironman.com/races/5150-ha-long-bay/ironkids (fetched 2026-12-07): Aquathlon 1,298,000 VND and Triathlon 1,298,000 VND, both General Entry, 'Price inclusive of Processing Fees'; phase not stated so kind other. Earlier fetch (2026-11-19) showed Aquathlon 980,000 and no triathlon, so the price rose (fees now included). Ages 5-10 / 11-15 share one price per category. City Hạ Long from the same page. Geo: kept the point already stored for this race (Hạ Long), since state/geo.json has no entry for the new location key.",
+      "at": "2026-12-07T03:46:50.367Z"
     },
     "seriesId": {
       "value": "ironkids-viet-nam-in-ha-long-bay",
       "reason": "ironman.com/races/5150-ha-long-bay/ironkids (fetched 2026-11-19): aquathlon ages 5-10 = 75m swim + 1km run, ages 11-15 = 150m + 2km; triathlon 5-10 = 75m swim, 3km bike, 1km run, 11-15 = 150m, 6km bike, 2km run (meters are the sum of the legs). Only the Aquathlon entry price (980,000, General Entry, phase not stated so kind other) is shown; no triathlon price. ActiUp API start_date = end_date = 2027-03-20.",
       "at": "2026-11-19T09:46:59.225Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Hạ Long",
+        "city": "Hạ Long"
+      },
+      "reason": "ironman.com/races/5150-ha-long-bay/ironkids (fetched 2026-12-07): Aquathlon 1,298,000 VND and Triathlon 1,298,000 VND, both General Entry, 'Price inclusive of Processing Fees'; phase not stated so kind other. Earlier fetch (2026-11-19) showed Aquathlon 980,000 and no triathlon, so the price rose (fees now included). Ages 5-10 / 11-15 share one price per category. City Hạ Long from the same page. Geo: kept the point already stored for this race (Hạ Long), since state/geo.json has no entry for the new location key.",
+      "at": "2026-12-07T03:46:50.367Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 20.9454443,
+        "lng": 107.1073079,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "22",
+          "ward": "06688"
+        },
+        "legacy": {
+          "province": "22",
+          "district": "193",
+          "ward": "06688"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 1579.2,
+            "minutes": 1191,
+            "method": "road",
+            "near": false
+          },
+          "ha-noi": {
+            "km": 161.6,
+            "minutes": 115,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 858,
+            "minutes": 682,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 1360.6,
+            "minutes": 1069,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 1488,
+            "minutes": 1187,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 1690.6,
+            "minutes": 1315,
+            "method": "road",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 56,
+            "minutes": 46,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 755.8,
+            "minutes": 597,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 1670.1,
+            "minutes": 1274,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 1168.5,
+            "minutes": 908,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 1366.5,
+            "minutes": 1106,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 469.9,
+            "minutes": 363,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 4,
+            "minutes": 5,
+            "method": "road",
+            "near": true
+          }
+        }
+      },
+      "reason": "ironman.com/races/5150-ha-long-bay/ironkids (fetched 2026-12-07): Aquathlon 1,298,000 VND and Triathlon 1,298,000 VND, both General Entry, 'Price inclusive of Processing Fees'; phase not stated so kind other. Earlier fetch (2026-11-19) showed Aquathlon 980,000 and no triathlon, so the price rose (fees now included). Ages 5-10 / 11-15 share one price per category. City Hạ Long from the same page. Geo: kept the point already stored for this race (Hạ Long), since state/geo.json has no entry for the new location key.",
+      "at": "2026-12-07T03:46:50.367Z"
     }
   },
   "sources": [
@@ -293,5 +445,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-11-04T21:01:38.058Z",
-  "updatedAt": "2026-11-20T03:20:47.043Z"
+  "updatedAt": "2026-12-07T03:46:50.367Z"
 }
