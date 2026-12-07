@@ -14,10 +14,105 @@
   "edition": 60,
   "courses": [],
   "location": {
-    "venue": null,
-    "city": null
+    "venue": "Thành phố Vũng Tàu",
+    "city": "Bà Rịa - Vũng Tàu"
   },
-  "geo": null,
+  "geo": {
+    "lat": 10.4021918,
+    "lng": 107.1385198,
+    "source": "manual",
+    "precision": "venue",
+    "current": {
+      "province": "79",
+      "ward": "26542"
+    },
+    "legacy": {
+      "province": "77",
+      "district": "747",
+      "ward": "26539"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 88.1,
+        "minutes": 82,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 1576.8,
+        "minutes": 1209,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 892,
+        "minutes": 682,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 398.4,
+        "minutes": 297,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 302.4,
+        "minutes": 244,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 243.5,
+        "minutes": 206,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 1610.9,
+        "minutes": 1233,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 988.2,
+        "minutes": 758,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 10.7,
+        "minutes": 12,
+        "method": "road",
+        "near": true
+      },
+      "quy-nhon": {
+        "km": 604.3,
+        "minutes": 461,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 404.6,
+        "minutes": 316,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 1914.9,
+        "minutes": 1444,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 1660.6,
+        "minutes": 1267,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
@@ -45,6 +140,114 @@
       "value": "bao-tien-phong",
       "reason": "dantri.com.vn 20190314144455069: 'Nhà báo Lê Xuân Sơn, Tổng Biên tập báo Tiền Phong, Trưởng ban tổ chức giải'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Thành phố Vũng Tàu",
+        "city": "Bà Rịa - Vũng Tàu"
+      },
+      "reason": "dantri.com.vn 20190314144455069: 'diễn ra sáng Chủ nhật 24/3/2019 tại thành phố Vũng Tàu, tỉnh Bà Rịa Vũng Tàu'; Wayback tienphongmarathon.com 20190124 agrees. Point = stored point of vung-tau-discovery-night-run-2024 (venue 'Thành Phố Vũng Tàu').",
+      "at": "2026-12-07T05:02:39.478Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 10.4021918,
+        "lng": 107.1385198,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "79",
+          "ward": "26542"
+        },
+        "legacy": {
+          "province": "77",
+          "district": "747",
+          "ward": "26539"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 88.1,
+            "minutes": 82,
+            "method": "road",
+            "near": false
+          },
+          "ha-noi": {
+            "km": 1576.8,
+            "minutes": 1209,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 892,
+            "minutes": 682,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 398.4,
+            "minutes": 297,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 302.4,
+            "minutes": 244,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 243.5,
+            "minutes": 206,
+            "method": "road",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 1610.9,
+            "minutes": 1233,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 988.2,
+            "minutes": 758,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 10.7,
+            "minutes": 12,
+            "method": "road",
+            "near": true
+          },
+          "quy-nhon": {
+            "km": 604.3,
+            "minutes": 461,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 404.6,
+            "minutes": 316,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 1914.9,
+            "minutes": 1444,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 1660.6,
+            "minutes": 1267,
+            "method": "road",
+            "near": false
+          }
+        }
+      },
+      "reason": "dantri.com.vn 20190314144455069: 'diễn ra sáng Chủ nhật 24/3/2019 tại thành phố Vũng Tàu, tỉnh Bà Rịa Vũng Tàu'; Wayback tienphongmarathon.com 20190124 agrees. Point = stored point of vung-tau-discovery-night-run-2024 (venue 'Thành Phố Vũng Tàu').",
+      "at": "2026-12-07T05:02:39.478Z"
     }
   },
   "sources": [
@@ -70,5 +273,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-29T04:52:15.910Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-07T05:02:39.478Z"
 }

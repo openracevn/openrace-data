@@ -39,10 +39,105 @@
     }
   ],
   "location": {
-    "venue": null,
-    "city": null
+    "venue": "Quang Ninh Fair and Exhibition Palace",
+    "city": "Quảng Ninh"
   },
-  "geo": null,
+  "geo": {
+    "lat": 20.9454443,
+    "lng": 107.1073079,
+    "source": "manual",
+    "precision": "venue",
+    "current": {
+      "province": "22",
+      "ward": "06688"
+    },
+    "legacy": {
+      "province": "22",
+      "district": "193",
+      "ward": "06688"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 1579.2,
+        "minutes": 1191,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 161.6,
+        "minutes": 115,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 858,
+        "minutes": 682,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 1360.6,
+        "minutes": 1069,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 1488,
+        "minutes": 1187,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 1690.6,
+        "minutes": 1315,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 56,
+        "minutes": 46,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 755.8,
+        "minutes": 597,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 1670.1,
+        "minutes": 1274,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 1168.5,
+        "minutes": 908,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 1366.5,
+        "minutes": 1106,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 469.9,
+        "minutes": 363,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 4,
+        "minutes": 5,
+        "method": "road",
+        "near": true
+      }
+    }
+  },
   "prices": [
     {
       "distance": "5km",
@@ -441,6 +536,114 @@
       "value": "cong-ty-dha-viet-nam",
       "reason": "Wayback 20201028200924 of halongmarathon.com: 'DUCHUONGANH CO.,LTD' company block and halongrace@dhavietnam.vn. DHA Vietnam is the trade name of CÔNG TY TNHH ĐỨC HƯƠNG ANH (halongmarathon.com Wayback 20221102155926: 'CÔNG TY TNHH ĐỨC HƯƠNG ANH (DHA VIỆT NAM)').",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quang Ninh Fair and Exhibition Palace",
+        "city": "Quảng Ninh"
+      },
+      "reason": "Wayback 20201028200924 halongmarathon.com: same course text, start/finish Quang Ninh Fair and Exhibition Palace. Point = stored Ha Long city point from halong-bay-heritage-marathon-2025 (city-level).",
+      "at": "2026-12-07T05:02:39.478Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 20.9454443,
+        "lng": 107.1073079,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "22",
+          "ward": "06688"
+        },
+        "legacy": {
+          "province": "22",
+          "district": "193",
+          "ward": "06688"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 1579.2,
+            "minutes": 1191,
+            "method": "road",
+            "near": false
+          },
+          "ha-noi": {
+            "km": 161.6,
+            "minutes": 115,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 858,
+            "minutes": 682,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 1360.6,
+            "minutes": 1069,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 1488,
+            "minutes": 1187,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 1690.6,
+            "minutes": 1315,
+            "method": "road",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 56,
+            "minutes": 46,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 755.8,
+            "minutes": 597,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 1670.1,
+            "minutes": 1274,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 1168.5,
+            "minutes": 908,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 1366.5,
+            "minutes": 1106,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 469.9,
+            "minutes": 363,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 4,
+            "minutes": 5,
+            "method": "road",
+            "near": true
+          }
+        }
+      },
+      "reason": "Wayback 20201028200924 halongmarathon.com: same course text, start/finish Quang Ninh Fair and Exhibition Palace. Point = stored Ha Long city point from halong-bay-heritage-marathon-2025 (city-level).",
+      "at": "2026-12-07T05:02:39.478Z"
     }
   },
   "sources": [
@@ -657,5 +860,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-27T02:46:50.958Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-07T05:02:39.478Z"
 }
