@@ -22,12 +22,12 @@
   ],
   "location": {
     "venue": "khu đô thị The Global City",
-    "city": null
+    "city": "TP.HCM"
   },
   "geo": {
     "lat": 10.8023873,
     "lng": 106.7737936,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "79",
@@ -48,7 +48,7 @@
       },
       "ha-noi": {
         "km": 1492.4,
-        "minutes": 1137,
+        "minutes": 1138,
         "method": "road",
         "near": false
       },
@@ -66,7 +66,7 @@
       },
       "da-lat": {
         "km": 288.7,
-        "minutes": 220,
+        "minutes": 219,
         "method": "road",
         "near": false
       },
@@ -77,14 +77,14 @@
         "near": false
       },
       "hai-phong": {
-        "km": 1526.6,
+        "km": 1526.5,
         "minutes": 1162,
         "method": "road",
         "near": false
       },
       "hue": {
         "km": 941.8,
-        "minutes": 727,
+        "minutes": 728,
         "method": "road",
         "near": false
       },
@@ -107,8 +107,8 @@
         "near": false
       },
       "sa-pa": {
-        "km": 1800.1,
-        "minutes": 1370,
+        "km": 1830.5,
+        "minutes": 1372,
         "method": "road",
         "near": false
       },
@@ -161,7 +161,116 @@
   ],
   "participants": null,
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "location": {
+      "value": {
+        "venue": "khu đô thị The Global City",
+        "city": "TP.HCM"
+      },
+      "reason": "Masterise Homes (developer of The Global City) lists the address as 'Khu đô thị The Global City, Đường Đỗ Xuân Hợp, Phường Bình Trưng, TP. Hồ Chí Minh'; ActiUp states only the venue. Geo point = this race's own stored point for the same venue (state/geo.json key 'khu do thi the global city | ', nominatim, venue precision).",
+      "at": "2026-12-07T04:33:17.900Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 10.8023873,
+        "lng": 106.7737936,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "79",
+          "ward": "27097"
+        },
+        "legacy": {
+          "province": "79",
+          "district": "769",
+          "ward": "27097"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 11.8,
+            "minutes": 14,
+            "method": "road",
+            "near": true
+          },
+          "ha-noi": {
+            "km": 1492.4,
+            "minutes": 1138,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 859.1,
+            "minutes": 653,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 405.1,
+            "minutes": 291,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 288.7,
+            "minutes": 219,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 179.9,
+            "minutes": 145,
+            "method": "road",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 1526.5,
+            "minutes": 1162,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 941.8,
+            "minutes": 728,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 88.2,
+            "minutes": 84,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 611,
+            "minutes": 454,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 355.2,
+            "minutes": 265,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 1830.5,
+            "minutes": 1372,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 1576.2,
+            "minutes": 1195,
+            "method": "road",
+            "near": false
+          }
+        }
+      },
+      "reason": "Masterise Homes (developer of The Global City) lists the address as 'Khu đô thị The Global City, Đường Đỗ Xuân Hợp, Phường Bình Trưng, TP. Hồ Chí Minh'; ActiUp states only the venue. Geo point = this race's own stored point for the same venue (state/geo.json key 'khu do thi the global city | ', nominatim, venue precision).",
+      "at": "2026-12-07T04:33:17.900Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -254,5 +363,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-11-19T21:01:27.094Z",
-  "updatedAt": "2026-12-01T21:02:27.687Z"
+  "updatedAt": "2026-12-07T04:33:17.900Z"
 }

@@ -40,9 +40,104 @@
   ],
   "location": {
     "venue": "Trung tâm cung ứng dịch vụ công xã Tân An Hội",
-    "city": null
+    "city": "TP.HCM"
   },
-  "geo": null,
+  "geo": {
+    "lat": 11.0630436,
+    "lng": 106.5291244,
+    "source": "manual",
+    "precision": "venue",
+    "current": {
+      "province": "79",
+      "ward": "27511"
+    },
+    "legacy": {
+      "province": "79",
+      "district": "783",
+      "ward": "27514"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 43.3,
+        "minutes": 46,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 1464.7,
+        "minutes": 1124,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 831.4,
+        "minutes": 639,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 453.3,
+        "minutes": 339,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 313,
+        "minutes": 252,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 200.4,
+        "minutes": 165,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 1498.9,
+        "minutes": 1148,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 914.1,
+        "minutes": 714,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 136.3,
+        "minutes": 132,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 589.9,
+        "minutes": 501,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 327.5,
+        "minutes": 251,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 1802.8,
+        "minutes": 1359,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 1548.6,
+        "minutes": 1182,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
   "prices": [
     {
       "distance": "7km",
@@ -341,7 +436,116 @@
   ],
   "participants": null,
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "location": {
+      "value": {
+        "venue": "Trung tâm cung ứng dịch vụ công xã Tân An Hội",
+        "city": "TP.HCM"
+      },
+      "reason": "city: ActiUp and iRace event text place the course at 'Khu di tích Địa đạo Củ Chi' (Cu Chi, TP.HCM); ActiUp page read gives city TP.HCM, venue kept as the sellers' ticket venue. geo: no source map link; point reused from stored geo of cu-chi-tunnel-historic-trail-2025 (Địa đạo Củ Chi), the place the event text names. Not checked against the Tân An Hội commune centre (~9 km away, state/geo.json 10.9703,106.4651).",
+      "at": "2026-12-07T04:33:17.900Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 11.0630436,
+        "lng": 106.5291244,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "79",
+          "ward": "27511"
+        },
+        "legacy": {
+          "province": "79",
+          "district": "783",
+          "ward": "27514"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 43.3,
+            "minutes": 46,
+            "method": "road",
+            "near": false
+          },
+          "ha-noi": {
+            "km": 1464.7,
+            "minutes": 1124,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 831.4,
+            "minutes": 639,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 453.3,
+            "minutes": 339,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 313,
+            "minutes": 252,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 200.4,
+            "minutes": 165,
+            "method": "road",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 1498.9,
+            "minutes": 1148,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 914.1,
+            "minutes": 714,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 136.3,
+            "minutes": 132,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 589.9,
+            "minutes": 501,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 327.5,
+            "minutes": 251,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 1802.8,
+            "minutes": 1359,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 1548.6,
+            "minutes": 1182,
+            "method": "road",
+            "near": false
+          }
+        }
+      },
+      "reason": "city: ActiUp and iRace event text place the course at 'Khu di tích Địa đạo Củ Chi' (Cu Chi, TP.HCM); ActiUp page read gives city TP.HCM, venue kept as the sellers' ticket venue. geo: no source map link; point reused from stored geo of cu-chi-tunnel-historic-trail-2025 (Địa đạo Củ Chi), the place the event text names. Not checked against the Tân An Hội commune centre (~9 km away, state/geo.json 10.9703,106.4651).",
+      "at": "2026-12-07T04:33:17.900Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -837,5 +1041,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-10-12T17:48:31.011Z",
-  "updatedAt": "2026-11-01T21:51:13.044Z"
+  "updatedAt": "2026-12-07T04:33:17.900Z"
 }
