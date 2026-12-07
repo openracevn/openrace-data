@@ -8,10 +8,10 @@
   "date": "2026-12-31",
   "endDate": null,
   "mainDate": null,
-  "seriesId": null,
-  "organizerId": null,
+  "seriesId": "thap-sang-song-han",
+  "organizerId": "so-van-hoa-the-thao-va-du-lich-da-nang",
   "organizer": "Sở Văn hóa, Thể thao và Du lịch Đà Nẵng",
-  "edition": null,
+  "edition": 2,
   "courses": [],
   "location": {
     "venue": "Phố đi bộ Bạch Đằng",
@@ -228,6 +228,21 @@
       },
       "reason": "Venue and city from the Báo Đà Nẵng registration article (https://baodanang.vn/da-nang-mo-dang-ky-giai-chay-dem-thap-sang-song-han-chao-nam-moi-2027-3359744.html); the add op's nested location wasn't applied. Point: Nominatim, Đường Bạch Đằng, Phường Hải Châu (the walking street has no OSM entry).",
       "at": "2026-12-07T04:37:00.263Z"
+    },
+    "edition": {
+      "value": 2,
+      "reason": "Báo Đà Nẵng 2027 registration article: 'Đây là lần thứ hai liên tiếp giải được tổ chức' (https://baodanang.vn/da-nang-mo-dang-ky-giai-chay-dem-thap-sang-song-han-chao-nam-moi-2027-3359744.html); series and organizer id per orchestrator.",
+      "at": "2026-12-07T04:46:51.709Z"
+    },
+    "seriesId": {
+      "value": "thap-sang-song-han",
+      "reason": "Báo Đà Nẵng 2027 registration article: 'Đây là lần thứ hai liên tiếp giải được tổ chức' (https://baodanang.vn/da-nang-mo-dang-ky-giai-chay-dem-thap-sang-song-han-chao-nam-moi-2027-3359744.html); series and organizer id per orchestrator.",
+      "at": "2026-12-07T04:46:51.709Z"
+    },
+    "organizerId": {
+      "value": "so-van-hoa-the-thao-va-du-lich-da-nang",
+      "reason": "Báo Đà Nẵng 2027 registration article: 'Đây là lần thứ hai liên tiếp giải được tổ chức' (https://baodanang.vn/da-nang-mo-dang-ky-giai-chay-dem-thap-sang-song-han-chao-nam-moi-2027-3359744.html); series and organizer id per orchestrator.",
+      "at": "2026-12-07T04:46:51.709Z"
     }
   },
   "sources": [
@@ -265,5 +280,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-12-07T04:33:17.900Z",
-  "updatedAt": "2026-12-07T04:37:00.263Z"
+  "updatedAt": "2026-12-07T04:46:51.709Z"
 }
