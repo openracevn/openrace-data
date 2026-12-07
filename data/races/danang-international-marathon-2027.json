@@ -408,6 +408,50 @@
       "to": "2027-01-31",
       "inferred": [],
       "site": "rundanang-com"
+    },
+    {
+      "distance": "500m",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 300000,
+      "from": "2026-10-09",
+      "to": "2026-11-30",
+      "inferred": [],
+      "site": "rundanang-com"
+    },
+    {
+      "distance": "500m",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 450000,
+      "from": "2026-12-01",
+      "to": "2027-02-20",
+      "inferred": [],
+      "site": "rundanang-com"
+    },
+    {
+      "distance": "1.5km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 300000,
+      "from": "2026-10-09",
+      "to": "2026-11-30",
+      "inferred": [],
+      "site": "rundanang-com"
+    },
+    {
+      "distance": "1.5km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 450000,
+      "from": "2026-12-01",
+      "to": "2027-02-20",
+      "inferred": [],
+      "site": "rundanang-com"
     }
   ],
   "currency": "VND",
@@ -653,9 +697,57 @@
           "note": "Organizer's 2027 race info page: 21 March 2027, 42km/21km/10km, Ronny Dash 500m and 1.5km; fees from the organizer's fee images on the 42km/21km/10km pages (DNIM27_42_ENG.jpg, DNIM27_21_ENG.jpg, DNIM27_10KM_ENG.jpg)"
         }
       }
+    },
+    {
+      "site": "rundanang-com",
+      "role": "reference",
+      "url": "https://rundanang.com/en/ronny-dash-kid-run",
+      "lastCheckedAt": "2026-12-07T03:59:00.888Z",
+      "lastChangedAt": "2026-12-07T03:59:00.888Z",
+      "extracted": {
+        "facts": {
+          "name": "Danang International Marathon 2027",
+          "date": "2027-03-21",
+          "prices": [
+            {
+              "distance": "500m",
+              "tier": "Early Bird",
+              "kind": "early",
+              "price": 300000,
+              "from": "2026-10-09",
+              "to": "2026-11-30"
+            },
+            {
+              "distance": "500m",
+              "tier": "Regular",
+              "kind": "regular",
+              "price": 450000,
+              "from": "2026-12-01",
+              "to": "2027-02-20"
+            },
+            {
+              "distance": "1.5km",
+              "tier": "Early Bird",
+              "kind": "early",
+              "price": 300000,
+              "from": "2026-10-09",
+              "to": "2026-11-30"
+            },
+            {
+              "distance": "1.5km",
+              "tier": "Regular",
+              "kind": "regular",
+              "price": 450000,
+              "from": "2026-12-01",
+              "to": "2027-02-20"
+            }
+          ],
+          "note": "Organizer's Ronny Dash kid-run page, fee table image read in Chrome on 2026-12-07: one fee for both kids' distances, Early Bird 300,000 (09 Oct-30 Nov 2026), Normal Rate 450,000 (01 Dec 2026-20 Feb 2027), VAT included. Ages: 500m 4-7 with a guardian, 1.5km 6-11 alone. Kid run is Sat 20 Mar 2027."
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:20:34.970Z"
+  "updatedAt": "2026-12-07T03:59:00.888Z"
 }
