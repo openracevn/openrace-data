@@ -9,8 +9,8 @@
   "endDate": null,
   "mainDate": null,
   "seriesId": "hai-phong-legacy-marathon",
-  "organizerId": "cong-ty-zaha-vietnam",
-  "organizer": "Công ty Zaha Vietnam",
+  "organizerId": "cong-ty-cp-zaha-viet-nam",
+  "organizer": "Công ty CP Zaha Việt Nam",
   "edition": null,
   "courses": [
     {
@@ -439,12 +439,13 @@
       "site": "irace",
       "role": "seller",
       "url": "https://ticket.irace.vn/hai-phong-legacy-marathon-dau-chan-thanh-pho-cang-2027",
-      "lastCheckedAt": "2026-11-23T21:02:24.758Z",
+      "lastCheckedAt": "2026-12-14T21:01:17.503Z",
       "lastChangedAt": "2026-11-23T21:02:24.758Z",
       "extracted": {
         "facts": {
           "name": "Giải chạy Hai Phong Legacy Marathon - Dấu chân Thành phố cảng 2027",
           "venue": "Hải phòng",
+          "organizer": "Công ty CP Zaha Việt Nam",
           "prices": [
             {
               "distance": "5km",
@@ -572,7 +573,7 @@
                   "elevationGain": 0
                 }
               ],
-              "edition": 2027,
+              "edition": 1,
               "editionQuote": "Giải chạy Hai Phong Legacy Marathon - Dấu chân Thành phố cảng 2027",
               "mapsUrl": "",
               "venue": "Hải phòng",
@@ -751,6 +752,10 @@
             "text": "phu kien"
           },
           {
+            "url": "https://id.irace.vn/login?callback_url=https%3A%2F%2Fticket.irace.vn%2Fhai-phong-legacy-marathon-dau-chan-thanh-pho-cang-2027",
+            "text": "dang nhap"
+          },
+          {
             "url": "https://www.facebook.com/sharer/sharer.php?u=https://ticket.irace.vn/hai-phong-legacy-marathon-dau-chan-thanh-pho-cang-2027",
             "text": "chia se tren facebook"
           },
@@ -806,11 +811,15 @@
             "url": "https://irace.vn/lien-he/",
             "text": "lien he"
           }
-        ]
+        ],
+        "organizer": {
+          "id": "cong-ty-cp-zaha-viet-nam",
+          "name": "Công ty CP Zaha Việt Nam"
+        }
       }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-11-23T21:01:27.267Z",
-  "updatedAt": "2026-12-07T04:37:00.263Z"
+  "updatedAt": "2026-12-14T21:01:18.683Z"
 }
