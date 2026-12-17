@@ -11,7 +11,7 @@
   "seriesId": "bac-ninh-legacy-marathon",
   "organizerId": "cong-ty-dha-viet-nam",
   "organizer": "Công ty CP Zaha Việt Nam",
-  "edition": 1,
+  "edition": null,
   "courses": [
     {
       "label": "5km",
@@ -361,76 +361,46 @@
     },
     {
       "distance": "5km",
-      "tier": "Super Early Bird",
-      "kind": "super_early",
+      "tier": "Giá vé tiêu chuẩn",
+      "kind": "regular",
       "audience": null,
-      "price": 350000,
-      "from": "2026-10-01",
-      "to": "2027-01-10",
+      "price": 489000,
+      "from": "2026-12-18",
+      "to": "2026-12-31",
       "inferred": [],
-      "site": "actiup"
-    },
-    {
-      "distance": "21km",
-      "tier": "Super Early Bird",
-      "kind": "super_early",
-      "audience": null,
-      "price": 450000,
-      "from": "2026-10-01",
-      "to": "2027-01-10",
-      "inferred": [],
-      "site": "actiup"
-    },
-    {
-      "distance": "5km",
-      "tier": "Early Bird",
-      "kind": "early",
-      "audience": null,
-      "price": 400000,
-      "from": null,
-      "to": "2027-01-10",
-      "inferred": [
-        "to"
-      ],
       "site": "actiup"
     },
     {
       "distance": "10km",
-      "tier": "Early Bird",
-      "kind": "early",
+      "tier": "Giá vé tiêu chuẩn",
+      "kind": "regular",
       "audience": null,
-      "price": 400000,
-      "from": null,
-      "to": "2027-01-10",
-      "inferred": [
-        "to"
-      ],
+      "price": 489000,
+      "from": "2026-12-18",
+      "to": "2026-12-31",
+      "inferred": [],
       "site": "actiup"
     },
     {
       "distance": "21km",
-      "tier": "Early Bird",
-      "kind": "early",
+      "tier": "Giá vé tiêu chuẩn",
+      "kind": "regular",
       "audience": null,
-      "price": 500000,
-      "from": null,
-      "to": "2027-01-10",
-      "inferred": [
-        "to"
-      ],
+      "price": 589000,
+      "from": "2026-12-18",
+      "to": "2026-12-31",
+      "inferred": [],
       "site": "actiup"
     },
     {
       "distance": "42km",
-      "tier": "Early Bird",
-      "kind": "early",
+      "tier": "Giá vé tiêu chuẩn",
+      "kind": "regular",
       "audience": null,
-      "price": 500000,
-      "from": null,
-      "to": "2027-01-10",
-      "inferred": [
-        "to"
-      ],
+      "price": 589000,
+      "from": "2026-12-18",
+      "to": "2026-12-31",
+      "inferred": [],
       "site": "actiup"
     }
   ],
@@ -522,7 +492,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/bac-ninh-legacy-marathon-2027",
-      "lastCheckedAt": "2026-12-17T21:01:13.523Z",
+      "lastCheckedAt": "2026-12-17T21:02:01.525Z",
       "lastChangedAt": "2026-09-23T18:30:42.608Z",
       "extracted": {
         "facts": {
@@ -542,21 +512,35 @@
               "types": [
                 "road_run"
               ],
-              "name": "Bắc Ninh Legacy Marathon 2027",
+              "name": "BẮC NINH LEGACY MARATHON 2027 – BƯỚC CHÂN TRÊN MIỀN ĐẤT KINH BẮC",
               "date": "2027-01-10",
               "endDate": "2027-01-10",
               "mainDate": "2027-01-10",
-              "distances": [],
+              "distances": [
+                "42KM",
+                "21KM",
+                "10KM"
+              ],
               "courses": [
                 {
-                  "distance": "unknown",
+                  "distance": "42KM",
+                  "type": "road_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "21KM",
+                  "type": "road_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "10KM",
                   "type": "road_run",
                   "elevationGain": 0
                 }
               ],
               "edition": 1,
-              "editionQuote": "Giải chạy Bắc Ninh Dấu chân Miền Quan họ 2027",
-              "mapsUrl": "",
+              "editionQuote": "Bác Ninh Legacy Marathon 2027",
+              "mapsUrl": "https://drive.google.com/file/d/1RTr4wj3d7sWpLVj8n29p13MJJlPuXthS/view?usp=drive_link",
               "venue": "Bắc Ninh",
               "city": "Bắc Ninh",
               "organizer": "",
@@ -582,76 +566,47 @@
         },
         "images": [
           {
-            "url": "https://pix.actiup.net/2026/08/26/1787718326074999/Banner-SEB.png",
+            "url": "https://pix.actiup.net/2026/12/17/1797501085403574/2aobork7eejxumvn0dwkr1mhfvbmr7zkcffms88w4.jpg",
             "json": {
               "prices": [
                 {
-                  "distance": "5km & 10km",
-                  "tier": "Super Early Bird",
-                  "audience": "Việt Nam",
-                  "from": "01/10",
-                  "to": "10/01",
-                  "price": 350000
+                  "distance": "5km",
+                  "tier": "Giá vé tiêu chuẩn",
+                  "audience": "Cá nhân",
+                  "from": "18/12",
+                  "to": "31/12",
+                  "price": 489000
                 },
                 {
-                  "distance": "21km & 42km",
-                  "tier": "Super Early Bird",
-                  "audience": "Việt Nam",
-                  "from": "01/10",
-                  "to": "10/01",
-                  "price": 450000
+                  "distance": "10km",
+                  "tier": "Giá vé tiêu chuẩn",
+                  "audience": "Cá nhân",
+                  "from": "18/12",
+                  "to": "31/12",
+                  "price": 489000
+                },
+                {
+                  "distance": "21km",
+                  "tier": "Giá vé tiêu chuẩn",
+                  "audience": "Cá nhân",
+                  "from": "18/12",
+                  "to": "31/12",
+                  "price": 589000
+                },
+                {
+                  "distance": "42km",
+                  "tier": "Giá vé tiêu chuẩn",
+                  "audience": "Cá nhân",
+                  "from": "18/12",
+                  "to": "31/12",
+                  "price": 589000
                 }
               ],
               "distances": [
-                "5km & 10km",
-                "21km & 42km"
-              ],
-              "date": "2027-01-10",
-              "currency": "VND"
-            }
-          },
-          {
-            "url": "https://pix.actiup.net/2026/08/26/1787718337290185/Banner-EB.png",
-            "json": {
-              "prices": [
-                {
-                  "distance": "5KM",
-                  "tier": "Early Bird",
-                  "audience": "Việt Nam",
-                  "from": "10/01",
-                  "to": "16/07",
-                  "price": 400000
-                },
-                {
-                  "distance": "10KM",
-                  "tier": "Early Bird",
-                  "audience": "Việt Nam",
-                  "from": "10/01",
-                  "to": "16/07",
-                  "price": 400000
-                },
-                {
-                  "distance": "21KM",
-                  "tier": "Early Bird",
-                  "audience": "Việt Nam",
-                  "from": "10/01",
-                  "to": "16/07",
-                  "price": 500000
-                },
-                {
-                  "distance": "42KM",
-                  "tier": "Early Bird",
-                  "audience": "Việt Nam",
-                  "from": "10/01",
-                  "to": "16/07",
-                  "price": 500000
-                }
-              ],
-              "distances": [
-                "5KM",
-                "10KM",
-                "21KM",
-                "42KM"
+                "5km",
+                "10km",
+                "21km",
+                "42km"
               ],
               "date": "2027-01-10",
               "currency": "VND"
@@ -664,7 +619,7 @@
       "site": "irace",
       "role": "seller",
       "url": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2027",
-      "lastCheckedAt": "2026-12-17T21:01:21.370Z",
+      "lastCheckedAt": "2026-12-17T21:02:17.382Z",
       "lastChangedAt": "2026-10-15T20:28:39.489Z",
       "extracted": {
         "facts": {
@@ -855,8 +810,8 @@
                 }
               ],
               "edition": 1,
-              "editionQuote": "lần thứ 1",
-              "mapsUrl": "https://goo.gl/maps/yourmaplink",
+              "editionQuote": "Giải chạy Bắc Ninh Legacy Marathon 2027",
+              "mapsUrl": "https://www.google.com/maps?q=Qu%E1%BA%A3ng%20tr%C6%B0%C6%A1ng%20Trung%20t%C3%A2m%20V%C3%A2n%20h%C3%B3a%20Kinh%20Bac%2C%20%C4%91%C6%B0%E1%BB%9Dng%20Kinh%20D%C6%B0%C6%A1ng%20V%Cương%2C%20ph%Cường%20Su%C3%AC%20Hoa%2C%20B%E1%BA%A1c%20Ninh",
               "venue": "Quảng trường Trung tâm Văn hóa Kinh Bắc, đường Kinh Dương Vương, phường Suối Hoa, Bắc Ninh",
               "city": "Bắc Ninh",
               "organizer": "",
@@ -871,129 +826,161 @@
                   "distance": "5km",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "2026-08-27",
-                  "to": "2026-09-04",
+                  "from": "27/08",
+                  "to": "04/09",
                   "price": 350000
                 },
                 {
                   "distance": "5km",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "2026-09-05",
-                  "to": "2026-11-15",
+                  "from": "05/09",
+                  "to": "15/11",
                   "price": 400000
                 },
                 {
                   "distance": "5km",
                   "tier": "Regular",
                   "audience": "",
-                  "from": "2026-11-16",
-                  "to": "2026-12-15",
+                  "from": "16/11",
+                  "to": "15/12",
                   "price": 450000
                 },
                 {
                   "distance": "5km",
                   "tier": "Late",
                   "audience": "",
-                  "from": "2026-12-16",
-                  "to": "2026-12-31",
+                  "from": "16/12",
+                  "to": "31/12",
                   "price": 500000
+                },
+                {
+                  "distance": "5km",
+                  "tier": "Chào mừng 2027",
+                  "audience": "",
+                  "from": "18/12",
+                  "to": "31/12",
+                  "price": 489000
                 },
                 {
                   "distance": "10km",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "2026-08-27",
-                  "to": "2026-09-04",
+                  "from": "27/08",
+                  "to": "04/09",
                   "price": 350000
                 },
                 {
                   "distance": "10km",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "2026-09-05",
-                  "to": "2026-11-15",
+                  "from": "05/09",
+                  "to": "15/11",
                   "price": 400000
                 },
                 {
                   "distance": "10km",
                   "tier": "Regular",
                   "audience": "",
-                  "from": "2026-11-16",
-                  "to": "2026-12-15",
+                  "from": "16/11",
+                  "to": "15/12",
                   "price": 450000
                 },
                 {
                   "distance": "10km",
                   "tier": "Late",
                   "audience": "",
-                  "from": "2026-12-16",
-                  "to": "2026-12-31",
+                  "from": "16/12",
+                  "to": "31/12",
                   "price": 500000
+                },
+                {
+                  "distance": "10km",
+                  "tier": "Chào mừng 2027",
+                  "audience": "",
+                  "from": "18/12",
+                  "to": "31/12",
+                  "price": 489000
                 },
                 {
                   "distance": "21km",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "2026-08-27",
-                  "to": "2026-09-04",
+                  "from": "27/08",
+                  "to": "04/09",
                   "price": 450000
                 },
                 {
                   "distance": "21km",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "2026-09-05",
-                  "to": "2026-11-15",
+                  "from": "05/09",
+                  "to": "15/11",
                   "price": 500000
                 },
                 {
                   "distance": "21km",
                   "tier": "Regular",
                   "audience": "",
-                  "from": "2026-11-16",
-                  "to": "2026-12-15",
+                  "from": "16/11",
+                  "to": "15/12",
                   "price": 550000
                 },
                 {
                   "distance": "21km",
                   "tier": "Late",
                   "audience": "",
-                  "from": "2026-12-16",
-                  "to": "2026-12-31",
+                  "from": "16/12",
+                  "to": "31/12",
                   "price": 700000
                 },
                 {
+                  "distance": "21km",
+                  "tier": "Chào mừng 2027",
+                  "audience": "",
+                  "from": "18/12",
+                  "to": "31/12",
+                  "price": 589000
+                },
+                {
                   "distance": "42km",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "2026-08-27",
-                  "to": "2026-09-04",
+                  "from": "27/08",
+                  "to": "04/09",
                   "price": 450000
                 },
                 {
                   "distance": "42km",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "2026-09-05",
-                  "to": "2026-11-15",
+                  "from": "05/09",
+                  "to": "15/11",
                   "price": 500000
                 },
                 {
                   "distance": "42km",
                   "tier": "Regular",
                   "audience": "",
-                  "from": "2026-11-16",
-                  "to": "2026-12-15",
+                  "from": "16/11",
+                  "to": "15/12",
                   "price": 550000
                 },
                 {
                   "distance": "42km",
                   "tier": "Late",
                   "audience": "",
-                  "from": "2026-12-16",
-                  "to": "2026-12-31",
+                  "from": "16/12",
+                  "to": "31/12",
                   "price": 800000
+                },
+                {
+                  "distance": "42km",
+                  "tier": "Chào mừng 2027",
+                  "audience": "",
+                  "from": "18/12",
+                  "to": "31/12",
+                  "price": 589000
                 }
               ]
             }
@@ -1134,5 +1121,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-17T21:01:26.063Z"
+  "updatedAt": "2026-12-17T21:02:33.873Z"
 }
