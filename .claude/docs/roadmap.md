@@ -62,10 +62,10 @@ A new question goes in this table first. When it gets built, it gets a plan and 
 | How big is this race, and which series is the biggest? | `participants` per edition (count of people who registered, paid or attended; required source link; derived `confidence`), series aggregates in the API | Building (openrace-web plan 012; backfill and confidence: [plan 017](../plans/017-2026-09-28-participants-backfill-and-derived-confidence.md)) |
 | Which day is the main race day of a multi-day event? | `date` (first day), `endDate` (last day), `mainDate` (stated headline day, else null) | Planned ([plan 016](../plans/016-2026-09-28-multi-day-races-and-main-day.md)) |
 | How complete is OpenRace's data, and is it getting better? | per-race scored items, edition coverage per series, daily snapshots in the API, a public page | Built, live 2026-09-29 ([plan 023](../plans/023-2026-09-29-completeness-score.md)) |
-| What's new or changed since a date? | `createdAt`/`updatedAt` on races, series, organizers; a field-level change history; `recent_changes` | Planned ([plan 033](../plans/033-2026-12-20-changes-status-registration-report.md)) |
-| Is this race still on, or was it postponed or cancelled? | `status`, `postponedTo`, `statusSource` with a quote | Planned (plan 033) |
-| When does registration open or close, and what's the next price step? | `registrationOpens`/`registrationCloses`, `not_open`, `closing_soon` worked out from the close date, next tier | Planned (plan 033) |
-| This race is wrong or missing: how do I tell OpenRace? | MCP `report` tool → a public GitHub issue, worked by the update-race sweep | Planned (plan 033) |
+| What's new or changed since a date? | `createdAt`/`updatedAt` on races, series, organizers; a field-level change history; `recent_changes` | Built ([plan 033](../plans/033-2026-12-20-changes-status-registration-report.md), live 2026-12-20) |
+| Is this race still on, or was it postponed or cancelled? | `status`, `postponedTo`, `statusSource` with a quote | Built (plan 033) |
+| When does registration open or close, and what's the next price step? | `registrationOpens`/`registrationCloses`, `not_open`, `closing_soon` worked out from the close date, next tier | Built (plan 033) |
+| This race is wrong or missing: how do I tell OpenRace? | MCP `report` tool → a public GitHub issue, worked by the update-race sweep | Built (plan 033); waits for its GitHub token |
 | Elevation gain and share of races with GPX | `courses[].elevationGain`; GPX files added by hand by the user | Later (GPX is manual, not scraped) |
 
 Old place names ("Nha Trang", "Bình Dương") must keep working after the 2025 merger: people and race names still use them.

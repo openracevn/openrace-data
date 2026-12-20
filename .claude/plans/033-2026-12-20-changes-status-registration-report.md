@@ -1,6 +1,6 @@
 # 033: What changed, race status, registration windows, freshness on every answer, and a report tool
 
-Written: 2026-12-20. Status: **Approved 2026-12-20; building**
+Written: 2026-12-20. Status: **Built and deployed 2026-12-20** (API migration 0014, API and MCP live). Left: `REPORTS_GITHUB_TOKEN` and the `report` labels (the report route answers 503 until then).
 Repos: openrace-data, openrace-api, openrace-mcp (openrace-web only checked, not changed)
 Related: plan 003 (schema v3, freshness), plan 005 (MCP), plan 015 (price status), plan 019/030 (update-race, sweep), plan 025 (MCP only), OpenCidian's `suggest_correction` (`opencidian/opencidian-mcp/src/tools/suggest-correction.ts`, `opencidian-api/src/app.ts` corrections route)
 
@@ -75,3 +75,10 @@ A → B (migration, deploy, resync) → C. Every new field is nullable, so a sta
 ## Cost
 
 No Firecrawl, no LLM API, nothing new scheduled. GitHub API: one search and one issue per report, under the rate limit.
+
+## Build log (2026-12-20)
+
+- Stage A: data commit `15e85e5`. `updatedAt` already mostly moved only on a fact change; it now stays put on flag-, confidence- or override-only rewrites as well.
+- Stage B: openrace-api `7ff805a`, D1 migration 0014 applied, deployed. Series and organizer dates come from the earliest race; organizers backfilled from co-organized races too. 39 organizers with no race have `created_at` null (unknown).
+- Stage C: openrace-mcp `904510b`, deployed. `data_freshness` comes from `GET /freshness` (cached 60 s in the MCP), not from every API response. The next price step comes from the existing `priceAt.next`, not a new `nextTier`. `report` answers carry no `data_freshness`.
+- Checked live through the claude.ai connector: `get_race` returns `status`, `registration`, `lastVerified` and `data_freshness`. The history starts empty at deploy (a baseline, not 441 "added" races).
