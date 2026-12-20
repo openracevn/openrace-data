@@ -61,7 +61,15 @@ export function courseMeters(label: string): number | null {
   return Number.isSafeInteger(meters) && meters > 0 ? meters : null;
 }
 
-export const REGISTRATION_STATUSES = ["open", "closing_soon", "sold_out", "closed", "cancelled"] as const;
+// not_open = registration opens later. sold_out only when a source states it (plan 033;
+// slots and capacity stay a non-goal). closing_soon is read from sources but never
+// stored: reconcile turns it into open, and the API works it out from the close date.
+// cancelled (extraction only) = a source says the race itself is off; reconcile flags it
+// so the race's own `status` gets set by hand with a quote.
+export const REGISTRATION_STATUSES = ["not_open", "open", "closing_soon", "sold_out", "closed", "cancelled"] as const;
+
+// Whether the race itself is still on (plan 033). Set by an override with a quote, never guessed.
+export const RACE_STATUSES = ["scheduled", "postponed", "cancelled"] as const;
 
 // Event formats, for filtering. A race can have several (e.g. a road 10K plus a
 // trail 21K). Distance classes (marathon, half, ultra) are not types: they follow
@@ -226,6 +234,9 @@ export const GeoSchema = z.object({
 
 export const RegistrationSchema = z.object({ site: siteKey, url: z.url() });
 
+// Where a postponed/cancelled status comes from: the page and its words, and the day it was read.
+export const StatusSourceSchema = z.object({ url: z.url(), quote: z.string().min(1).max(500), at: isoDate });
+
 export const LinkSchema = z.object({
   url: z.url(),
   kind: z.enum(LINK_KINDS),
@@ -252,6 +263,11 @@ export const CANONICAL_FIELDS = [
   "prices",
   "currency",
   "registrationStatus",
+  "registrationOpens",
+  "registrationCloses",
+  "status",
+  "postponedTo",
+  "statusSource",
   "registrations",
   "links",
   "participants",
@@ -313,6 +329,15 @@ export const RaceSchema = z
     prices: z.array(PriceTierSchema),
     currency: z.string().regex(/^[A-Z]{3}$/, "expected an ISO 4217 code"),
     registrationStatus: z.enum(REGISTRATION_STATUSES).nullable(),
+    // Registration window as a source states it (or an override). Null = not stated;
+    // the API may fall back to the price tiers' dates and says so (plan 033).
+    registrationOpens: raceDate.nullable().default(null),
+    registrationCloses: raceDate.nullable().default(null),
+    // Is the race still on? postponed/cancelled need statusSource; postponedTo is the
+    // new first day when a source gives one.
+    status: z.enum(RACE_STATUSES).default("scheduled"),
+    postponedTo: raceDate.nullable().default(null),
+    statusSource: StatusSourceSchema.nullable().default(null),
     registrations: z.array(RegistrationSchema),
     links: z.array(LinkSchema),
     // `null` = unknown (recaps come after the event), never 0.
@@ -332,6 +357,13 @@ export const RaceSchema = z
     path: ["mainDate"],
   })
   .refine((r) => r.createdAt <= r.updatedAt, { message: "createdAt must be <= updatedAt", path: ["updatedAt"] })
+  .refine((r) => r.status === "scheduled" || r.statusSource !== null, { message: "a postponed or cancelled race needs statusSource (url, quote, at)", path: ["statusSource"] })
+  .refine((r) => r.postponedTo === null || r.status === "postponed", { message: "postponedTo only on a postponed race", path: ["postponedTo"] })
+  .refine((r) => r.registrationStatus !== "closing_soon", { message: "closing_soon is never stored (the API works it out from registrationCloses)", path: ["registrationStatus"] })
+  .refine((r) => r.registrationOpens === null || r.registrationCloses === null || r.registrationOpens <= r.registrationCloses, {
+    message: "registrationOpens must be <= registrationCloses",
+    path: ["registrationCloses"],
+  })
   .superRefine((r, ctx) => {
     for (const [field, override] of Object.entries(r.overrides)) {
       if (!deepEqual(r[field as CanonicalField], override?.value)) {

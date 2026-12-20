@@ -117,15 +117,24 @@ export function reconcile(sources: readonly RaceSource[], config: SitesConfig): 
     // in priceOriginal/fxRate when it wasn't VND (see convertTiers).
     currency: "VND",
     // Sellers know best whether tickets are left.
-    registrationStatus:
+    registrationStatus: storedRegistrationStatus(
       usable.find(({ source, facts }) => source.role === "seller" && facts.registrationStatus !== null)?.facts.registrationStatus ??
-      first((f) => f.registrationStatus),
+        first((f) => f.registrationStatus),
+    ),
+    // Stated windows and race status come from overrides for now (plan 033).
+    registrationOpens: null,
+    registrationCloses: null,
+    status: "scheduled",
+    postponedTo: null,
+    statusSource: null,
     registrations,
     links,
     participants: pickParticipants(usable),
   };
 
   const flags: string[] = [...fxFlags];
+  const offBy = usable.filter(({ facts }) => facts.registrationStatus === "cancelled").map(({ source }) => source.site);
+  if (offBy.length) flags.push(`${offBy.join(", ")}: says the race is cancelled or postponed; set status (postponed/cancelled) with statusSource`);
   for (const tier of fields.prices) {
     if (tier.price > 0 && tier.price < MIN_PRICE && !tier.priceOriginal) {
       flags.push(`${tier.site}: ${tier.distance ?? "price"} price ${tier.price} VND is below the plausible floor (${MIN_PRICE}) — check the source`);
@@ -358,4 +367,9 @@ export function applyOverrides(fields: CanonicalRace, overrides: Overrides): Can
   // 20-22/11, was skipped as an invalid record). A mainDate override is kept as set.
   if (!overrides.mainDate && out.mainDate !== null && (out.endDate === null || out.mainDate < out.date || out.mainDate > out.endDate)) out.mainDate = null;
   return out;
+}
+
+/** closing_soon is never stored (the API works it out from the close date); it means registration is open. */
+function storedRegistrationStatus(status: CanonicalRace["registrationStatus"]): CanonicalRace["registrationStatus"] {
+  return status === "closing_soon" ? "open" : status;
 }

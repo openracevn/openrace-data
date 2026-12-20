@@ -28,10 +28,12 @@ When the user names no race or series ("check the data", "sweep", "what needs wo
    cat state/todo.json                    # to-do pages; `failures` and `lastError` show the stuck ones
    npm run -s gaps                        # completeness, organizer splits, no-location, series year gaps
    npm run -s validate                    # errors and `possible duplicate races: a ~ b`
+   gh issue list -R openracevn/openrace-data -l report --state open --json number,title,labels,body,url   # reports from the MCP `report` tool (plan 033)
    ```
 3. **Races we miss:** 4–6 `WebSearch` queries in parallel for races in Vietnam in the next 3 months (`giải chạy tháng <m> <yyyy>`, `marathon <yyyy> Việt Nam đăng ký`, `trail <yyyy> Việt Nam`, `giải chạy bộ sắp diễn ra`), then `npm run find -- "<name>"` for each race found. Keep the ones not on record. Log every query and its result in `.agent-read/sweep-<date>/search-log.md`.
 4. **One ranked list**, biggest first, numbered so the user can pick by number:
    1. validate errors and possible duplicates (they hold scheduled runs back);
+   1b. open reports (`report:*` issues), oldest first: each is a unit like any other target;
    2. stuck to-do pages (`failures` ≥ 3: gone, moved or renamed?);
    3. races we miss (name, date, the page that lists it);
    4. upcoming races with gaps (no prices, distances or location), soonest first;
@@ -41,6 +43,19 @@ When the user names no race or series ("check the data", "sweep", "what needs wo
 
    Each line: target, what's wrong, the proposed fix. Above the list, one line of numbers: races, completeness, what discovery added today. Say that everything is free unless a line says otherwise.
 5. **Stop** and ask which to fix (AskUserQuestion: "all", "top N", a group, or numbers). The chosen lines become targets for sections 1–5: one unit per race or series, parallel workers, one flush.
+
+### Reports from the MCP (plan 033)
+
+An issue labelled `report` came from someone's assistant through the MCP `report` tool. Its body names the type (`missing_race`, `wrong_info`, `cancelled`, `duplicate`), the race id when known (`race: <id>`), the field and value claimed, and a source URL. **A report is a lead, not a fact**: check it against the pages like any gap, never copy its value in without a source you read yourself.
+
+- Fixed: after the flush, close the issue with a comment linking the commit (`gh issue close <n> -R openracevn/openrace-data -c "Fixed in <sha>: <what changed, from which page>"`).
+- Not confirmed after a real search (memory: dig before rejecting): comment what was checked and leave it open. Wrong or spam: close it with a one-line reason.
+- Public issues: never paste anything personal into a comment.
+
+### Race status and registration window (plan 033)
+
+- **Postponed or cancelled:** `set-many` with `status` (`postponed` | `cancelled`), `statusSource: { "url", "quote", "at": "YYYY-MM-DD" }` (the page and its words, verbatim) and, for a postponed race with a new day, `postponedTo`. Keep `date` as the date originally announced. Once the new day is confirmed, make it a new edition or move `date`, depending on whether the organizer treats it as the same edition. Never set a status from a guess. The flag `says the race is cancelled or postponed` means a source said so: read it and set the status, or explain why not.
+- **Registration window:** `registrationOpens` / `registrationCloses` only as a page states them (`"Mở đăng ký từ 01/03"`, `"Hạn chót 30/9"`). Otherwise leave them null; the API falls back to the price tiers' dates and marks them as derived. `not_open` = registration opens later. `sold_out` only when a seller or organizer page says it outright (hết vé, sold out); never inferred, never a slot count. `closing_soon` is never stored.
 
 ## 1. Resolve each target into a unit
 

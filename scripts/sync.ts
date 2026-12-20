@@ -427,7 +427,8 @@ function composeRace(a: ComposeArgs): { record: Race; fields: CanonicalField[] }
     sources: a.sources,
     confidence: reconciled.confidence,
     createdAt: a.prev?.createdAt ?? a.now,
-    updatedAt: a.now,
+    // updatedAt = a fact changed (plan 033), not "re-checked": that is sources[].lastCheckedAt.
+    updatedAt: a.prev && changedFields(a.prev, canonical).length === 0 && deepEqual(a.prev.overrides, a.overrides) ? a.prev.updatedAt : a.now,
   };
   const valid = RaceSchema.safeParse(record);
   if (!valid.success) {

@@ -14,7 +14,7 @@ import { loadSites } from "./lib/sites.ts";
 
 const DISCORD_LIMIT = 2000;
 const MAX_LISTED = 15;
-const SHOW_VALUES: CanonicalField[] = ["types", "date", "endDate", "seriesId", "organizerId", "courses", "registrationStatus"];
+const SHOW_VALUES: CanonicalField[] = ["types", "date", "endDate", "seriesId", "organizerId", "courses", "registrationStatus", "status", "postponedTo", "registrationOpens", "registrationCloses"];
 const config = loadSites();
 const provinceNames = new Map(
   (JSON.parse(readFileSync("ref/units-2025.json", "utf8")) as { provinces: { code: string; name: string }[] }).provinces.map((province) => [province.code, province.name]),

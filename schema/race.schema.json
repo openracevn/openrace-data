@@ -549,12 +549,90 @@
         {
           "type": "string",
           "enum": [
+            "not_open",
             "open",
             "closing_soon",
             "sold_out",
             "closed",
             "cancelled"
           ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "registrationOpens": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "registrationCloses": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "status": {
+      "default": "scheduled",
+      "type": "string",
+      "enum": [
+        "scheduled",
+        "postponed",
+        "cancelled"
+      ]
+    },
+    "postponedTo": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "statusSource": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "quote": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
+            },
+            "at": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          },
+          "required": [
+            "url",
+            "quote",
+            "at"
+          ],
+          "additionalProperties": false
         },
         {
           "type": "null"
@@ -685,6 +763,11 @@
           "prices",
           "currency",
           "registrationStatus",
+          "registrationOpens",
+          "registrationCloses",
+          "status",
+          "postponedTo",
+          "statusSource",
           "registrations",
           "links",
           "participants"
@@ -801,6 +884,11 @@
     "prices",
     "currency",
     "registrationStatus",
+    "registrationOpens",
+    "registrationCloses",
+    "status",
+    "postponedTo",
+    "statusSource",
     "registrations",
     "links",
     "participants",
