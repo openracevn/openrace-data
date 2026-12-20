@@ -4,7 +4,8 @@
   "name": "UNIQUE VIETNAM SEA SPORTIVAL 2027",
   "types": [
     "road_run",
-    "triathlon"
+    "triathlon",
+    "other"
   ],
   "date": "2027-04-09",
   "endDate": "2027-04-11",
@@ -315,6 +316,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -336,7 +342,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/unique-vietnam-sea-sportival-2027",
-      "lastCheckedAt": "2026-11-16T21:02:48.011Z",
+      "lastCheckedAt": "2026-12-20T21:04:43.551Z",
       "lastChangedAt": "2026-11-16T21:01:06.360Z",
       "extracted": {
         "facts": {
@@ -356,7 +362,8 @@
               "pageKind": "sport",
               "types": [
                 "triathlon",
-                "road_run"
+                "road_run",
+                "other"
               ],
               "name": "Unique Vietnam Sea Sportival 2027",
               "date": "2027-04-09",
@@ -382,16 +389,21 @@
                   "distance": "5KM",
                   "type": "road_run",
                   "elevationGain": 0
+                },
+                {
+                  "distance": "Unique 111",
+                  "type": "triathlon",
+                  "elevationGain": 0
                 }
               ],
               "edition": 2027,
               "editionQuote": "Unique Vietnam Sea Sportival 2027",
-              "mapsUrl": "https://goo.gl/maps",
+              "mapsUrl": "https://drive.google.com/file/d/1TohKpl9Z233Trb77ttSV6h72MRMRIB9Q/view?usp=drive_link",
               "venue": "Khu tổ hợp nghỉ dưỡng Cara World",
-              "city": "Cam Ranh",
+              "city": "Cam Ranh, Khánh Hòa",
               "organizer": "Unique Events & Media",
               "currency": "VND",
-              "registrationStatus": "open",
+              "registrationStatus": "not_open",
               "participants": {
                 "count": 0,
                 "quote": ""
@@ -569,5 +581,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-11-16T21:01:42.381Z",
-  "updatedAt": "2026-11-16T21:03:32.913Z"
+  "updatedAt": "2026-12-20T21:11:00.843Z"
 }

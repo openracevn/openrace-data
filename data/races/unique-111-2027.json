@@ -9,7 +9,7 @@
   ],
   "date": "2027-04-09",
   "endDate": "2027-04-11",
-  "mainDate": "2027-04-09",
+  "mainDate": "2027-04-10",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-dau-tu-thuong-mai-dich-vu-unique",
   "organizer": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE",
@@ -461,6 +461,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -840,7 +845,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/unique-111",
-      "lastCheckedAt": "2026-11-18T21:01:55.959Z",
+      "lastCheckedAt": "2026-12-20T21:04:35.188Z",
       "lastChangedAt": "2026-11-16T21:01:05.949Z",
       "extracted": {
         "facts": {
@@ -866,37 +871,35 @@
               "name": "Unique 111",
               "date": "2027-04-09",
               "endDate": "2027-04-11",
-              "mainDate": "2027-04-09",
+              "mainDate": "2027-04-10",
               "distances": [
-                "Unique 111",
-                "Unique Aqua (Bơi – Chạy)",
-                "Unique Duo (Chạy – Đạp xe – Chạy)"
+                "Unique 111"
               ],
               "courses": [
                 {
-                  "distance": "",
+                  "distance": "Unique 111",
                   "type": "triathlon",
                   "elevationGain": 0
                 },
                 {
-                  "distance": "",
+                  "distance": "Unique Aqua",
                   "type": "aquathlon",
                   "elevationGain": 0
                 },
                 {
-                  "distance": "",
+                  "distance": "Unique Duo",
                   "type": "duathlon",
                   "elevationGain": 0
                 }
               ],
               "edition": 1,
-              "editionQuote": "Unique 111 là giải đấu ba môn phối hợp",
+              "editionQuote": "Unique 111",
               "mapsUrl": "https://drive.google.com/file/d/1TohKpl9Z233Trb77ttSV6h72MRMRIB9Q/view?usp=drive_link",
               "venue": "Khu tổ hợp nghỉ dưỡng Caraworld",
               "city": "Cam Ranh, Khánh Hòa",
               "organizer": "Unique Events & Media",
               "currency": "VND",
-              "registrationStatus": "open",
+              "registrationStatus": "not_open",
               "participants": {
                 "count": 0,
                 "quote": ""
@@ -1164,5 +1167,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-11-16T21:01:42.381Z",
-  "updatedAt": "2026-12-07T03:46:50.367Z"
+  "updatedAt": "2026-12-20T21:11:00.843Z"
 }

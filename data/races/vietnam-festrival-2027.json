@@ -6,8 +6,8 @@
     "triathlon"
   ],
   "date": "2027-03-21",
-  "endDate": "2027-03-22",
-  "mainDate": "2027-03-21",
+  "endDate": null,
+  "mainDate": null,
   "seriesId": "vietnam-festrival",
   "organizerId": "stop-and-sports",
   "organizer": "CÔNG TY TNHH STOP AND SPORTS",
@@ -289,6 +289,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -654,7 +659,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/vietnam-festrival-2027",
-      "lastCheckedAt": "2026-10-18T21:05:25.208Z",
+      "lastCheckedAt": "2026-12-20T21:04:20.523Z",
       "lastChangedAt": "2026-09-23T18:30:40.594Z",
       "extracted": {
         "facts": {
@@ -701,13 +706,13 @@
                 }
               ],
               "edition": 5,
-              "editionQuote": "lần thứ 5",
+              "editionQuote": "được tổ chức lần thứ 5",
               "mapsUrl": "https://drive.google.com/file/d/17B3H7j1Cq448xXmWerVd0X_CuGBHGTUc/view?usp=drive_link",
               "venue": "Hồ Bàu Trắng",
-              "city": "Việt Nam",
+              "city": "Bình Thuận",
               "organizer": "Stop And Sports (SAS) và Vietnam Triathlon Community (VNTC)",
               "currency": "VND",
-              "registrationStatus": "open",
+              "registrationStatus": "not_open",
               "participants": {
                 "count": 0,
                 "quote": ""
@@ -819,7 +824,7 @@
       "site": "irace",
       "role": "seller",
       "url": "https://ticket.irace.vn/vietnam-festrival-2027",
-      "lastCheckedAt": "2026-11-23T21:01:23.740Z",
+      "lastCheckedAt": "2026-12-20T21:08:35.385Z",
       "lastChangedAt": "2026-10-15T20:27:50.831Z",
       "extracted": {
         "facts": {
@@ -837,7 +842,7 @@
               ],
               "name": "Vietnam FesTRIval lần 5",
               "date": "2027-03-21",
-              "endDate": "2027-03-22",
+              "endDate": "2027-03-21",
               "mainDate": "2027-03-21",
               "distances": [
                 "70.3 (Cá nhân)",
@@ -875,7 +880,7 @@
               ],
               "edition": 5,
               "editionQuote": "lần 5",
-              "mapsUrl": "Bàu Trắng, Hòa Thắng, Lâm Đồng",
+              "mapsUrl": "https://maps.google.com/?q=Bàu+Trắng,+Hòa+Thắng,+Lâm+Đồng",
               "venue": "Bàu Trắng, Hòa Thắng, Lâm Đồng",
               "city": "Lâm Đồng",
               "organizer": "",
@@ -890,120 +895,120 @@
                   "distance": "70.3 (Cá nhân)",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "16/09",
-                  "to": "30/09",
+                  "from": "2023-09-16",
+                  "to": "2023-09-30",
                   "price": 3670000
                 },
                 {
                   "distance": "70.3 (Cá nhân)",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "01/10",
-                  "to": "30/11",
+                  "from": "2023-10-01",
+                  "to": "2023-11-30",
                   "price": 4210000
                 },
                 {
                   "distance": "70.3 (Cá nhân)",
                   "tier": "Standard",
                   "audience": "",
-                  "from": "01/12",
-                  "to": "28/02",
+                  "from": "2023-12-01",
+                  "to": "2024-02-28",
                   "price": 4750000
                 },
                 {
                   "distance": "70.3 (Tiếp sức)",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "16/09",
-                  "to": "30/09",
+                  "from": "2023-09-16",
+                  "to": "2023-09-30",
                   "price": 4530000
                 },
                 {
                   "distance": "70.3 (Tiếp sức)",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "01/10",
-                  "to": "30/11",
+                  "from": "2023-10-01",
+                  "to": "2023-11-30",
                   "price": 5070000
                 },
                 {
                   "distance": "70.3 (Tiếp sức)",
                   "tier": "Standard",
                   "audience": "",
-                  "from": "01/12",
-                  "to": "28/02",
+                  "from": "2023-12-01",
+                  "to": "2024-02-28",
                   "price": 5830000
                 },
                 {
                   "distance": "56.50 (Cá nhân)",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "16/09",
-                  "to": "30/09",
+                  "from": "2023-09-16",
+                  "to": "2023-09-30",
                   "price": 3670000
                 },
                 {
                   "distance": "56.50 (Cá nhân)",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "01/10",
-                  "to": "30/11",
+                  "from": "2023-10-01",
+                  "to": "2023-11-30",
                   "price": 4210000
                 },
                 {
                   "distance": "56.50 (Cá nhân)",
                   "tier": "Standard",
                   "audience": "",
-                  "from": "01/12",
-                  "to": "28/02",
+                  "from": "2023-12-01",
+                  "to": "2024-02-28",
                   "price": 4750000
                 },
                 {
                   "distance": "56.50 (Tiếp sức)",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "16/09",
-                  "to": "30/09",
+                  "from": "2023-09-16",
+                  "to": "2023-09-30",
                   "price": 4530000
                 },
                 {
                   "distance": "56.50 (Tiếp sức)",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "01/10",
-                  "to": "30/11",
+                  "from": "2023-10-01",
+                  "to": "2023-11-30",
                   "price": 5070000
                 },
                 {
                   "distance": "56.50 (Tiếp sức)",
                   "tier": "Standard",
                   "audience": "",
-                  "from": "01/12",
-                  "to": "28/02",
+                  "from": "2023-12-01",
+                  "to": "2024-02-28",
                   "price": 5830000
                 },
                 {
                   "distance": "Sprint",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "16/09",
-                  "to": "30/09",
+                  "from": "2023-09-16",
+                  "to": "2023-09-30",
                   "price": 2590000
                 },
                 {
                   "distance": "Sprint",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "01/10",
-                  "to": "30/11",
+                  "from": "2023-10-01",
+                  "to": "2023-11-30",
                   "price": 3130000
                 },
                 {
                   "distance": "Sprint",
                   "tier": "Standard",
                   "audience": "",
-                  "from": "01/12",
-                  "to": "28/02",
+                  "from": "2023-12-01",
+                  "to": "2024-02-28",
                   "price": 3670000
                 }
               ]
@@ -1076,6 +1081,10 @@
             "text": "phu kien"
           },
           {
+            "url": "https://id.irace.vn/login?callback_url=https%3A%2F%2Fticket.irace.vn%2Fvietnam-festrival-2027",
+            "text": "dang nhap"
+          },
+          {
             "url": "https://www.facebook.com/sharer/sharer.php?u=https://ticket.irace.vn/vietnam-festrival-2027",
             "text": "chia se tren facebook"
           },
@@ -1141,5 +1150,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-23T21:01:27.267Z"
+  "updatedAt": "2026-12-20T21:11:00.843Z"
 }

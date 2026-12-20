@@ -131,6 +131,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "vnexpress-marathon",
@@ -191,7 +196,7 @@
       "site": "vnexpress-marathon",
       "role": "official",
       "url": "https://vm.vnexpress.net/long-chau-thanh-hoa-2026",
-      "lastCheckedAt": "2026-12-13T21:04:00.571Z",
+      "lastCheckedAt": "2026-12-20T21:10:22.935Z",
       "lastChangedAt": "2026-11-22T21:01:26.362Z",
       "extracted": {
         "facts": {
@@ -207,15 +212,21 @@
                 "road_run"
               ],
               "name": "Long Châu Ngày Hội Gia Đình",
-              "date": "2027-01-09",
+              "date": "2027-01-10",
               "endDate": "2027-01-10",
               "mainDate": "2027-01-10",
               "distances": [
-                "Not specified"
+                "5km"
               ],
-              "courses": [],
+              "courses": [
+                {
+                  "distance": "5km",
+                  "type": "road_run",
+                  "elevationGain": 0
+                }
+              ],
               "edition": 4,
-              "editionQuote": "Mùa 4",
+              "editionQuote": "mùa 4",
               "mapsUrl": "https://vm.vnexpress.net/long-chau-thanh-hoa-2026/thong-tin-cuoc-dua/dia-diem",
               "venue": "Quảng trường Lam Sơn",
               "city": "Thanh Hóa",
@@ -243,11 +254,11 @@
               "edition": 4,
               "editionQuote": "mùa 4",
               "mapsUrl": "",
-              "venue": "Quảng trường Lam Sơn",
+              "venue": "Quảng trường Lam Sơn, số 25 đường Phan Chu Trinh, phường Hạc Thành",
               "city": "Thanh Hóa",
               "organizer": "",
               "currency": "",
-              "registrationStatus": "closed",
+              "registrationStatus": "not_open",
               "participants": {
                 "count": 0,
                 "quote": ""

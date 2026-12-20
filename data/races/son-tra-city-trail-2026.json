@@ -394,7 +394,12 @@
     }
   ],
   "currency": "VND",
-  "registrationStatus": "open",
+  "registrationStatus": "not_open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -480,7 +485,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/son-tra-city-trail-2026",
-      "lastCheckedAt": "2026-11-01T21:21:36.920Z",
+      "lastCheckedAt": "2026-12-20T21:03:09.798Z",
       "lastChangedAt": "2026-09-23T18:30:41.398Z",
       "extracted": {
         "facts": {
@@ -490,7 +495,7 @@
           "venue": "Sơn Trà, Đà Nẵng",
           "organizer": "Công ty TNHH Belove Mountain",
           "currency": "VND",
-          "registrationStatus": "open",
+          "registrationStatus": "closed",
           "fromPrice": 466000
         },
         "pages": [
@@ -508,13 +513,13 @@
               "distances": [],
               "courses": [],
               "edition": 1,
-              "editionQuote": "Giải chạy Sơn Trà City Trail lầ thứ 1",
+              "editionQuote": "Giải chạy lần thứ nhất",
               "mapsUrl": "",
-              "venue": "Bán đảo Sơn Trà",
+              "venue": "bán đảo Sơn Trà",
               "city": "Đà Nẵng",
               "organizer": "",
               "currency": "VND",
-              "registrationStatus": "open",
+              "registrationStatus": "not_open",
               "participants": {
                 "count": 0,
                 "quote": ""
@@ -652,7 +657,7 @@
       "site": "irace",
       "role": "seller",
       "url": "https://ticket.irace.vn/son-tra-city-trail-2026",
-      "lastCheckedAt": "2026-12-08T21:01:15.802Z",
+      "lastCheckedAt": "2026-12-20T21:06:49.677Z",
       "lastChangedAt": "2026-10-15T20:28:27.335Z",
       "extracted": {
         "facts": {
@@ -779,14 +784,14 @@
                   "elevationGain": 0
                 }
               ],
-              "edition": 1,
+              "edition": 2026,
               "editionQuote": "Giải chạy Sơn Trà City Trail 2026",
               "mapsUrl": "",
               "venue": "Sơn Trà",
               "city": "Đà Nẵng",
               "organizer": "",
-              "currency": "VND",
-              "registrationStatus": "open",
+              "currency": "",
+              "registrationStatus": "not_open",
               "participants": {
                 "count": 0,
                 "quote": ""
@@ -1031,5 +1036,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-08T21:01:24.995Z"
+  "updatedAt": "2026-12-20T21:11:00.843Z"
 }

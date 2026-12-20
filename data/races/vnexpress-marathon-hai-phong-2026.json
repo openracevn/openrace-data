@@ -322,7 +322,7 @@
       "audience": null,
       "price": 400000,
       "from": "2026-08-28",
-      "to": "2026-10-06",
+      "to": "2026-09-30",
       "inferred": [],
       "site": "irace"
     },
@@ -332,7 +332,7 @@
       "kind": "early",
       "audience": null,
       "price": 550000,
-      "from": "2026-10-07",
+      "from": "2026-10-01",
       "to": "2026-10-26",
       "inferred": [],
       "site": "irace"
@@ -349,13 +349,24 @@
       "site": "irace"
     },
     {
+      "distance": "5km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 850000,
+      "from": "2026-12-01",
+      "to": "2026-12-14",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
       "distance": "10km",
       "tier": "Super Early Bird",
       "kind": "super_early",
       "audience": null,
       "price": 540000,
       "from": "2026-08-28",
-      "to": "2026-10-06",
+      "to": "2026-09-30",
       "inferred": [],
       "site": "irace"
     },
@@ -365,7 +376,7 @@
       "kind": "early",
       "audience": null,
       "price": 690000,
-      "from": "2026-10-07",
+      "from": "2026-10-01",
       "to": "2026-10-26",
       "inferred": [],
       "site": "irace"
@@ -399,7 +410,7 @@
       "audience": null,
       "price": 780000,
       "from": "2026-08-28",
-      "to": "2026-10-06",
+      "to": "2026-09-30",
       "inferred": [],
       "site": "irace"
     },
@@ -409,7 +420,7 @@
       "kind": "early",
       "audience": null,
       "price": 880000,
-      "from": "2026-10-07",
+      "from": "2026-10-01",
       "to": "2026-10-26",
       "inferred": [],
       "site": "irace"
@@ -426,13 +437,24 @@
       "site": "irace"
     },
     {
+      "distance": "21km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 1300000,
+      "from": "2026-12-01",
+      "to": "2026-12-14",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
       "distance": "42km",
       "tier": "Super Early Bird",
       "kind": "super_early",
       "audience": null,
       "price": 880000,
       "from": "2026-08-28",
-      "to": "2026-10-06",
+      "to": "2026-09-30",
       "inferred": [],
       "site": "irace"
     },
@@ -442,7 +464,7 @@
       "kind": "early",
       "audience": null,
       "price": 1050000,
-      "from": "2026-10-07",
+      "from": "2026-10-01",
       "to": "2026-10-26",
       "inferred": [],
       "site": "irace"
@@ -472,6 +494,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -549,7 +576,7 @@
       "site": "vnexpress-marathon",
       "role": "official",
       "url": "https://vm.vnexpress.net/hai-phong-2026",
-      "lastCheckedAt": "2026-11-29T21:04:18.820Z",
+      "lastCheckedAt": "2026-12-20T21:10:13.107Z",
       "lastChangedAt": "2026-09-25T05:01:22.419Z",
       "extracted": {
         "facts": {
@@ -598,16 +625,16 @@
                 }
               ],
               "edition": 1,
-              "editionQuote": "VnExpress Marathon Hai Phong lần thứ 1",
+              "editionQuote": "thứ bảy của VnExpress Marathon",
               "mapsUrl": "https://vm.vnexpress.net/hai-phong-2026/thong-tin-cuoc-dua/dia-diem",
               "venue": "Thành phố Hải Phòng",
               "city": "Hải Phòng",
               "organizer": "VnExpress",
               "currency": "VND",
-              "registrationStatus": "open",
+              "registrationStatus": "not_open",
               "participants": {
                 "count": 0,
-                "quote": "Chưa có thông tin tham gia"
+                "quote": ""
               },
               "prices": [
                 {
@@ -784,7 +811,7 @@
       "site": "irace",
       "role": "seller",
       "url": "https://ticket.irace.vn/vnexpress-marathon-hai-phong-2026",
-      "lastCheckedAt": "2026-12-11T21:01:16.192Z",
+      "lastCheckedAt": "2026-12-20T21:06:53.685Z",
       "lastChangedAt": "2026-10-15T20:28:17.628Z",
       "extracted": {
         "facts": {
@@ -796,13 +823,13 @@
               "distance": "5km",
               "tier": "Super Early Bird",
               "from": "28/08",
-              "to": "06/10",
+              "to": "30/09",
               "price": 400000
             },
             {
               "distance": "5km",
               "tier": "Early Bird",
-              "from": "07/10",
+              "from": "01/10",
               "to": "26/10",
               "price": 550000
             },
@@ -814,16 +841,23 @@
               "price": 650000
             },
             {
+              "distance": "5km",
+              "tier": "Late",
+              "from": "01/12",
+              "to": "14/12",
+              "price": 850000
+            },
+            {
               "distance": "10km",
               "tier": "Super Early Bird",
               "from": "28/08",
-              "to": "06/10",
+              "to": "30/09",
               "price": 540000
             },
             {
               "distance": "10km",
               "tier": "Early Bird",
-              "from": "07/10",
+              "from": "01/10",
               "to": "26/10",
               "price": 690000
             },
@@ -845,13 +879,13 @@
               "distance": "21km",
               "tier": "Super Early Bird",
               "from": "28/08",
-              "to": "06/10",
+              "to": "30/09",
               "price": 780000
             },
             {
               "distance": "21km",
               "tier": "Early Bird",
-              "from": "07/10",
+              "from": "01/10",
               "to": "26/10",
               "price": 880000
             },
@@ -863,16 +897,23 @@
               "price": 1050000
             },
             {
+              "distance": "21km",
+              "tier": "Late",
+              "from": "01/12",
+              "to": "14/12",
+              "price": 1300000
+            },
+            {
               "distance": "42km",
               "tier": "Super Early Bird",
               "from": "28/08",
-              "to": "06/10",
+              "to": "30/09",
               "price": 880000
             },
             {
               "distance": "42km",
               "tier": "Early Bird",
-              "from": "07/10",
+              "from": "01/10",
               "to": "26/10",
               "price": 1050000
             },
@@ -949,128 +990,128 @@
                   "distance": "5km",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "2022-08-28",
-                  "to": "2022-09-30",
+                  "from": "2026-08-28",
+                  "to": "2026-09-30",
                   "price": 400000
                 },
                 {
                   "distance": "5km",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "2022-10-01",
-                  "to": "2022-10-26",
+                  "from": "2026-10-01",
+                  "to": "2026-10-26",
                   "price": 550000
                 },
                 {
                   "distance": "5km",
                   "tier": "Regular",
                   "audience": "",
-                  "from": "2022-10-27",
-                  "to": "2022-11-30",
+                  "from": "2026-10-27",
+                  "to": "2026-11-30",
                   "price": 650000
                 },
                 {
                   "distance": "5km",
                   "tier": "Late",
                   "audience": "",
-                  "from": "2022-12-01",
-                  "to": "2022-12-14",
+                  "from": "2026-12-01",
+                  "to": "2026-12-14",
                   "price": 850000
                 },
                 {
                   "distance": "10km",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "2022-08-28",
-                  "to": "2022-09-30",
+                  "from": "2026-08-28",
+                  "to": "2026-09-30",
                   "price": 540000
                 },
                 {
                   "distance": "10km",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "2022-10-01",
-                  "to": "2022-10-26",
+                  "from": "2026-10-01",
+                  "to": "2026-10-26",
                   "price": 690000
                 },
                 {
                   "distance": "10km",
                   "tier": "Regular",
                   "audience": "",
-                  "from": "2022-10-27",
-                  "to": "2022-11-30",
+                  "from": "2026-10-27",
+                  "to": "2026-11-30",
                   "price": 850000
                 },
                 {
                   "distance": "10km",
                   "tier": "Late",
                   "audience": "",
-                  "from": "2022-12-01",
-                  "to": "2022-12-14",
+                  "from": "2026-12-01",
+                  "to": "2026-12-14",
                   "price": 1100000
                 },
                 {
                   "distance": "21km",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "2022-08-28",
-                  "to": "2022-09-30",
+                  "from": "2026-08-28",
+                  "to": "2026-09-30",
                   "price": 780000
                 },
                 {
                   "distance": "21km",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "2022-10-01",
-                  "to": "2022-10-26",
+                  "from": "2026-10-01",
+                  "to": "2026-10-26",
                   "price": 880000
                 },
                 {
                   "distance": "21km",
                   "tier": "Regular",
                   "audience": "",
-                  "from": "2022-10-27",
-                  "to": "2022-11-30",
+                  "from": "2026-10-27",
+                  "to": "2026-11-30",
                   "price": 1050000
                 },
                 {
                   "distance": "21km",
                   "tier": "Late",
                   "audience": "",
-                  "from": "2022-12-01",
-                  "to": "2022-12-14",
+                  "from": "2026-12-01",
+                  "to": "2026-12-14",
                   "price": 1300000
                 },
                 {
                   "distance": "42km",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "2022-08-28",
-                  "to": "2022-09-30",
+                  "from": "2026-08-28",
+                  "to": "2026-09-30",
                   "price": 880000
                 },
                 {
                   "distance": "42km",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "2022-10-01",
-                  "to": "2022-10-26",
+                  "from": "2026-10-01",
+                  "to": "2026-10-26",
                   "price": 1050000
                 },
                 {
                   "distance": "42km",
                   "tier": "Regular",
                   "audience": "",
-                  "from": "2022-10-27",
-                  "to": "2022-11-30",
+                  "from": "2026-10-27",
+                  "to": "2026-11-30",
                   "price": 1250000
                 },
                 {
                   "distance": "42km",
                   "tier": "Late",
                   "audience": "",
-                  "from": "2022-12-01",
-                  "to": "2022-12-14",
+                  "from": "2026-12-01",
+                  "to": "2026-12-14",
                   "price": 1600000
                 }
               ]
@@ -1212,5 +1253,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-25T05:01:22.419Z",
-  "updatedAt": "2026-12-11T21:01:21.682Z"
+  "updatedAt": "2026-12-20T21:11:00.843Z"
 }

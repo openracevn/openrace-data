@@ -11,7 +11,7 @@
   "seriesId": "mang-den-lala-trail",
   "organizerId": "blm",
   "organizer": "Be Love Mountain",
-  "edition": null,
+  "edition": 1,
   "courses": [
     {
       "label": "5km",
@@ -527,6 +527,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -607,7 +612,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/mang-den-lala-trail-2027",
-      "lastCheckedAt": "2026-10-18T21:05:23.437Z",
+      "lastCheckedAt": "2026-12-20T21:03:56.074Z",
       "lastChangedAt": "2026-10-12T17:47:13.559Z",
       "extracted": {
         "facts": {
@@ -624,22 +629,24 @@
           {
             "url": "https://actiup.net/vi/event/mang-den-lala-trail-2027",
             "json": {
-              "pageKind": "none",
-              "types": [],
+              "pageKind": "sport",
+              "types": [
+                "trail_run"
+              ],
               "name": "Măng Đen LaLa Trail 2027",
               "date": "2027-11-21",
               "endDate": "2027-11-22",
-              "mainDate": "",
+              "mainDate": "2027-11-21",
               "distances": [],
               "courses": [],
-              "edition": 0,
-              "editionQuote": "",
+              "edition": 1,
+              "editionQuote": "lần thứ 1",
               "mapsUrl": "",
               "venue": "",
               "city": "",
               "organizer": "",
               "currency": "VND",
-              "registrationStatus": "open",
+              "registrationStatus": "not_open",
               "participants": {
                 "count": 0,
                 "quote": ""
@@ -802,7 +809,7 @@
       "site": "irace",
       "role": "seller",
       "url": "https://ticket.irace.vn/mang-den-lala-trail-2027",
-      "lastCheckedAt": "2026-10-18T21:07:51.825Z",
+      "lastCheckedAt": "2026-12-20T21:07:44.457Z",
       "lastChangedAt": "2026-10-15T20:27:17.547Z",
       "extracted": {
         "facts": {
@@ -998,9 +1005,9 @@
                   "elevationGain": 0
                 }
               ],
-              "edition": 1,
+              "edition": 2027,
               "editionQuote": "Giải chạy Măng Đen LaLa Trail 2027",
-              "mapsUrl": "",
+              "mapsUrl": "https://www.google.com/maps?q=Măng%20Đen%2C%20Quảng%20Ngãi",
               "venue": "Măng Đen",
               "city": "Quảng Ngãi",
               "organizer": "",
@@ -1241,6 +1248,10 @@
             "text": "phu kien"
           },
           {
+            "url": "https://id.irace.vn/login?callback_url=https%3A%2F%2Fticket.irace.vn%2Fmang-den-lala-trail-2027",
+            "text": "dang nhap"
+          },
+          {
             "url": "https://www.facebook.com/sharer/sharer.php?u=https://ticket.irace.vn/mang-den-lala-trail-2027",
             "text": "chia se tren facebook"
           },
@@ -1306,5 +1317,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-10-12T17:48:31.011Z",
-  "updatedAt": "2026-10-18T21:09:13.459Z"
+  "updatedAt": "2026-12-20T21:11:00.843Z"
 }

@@ -11,7 +11,7 @@
   "seriesId": "hai-phong-legacy-marathon",
   "organizerId": "cong-ty-cp-zaha-viet-nam",
   "organizer": "Công ty CP Zaha Việt Nam",
-  "edition": null,
+  "edition": 1,
   "courses": [
     {
       "label": "5km",
@@ -274,6 +274,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -346,12 +351,7 @@
       "foundOn": "ticket.irace.vn"
     }
   ],
-  "participants": {
-    "count": 11000,
-    "sourceUrl": "https://actiup.net/vi/event/hai-phong-legacy-marathon-dau-chan-thanh-pho-cang-2027",
-    "quote": "giải chạy sẽ thu hút 11,000 vận động viên.",
-    "confidence": "medium"
-  },
+  "participants": null,
   "flags": [],
   "overrides": {
     "seriesId": {
@@ -365,7 +365,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/hai-phong-legacy-marathon-dau-chan-thanh-pho-cang-2027",
-      "lastCheckedAt": "2026-11-23T21:02:19.251Z",
+      "lastCheckedAt": "2026-12-20T21:05:08.264Z",
       "lastChangedAt": "2026-11-23T21:01:04.456Z",
       "extracted": {
         "facts": {
@@ -410,14 +410,14 @@
               "edition": 1,
               "editionQuote": "Hai Phong Legacy Marathon 2026",
               "mapsUrl": "https://drive.google.com/file/d/1nnx_M2N96mmk4BwqLu6EbHW0srIB_57M/view?usp=drive_link",
-              "venue": "Hải Phòng",
+              "venue": "Thành phố Hải Phòng",
               "city": "Hải Phòng",
               "organizer": "",
               "currency": "VND",
               "registrationStatus": "open",
               "participants": {
                 "count": 11000,
-                "quote": "giải chạy sẽ thu hút 11,000 vận động viên."
+                "quote": "dự kiến thu hút 11,000 vận động viên."
               },
               "prices": []
             }
@@ -439,7 +439,7 @@
       "site": "irace",
       "role": "seller",
       "url": "https://ticket.irace.vn/hai-phong-legacy-marathon-dau-chan-thanh-pho-cang-2027",
-      "lastCheckedAt": "2026-12-14T21:01:17.503Z",
+      "lastCheckedAt": "2026-12-20T21:09:31.182Z",
       "lastChangedAt": "2026-11-23T21:02:24.758Z",
       "extracted": {
         "facts": {
@@ -574,7 +574,7 @@
                 }
               ],
               "edition": 1,
-              "editionQuote": "Giải chạy Hai Phong Legacy Marathon - Dấu chân Thành phố cảng 2027",
+              "editionQuote": "Giải chạy lần thứ 1",
               "mapsUrl": "",
               "venue": "Hải phòng",
               "city": "Hải phòng",
@@ -590,96 +590,96 @@
                   "distance": "5km",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "20/11",
-                  "to": "10/12",
+                  "from": "2023-11-20",
+                  "to": "2023-12-10",
                   "price": 259000
                 },
                 {
                   "distance": "5km",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "11/12",
-                  "to": "07/01",
+                  "from": "2023-12-11",
+                  "to": "2024-01-07",
                   "price": 299000
                 },
                 {
                   "distance": "5km",
                   "tier": "Regular",
                   "audience": "",
-                  "from": "08/01",
-                  "to": "07/05",
+                  "from": "2024-01-08",
+                  "to": "2027-05-07",
                   "price": 359000
                 },
                 {
                   "distance": "10km",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "20/11",
-                  "to": "10/12",
+                  "from": "2023-11-20",
+                  "to": "2023-12-10",
                   "price": 259000
                 },
                 {
                   "distance": "10km",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "11/12",
-                  "to": "07/01",
+                  "from": "2023-12-11",
+                  "to": "2024-01-07",
                   "price": 299000
                 },
                 {
                   "distance": "10km",
                   "tier": "Regular",
                   "audience": "",
-                  "from": "08/01",
-                  "to": "07/05",
+                  "from": "2024-01-08",
+                  "to": "2027-05-07",
                   "price": 359000
                 },
                 {
                   "distance": "21km",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "20/11",
-                  "to": "10/12",
+                  "from": "2023-11-20",
+                  "to": "2023-12-10",
                   "price": 399000
                 },
                 {
                   "distance": "21km",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "11/12",
-                  "to": "07/01",
+                  "from": "2023-12-11",
+                  "to": "2024-01-07",
                   "price": 459000
                 },
                 {
                   "distance": "21km",
                   "tier": "Regular",
                   "audience": "",
-                  "from": "08/01",
-                  "to": "07/05",
+                  "from": "2024-01-08",
+                  "to": "2027-05-07",
                   "price": 499000
                 },
                 {
                   "distance": "42km",
                   "tier": "Super Early Bird",
                   "audience": "",
-                  "from": "20/11",
-                  "to": "10/12",
+                  "from": "2023-11-20",
+                  "to": "2023-12-10",
                   "price": 399000
                 },
                 {
                   "distance": "42km",
                   "tier": "Early Bird",
                   "audience": "",
-                  "from": "11/12",
-                  "to": "07/01",
+                  "from": "2023-12-11",
+                  "to": "2024-01-07",
                   "price": 459000
                 },
                 {
                   "distance": "42km",
                   "tier": "Regular",
                   "audience": "",
-                  "from": "08/01",
-                  "to": "07/05",
+                  "from": "2024-01-08",
+                  "to": "2027-05-07",
                   "price": 499000
                 }
               ]
@@ -821,5 +821,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-11-23T21:01:27.267Z",
-  "updatedAt": "2026-12-14T21:01:18.683Z"
+  "updatedAt": "2026-12-20T21:11:00.843Z"
 }

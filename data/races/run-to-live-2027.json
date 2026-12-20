@@ -301,6 +301,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -637,7 +642,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/run-to-live-2027",
-      "lastCheckedAt": "2026-12-13T21:02:16.329Z",
+      "lastCheckedAt": "2026-12-20T21:04:51.020Z",
       "lastChangedAt": "2026-10-13T07:07:53.879Z",
       "extracted": {
         "facts": {
@@ -658,9 +663,9 @@
                 "road_run"
               ],
               "name": "Run To Live 2027",
-              "date": "2026-11-21",
-              "endDate": "2026-11-22",
-              "mainDate": "2026-11-21",
+              "date": "2027-11-21",
+              "endDate": "2027-11-22",
+              "mainDate": "2027-11-21",
               "distances": [
                 "5km",
                 "10km",
@@ -687,10 +692,10 @@
               "editionQuote": "mùa giải thứ ba",
               "mapsUrl": "https://drive.google.com/file/d/1U4JR7slLrfFazqbgBfU9Febj-eI132_O/view",
               "venue": "Công ty Miracle Entertainment Group",
-              "city": "TBU",
+              "city": "Unknown",
               "organizer": "Công ty Miracle Entertainment Group",
               "currency": "VND",
-              "registrationStatus": "open",
+              "registrationStatus": "not_open",
               "participants": {
                 "count": 0,
                 "quote": ""
@@ -860,7 +865,7 @@
       "site": "run-to-live",
       "role": "official",
       "url": "https://runtolive.vn/",
-      "lastCheckedAt": "2026-12-13T21:03:54.003Z",
+      "lastCheckedAt": "2026-12-20T21:09:39.988Z",
       "lastChangedAt": "2026-09-25T05:01:22.419Z",
       "extracted": {
         "pages": [
@@ -897,39 +902,31 @@
                   "elevationGain": 0
                 }
               ],
-              "edition": 2027,
-              "editionQuote": "Mùa giải 2027 này",
-              "mapsUrl": "https://goo.gl/maps/4yZ4HkUtk8y",
+              "edition": 2,
+              "editionQuote": "Giải chạy Run To Live mùa thứ 2",
+              "mapsUrl": "https://goo.gl/maps/4u7tx3xqmN1cYhUk8",
               "venue": "Metropole Thủ Thiêm",
               "city": "TP. Thủ Đức",
               "organizer": "Run To Live",
               "currency": "VND",
-              "registrationStatus": "open",
+              "registrationStatus": "not_open",
               "participants": {
-                "count": 7000,
-                "quote": "Gần 7.000 vận động viên"
+                "count": 508,
+                "quote": "0 vé đã bán tổng"
               },
               "prices": [
                 {
                   "distance": "21km",
                   "tier": "Elite",
-                  "audience": "Individual",
-                  "from": "03/05",
-                  "to": "06/05",
+                  "audience": "Cá nhân",
+                  "from": "03/05/2024",
+                  "to": "06/05/2024",
                   "price": 1400000
                 },
                 {
-                  "distance": "10km",
+                  "distance": "21km",
                   "tier": "Super Early Bird",
-                  "audience": "Individual",
-                  "from": "03/05/2024",
-                  "to": "06/05/2024",
-                  "price": 699000
-                },
-                {
-                  "distance": "5km",
-                  "tier": "Super Early Bird",
-                  "audience": "Individual",
+                  "audience": "Cá nhân",
                   "from": "03/05/2024",
                   "to": "06/05/2024",
                   "price": 699000
@@ -945,9 +942,9 @@
                 "road_run"
               ],
               "name": "Giải chạy Run To Live 2027 – Chạy vì cuộc sống tốt đẹp hơn",
-              "date": "2026-11-21",
-              "endDate": "2026-11-22",
-              "mainDate": "2026-11-21",
+              "date": "2027-11-21",
+              "endDate": "2027-11-22",
+              "mainDate": "2027-11-21",
               "distances": [
                 "21KM",
                 "Half Marathon"
@@ -965,16 +962,16 @@
                 }
               ],
               "edition": 1,
-              "editionQuote": "Giải chạy lần thứ 1",
-              "mapsUrl": "https://goo.gl/maps/E6cRVR2vYgz",
-              "venue": "Metropole Thủ Thiêm",
-              "city": "TP. Thủ Đức",
-              "organizer": "Run To Live",
+              "editionQuote": "Giải chạy Run To Live 2027",
+              "mapsUrl": "",
+              "venue": "",
+              "city": "",
+              "organizer": "",
               "currency": "VND",
-              "registrationStatus": "open",
+              "registrationStatus": "not_open",
               "participants": {
-                "count": 7000,
-                "quote": "gần 7.000 vận động viên"
+                "count": 0,
+                "quote": ""
               },
               "prices": []
             }
@@ -997,7 +994,7 @@
               "city": "",
               "organizer": "",
               "currency": "",
-              "registrationStatus": "closed",
+              "registrationStatus": "not_open",
               "participants": {
                 "count": 0,
                 "quote": ""
@@ -1023,7 +1020,18 @@
         "series": {
           "id": "run-to-live",
           "name": "Run To Live"
-        }
+        },
+        "images": [
+          {
+            "url": "https://runtolive.vn/wp-content/uploads/2026/06/banner.png",
+            "json": {
+              "prices": [],
+              "distances": [],
+              "date": "2027-04-04",
+              "currency": "VND"
+            }
+          }
+        ]
       }
     }
   ],
