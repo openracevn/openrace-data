@@ -417,6 +417,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "njuko",
@@ -499,6 +504,11 @@
       "foundOn": "hcmcmarathon.com"
     },
     {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSecW6mXQ8omdpjGj5KHMv3ZAhj11_XNzpn6BTugktBWdxvsww/viewform",
+      "kind": "other",
+      "foundOn": "hcmcmarathon.com"
+    },
+    {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSeDb6fGGTYFwP2xnsbutVItAdyx0lzSNOh8E8ajZJrxWvrpiw/viewform",
       "kind": "other",
       "foundOn": "hcmcmarathon.com"
@@ -559,6 +569,11 @@
       "foundOn": "hcmcmarathon.com"
     },
     {
+      "url": "https://saigon.newworldhotels.com/en",
+      "kind": "other",
+      "foundOn": "hcmcmarathon.com"
+    },
+    {
       "url": "https://share.google/3Q1SNJ1Gjrd8uHjpR",
       "kind": "other",
       "foundOn": "hcmcmarathon.com"
@@ -597,7 +612,7 @@
       "site": "hcmc-marathon",
       "role": "official",
       "url": "https://hcmcmarathon.com/",
-      "lastCheckedAt": "2026-12-13T21:02:20.984Z",
+      "lastCheckedAt": "2026-12-20T21:02:01.980Z",
       "lastChangedAt": "2026-09-25T05:01:22.419Z",
       "extracted": {
         "pages": [
@@ -920,7 +935,15 @@
             "text": ""
           },
           {
+            "url": "https://saigon.newworldhotels.com/en/",
+            "text": ""
+          },
+          {
             "url": "https://www.instagram.com/sokosaigon/",
+            "text": ""
+          },
+          {
+            "url": "https://www.facebook.com/activefox.vn",
             "text": ""
           },
           {
@@ -929,10 +952,6 @@
           },
           {
             "url": "https://www.facebook.com/p/C%C3%A1-H%E1%BB%93i-Sauna-Ice-Bath-61581428394728/",
-            "text": ""
-          },
-          {
-            "url": "https://www.facebook.com/activefox.vn",
             "text": ""
           },
           {
@@ -972,12 +991,16 @@
             "text": ""
           },
           {
-            "url": "https://in.njuko.com/eximbank-ho-chi-minh-city-marathon-2027",
-            "text": "register now"
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSecW6mXQ8omdpjGj5KHMv3ZAhj11_XNzpn6BTugktBWdxvsww/viewform?usp=dialog",
+            "text": "join the 42km waiting list"
           },
           {
             "url": "https://www.google.com/maps/place/April+30th+Park/@10.8749397,106.7120611,62234m/data=!3m1!1e3!4m6!3m5!1s0x31752f6570c90b25:0x788f1a06c37e1848!8m2!3d10.7791212!4d106.6969563!16s%2Fg%2F11jh_fqq8y?entry=ttu&g_ep=EgoyMDI2MDYwNy4wIKXMDSoASAFQAw%3D%3D",
             "text": "google maps"
+          },
+          {
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSecW6mXQ8omdpjGj5KHMv3ZAhj11_XNzpn6BTugktBWdxvsww/viewform?usp=header",
+            "text": "waiting list here"
           },
           {
             "url": "https://nuukasia.com/",
@@ -990,6 +1013,10 @@
           {
             "url": "https://forms.gle/w6AGQhmfvwATpYHu9",
             "text": "here"
+          },
+          {
+            "url": "https://in.njuko.com/eximbank-ho-chi-minh-city-marathon-2027",
+            "text": "register now"
           },
           {
             "url": "https://app.irace.vn/5km-virtual-run-eximbank-hcmc-marathon-2027",
@@ -1284,5 +1311,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-25T05:01:22.419Z",
-  "updatedAt": "2026-12-13T21:04:26.200Z"
+  "updatedAt": "2026-12-20T21:02:27.405Z"
 }
