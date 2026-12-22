@@ -117,10 +117,7 @@ export function reconcile(sources: readonly RaceSource[], config: SitesConfig): 
     // in priceOriginal/fxRate when it wasn't VND (see convertTiers).
     currency: "VND",
     // Sellers know best whether tickets are left.
-    registrationStatus: storedRegistrationStatus(
-      usable.find(({ source, facts }) => source.role === "seller" && facts.registrationStatus !== null)?.facts.registrationStatus ??
-        first((f) => f.registrationStatus),
-    ),
+    registrationStatus: storedRegistrationStatus(pickRegistrationStatus(usable, rawPrices)),
     // Stated windows and race status come from overrides for now (plan 033).
     registrationOpens: null,
     registrationCloses: null,
@@ -367,6 +364,20 @@ export function applyOverrides(fields: CanonicalRace, overrides: Overrides): Can
   // 20-22/11, was skipped as an invalid record). A mainDate override is kept as set.
   if (!overrides.mainDate && out.mainDate !== null && (out.endDate === null || out.mainDate < out.date || out.mainDate > out.endDate)) out.mainDate = null;
   return out;
+}
+
+/**
+ * Sellers first, then anyone. "not_open" is the weakest reading: a page without a buy
+ * button reads the same before a sale and after it (2026-12-20: three races that had sold
+ * for months). So any other status beats it, and it never stands once a ticket phase had
+ * started by the day the page was read.
+ */
+function pickRegistrationStatus(usable: readonly { source: RaceSource; facts: SourceFacts }[], prices: readonly PriceTier[]): CanonicalRace["registrationStatus"] {
+  const stated = [...usable.filter(({ source }) => source.role === "seller"), ...usable].filter(({ facts }) => facts.registrationStatus !== null);
+  const sure = stated.find(({ facts }) => facts.registrationStatus !== "not_open");
+  if (sure) return sure.facts.registrationStatus;
+  const believable = stated.find(({ source }) => !prices.some((t) => t.from !== null && t.from <= source.lastCheckedAt.slice(0, 10)));
+  return believable ? "not_open" : null;
 }
 
 /** closing_soon is never stored (the API works it out from the close date); it means registration is open. */

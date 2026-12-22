@@ -45,6 +45,27 @@ describe("mainDate extraction", () => {
   });
 });
 
+describe("registration not open yet", () => {
+  const day = { date: "2026-11-06" };
+  const status = (...sources: RaceSource[]) => {
+    const out = reconcile(sources, config);
+    assert.ok(!("error" in out));
+    return out.fields.registrationStatus;
+  };
+  const tier = (from: string) => [{ distance: "21km", tier: "Early Bird", price: 500000, from, to: "2026-10-30" }];
+
+  it("loses to any other status, whichever site says it", () => {
+    assert.equal(status(source("irace", { ...day, registrationStatus: "not_open" }), source("actiup", { ...day, registrationStatus: "closed" })), "closed");
+    assert.equal(status(source("actiup", { ...day, registrationStatus: "not_open" }), source("irace", { ...day, registrationStatus: "open" })), "open");
+  });
+
+  it("is dropped once a ticket phase had started when the page was read, else kept", () => {
+    assert.equal(status(source("irace", { ...day, registrationStatus: "not_open", prices: tier("2026-09-01") })), null);
+    assert.equal(status(source("irace", { ...day, registrationStatus: "not_open", prices: tier("2026-10-01") })), "not_open");
+    assert.equal(status(source("irace", { ...day, registrationStatus: "not_open" })), "not_open");
+  });
+});
+
 describe("first day and main day of one event", () => {
   it("is not a disagreement, and the main day is carried", () => {
     const out = reconcile([source("irace", { date: "2026-11-06", endDate: "2026-11-08", mainDate: "2026-11-08" }), source("actiup", { date: "2026-11-08" })], config);

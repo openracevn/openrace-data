@@ -105,7 +105,7 @@ export const PAGE_EXTRACTION = {
       registrationStatus: {
         type: "string",
         enum: [...REGISTRATION_STATUSES],
-        description: "open = can register; closing_soon = ends soon or few slots left; sold_out = all slots taken (hết vé); closed = registration ended (the race happened or its window passed); cancelled = the race itself was called off or postponed with no new date, not just registration ending (hủy, tạm hoãn với no rescheduled date).",
+        description: "not_open = the page says registration opens LATER (sắp mở, chưa mở bán, a future opening date); never use it for a page with no buy button, that is closed or unknown; open = can register; closing_soon = ends soon or few slots left; sold_out = all slots taken (hết vé); closed = registration ended (the race happened or its window passed); cancelled = the race itself was called off or postponed with no new date, not just registration ending (hủy, tạm hoãn với no rescheduled date).",
       },
       participants: {
         type: "object",
