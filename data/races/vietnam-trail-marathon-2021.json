@@ -112,12 +112,17 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
     "count": 4300,
-    "sourceUrl": "https://vov.vn/the-thao/bong-da/toan-canh-liverpool-31-mu-sieu-du-bi-shaqiri-sua-sai-cho-alisson-852621.vov",
-    "quote": "More than 4,300 runners of various nationalities joined in the Vietnam Trail Marathon (VTM) on April 23",
+    "sourceUrl": "https://english.vov.vn/en/sports/vietnam-trail-marathon-attracts-4300-runners-852621.vov",
+    "quote": "Vietnam Trail Marathon attracts 4,300 runners",
     "confidence": "medium"
   },
   "flags": [],
@@ -126,6 +131,16 @@
       "value": "topas-travel",
       "reason": "organizerId for this year: VOV 2021: 'third race ... held by Topas as part of the Vietnam Trail Series'",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "participants": {
+      "value": {
+        "count": 4300,
+        "sourceUrl": "https://english.vov.vn/en/sports/vietnam-trail-marathon-attracts-4300-runners-852621.vov",
+        "quote": "Vietnam Trail Marathon attracts 4,300 runners",
+        "confidence": "medium"
+      },
+      "reason": "Same VOV article at its working address; the old vov.vn link loops on redirects. Quote is the headline, the old quote is no longer on the page",
+      "at": "2026-12-22T16:54:05.740Z"
     }
   },
   "sources": [
@@ -159,5 +174,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-22T16:54:05.740Z"
 }
