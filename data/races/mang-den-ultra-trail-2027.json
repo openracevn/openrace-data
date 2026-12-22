@@ -52,9 +52,9 @@
     "city": "Măng Đen"
   },
   "geo": {
-    "lat": 14.62272,
-    "lng": 108.3026655,
-    "source": "maps_link",
+    "lat": 14.5941164,
+    "lng": 108.308934,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "51",
@@ -68,80 +68,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 622,
-        "minutes": 488,
+        "km": 621.2,
+        "minutes": 487,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1034.6,
-        "minutes": 813,
+        "km": 1029.1,
+        "minutes": 808,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 277.6,
-        "minutes": 203,
+        "km": 272.1,
+        "minutes": 199,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 406.1,
-        "minutes": 364,
+        "km": 451.2,
+        "minutes": 360,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 450.4,
-        "minutes": 412,
+        "km": 449.6,
+        "minutes": 410,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 781.2,
-        "minutes": 618,
+        "km": 780.4,
+        "minutes": 616,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1061.7,
-        "minutes": 842,
+        "km": 1056.2,
+        "minutes": 837,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 361,
-        "minutes": 280,
+        "km": 355.5,
+        "minutes": 276,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 670.9,
-        "minutes": 554,
+        "km": 670.1,
+        "minutes": 552,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 264.2,
-        "minutes": 202,
+        "km": 258.7,
+        "minutes": 197,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 282.5,
-        "minutes": 245,
+        "km": 281.6,
+        "minutes": 244,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1377.8,
-        "minutes": 1047,
+        "km": 1372.3,
+        "minutes": 1043,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1118.4,
-        "minutes": 874,
+        "km": 1112.9,
+        "minutes": 870,
         "method": "road",
         "near": false
       }
@@ -462,6 +462,106 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Ban Tổ Chức: Hội Du Lịch Măng Đen - Đơn vị vận hành: PR Events\" packed several bodies into one entity; primary organizer pr-events-company-limited, co-organizers hoi-du-lich-mang-den",
       "at": "2026-09-28T12:41:20.769Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 14.5941164,
+        "lng": 108.308934,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "51",
+          "ward": "23473"
+        },
+        "legacy": {
+          "province": "62",
+          "district": "613",
+          "ward": "23473"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 621.2,
+            "minutes": 487,
+            "method": "road",
+            "near": false
+          },
+          "ha-noi": {
+            "km": 1029.1,
+            "minutes": 808,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 272.1,
+            "minutes": 199,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 451.2,
+            "minutes": 360,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 449.6,
+            "minutes": 410,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 780.4,
+            "minutes": 616,
+            "method": "road",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 1056.2,
+            "minutes": 837,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 355.5,
+            "minutes": 276,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 670.1,
+            "minutes": 552,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 258.7,
+            "minutes": 197,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 281.6,
+            "minutes": 244,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 1372.3,
+            "minutes": 1043,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 1112.9,
+            "minutes": 870,
+            "method": "road",
+            "near": false
+          }
+        }
+      },
+      "reason": "The race page's Google Maps link pins the venue here; the stored point was the map view's centre",
+      "at": "2026-12-22T08:14:09.587Z"
     }
   },
   "sources": [
@@ -834,5 +934,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-20T21:11:00.843Z"
+  "updatedAt": "2026-12-22T08:14:09.587Z"
 }
