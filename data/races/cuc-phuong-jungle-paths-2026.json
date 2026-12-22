@@ -10,7 +10,7 @@
   "mainDate": null,
   "seriesId": "cuc-phuong-jungle-paths",
   "organizerId": "race-jungle",
-  "organizer": "Race Jungle | Ban tổ chức giải",
+  "organizer": "Race Jungle",
   "edition": null,
   "courses": [
     {
@@ -367,9 +367,9 @@
     }
   ],
   "currency": "VND",
-  "registrationStatus": "not_open",
+  "registrationStatus": "open",
   "registrationOpens": null,
-  "registrationCloses": null,
+  "registrationCloses": "2026-12-25",
   "status": "scheduled",
   "postponedTo": null,
   "statusSource": null,
@@ -827,6 +827,16 @@
       "value": null,
       "reason": "prices: the 10-15 iRace read added 5 undated 'Giá vé tiêu chuẩn' tiers (the extraction prompt's example value); the live ticket.irace.vn page (fetched 2026-10-17) shows only the current price per course with no tier name and no dates (10km 1.232.000 ... 100km 3.960.000), and has no price image. Those are the 'Noon' prices. Dated tiers come from 5BIB's ticket data (5bib.com/vi/events/cuc-phuong-jungle-paths-2026, re-fetched 2026-10-17): Priority 19/11/2025-18/03/2026, Early Bird 19/03-27/05/2026, Noon 28/05-10/11/2026, Regular 11/11-25/12/2026; organizer racejungle.com product JSON confirms Noon as sale price and Regular as list price (-12%), ActiUp min_price 840000 = Priority. Kinds: Priority super_early, Early Bird and Noon early (Noon is a discounted pre-list phase), Regular regular. ActiUp has no price section. courses: the same iRace read put the prices/1000 into elevationGain (1232, 2112, 2816, 3432, 3960 m); organizer product page and ActiUp route text both say total elevation gain ~200/700/1200/2500/3500 m. edition: the iRace read's editionQuote 'Giải chạy lần thứ 1' is not on the page; 2025 was 'mùa giải thứ 4' (nongnghiepmoitruong.vn) and the organizer speaks of 'mùa giải trước đó', but no source states the 2026 number, so null. mainDate: no source names a main day (26/12 'EXPO/ULTRA RACE DAY', 27/12 'RACE DAY'), the 10-15 read copied date; null.",
       "at": "2026-10-17T13:14:46.772Z"
+    },
+    "registrationStatus": {
+      "value": "open",
+      "reason": "5BIB (5bib.com/vi/events/cuc-phuong-jungle-paths-2026, read 2026-12-22) shows 'Mở đăng ký' and sells the Regular ticket until 25/12/2026 23:59; iRace shows 'Đóng đăng ký' and ActiUp has closed, so only 5BIB still sells",
+      "at": "2026-12-22T09:13:28.696Z"
+    },
+    "registrationCloses": {
+      "value": "2026-12-25",
+      "reason": "5BIB (5bib.com/vi/events/cuc-phuong-jungle-paths-2026, read 2026-12-22) shows 'Mở đăng ký' and sells the Regular ticket until 25/12/2026 23:59; iRace shows 'Đóng đăng ký' and ActiUp has closed, so only 5BIB still sells",
+      "at": "2026-12-22T09:13:28.696Z"
     }
   },
   "sources": [
@@ -1330,5 +1340,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-20T21:11:00.843Z"
+  "updatedAt": "2026-12-22T09:13:28.696Z"
 }
