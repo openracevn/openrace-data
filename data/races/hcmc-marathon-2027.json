@@ -43,96 +43,96 @@
     "city": "Ho Chi Minh City"
   },
   "geo": {
-    "lat": 10.8749397,
-    "lng": 106.7120611,
-    "source": "maps_link",
+    "lat": 10.7791212,
+    "lng": 106.6969563,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "79",
-      "ward": "25987"
+      "ward": "26740"
     },
     "legacy": {
-      "province": "74",
-      "district": "725",
-      "ward": "25987"
+      "province": "79",
+      "district": "760",
+      "ward": "26740"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 14.6,
-        "minutes": 15,
+        "km": 1.4,
+        "minutes": 3,
         "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1483.4,
-        "minutes": 1125,
+        "km": 1493.9,
+        "minutes": 1136,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 850.1,
-        "minutes": 640,
+        "km": 860.6,
+        "minutes": 652,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 422.5,
-        "minutes": 305,
+        "km": 409.7,
+        "minutes": 313,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 288.5,
-        "minutes": 222,
+        "km": 297.7,
+        "minutes": 228,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 183,
-        "minutes": 148,
+        "km": 170.2,
+        "minutes": 137,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1517.5,
-        "minutes": 1150,
+        "km": 1521.1,
+        "minutes": 1165,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 932.8,
-        "minutes": 715,
+        "km": 943.9,
+        "minutes": 728,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 105.6,
-        "minutes": 98,
+        "km": 97.1,
+        "minutes": 92,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 628.4,
-        "minutes": 468,
+        "km": 598,
+        "minutes": 481,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 346.1,
-        "minutes": 252,
+        "km": 356.7,
+        "minutes": 264,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1791.1,
-        "minutes": 1358,
+        "km": 1832,
+        "minutes": 1370,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1567.2,
-        "minutes": 1182,
+        "km": 1577.7,
+        "minutes": 1197,
         "method": "road",
         "near": false
       }
@@ -601,7 +601,108 @@
   ],
   "participants": null,
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "geo": {
+      "value": {
+        "lat": 10.7791212,
+        "lng": 106.6969563,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "79",
+          "ward": "26740"
+        },
+        "legacy": {
+          "province": "79",
+          "district": "760",
+          "ward": "26740"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 1.4,
+            "minutes": 3,
+            "method": "road",
+            "near": true
+          },
+          "ha-noi": {
+            "km": 1493.9,
+            "minutes": 1136,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 860.6,
+            "minutes": 652,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 409.7,
+            "minutes": 313,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 297.7,
+            "minutes": 228,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 170.2,
+            "minutes": 137,
+            "method": "road",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 1521.1,
+            "minutes": 1165,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 943.9,
+            "minutes": 728,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 97.1,
+            "minutes": 92,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 598,
+            "minutes": 481,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 356.7,
+            "minutes": 264,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 1832,
+            "minutes": 1370,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 1577.7,
+            "minutes": 1197,
+            "method": "road",
+            "near": false
+          }
+        }
+      },
+      "reason": "The race page's Google Maps link pins April 30th Park here; the stored point was the map view's centre, 10.8 km away",
+      "at": "2026-12-22T08:11:19.155Z"
+    }
+  },
   "sources": [
     {
       "site": "hcmc-marathon",
@@ -1306,5 +1407,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-25T05:01:22.419Z",
-  "updatedAt": "2026-12-20T21:11:00.843Z"
+  "updatedAt": "2026-12-22T08:11:19.155Z"
 }
