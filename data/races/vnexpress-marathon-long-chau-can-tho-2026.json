@@ -19,8 +19,8 @@
   },
   "geo": {
     "lat": 10.0421843,
-    "lng": 105.7920837,
-    "source": "maps_link",
+    "lng": 105.7942724,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "92",
@@ -34,80 +34,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 172.2,
-        "minutes": 138,
+        "km": 172.1,
+        "minutes": 139,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1607.2,
-        "minutes": 1255,
+        "km": 1608.3,
+        "minutes": 1260,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 1021.9,
-        "minutes": 779,
+        "km": 1021.8,
+        "minutes": 783,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 581.4,
-        "minutes": 430,
+        "km": 576.8,
+        "minutes": 445,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 465,
-        "minutes": 358,
+        "km": 464.8,
+        "minutes": 360,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1.4,
+        "km": 1.5,
         "minutes": 2,
         "method": "road",
         "near": true
       },
       "hai-phong": {
-        "km": 1641.3,
-        "minutes": 1280,
+        "km": 1635.5,
+        "minutes": 1289,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 1104.6,
-        "minutes": 853,
+        "km": 1105.1,
+        "minutes": 859,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 254.1,
-        "minutes": 216,
+        "km": 253.9,
+        "minutes": 217,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 787.2,
-        "minutes": 593,
+        "km": 765,
+        "minutes": 613,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 517.9,
-        "minutes": 391,
+        "km": 517.8,
+        "minutes": 395,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1915,
-        "minutes": 1488,
+        "km": 1946.4,
+        "minutes": 1494,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1691,
-        "minutes": 1312,
+        "km": 1692.1,
+        "minutes": 1322,
         "method": "road",
         "near": false
       }
@@ -116,6 +116,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": null,
@@ -127,6 +132,106 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 10.0421843,
+        "lng": 105.7942724,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "92",
+          "ward": "31120"
+        },
+        "legacy": {
+          "province": "92",
+          "district": "916",
+          "ward": "31117"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 172.1,
+            "minutes": 139,
+            "method": "road",
+            "near": false
+          },
+          "ha-noi": {
+            "km": 1608.3,
+            "minutes": 1260,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 1021.8,
+            "minutes": 783,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 576.8,
+            "minutes": 445,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 464.8,
+            "minutes": 360,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 1.5,
+            "minutes": 2,
+            "method": "road",
+            "near": true
+          },
+          "hai-phong": {
+            "km": 1635.5,
+            "minutes": 1289,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 1105.1,
+            "minutes": 859,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 253.9,
+            "minutes": 217,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 765,
+            "minutes": 613,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 517.8,
+            "minutes": 395,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 1946.4,
+            "minutes": 1494,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 1692.1,
+            "minutes": 1322,
+            "method": "road",
+            "near": false
+          }
+        }
+      },
+      "reason": "The race page's Google Maps link pins the venue here; the stored point was the map view's centre",
+      "at": "2026-12-22T08:14:28.995Z"
     }
   },
   "sources": [
@@ -213,5 +318,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-25T04:11:49.673Z",
-  "updatedAt": "2026-10-15T20:33:57.116Z"
+  "updatedAt": "2026-12-22T08:14:28.995Z"
 }
