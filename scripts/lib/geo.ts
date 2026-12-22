@@ -133,10 +133,11 @@ export function parseMapsUrl(url: string): [number, number] | null {
     parsed = new URL(text);
   } catch {}
   if (parsed && (parsed.hostname === "maps.app.goo.gl" || (parsed.hostname === "goo.gl" && parsed.pathname.startsWith("/maps")))) return null;
-  const at = decoded.match(/@(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/);
-  if (at) return validPoint(at[1]!, at[2]!);
+  // The pin first: in a place link, `@` is only the centre of the map view, often kilometres away.
   const bang = decoded.match(/!3d(-?\d+(?:\.\d+)?)!4d(-?\d+(?:\.\d+)?)/);
   if (bang) return validPoint(bang[1]!, bang[2]!);
+  const at = decoded.match(/@(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/);
+  if (at) return validPoint(at[1]!, at[2]!);
   if (parsed) {
     for (const key of ["q", "query"]) {
       const query = parsed.searchParams.get(key);

@@ -95,6 +95,7 @@ describe("keys and links", () => {
     assert.deepEqual(parseMapsUrl("https://maps.google.com/?q=10.7725,106.698"), [10.7725, 106.698]);
     assert.deepEqual(parseMapsUrl("https://www.google.com/maps/search/?api=1&query=11.9404%2C108.4419"), [11.9404, 108.4419]);
     assert.deepEqual(parseMapsUrl("https://www.google.com/maps/place/X/data=!3d16.0612!4d108.2272"), [16.0612, 108.2272]);
+    assert.deepEqual(parseMapsUrl("https://www.google.com/maps/place/April+30th+Park/@10.8749397,106.7120611,62234m/data=!3m1!1e3!8m2!3d10.7791212!4d106.6969563"), [10.7791212, 106.6969563], "the pin, not the map view's centre");
     assert.deepEqual(parseMapsUrl("12.2388, 109.1967"), [12.2388, 109.1967]);
     assert.equal(parseMapsUrl("https://maps.app.goo.gl/abc123"), null);
   });
