@@ -150,16 +150,43 @@ Still open:
 
 | Series | On record | Missing | No edition number | No participants | No courses | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mucangchai-ultra-trail` | 2 | 0 | 2 | 2 | 2 | to do |
-| `quang-binh-international-marathon` | 2 | 0 | 2 | 2 | 2 | to do |
-| `save-turtles-run` | 2 | 0 | 2 | 2 | 2 | to do |
-| `sedona-skyrun` | 2 | 0 | 2 | 2 | 2 | to do |
-| `skechers-friendship-walk` | 2 | 0 | 2 | 2 | 2 | to do |
-| `song-hong-half-marathon` | 2 | 0 | 2 | 2 | 2 | to do |
-| `sunrise-sprint-viet-nam-in-da-nang` | 3 | 0 | 2 | 2 | 2 | to do |
-| `vnexpress-marathon-nha-trang` | 5 | 0 | 1 | 0 | 5 | to do |
-| `vtv-lpbank-international-marathon` | 2 | 0 | 2 | 2 | 2 | to do |
-| `yen-tu-mountain-hiking` | 2 | 0 | 2 | 2 | 2 | to do |
+| `mucangchai-ultra-trail` | 2 | 0 | 2 | 2 | 2 | done |
+| `quang-binh-international-marathon` | 2 | 0 | 2 | 2 | 2 | done |
+| `save-turtles-run` | 2 | 0 | 2 | 2 | 2 | done |
+| `sedona-skyrun` | 2 | 0 | 2 | 2 | 2 | done |
+| `skechers-friendship-walk` | 2 | 0 | 2 | 2 | 2 | done |
+| `song-hong-half-marathon` | 2 | 0 | 2 | 2 | 2 | done |
+| `sunrise-sprint-viet-nam-in-da-nang` | 3 | 0 | 2 | 2 | 2 | done |
+| `vnexpress-marathon-nha-trang` | 5 | 0 | 1 | 0 | 5 | done |
+| `vtv-lpbank-international-marathon` | 2 | 0 | 2 | 2 | 2 | done |
+| `yen-tu-mountain-hiking` | 2 | 0 | 2 | 2 | 2 | done |
+
+### Batch 4 review (2026-12-25)
+
+Data commit `8829214`. Past races of the 10 series, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Past races on record | 23 | 48 |
+| Edition number | 4 | 33 |
+| Participants | 5 | 36 |
+| Winners | 0 | 26 |
+| Finishers per distance | 0 | 5 |
+| Cut-offs | 0 | 5 |
+| Prizes | 0 | 4 |
+| Weather | 0 | 45 |
+
+Checks: every winner entry found on its saved page; 20 random values read against their pages and images, none wrong. Wrong map points fixed: Yên Tử, Côn Đảo, Đồng Hới, Mù Cang Chải (45 km off).
+
+Still open:
+- Sedona Skyrun: the five winners and the record times for 2024-2026 were found, but a stair race has no course label in the schema (the page's "195 m" is the tower's height). Kept in `held-not-storable.json` in the unit's archive folder. A stair course also touches openrace-api: the owner's decision.
+- Sông Hồng: Webscorer refuses automated reading, so no winners. 2007-2012 were also held, not added; 2019 has only a preview.
+- Mù Cang Chải 2020 ran under another name ("Khám phá Ruộng bậc thang"); that it belongs to the series is our reading.
+- Quảng Trị Amazing Marathon 2026 is linked to the Quảng Bình series (same organizer, city and weekend); no page says it was renamed.
+- Yên Tử Mountain Hiking: a 2012 national contest is not counted as an edition; 2026 is called the 2nd.
+- Save Turtles 2023: 150 stored; the organizer's 1,317 includes virtual runners, so it was left out.
+- Skechers 2026: the prize table is marked "planned", so it was left out. Two organizer ids exist for Skechers (`skechers-vietnam`, `skechers-viet-nam`): merge.
+- Cát Bà island is missing from the ward boundaries, so VTV LPBank 2024 keeps a province-level point and has no weather.
 
 ## Batch 5
 

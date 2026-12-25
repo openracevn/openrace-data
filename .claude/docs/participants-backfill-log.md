@@ -151,3 +151,19 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 - tet-run-mien-nam-2025
 - tet-run-mien-nam-2026
 - vietnam-festrival-2023
+
+## 2026-12-25: plan 034 batch 4 (past editions of 10 series)
+
+36 of 47 past races that were held have a count. Not found:
+
+- 2017-sunrise-sprint-viet-nam-in-da-nang
+- 2018-sunrise-sprint-viet-nam-in-da-nang
+- 2023-sunrise-sprint-viet-nam-in-da-nang
+- 2025-sunrise-sprint-viet-nam-in-da-nang
+- mucangchai-ultra-trail
+- mucangchai-ultra-trail-2023
+- skechers-friendship-walk-2025
+- song-hong-half-marathon-2013
+- song-hong-half-marathon-2014
+- song-hong-half-marathon-2025
+- sunrise-sprint-da-nang-viet-nam-2024
