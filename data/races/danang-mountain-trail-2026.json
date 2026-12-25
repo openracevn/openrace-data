@@ -7,103 +7,133 @@
   ],
   "date": "2026-07-25",
   "endDate": "2026-07-26",
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-belove-mountain",
   "organizer": "Công ty TNHH Belove Mountain",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "15km",
+      "meters": 15000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "35km",
+      "meters": 35000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "55km",
+      "meters": 55000,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Đà Nẵng, Việt Nam",
-    "city": null
+    "venue": "Hoà Bắc, phường Hải Vân",
+    "city": "Đà Nẵng"
   },
   "geo": {
-    "lat": 16.068501,
-    "lng": 108.2240242,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 16.1298646,
+    "lng": 108.0501295,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "48",
-      "ward": null
+      "ward": "20194"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "48",
+      "district": "490",
+      "ward": "20194"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 611.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 868.4,
+        "minutes": 665,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 605.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 762.9,
+        "minutes": 617,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 0.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 26,
+        "minutes": 28,
+        "method": "road",
         "near": true
       },
       "nha-trang": {
-        "km": 438.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 523.8,
+        "minutes": 414,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 459.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 637.2,
+        "minutes": 533,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 721,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1027.6,
+        "minutes": 795,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 555.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 790.1,
+        "minutes": 646,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 80.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 89.3,
+        "minutes": 84,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 648.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 903,
+        "minutes": 722,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 276.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 331.4,
+        "minutes": 251,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 378.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 529.8,
+        "minutes": 447,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 834.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1106.1,
+        "minutes": 852,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 556.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 846.7,
+        "minutes": 679,
+        "method": "road",
         "near": false
       }
     }
@@ -111,10 +141,19 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
       "url": "https://actiup.net/vi/event/danang-mountain-trail-2026"
+    },
+    {
+      "site": "actiup",
+      "url": "https://pix.actiup.net/2026/05/20/1779274978675667/price-DNMT26.jpg"
     }
   ],
   "links": [
@@ -124,6 +163,19 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "weather": {
+    "date": "2026-07-25",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 25.2,
+    "temperatureMaxC": 33.4,
+    "humidityAvgPercent": 74,
+    "rainMm": 4.7,
+    "windMaxKmh": 10.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.1298646&longitude=108.0501295&start_date=2026-07-25&end_date=2026-07-25&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -132,6 +184,30 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Hoà Bắc, phường Hải Vân",
+        "city": "Đà Nẵng"
+      },
+      "reason": "start venue stated at https://actiup.net/vi/event/danang-mountain-trail-2026: 'Địa điểm: Hoà Bắc, phường Hải Vân, thành phố Đà Nẵng'; point kept from the record (same place)",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-07-25",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 25.2,
+        "temperatureMaxC": 33.4,
+        "humidityAvgPercent": 74,
+        "rainMm": 4.7,
+        "windMaxKmh": 10.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.1298646&longitude=108.0501295&start_date=2026-07-25&end_date=2026-07-25&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T08:40:53.597Z"
     }
   },
   "sources": [
@@ -163,9 +239,30 @@
           "name": "Công ty TNHH Belove Mountain"
         }
       }
+    },
+    {
+      "site": "actiup",
+      "role": "seller",
+      "url": "https://pix.actiup.net/2026/05/20/1779274978675667/price-DNMT26.jpg",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "DANANG MOUNTAIN TRAIL 2026",
+          "date": "2026-07-25",
+          "endDate": "2026-07-26",
+          "distances": [
+            "5km",
+            "15km",
+            "35km",
+            "55km"
+          ],
+          "note": "organizer's price image on the ActiUp race page"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

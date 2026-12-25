@@ -11,100 +11,135 @@
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-dv-dl-tm-trung-thang",
   "organizer": "CÔNG TY TNHH DV DL - TM TRUNG THẮNG",
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "500m",
+      "meters": 500,
+      "type": "open_water_swim",
+      "elevationGain": null
+    },
+    {
+      "label": "1km",
+      "meters": 1000,
+      "type": "open_water_swim",
+      "elevationGain": null
+    },
+    {
+      "label": "2km",
+      "meters": 2000,
+      "type": "open_water_swim",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "open_water_swim",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "open_water_swim",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Thành phố biển Nha Trang",
-    "city": null
+    "venue": "Sailing Club Nha Trang",
+    "city": "Nha Trang"
   },
   "geo": {
-    "lat": 12.2388,
-    "lng": 109.1967,
-    "source": "place",
-    "precision": "province",
+    "lat": 12.2339656,
+    "lng": 109.1978692,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "56",
-      "ward": null
+      "ward": "22366"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "56",
+      "district": "568",
+      "ward": "22363"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 317.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 408.5,
+        "minutes": 308,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1040.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1273.2,
+        "minutes": 1010,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 437.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 502.9,
+        "minutes": 401,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 0,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1.3,
+        "minutes": 2,
+        "method": "road",
         "near": true
       },
       "da-lat": {
-        "km": 88.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 137.4,
+        "minutes": 132,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 445.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 574,
+        "minutes": 438,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 993.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1300.4,
+        "minutes": 1040,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 500.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 599.6,
+        "minutes": 478,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 312,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 404.5,
+        "minutes": 318,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 171,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 215.1,
+        "minutes": 180,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 134.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 192.8,
+        "minutes": 182,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1258,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1616.4,
+        "minutes": 1245,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 994.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1357,
+        "minutes": 1072,
+        "method": "road",
         "near": false
       }
     }
@@ -130,7 +165,51 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 1500,
+    "sourceUrl": "https://baovanhoa.vn/the-thao/khanh-hoa-the-thao-bien-gop-phan-thu-hut-du-khach-quang-ba-diem-den-241077.html",
+    "quote": "thu hút sự tham gia của gần 1.500 VĐV trong nước và quốc tế",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "500m",
+      "minutes": 30,
+      "sourceUrl": "https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg"
+    },
+    {
+      "distance": "1km",
+      "minutes": 45,
+      "sourceUrl": "https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg"
+    },
+    {
+      "distance": "2km",
+      "minutes": 90,
+      "sourceUrl": "https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg"
+    },
+    {
+      "distance": "5km",
+      "minutes": 165,
+      "sourceUrl": "https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg"
+    },
+    {
+      "distance": "10km",
+      "minutes": 330,
+      "sourceUrl": "https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg"
+    }
+  ],
+  "weather": {
+    "date": "2026-06-26",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 27.8,
+    "temperatureMaxC": 33.4,
+    "humidityAvgPercent": 70,
+    "rainMm": 0,
+    "windMaxKmh": 7.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2339656&longitude=109.1978692&start_date=2026-06-26&end_date=2026-06-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -139,6 +218,97 @@
       ],
       "reason": "inferred: same organizer/series (Công ty TNHH DV DL - TM Trung Thắng) as the confirmed swim races Giải Bơi SeaStar Nha Trang Bay lần I/II; no source states an explicit type",
       "at": "2026-09-26T13:31:35.450Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "500m",
+          "meters": 500,
+          "type": "open_water_swim",
+          "elevationGain": null
+        },
+        {
+          "label": "1km",
+          "meters": 1000,
+          "type": "open_water_swim",
+          "elevationGain": null
+        },
+        {
+          "label": "2km",
+          "meters": 2000,
+          "type": "open_water_swim",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "open_water_swim",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "open_water_swim",
+          "elevationGain": null
+        }
+      ],
+      "reason": "cut-off table on the seller page https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "500m",
+          "minutes": 30,
+          "sourceUrl": "https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg"
+        },
+        {
+          "distance": "1km",
+          "minutes": 45,
+          "sourceUrl": "https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg"
+        },
+        {
+          "distance": "2km",
+          "minutes": 90,
+          "sourceUrl": "https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg"
+        },
+        {
+          "distance": "5km",
+          "minutes": 165,
+          "sourceUrl": "https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg"
+        },
+        {
+          "distance": "10km",
+          "minutes": 330,
+          "sourceUrl": "https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg"
+        }
+      ],
+      "reason": "cut-off table on the seller page https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Sailing Club Nha Trang",
+        "city": "Nha Trang"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-06-26",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 27.8,
+        "temperatureMaxC": 33.4,
+        "humidityAvgPercent": 70,
+        "rainMm": 0,
+        "windMaxKmh": 7.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2339656&longitude=109.1978692&start_date=2026-06-26&end_date=2026-06-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:40:53.597Z"
     }
   },
   "sources": [
@@ -170,9 +340,29 @@
           "name": "CÔNG TY TNHH DV DL - TM TRUNG THẮNG"
         }
       }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/khanh-hoa-the-thao-bien-gop-phan-thu-hut-du-khach-quang-ba-diem-den-241077.html",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "SeaStar Nha Trang Bay 2026",
+          "date": "2026-06-26",
+          "endDate": "2026-06-28",
+          "edition": 3,
+          "participants": {
+            "count": 1500,
+            "quote": "thu hút sự tham gia của gần 1.500 VĐV trong nước và quốc tế"
+          },
+          "note": "report from the last day"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:39:29.255Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

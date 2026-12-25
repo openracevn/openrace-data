@@ -7,6 +7,7 @@
   ],
   "date": "2026-08-02",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Đơn vị tổ chức: Nexus Sport Events – Đối tác chiến lược & Đơn vị đồng tổ chức: Ngân hàng TMCP Việt Nam Thịnh Vượng (VPBank)",
@@ -14,99 +15,122 @@
     "vpbank"
   ],
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "TP. Hồ Chí Minh, Việt Nam",
-    "city": null
+    "venue": "Đường Lê Duẩn, phường Sài Gòn",
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
-    "lat": 10.7737261,
-    "lng": 106.7166008,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 10.7842046,
+    "lng": 106.7020747,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "79",
-      "ward": null
+      "ward": "26740"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "79",
+      "district": "760",
+      "ward": "26740"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 2.5,
+        "minutes": 4,
+        "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1144,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1493.1,
+        "minutes": 1134,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 610.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 859.8,
+        "minutes": 651,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 315.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 408.9,
+        "minutes": 312,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 228.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 296.9,
+        "minutes": 226,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 130.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 171.2,
+        "minutes": 139,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1119.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1520.3,
+        "minutes": 1164,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 639.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 943.1,
+        "minutes": 727,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 62.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 96.3,
+        "minutes": 90,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 430.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 597.2,
+        "minutes": 479,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 254.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 355.9,
+        "minutes": 263,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1321.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1831.2,
+        "minutes": 1369,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1132.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1576.9,
+        "minutes": 1196,
+        "method": "road",
         "near": false
       }
     }
@@ -114,10 +138,19 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
       "url": "https://actiup.net/vi/event/vpbank-ho-chi-minh-city-music-half-marathon"
+    },
+    {
+      "site": "actiup",
+      "url": "https://pix.actiup.net/2026/07/24/1784861568295847/Schedule-(1)-(1).jpg"
     }
   ],
   "links": [
@@ -127,7 +160,170 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 10500,
+    "sourceUrl": "https://tienphong.vn/hon-10500-runner-bung-no-khoanh-khac-tai-vpbank-ho-chi-minh-city-music-half-marathon-2026-post1864690.tpo",
+    "quote": "với sự tham gia của hơn 10.500 vận động viên trong nước và quốc tế",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "1:10:12",
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/hon-10500-runner-bung-no-khoanh-khac-tai-vpbank-ho-chi-minh-city-music-half-marathon-2026-post1864690.tpo",
+      "quote": "Sau 1 giờ 10 phút 12 giây, runner Hoàng Nguyên Thanh xuất sắc về đích đầu tiên"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "1:20:07",
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/hon-10500-runner-bung-no-khoanh-khac-tai-vpbank-ho-chi-minh-city-music-half-marathon-2026-post1864690.tpo",
+      "quote": "Cự ly 21KM nữ chứng kiến màn trình diễn ấn tượng của vận động viên Phạm Thị Hồng Lệ"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Tòng Văn Hoàn",
+      "time": "0:32:52",
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/hon-10500-runner-bung-no-khoanh-khac-tai-vpbank-ho-chi-minh-city-music-half-marathon-2026-post1864690.tpo",
+      "quote": "vận động viên Tòng Văn Hoàn thực hiện pha nước rút ấn tượng để cán đích đầu tiên với thành tích 32 phút 52 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Đoàn Thu Hằng",
+      "time": "0:38:18",
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/hon-10500-runner-bung-no-khoanh-khac-tai-vpbank-ho-chi-minh-city-music-half-marathon-2026-post1864690.tpo",
+      "quote": "Đoàn Thu Hằng giành ngôi vô địch với thành tích 38 phút 18 giây"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lê Hữu Lộc",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/hon-10500-runner-bung-no-khoanh-khac-tai-vpbank-ho-chi-minh-city-music-half-marathon-2026-post1864690.tpo",
+      "quote": "runner Lê Hữu Lộc xuất sắc giành chức vô địch của nam"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Phương Trinh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/hon-10500-runner-bung-no-khoanh-khac-tai-vpbank-ho-chi-minh-city-music-half-marathon-2026-post1864690.tpo",
+      "quote": "vận động viên Nguyễn Thị Phương Trinh chiến thắng ở nội dung thi đấu của nữ"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 1,
+      "amount": 15000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 2,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 3,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 4,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 5,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+    },
+    {
+      "distance": "10km",
+      "division": "overall",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+    },
+    {
+      "distance": "10km",
+      "division": "overall",
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+    },
+    {
+      "distance": "10km",
+      "division": "overall",
+      "place": 3,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "overall",
+      "place": 1,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "overall",
+      "place": 2,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "overall",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+    }
+  ],
+  "weather": {
+    "date": "2026-08-02",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 25.5,
+    "temperatureMaxC": 27.9,
+    "humidityAvgPercent": 91,
+    "rainMm": 0,
+    "windMaxKmh": 5.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7842046&longitude=106.7020747&start_date=2026-08-02&end_date=2026-08-02&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -148,6 +344,30 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Đơn vị tổ chức: Nexus Sport Events – Đối tác chiến lược & Đơn vị đồng tổ chức: Ngân hàng TMCP Việt Nam Thịnh Vượng (VPBank)\" packed several bodies into one entity; primary organizer nexus-sport-events, co-organizers vpbank",
       "at": "2026-09-28T12:41:20.869Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đường Lê Duẩn, phường Sài Gòn",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "start venue stated at https://vov.vn/giai-tri/hon-10000-van-dong-vien-trai-nghiem-chay-bo-ket-hop-am-nhac-tai-tphcm-post1320070.vov: 'Điểm xuất phát của cự ly Half Marathon và 10km được đặt tại đường Lê Duẩn (phường Sài Gòn)'; point kept from the record (same place)",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-08-02",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 25.5,
+        "temperatureMaxC": 27.9,
+        "humidityAvgPercent": 91,
+        "rainMm": 0,
+        "windMaxKmh": 5.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7842046&longitude=106.7020747&start_date=2026-08-02&end_date=2026-08-02&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T08:40:53.597Z"
     }
   },
   "sources": [
@@ -178,9 +398,179 @@
           "name": "Đơn vị tổ chức: Nexus Sport Events – Đối tác chiến lược & Đơn vị đồng tổ chức: Ngân hàng TMCP Việt Nam Thịnh Vượng (VPBank)"
         }
       }
+    },
+    {
+      "site": "actiup",
+      "role": "seller",
+      "url": "https://pix.actiup.net/2026/07/24/1784861568295847/Schedule-(1)-(1).jpg",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBANK HO CHI MINH CITY MUSIC HALF MARATHON",
+          "date": "2026-08-02",
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "startTime": "03:30",
+          "prizes": [
+            {
+              "distance": "5km",
+              "division": "overall",
+              "place": 1,
+              "amount": 6000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+            },
+            {
+              "distance": "5km",
+              "division": "overall",
+              "place": 2,
+              "amount": 4000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+            },
+            {
+              "distance": "5km",
+              "division": "overall",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+            },
+            {
+              "distance": "10km",
+              "division": "overall",
+              "place": 1,
+              "amount": 10000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+            },
+            {
+              "distance": "10km",
+              "division": "overall",
+              "place": 2,
+              "amount": 7000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+            },
+            {
+              "distance": "10km",
+              "division": "overall",
+              "place": 3,
+              "amount": 4000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 1,
+              "amount": 15000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 2,
+              "amount": 10000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 3,
+              "amount": 7000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 4,
+              "amount": 5000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 5,
+              "amount": 3000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/30/1785405380012290/Prizes-vpbank.jpg"
+            }
+          ],
+          "note": "organizer's agenda (updated 24/7) and prize images on the ActiUp race page"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/hon-10500-runner-bung-no-khoanh-khac-tai-vpbank-ho-chi-minh-city-music-half-marathon-2026-post1864690.tpo",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBANK HO CHI MINH CITY MUSIC HALF MARATHON",
+          "date": "2026-08-02",
+          "participants": {
+            "count": 10500,
+            "quote": "với sự tham gia của hơn 10.500 vận động viên trong nước và quốc tế"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "Sau 1 giờ 10 phút 12 giây, runner Hoàng Nguyên Thanh xuất sắc về đích đầu tiên",
+              "time": "1:10:12"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "quote": "Cự ly 21KM nữ chứng kiến màn trình diễn ấn tượng của vận động viên Phạm Thị Hồng Lệ",
+              "time": "1:20:07"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Tòng Văn Hoàn",
+              "quote": "vận động viên Tòng Văn Hoàn thực hiện pha nước rút ấn tượng để cán đích đầu tiên với thành tích 32 phút 52 giây",
+              "time": "0:32:52"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "quote": "Đoàn Thu Hằng giành ngôi vô địch với thành tích 38 phút 18 giây",
+              "time": "0:38:18"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lê Hữu Lộc",
+              "quote": "runner Lê Hữu Lộc xuất sắc giành chức vô địch của nam"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Phương Trinh",
+              "quote": "vận động viên Nguyễn Thị Phương Trinh chiến thắng ở nội dung thi đấu của nữ"
+            }
+          ],
+          "note": "post-race report, Tiền Phong 3/8"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.869Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

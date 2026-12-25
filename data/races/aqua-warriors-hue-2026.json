@@ -3,15 +3,42 @@
   "slug": "aqua-warriors-hue-2026",
   "name": "Aqua Warriors Huế 2026",
   "types": [
-    "other"
+    "aquathlon",
+    "open_water_swim"
   ],
   "date": "2026-08-29",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "bolt-event",
   "organizer": "BOLT EVENT",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "Olympic",
+      "meters": null,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "Sprint",
+      "meters": null,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "Kids",
+      "meters": null,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "1.5km",
+      "meters": 1500,
+      "type": "open_water_swim",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Huế, Việt Nam",
     "city": null
@@ -111,6 +138,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,8 +156,120 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 1000,
+    "sourceUrl": "https://tienphong.vn/hang-nghin-van-dong-vien-hoi-tu-san-sang-buoc-vao-aqua-warriors-hue-2026-red-tiger-cup-post1872120.tpo",
+    "quote": "thu hút hơn 1000 vận động viên tham dự",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "Olympic",
+      "division": "men",
+      "name": "Vũ Đình Duân",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/tu-dong-nuoc-den-duong-chay-mot-ngay-khong-gioi-han-cua-cac-van-dong-vien-tai-aqua-warriors-hue-2026-red-tiger-cup-post1872320.tpo"
+    },
+    {
+      "distance": "1.5km",
+      "division": "women",
+      "name": "Lê Thị Như Quỳnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/tu-dong-nuoc-den-duong-chay-mot-ngay-khong-gioi-han-cua-cac-van-dong-vien-tai-aqua-warriors-hue-2026-red-tiger-cup-post1872320.tpo",
+      "quote": "Lê Thị Như Quỳnh là người về đích đầu tiên"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "Olympic",
+      "minutes": 165,
+      "sourceUrl": "https://pix.actiup.net/2026/04/23/1776916953348251/COT.png"
+    },
+    {
+      "distance": "Sprint",
+      "minutes": 105,
+      "sourceUrl": "https://pix.actiup.net/2026/04/23/1776916953348251/COT.png"
+    },
+    {
+      "distance": "Kids",
+      "minutes": 60,
+      "sourceUrl": "https://pix.actiup.net/2026/04/23/1776916953348251/COT.png"
+    },
+    {
+      "distance": "1.5km",
+      "minutes": 60,
+      "sourceUrl": "https://pix.actiup.net/2026/04/23/1776916953348251/COT.png"
+    }
+  ],
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "types": {
+      "value": [
+        "aquathlon",
+        "open_water_swim"
+      ],
+      "reason": "cut-off table (swim and run legs per category) on the seller page image https://pix.actiup.net/2026/04/23/1776916953348251/COT.png",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "Olympic",
+          "meters": null,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "Sprint",
+          "meters": null,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "Kids",
+          "meters": null,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "1.5km",
+          "meters": 1500,
+          "type": "open_water_swim",
+          "elevationGain": null
+        }
+      ],
+      "reason": "cut-off table (swim and run legs per category) on the seller page image https://pix.actiup.net/2026/04/23/1776916953348251/COT.png",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "Olympic",
+          "minutes": 165,
+          "sourceUrl": "https://pix.actiup.net/2026/04/23/1776916953348251/COT.png"
+        },
+        {
+          "distance": "Sprint",
+          "minutes": 105,
+          "sourceUrl": "https://pix.actiup.net/2026/04/23/1776916953348251/COT.png"
+        },
+        {
+          "distance": "Kids",
+          "minutes": 60,
+          "sourceUrl": "https://pix.actiup.net/2026/04/23/1776916953348251/COT.png"
+        },
+        {
+          "distance": "1.5km",
+          "minutes": 60,
+          "sourceUrl": "https://pix.actiup.net/2026/04/23/1776916953348251/COT.png"
+        }
+      ],
+      "reason": "cut-off table (swim and run legs per category) on the seller page image https://pix.actiup.net/2026/04/23/1776916953348251/COT.png",
+      "at": "2026-12-25T08:40:53.597Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -154,9 +298,55 @@
           "name": "BOLT EVENT"
         }
       }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/tu-dong-nuoc-den-duong-chay-mot-ngay-khong-gioi-han-cua-cac-van-dong-vien-tai-aqua-warriors-hue-2026-red-tiger-cup-post1872320.tpo",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "Aqua Warriors Huế 2026",
+          "date": "2026-08-29",
+          "winners": [
+            {
+              "distance": "Olympic",
+              "division": "men",
+              "name": "Vũ Đình Duân"
+            },
+            {
+              "distance": "1.5km",
+              "division": "women",
+              "name": "Lê Thị Như Quỳnh",
+              "quote": "Lê Thị Như Quỳnh là người về đích đầu tiên"
+            }
+          ],
+          "edition": 1,
+          "note": "race-day report"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/hang-nghin-van-dong-vien-hoi-tu-san-sang-buoc-vao-aqua-warriors-hue-2026-red-tiger-cup-post1872120.tpo",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "Aqua Warriors Huế 2026",
+          "date": "2026-08-29",
+          "participants": {
+            "count": 1000,
+            "quote": "thu hút hơn 1000 vận động viên tham dự"
+          },
+          "note": "article on the eve of the race, at the expo"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T07:11:10.278Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

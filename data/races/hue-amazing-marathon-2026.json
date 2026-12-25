@@ -7,103 +7,133 @@
   ],
   "date": "2026-08-30",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "bolt-event",
   "organizer": "BOLT EVENT",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Huế, Việt Nam",
-    "city": null
+    "venue": "Đường Lê Duẩn, cạnh Kỳ đài, gần Nghênh Lương Đình",
+    "city": "Huế"
   },
   "geo": {
-    "lat": 16.4639321,
-    "lng": 107.5863388,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 16.4663524,
+    "lng": 107.5802757,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "46",
-      "ward": null
+      "ward": "19753"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "46",
+      "district": "475",
+      "ward": "19768"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 640.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 944.4,
+        "minutes": 729,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 539.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 667.2,
+        "minutes": 532,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 81.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 97.3,
+        "minutes": 87,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 500.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 599.8,
+        "minutes": 477,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 511.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 713.2,
+        "minutes": 596,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 741,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1103.6,
+        "minutes": 858,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 496.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 694.4,
+        "minutes": 562,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 0.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1.3,
+        "minutes": 1,
+        "method": "road",
         "near": true
       },
       "vung-tau": {
-        "km": 682.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 979,
+        "minutes": 786,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 346.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 407.3,
+        "minutes": 314,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 425,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 605.8,
+        "minutes": 511,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 761.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1010.4,
+        "minutes": 767,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 501.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 751,
+        "minutes": 594,
+        "method": "road",
         "near": false
       }
     }
@@ -111,10 +141,19 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
       "url": "https://actiup.net/vi/event/hue-amazing-marathon-2026"
+    },
+    {
+      "site": "actiup",
+      "url": "https://pix.actiup.net/2026/04/23/1776915733344407/COT.png"
     }
   ],
   "links": [
@@ -124,6 +163,75 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 4500,
+    "sourceUrl": "https://tienphong.vn/hon-4500-van-dong-vien-cung-tao-nen-hanh-trinh-dac-biet-tai-hue-amazing-marathon-2026-red-tiger-cup-post1872215.tpo",
+    "quote": "hơn 4500 vận động viên đã cùng nhau sải những bước chân chạy",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Shohei Myamoto",
+      "time": null,
+      "nationality": "Japan",
+      "sourceUrl": "https://tienphong.vn/hon-4500-van-dong-vien-cung-tao-nen-hanh-trinh-dac-biet-tai-hue-amazing-marathon-2026-red-tiger-cup-post1872215.tpo",
+      "quote": "Ở cự ly 42 km dành cho nam, chân chạy người Nhật Bản Shohei Myamoto là người cán đích đầu tiên"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Lê Thị Phượng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/hon-4500-van-dong-vien-cung-tao-nen-hanh-trinh-dac-biet-tai-hue-amazing-marathon-2026-red-tiger-cup-post1872215.tpo",
+      "quote": "Ở cự ly 42km dành cho nữ, Lê Thị Phượng là người cán đích đầu tiên"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Vũ Đình Duân",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/hon-4500-van-dong-vien-cung-tao-nen-hanh-trinh-dac-biet-tai-hue-amazing-marathon-2026-red-tiger-cup-post1872215.tpo",
+      "quote": "Ở cự ly 21km dành cho nam, Vũ Đình Duân là người cán đích ở vị trí đầu tiên"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 390,
+      "sourceUrl": "https://pix.actiup.net/2026/04/23/1776915733344407/COT.png"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://pix.actiup.net/2026/04/23/1776915733344407/COT.png"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://pix.actiup.net/2026/04/23/1776915733344407/COT.png"
+    },
+    {
+      "distance": "5km",
+      "minutes": 75,
+      "sourceUrl": "https://pix.actiup.net/2026/04/23/1776915733344407/COT.png"
+    }
+  ],
+  "weather": {
+    "date": "2026-08-30",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 27.5,
+    "temperatureMaxC": 31.4,
+    "humidityAvgPercent": 77,
+    "rainMm": 0.5,
+    "windMaxKmh": 7.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.4663524&longitude=107.5802757&start_date=2026-08-30&end_date=2026-08-30&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -132,6 +240,30 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đường Lê Duẩn, cạnh Kỳ đài, gần Nghênh Lương Đình",
+        "city": "Huế"
+      },
+      "reason": "start venue stated at https://tienphong.vn/hue-amazing-marathon-2026-red-tiger-cup-hung-khoi-buoc-vao-cung-duong-chay-kham-pha-di-san-post1872333.tpo: 'Điểm xuất phát và về đích đều ở khu vực đường Lê Duẩn, nằm cạnh Kỳ đài và gần Nghênh Lương Đình'; point kept from the record (same place)",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-08-30",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 27.5,
+        "temperatureMaxC": 31.4,
+        "humidityAvgPercent": 77,
+        "rainMm": 0.5,
+        "windMaxKmh": 7.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.4663524&longitude=107.5802757&start_date=2026-08-30&end_date=2026-08-30&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:40:53.597Z"
     }
   },
   "sources": [
@@ -162,9 +294,86 @@
           "name": "BOLT EVENT"
         }
       }
+    },
+    {
+      "site": "actiup",
+      "role": "seller",
+      "url": "https://pix.actiup.net/2026/04/23/1776915733344407/COT.png",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "HUẾ AMAZING MARATHON 2026",
+          "date": "2026-08-30",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 75
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            },
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "42km",
+              "minutes": 390
+            }
+          ],
+          "note": "organizer's cut-off image on the ActiUp race page"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/hon-4500-van-dong-vien-cung-tao-nen-hanh-trinh-dac-biet-tai-hue-amazing-marathon-2026-red-tiger-cup-post1872215.tpo",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "HUẾ AMAZING MARATHON 2026",
+          "date": "2026-08-30",
+          "participants": {
+            "count": 4500,
+            "quote": "hơn 4500 vận động viên đã cùng nhau sải những bước chân chạy"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Shohei Myamoto",
+              "nationality": "Japan",
+              "quote": "Ở cự ly 42 km dành cho nam, chân chạy người Nhật Bản Shohei Myamoto là người cán đích đầu tiên"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lê Thị Phượng",
+              "quote": "Ở cự ly 42km dành cho nữ, Lê Thị Phượng là người cán đích đầu tiên"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Vũ Đình Duân",
+              "quote": "Ở cự ly 21km dành cho nam, Vũ Đình Duân là người cán đích ở vị trí đầu tiên"
+            }
+          ],
+          "note": "post-race report, Tiền Phong 30/8"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

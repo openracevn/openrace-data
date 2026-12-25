@@ -146,6 +146,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -160,12 +165,40 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2026-08-14",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 22.5,
+    "temperatureMaxC": 27.4,
+    "humidityAvgPercent": 88,
+    "rainMm": 1.5,
+    "windMaxKmh": 22,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.6855126&longitude=108.0938229&start_date=2026-08-14&end_date=2026-08-14&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "endDate": {
       "value": "2026-08-16",
       "reason": "Race runs 14-16/08/2026 (confirmed by OpenRace); ActiUp's end_date 2026-10-01 is its registration close date",
       "at": "2026-09-24T03:54:36.290Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-08-14",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 22.5,
+        "temperatureMaxC": 27.4,
+        "humidityAvgPercent": 88,
+        "rainMm": 1.5,
+        "windMaxKmh": 22,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.6855126&longitude=108.0938229&start_date=2026-08-14&end_date=2026-08-14&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:40:53.597Z"
     }
   },
   "sources": [
@@ -239,5 +272,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:36:37.343Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

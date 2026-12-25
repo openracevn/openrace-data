@@ -7,6 +7,7 @@
   ],
   "date": "2026-07-19",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "aeon-viet-nam",
   "organizer": "AEON Việt Nam",
@@ -127,6 +128,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -140,6 +146,19 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "weather": {
+    "date": "2026-07-19",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.8,
+    "temperatureMaxC": 35.2,
+    "humidityAvgPercent": 63,
+    "rainMm": 0,
+    "windMaxKmh": 9.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.4538908&longitude=107.6151648&start_date=2026-07-19&end_date=2026-07-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -148,6 +167,22 @@
       ],
       "reason": "inferred from race name/price-tier text (ekiden); no source states an explicit type",
       "at": "2026-09-26T13:10:24.684Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-07-19",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.8,
+        "temperatureMaxC": 35.2,
+        "humidityAvgPercent": 63,
+        "rainMm": 0,
+        "windMaxKmh": 9.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.4538908&longitude=107.6151648&start_date=2026-07-19&end_date=2026-07-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:40:53.597Z"
     }
   },
   "sources": [
@@ -205,5 +240,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-27T02:15:30.856Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

@@ -3,19 +3,44 @@
   "slug": "viet-nam-toi-do-my-vietnam-2026",
   "name": "Việt Nam Tôi đó – My Vietnam 2026",
   "types": [
-    "other"
+    "road_run"
   ],
   "date": "2026-08-21",
   "endDate": "2026-08-23",
-  "mainDate": null,
+  "mainDate": "2026-08-23",
   "seriesId": null,
   "organizerId": "cong-ty-zaha-vietnam",
   "organizer": "Công ty Zaha Vietnam",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "2.9km",
+      "meters": 2900,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "9.2km",
+      "meters": 9200,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Trung tâm triển lãm Quốc gia, Vinhomes Global Gate, Đông Anh, Hà Nội",
-    "city": null
+    "venue": "Quảng trường Kinh Bắc, Trung tâm triển lãm Quốc gia, Vinhomes Global Gate, Đông Anh",
+    "city": "Hà Nội"
   },
   "geo": {
     "lat": 21.0858196,
@@ -129,8 +154,87 @@
   ],
   "links": [],
   "participants": null,
+  "weather": {
+    "date": "2026-08-23",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.2,
+    "temperatureMaxC": 26.8,
+    "humidityAvgPercent": 94,
+    "rainMm": 19.9,
+    "windMaxKmh": 18.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0858196&longitude=105.8622146&start_date=2026-08-23&end_date=2026-08-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "types": {
+      "value": [
+        "road_run"
+      ],
+      "reason": "route maps on the seller page (https://pix.actiup.net/2026/05/04/1777862932746421/cung-duong-cu-ly-21-42.jpg , https://pix.actiup.net/2026/05/04/1777862939239454/cung-duong-cu-ly-2.9-9.2.jpg); race day 23.8 from baovanhoa.vn 22/6",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "2.9km",
+          "meters": 2900,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "9.2km",
+          "meters": 9200,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "route maps on the seller page (https://pix.actiup.net/2026/05/04/1777862932746421/cung-duong-cu-ly-21-42.jpg , https://pix.actiup.net/2026/05/04/1777862939239454/cung-duong-cu-ly-2.9-9.2.jpg); race day 23.8 from baovanhoa.vn 22/6",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "mainDate": {
+      "value": "2026-08-23",
+      "reason": "route maps on the seller page (https://pix.actiup.net/2026/05/04/1777862932746421/cung-duong-cu-ly-21-42.jpg , https://pix.actiup.net/2026/05/04/1777862939239454/cung-duong-cu-ly-2.9-9.2.jpg); race day 23.8 from baovanhoa.vn 22/6",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường Kinh Bắc, Trung tâm triển lãm Quốc gia, Vinhomes Global Gate, Đông Anh",
+        "city": "Hà Nội"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-08-23",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.2,
+        "temperatureMaxC": 26.8,
+        "humidityAvgPercent": 94,
+        "rainMm": 19.9,
+        "windMaxKmh": 18.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0858196&longitude=105.8622146&start_date=2026-08-23&end_date=2026-08-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:40:53.597Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -159,5 +263,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:38:44.701Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

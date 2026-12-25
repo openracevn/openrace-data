@@ -11,11 +11,30 @@
   "seriesId": null,
   "organizerId": "bao-xay-dung",
   "organizer": "Báo Xây Dựng",
-  "edition": null,
-  "courses": [],
+  "edition": 4,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Phường Vũng Tàu - Thành phố Hồ Chí Minh",
-    "city": null
+    "city": "Vũng Tàu"
   },
   "geo": {
     "lat": 10.348189,
@@ -134,7 +153,141 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 4000,
+    "sourceUrl": "https://daidoanket.vn/tp-ho-chi-minh-gan-4-000-van-dong-vien-tham-du-giai-chay-vung-buoc-kien-tao-tuong-lai.html",
+    "quote": "gần 4.000 vận động viên từ khắp mọi miền đất nước đã hội tụ",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Huỳnh Anh Khôi",
+      "time": "1:13:50",
+      "nationality": null,
+      "sourceUrl": "https://daidoanket.vn/giai-chay-bao-xay-dung-2026-nhung-buoc-chan-truyen-cam-hung.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lê Thị Hà",
+      "time": "1:25:22",
+      "nationality": null,
+      "sourceUrl": "https://daidoanket.vn/giai-chay-bao-xay-dung-2026-nhung-buoc-chan-truyen-cam-hung.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Anh Trí",
+      "time": "0:34:11",
+      "nationality": null,
+      "sourceUrl": "https://daidoanket.vn/giai-chay-bao-xay-dung-2026-nhung-buoc-chan-truyen-cam-hung.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Thị Ngọc Lan",
+      "time": "0:39:06",
+      "nationality": null,
+      "sourceUrl": "https://daidoanket.vn/giai-chay-bao-xay-dung-2026-nhung-buoc-chan-truyen-cam-hung.html"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Văn Khang",
+      "time": "0:16:15",
+      "nationality": null,
+      "sourceUrl": "https://daidoanket.vn/giai-chay-bao-xay-dung-2026-nhung-buoc-chan-truyen-cam-hung.html"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Trần Thị Duyên",
+      "time": "0:19:17",
+      "nationality": null,
+      "sourceUrl": "https://daidoanket.vn/giai-chay-bao-xay-dung-2026-nhung-buoc-chan-truyen-cam-hung.html"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/khai-mac-giai-chay-bao-xay-dung-2026-vung-buoc-kien-tao-tuong-lai-240973.html"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/khai-mac-giai-chay-bao-xay-dung-2026-vung-buoc-kien-tao-tuong-lai-240973.html"
+    },
+    {
+      "distance": "5km",
+      "minutes": 60,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/khai-mac-giai-chay-bao-xay-dung-2026-vung-buoc-kien-tao-tuong-lai-240973.html"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 1,
+      "amount": 8000000,
+      "currency": "VND",
+      "sourceUrl": "https://daidoanket.vn/tp-ho-chi-minh-gan-4-000-van-dong-vien-tham-du-giai-chay-vung-buoc-kien-tao-tuong-lai.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://daidoanket.vn/tp-ho-chi-minh-gan-4-000-van-dong-vien-tham-du-giai-chay-vung-buoc-kien-tao-tuong-lai.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 3,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://daidoanket.vn/tp-ho-chi-minh-gan-4-000-van-dong-vien-tham-du-giai-chay-vung-buoc-kien-tao-tuong-lai.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 1,
+      "amount": 8000000,
+      "currency": "VND",
+      "sourceUrl": "https://daidoanket.vn/tp-ho-chi-minh-gan-4-000-van-dong-vien-tham-du-giai-chay-vung-buoc-kien-tao-tuong-lai.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://daidoanket.vn/tp-ho-chi-minh-gan-4-000-van-dong-vien-tham-du-giai-chay-vung-buoc-kien-tao-tuong-lai.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 3,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://daidoanket.vn/tp-ho-chi-minh-gan-4-000-van-dong-vien-tham-du-giai-chay-vung-buoc-kien-tao-tuong-lai.html"
+    }
+  ],
+  "weather": {
+    "date": "2026-06-28",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 27.6,
+    "temperatureMaxC": 30,
+    "humidityAvgPercent": 80,
+    "rainMm": 0.3,
+    "windMaxKmh": 16,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.348189&longitude=107.0753349&start_date=2026-06-28&end_date=2026-06-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +296,54 @@
       ],
       "reason": "inferred from race name/price-tier text (giải chạy); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "three distances stated in the post-race report https://daidoanket.vn/giai-chay-bao-xay-dung-2026-nhung-buoc-chan-truyen-cam-hung.html",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Phường Vũng Tàu - Thành phố Hồ Chí Minh",
+        "city": "Vũng Tàu"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-06-28",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 27.6,
+        "temperatureMaxC": 30,
+        "humidityAvgPercent": 80,
+        "rainMm": 0.3,
+        "windMaxKmh": 16,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.348189&longitude=107.0753349&start_date=2026-06-28&end_date=2026-06-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T08:40:53.597Z"
     }
   },
   "sources": [
@@ -173,9 +374,153 @@
           "name": "Báo Xây Dựng"
         }
       }
+    },
+    {
+      "site": "daidoanket-vn",
+      "role": "reference",
+      "url": "https://daidoanket.vn/giai-chay-bao-xay-dung-2026-nhung-buoc-chan-truyen-cam-hung.html",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI CHẠY BÁO XÂY DỰNG 2026 - VỮNG BƯỚC KIẾN TẠO TƯƠNG LAI",
+          "date": "2026-06-28",
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Văn Khang",
+              "time": "0:16:15"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Trần Thị Duyên",
+              "time": "0:19:17"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Anh Trí",
+              "time": "0:34:11"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Thị Ngọc Lan",
+              "time": "0:39:06"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi",
+              "time": "1:13:50"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lê Thị Hà",
+              "time": "1:25:22"
+            }
+          ],
+          "note": "closing-ceremony report"
+        }
+      }
+    },
+    {
+      "site": "daidoanket-vn",
+      "role": "reference",
+      "url": "https://daidoanket.vn/tp-ho-chi-minh-gan-4-000-van-dong-vien-tham-du-giai-chay-vung-buoc-kien-tao-tuong-lai.html",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI CHẠY BÁO XÂY DỰNG 2026 - VỮNG BƯỚC KIẾN TẠO TƯƠNG LAI",
+          "date": "2026-06-28",
+          "edition": 4,
+          "participants": {
+            "count": 4000,
+            "quote": "gần 4.000 vận động viên từ khắp mọi miền đất nước đã hội tụ"
+          },
+          "prizes": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 1,
+              "amount": 8000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 2,
+              "amount": 7000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 3,
+              "amount": 6000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 1,
+              "amount": 8000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 2,
+              "amount": 7000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 3,
+              "amount": 6000000,
+              "currency": "VND"
+            }
+          ],
+          "note": "race-day report"
+        }
+      }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/khai-mac-giai-chay-bao-xay-dung-2026-vung-buoc-kien-tao-tuong-lai-240973.html",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI CHẠY BÁO XÂY DỰNG 2026 - VỮNG BƯỚC KIẾN TẠO TƯƠNG LAI",
+          "date": "2026-06-28",
+          "startTime": "04:00",
+          "cutoffs": [
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            },
+            {
+              "distance": "5km",
+              "minutes": 60
+            }
+          ],
+          "note": "opening report the evening before"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:38:44.701Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

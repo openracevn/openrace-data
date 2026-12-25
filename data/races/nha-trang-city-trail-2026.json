@@ -7,103 +7,133 @@
   ],
   "date": "2026-07-18",
   "endDate": "2026-07-19",
+  "mainDate": "2026-07-19",
   "seriesId": null,
   "organizerId": "vietnam-mtb-series",
   "organizer": "Vietnam MTB Series",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "city_trail",
+      "elevationGain": null
+    },
+    {
+      "label": "12km",
+      "meters": 12000,
+      "type": "city_trail",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "city_trail",
+      "elevationGain": null
+    },
+    {
+      "label": "35km",
+      "meters": 35000,
+      "type": "city_trail",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Nhà Hát Đó, Thành phố Nha Trang",
-    "city": null
+    "venue": "Nhà Hát Đó (Vega City), phía bắc Nha Trang",
+    "city": "Nha Trang"
   },
   "geo": {
-    "lat": 12.2388,
-    "lng": 109.1967,
-    "source": "place",
-    "precision": "province",
+    "lat": 12.2987042,
+    "lng": 109.2365529,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "56",
-      "ward": null
+      "ward": "22333"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "56",
+      "district": "568",
+      "ward": "22327"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 317.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 399.6,
+        "minutes": 318,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1040.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1267.5,
+        "minutes": 1008,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 437.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 497.2,
+        "minutes": 399,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 0,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 11.8,
+        "minutes": 14,
+        "method": "road",
         "near": true
       },
       "da-lat": {
-        "km": 88.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 143.9,
+        "minutes": 140,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 445.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 565.1,
+        "minutes": 448,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 993.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1294.7,
+        "minutes": 1037,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 500.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 594,
+        "minutes": 476,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 312,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 395.6,
+        "minutes": 328,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 171,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 209.5,
+        "minutes": 177,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 134.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 187.1,
+        "minutes": 179,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1258,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1610.7,
+        "minutes": 1243,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 994.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1351.4,
+        "minutes": 1070,
+        "method": "road",
         "near": false
       }
     }
@@ -111,15 +141,192 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
       "url": "https://actiup.net/vi/event/nha-trang-city-trail-2026"
+    },
+    {
+      "site": "actiup",
+      "url": "https://pix.actiup.net/2026/04/16/1776331333978437/Agenda.JPG"
     }
   ],
   "links": [],
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://mitsubishi-motors.com.vn/en/news/mitsubishi-motors-vietnam-nha-trang-city-trail-2026-rediscover-something-new-on-a-familiar-journey-n154365.html",
+    "quote": "warm welcomes from the MC for more than 2,000 runners",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "35km",
+      "minutes": 510,
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331333978437/Agenda.JPG"
+    },
+    {
+      "distance": "21km",
+      "minutes": 360,
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331333978437/Agenda.JPG"
+    },
+    {
+      "distance": "12km",
+      "minutes": 240,
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331333978437/Agenda.JPG"
+    },
+    {
+      "distance": "5km",
+      "minutes": 150,
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331333978437/Agenda.JPG"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "35km",
+      "division": "overall",
+      "place": 1,
+      "amount": 9000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+    },
+    {
+      "distance": "35km",
+      "division": "overall",
+      "place": 2,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+    },
+    {
+      "distance": "35km",
+      "division": "overall",
+      "place": 3,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 1,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 2,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+    },
+    {
+      "distance": "12km",
+      "division": "overall",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+    },
+    {
+      "distance": "12km",
+      "division": "overall",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+    },
+    {
+      "distance": "12km",
+      "division": "overall",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+    },
+    {
+      "distance": "5km",
+      "division": "overall",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+    },
+    {
+      "distance": "5km",
+      "division": "overall",
+      "place": 2,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+    },
+    {
+      "distance": "5km",
+      "division": "overall",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+    }
+  ],
+  "weather": {
+    "date": "2026-07-19",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 26.6,
+    "temperatureMaxC": 33.3,
+    "humidityAvgPercent": 73,
+    "rainMm": 0,
+    "windMaxKmh": 5.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2987042&longitude=109.2365529&start_date=2026-07-19&end_date=2026-07-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "mainDate": {
+      "value": "2026-07-19",
+      "reason": "all distances start on 19/7 (schedule image https://pix.actiup.net/2026/04/16/1776331333978437/Agenda.JPG)",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Nhà Hát Đó (Vega City), phía bắc Nha Trang",
+        "city": "Nha Trang"
+      },
+      "reason": "start venue stated at https://vov.vn/the-thao/the-gioi-the-thao/tim-thay-mot-phien-ban-li-don-hon-cua-chinh-minh-post1317734.vov: 'xuất phát từ khu vực Nhà hát Đó (dự án Vega City), phía bắc Nha Trang (tỉnh Khánh Hòa)'; point kept from the record (same place)",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-07-19",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 26.6,
+        "temperatureMaxC": 33.3,
+        "humidityAvgPercent": 73,
+        "rainMm": 0,
+        "windMaxKmh": 5.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2987042&longitude=109.2365529&start_date=2026-07-19&end_date=2026-07-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T08:40:53.597Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -144,9 +351,164 @@
           "name": "Vietnam MTB Series"
         }
       }
+    },
+    {
+      "site": "actiup",
+      "role": "seller",
+      "url": "https://pix.actiup.net/2026/04/16/1776331333978437/Agenda.JPG",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "Mitsubishi Motors Vietnam Nha Trang City Trail 2026",
+          "date": "2026-07-19",
+          "distances": [
+            "5km",
+            "12km",
+            "21km",
+            "35km"
+          ],
+          "startTime": "04:30",
+          "cutoffs": [
+            {
+              "distance": "35km",
+              "minutes": 510
+            },
+            {
+              "distance": "21km",
+              "minutes": 360
+            },
+            {
+              "distance": "12km",
+              "minutes": 240
+            },
+            {
+              "distance": "5km",
+              "minutes": 150
+            }
+          ],
+          "prizes": [
+            {
+              "distance": "5km",
+              "division": "overall",
+              "place": 1,
+              "amount": 3000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+            },
+            {
+              "distance": "5km",
+              "division": "overall",
+              "place": 2,
+              "amount": 1500000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+            },
+            {
+              "distance": "5km",
+              "division": "overall",
+              "place": 3,
+              "amount": 1000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+            },
+            {
+              "distance": "12km",
+              "division": "overall",
+              "place": 1,
+              "amount": 5000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+            },
+            {
+              "distance": "12km",
+              "division": "overall",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+            },
+            {
+              "distance": "12km",
+              "division": "overall",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 1,
+              "amount": 7000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 2,
+              "amount": 5000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 3,
+              "amount": 3000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+            },
+            {
+              "distance": "35km",
+              "division": "overall",
+              "place": 1,
+              "amount": 9000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+            },
+            {
+              "distance": "35km",
+              "division": "overall",
+              "place": 2,
+              "amount": 6000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+            },
+            {
+              "distance": "35km",
+              "division": "overall",
+              "place": 3,
+              "amount": 4000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/04/16/1776331399153328/Prize.JPG"
+            }
+          ],
+          "note": "organizer's event schedule and prize images on the ActiUp race page"
+        }
+      }
+    },
+    {
+      "site": "mitsubishi-motors-com-vn",
+      "role": "reference",
+      "url": "https://mitsubishi-motors.com.vn/en/news/mitsubishi-motors-vietnam-nha-trang-city-trail-2026-rediscover-something-new-on-a-familiar-journey-n154365.html",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "Mitsubishi Motors Vietnam Nha Trang City Trail 2026",
+          "date": "2026-07-19",
+          "participants": {
+            "count": 2000,
+            "quote": "warm welcomes from the MC for more than 2,000 runners"
+          },
+          "note": "sponsor's post-race recap"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T07:11:10.278Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

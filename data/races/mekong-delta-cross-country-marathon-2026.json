@@ -7,20 +7,46 @@
   ],
   "date": "2026-07-05",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Phường Phú Lợi, Thành Phố Cần Thơ",
-    "city": null
+    "venue": "Đường Hồ Hoàng Kiếm, cạnh Công viên Bạch Đằng, phường Phú Lợi, TP. Cần Thơ",
+    "city": "Cần Thơ"
   },
   "geo": {
-    "lat": 9.5987252,
-    "lng": 105.9810822,
-    "source": "nominatim",
-    "precision": "ward",
+    "lat": 9.6010957,
+    "lng": 105.9725753,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "92",
       "ward": "31510"
@@ -33,80 +59,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 227.3,
-        "minutes": 178,
+        "km": 197.4,
+        "minutes": 170,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1662.2,
-        "minutes": 1293,
+        "km": 1662.6,
+        "minutes": 1300,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 1077,
-        "minutes": 819,
+        "km": 1047.2,
+        "minutes": 814,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 636.4,
-        "minutes": 470,
+        "km": 602.2,
+        "minutes": 476,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 520,
-        "minutes": 399,
+        "km": 490.1,
+        "minutes": 391,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 62.1,
+        "km": 61.4,
         "minutes": 48,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1696.4,
-        "minutes": 1320,
+        "km": 1689.8,
+        "minutes": 1329,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 1159.7,
-        "minutes": 894,
+        "km": 1130.4,
+        "minutes": 890,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 319.5,
-        "minutes": 262,
+        "km": 279.3,
+        "minutes": 248,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 842.3,
-        "minutes": 633,
+        "km": 790.4,
+        "minutes": 644,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 573,
-        "minutes": 431,
+        "km": 543.2,
+        "minutes": 426,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1970.8,
-        "minutes": 1529,
+        "km": 2000.7,
+        "minutes": 1534,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1746.1,
-        "minutes": 1353,
+        "km": 1746.4,
+        "minutes": 1361,
         "method": "road",
         "near": false
       }
@@ -115,10 +141,19 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
       "url": "https://actiup.net/vi/event/mekong-delta-cross-country-marathon-2026"
+    },
+    {
+      "site": "actiup",
+      "url": "https://pix.actiup.net/2026/07/03/1783094606666612/MARATHON.png"
     }
   ],
   "links": [
@@ -128,6 +163,171 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 420,
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783094606666612/MARATHON.png"
+    },
+    {
+      "distance": "21km",
+      "minutes": 240,
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783094525926395/HALF-MARATHON.png"
+    },
+    {
+      "distance": "10km",
+      "minutes": 150,
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783095765244994/10KM.png"
+    },
+    {
+      "distance": "5km",
+      "minutes": 75,
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783094464629919/5KM.png"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "42km",
+      "division": "overall",
+      "place": 1,
+      "amount": 18000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "42km",
+      "division": "overall",
+      "place": 2,
+      "amount": 12000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "42km",
+      "division": "overall",
+      "place": 3,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "42km",
+      "division": "overall",
+      "place": 4,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "42km",
+      "division": "overall",
+      "place": 5,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 1,
+      "amount": 9000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 4,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 5,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "10km",
+      "division": "overall",
+      "place": 1,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "10km",
+      "division": "overall",
+      "place": 2,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "10km",
+      "division": "overall",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "5km",
+      "division": "overall",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "5km",
+      "division": "overall",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    },
+    {
+      "distance": "5km",
+      "division": "overall",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+    }
+  ],
+  "weather": {
+    "date": "2026-07-05",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 24.7,
+    "temperatureMaxC": 28.3,
+    "humidityAvgPercent": 90,
+    "rainMm": 0.1,
+    "windMaxKmh": 4.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=9.6010957&longitude=105.9725753&start_date=2026-07-05&end_date=2026-07-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +336,30 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đường Hồ Hoàng Kiếm, cạnh Công viên Bạch Đằng, phường Phú Lợi, TP. Cần Thơ",
+        "city": "Cần Thơ"
+      },
+      "reason": "start venue stated at https://pix.actiup.net/2026/07/03/1783094464629919/5KM.png: 'Cổng xuất phát trên Đ. Hồ Hoàng Kiếm ... về đích tại: Đ. Hồ Hoàng Kiếm bên cạnh Công viên Bạch Đằng'; point kept from the record (same place)",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-07-05",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 24.7,
+        "temperatureMaxC": 28.3,
+        "humidityAvgPercent": 90,
+        "rainMm": 0.1,
+        "windMaxKmh": 4.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=9.6010957&longitude=105.9725753&start_date=2026-07-05&end_date=2026-07-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T08:40:53.597Z"
     }
   },
   "sources": [
@@ -166,9 +390,181 @@
           "name": "Nexus Sport Events"
         }
       }
+    },
+    {
+      "site": "actiup",
+      "role": "seller",
+      "url": "https://pix.actiup.net/2026/07/03/1783094606666612/MARATHON.png",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "VIETCOMBANK MEKONG DELTA CROSS COUNTRY MARATHON 2026",
+          "date": "2026-07-05",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "startTime": "04:00",
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 420
+            },
+            {
+              "distance": "21km",
+              "minutes": 240,
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783094525926395/HALF-MARATHON.png"
+            },
+            {
+              "distance": "10km",
+              "minutes": 150,
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783095765244994/10KM.png"
+            },
+            {
+              "distance": "5km",
+              "minutes": 75,
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783094464629919/5KM.png"
+            }
+          ],
+          "prizes": [
+            {
+              "distance": "5km",
+              "division": "overall",
+              "place": 1,
+              "amount": 5000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "5km",
+              "division": "overall",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "5km",
+              "division": "overall",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "10km",
+              "division": "overall",
+              "place": 1,
+              "amount": 7000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "10km",
+              "division": "overall",
+              "place": 2,
+              "amount": 5000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "10km",
+              "division": "overall",
+              "place": 3,
+              "amount": 3000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 1,
+              "amount": 9000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 2,
+              "amount": 7000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 3,
+              "amount": 5000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 4,
+              "amount": 2000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 5,
+              "amount": 1500000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "42km",
+              "division": "overall",
+              "place": 1,
+              "amount": 18000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "42km",
+              "division": "overall",
+              "place": 2,
+              "amount": 12000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "42km",
+              "division": "overall",
+              "place": 3,
+              "amount": 7000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "42km",
+              "division": "overall",
+              "place": 4,
+              "amount": 3000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            },
+            {
+              "distance": "42km",
+              "division": "overall",
+              "place": 5,
+              "amount": 2000000,
+              "currency": "VND",
+              "sourceUrl": "https://pix.actiup.net/2026/07/03/1783079230176953/Ticket---Prizes.jpeg"
+            }
+          ],
+          "note": "organizer's official route maps and prize table on the ActiUp race page"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

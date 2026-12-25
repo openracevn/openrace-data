@@ -3,19 +3,38 @@
   "slug": "phu-thuan-open-trail-running-race-2026",
   "name": "Giải chạy địa hình Phú Thuận mở rộng 2026",
   "types": [
-    "road_run"
+    "trail_run"
   ],
   "date": "2026-06-27",
   "endDate": "2026-06-28",
-  "mainDate": null,
+  "mainDate": "2026-06-28",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-vietnam-safety-rescue-service-vsrs",
   "organizer": "CÔNG TY TNHH VIETNAM SAFETY & RESCUE SERVICE (VSRS)",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "1.5km",
+      "meters": 1500,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5.5km",
+      "meters": 5500,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "9.5km",
+      "meters": 9500,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Khu tổ hợp Mũi Đèn Đỏ - Phường Phú Thuận - Thành phố Hồ Chí Minh",
-    "city": null
+    "city": "TP.HCM"
   },
   "geo": {
     "lat": 10.7311388,
@@ -135,14 +154,79 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2026-06-28",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 26.6,
+    "temperatureMaxC": 31.7,
+    "humidityAvgPercent": 84,
+    "rainMm": 18.1,
+    "windMaxKmh": 20.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7311388&longitude=106.7351885&start_date=2026-06-28&end_date=2026-06-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
       "value": [
-        "road_run"
+        "trail_run"
       ],
-      "reason": "inferred from race name/price-tier text (giải chạy); no source states an explicit type",
-      "at": "2026-09-26T13:21:53.036Z"
+      "reason": "schedule on the seller page (https://pix.actiup.net/2026/06/03/1780479044468880/z7896706783133_5dd31eaae5f72bc0702203ebeaa126f9.jpg): race day 28.06.2026, \"Giải chạy địa hình\"",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "1.5km",
+          "meters": 1500,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "5.5km",
+          "meters": 5500,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "9.5km",
+          "meters": 9500,
+          "type": "trail_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "schedule on the seller page (https://pix.actiup.net/2026/06/03/1780479044468880/z7896706783133_5dd31eaae5f72bc0702203ebeaa126f9.jpg): race day 28.06.2026, \"Giải chạy địa hình\"",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "mainDate": {
+      "value": "2026-06-28",
+      "reason": "schedule on the seller page (https://pix.actiup.net/2026/06/03/1780479044468880/z7896706783133_5dd31eaae5f72bc0702203ebeaa126f9.jpg): race day 28.06.2026, \"Giải chạy địa hình\"",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Khu tổ hợp Mũi Đèn Đỏ - Phường Phú Thuận - Thành phố Hồ Chí Minh",
+        "city": "TP.HCM"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-06-28",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 26.6,
+        "temperatureMaxC": 31.7,
+        "humidityAvgPercent": 84,
+        "rainMm": 18.1,
+        "windMaxKmh": 20.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7311388&longitude=106.7351885&start_date=2026-06-28&end_date=2026-06-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T08:40:53.597Z"
     }
   },
   "sources": [
@@ -178,5 +262,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:38:44.701Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

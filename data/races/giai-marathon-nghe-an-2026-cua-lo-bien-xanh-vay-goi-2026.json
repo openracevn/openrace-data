@@ -7,103 +7,127 @@
   ],
   "date": "2026-07-24",
   "endDate": "2026-07-26",
+  "mainDate": "2026-07-26",
   "seriesId": null,
   "organizerId": "btc-giai-marathon-nghe-an-2026-cua-lo-bien-xanh-vay-goi",
   "organizer": "BTC Giải Marathon Nghệ An 2026 “Cửa Lò – Biển Xanh Vẫy Gọi”",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Phường Cửa Lò, tỉnh Nghệ An",
-    "city": null
+    "venue": "Quảng trường Bình Minh, phường Cửa Lò",
+    "city": "Nghệ An"
   },
   "geo": {
-    "lat": 18.7960216,
-    "lng": 105.7273264,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 18.7979381,
+    "lng": 105.7304068,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "40",
-      "ward": null
+      "ward": "16732"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "40",
+      "district": "412",
+      "ward": "16732"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 898.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1218.3,
+        "minutes": 919,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 248.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 287.5,
+        "minutes": 232,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 403.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 493.8,
+        "minutes": 403,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 818.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 996.3,
+        "minutes": 793,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 815.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1109.7,
+        "minutes": 912,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 974.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1329.7,
+        "minutes": 1040,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 249,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 314.7,
+        "minutes": 261,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 326,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 391.5,
+        "minutes": 318,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 950.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1309.3,
+        "minutes": 1002,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 671.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 803.8,
+        "minutes": 630,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 725,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1002.3,
+        "minutes": 827,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 439.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 630.7,
+        "minutes": 467,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 278.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 371.3,
+        "minutes": 294,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -118,6 +147,61 @@
     }
   ],
   "links": [],
+  "participants": {
+    "count": 1500,
+    "sourceUrl": "https://baonghean.vn/1-500-van-dong-vien-tham-du-giai-marathon-cua-lo-bien-xanh-vay-goi-10345788.html",
+    "quote": "Giải năm nay có sự tham gia của gần 1.500 VĐV",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Lê Văn Hương",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baonghean.vn/1-500-van-dong-vien-tham-du-giai-marathon-cua-lo-bien-xanh-vay-goi-10345788.html",
+      "quote": "VĐV Lê Văn Hương, VĐV Nguyễn Hoàng Mai… Đây cũng là 2 VĐV đã về nhất của nội dung nam, nữ bán Marathon 21 km."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Hoàng Mai",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baonghean.vn/1-500-van-dong-vien-tham-du-giai-marathon-cua-lo-bien-xanh-vay-goi-10345788.html",
+      "quote": "VĐV Lê Văn Hương, VĐV Nguyễn Hoàng Mai… Đây cũng là 2 VĐV đã về nhất của nội dung nam, nữ bán Marathon 21 km."
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 180,
+      "sourceUrl": "https://actiup.net/vi/event/giai-marathon-nghe-an-2026-cua-lo-bien-xanh-vay-goi"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://actiup.net/vi/event/giai-marathon-nghe-an-2026-cua-lo-bien-xanh-vay-goi"
+    },
+    {
+      "distance": "5km",
+      "minutes": 60,
+      "sourceUrl": "https://actiup.net/vi/event/giai-marathon-nghe-an-2026-cua-lo-bien-xanh-vay-goi"
+    }
+  ],
+  "weather": {
+    "date": "2026-07-26",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26.6,
+    "temperatureMaxC": 31.7,
+    "humidityAvgPercent": 83,
+    "rainMm": 0,
+    "windMaxKmh": 7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=18.7979381&longitude=105.7304068&start_date=2026-07-26&end_date=2026-07-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -126,6 +210,56 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "mainDate": {
+      "value": "2026-07-26",
+      "reason": "rules on the ActiUp race page (https://actiup.net/vi/event/giai-marathon-nghe-an-2026-cua-lo-bien-xanh-vay-goi) give the time limits; race day 26/7 per https://baonghean.vn/1-500-van-dong-vien-tham-du-giai-marathon-cua-lo-bien-xanh-vay-goi-10345788.html",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "21km",
+          "minutes": 180,
+          "sourceUrl": "https://actiup.net/vi/event/giai-marathon-nghe-an-2026-cua-lo-bien-xanh-vay-goi"
+        },
+        {
+          "distance": "10km",
+          "minutes": 120,
+          "sourceUrl": "https://actiup.net/vi/event/giai-marathon-nghe-an-2026-cua-lo-bien-xanh-vay-goi"
+        },
+        {
+          "distance": "5km",
+          "minutes": 60,
+          "sourceUrl": "https://actiup.net/vi/event/giai-marathon-nghe-an-2026-cua-lo-bien-xanh-vay-goi"
+        }
+      ],
+      "reason": "rules on the ActiUp race page (https://actiup.net/vi/event/giai-marathon-nghe-an-2026-cua-lo-bien-xanh-vay-goi) give the time limits; race day 26/7 per https://baonghean.vn/1-500-van-dong-vien-tham-du-giai-marathon-cua-lo-bien-xanh-vay-goi-10345788.html",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường Bình Minh, phường Cửa Lò",
+        "city": "Nghệ An"
+      },
+      "reason": "start venue stated at https://baonghean.vn/1-500-van-dong-vien-tham-du-giai-marathon-cua-lo-bien-xanh-vay-goi-10345788.html: 'đã chính thức khởi tranh tại Quảng trường Bình Minh, phường Cửa Lò'; point kept from the record (same place)",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-07-26",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26.6,
+        "temperatureMaxC": 31.7,
+        "humidityAvgPercent": 83,
+        "rainMm": 0,
+        "windMaxKmh": 7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=18.7979381&longitude=105.7304068&start_date=2026-07-26&end_date=2026-07-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:40:53.597Z"
     }
   },
   "sources": [
@@ -152,9 +286,46 @@
           "name": "BTC Giải Marathon Nghệ An 2026 “Cửa Lò – Biển Xanh Vẫy Gọi”"
         }
       }
+    },
+    {
+      "site": "baonghean-vn",
+      "role": "reference",
+      "url": "https://baonghean.vn/1-500-van-dong-vien-tham-du-giai-marathon-cua-lo-bien-xanh-vay-goi-10345788.html",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Marathon Nghệ An 2026 “Cửa Lò – Biển Xanh Vẫy Gọi”",
+          "date": "2026-07-26",
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "participants": {
+            "count": 1500,
+            "quote": "Giải năm nay có sự tham gia của gần 1.500 VĐV"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Lê Văn Hương",
+              "quote": "VĐV Lê Văn Hương, VĐV Nguyễn Hoàng Mai… Đây cũng là 2 VĐV đã về nhất của nội dung nam, nữ bán Marathon 21 km."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Hoàng Mai",
+              "quote": "VĐV Lê Văn Hương, VĐV Nguyễn Hoàng Mai… Đây cũng là 2 VĐV đã về nhất của nội dung nam, nữ bán Marathon 21 km."
+            }
+          ],
+          "note": "race-day report, Báo Nghệ An 26/7"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }

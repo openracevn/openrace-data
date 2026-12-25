@@ -5,17 +5,48 @@
   "types": [
     "trail_run"
   ],
-  "date": "2026-08-21",
-  "endDate": "2026-08-23",
+  "date": "2026-09-04",
+  "endDate": "2026-09-06",
   "mainDate": null,
   "seriesId": null,
   "organizerId": "great-race-vietnam",
   "organizer": "Great Race Vietnam",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "15km",
+      "meters": 15000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "25km",
+      "meters": 25000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "50km",
+      "meters": 50000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Di sản Văn hóa Thế giới Yên Tử, tỉnh Quảng Ninh",
-    "city": null
+    "city": "Quảng Ninh"
   },
   "geo": {
     "lat": 21.0420805,
@@ -128,8 +159,15 @@
     }
   ],
   "links": [],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://baophapluat.vn/hang-ngan-vdv-kham-pha-di-san-va-lan-toa-tinh-hoa-tai-yen-tu-ultra-trail.html",
+    "quote": "thu hút khoảng 2.000 VĐV phong trào, chuyên nghiệp và các chân chạy quốc tế tham gia",
+    "confidence": "medium"
+  },
+  "flags": [
+    "sources disagree on race day: actiup 2026-08-21..2026-08-23, baophapluat-vn 2026-09-04..2026-09-06"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -137,6 +175,60 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "date": {
+      "value": "2026-09-04",
+      "reason": "Báo Pháp luật, race-day report (https://baophapluat.vn/hang-ngan-vdv-kham-pha-di-san-va-lan-toa-tinh-hoa-tai-yen-tu-ultra-trail.html): \"Diễn ra từ ngày 4 đến 6/9\", 5 cự ly 70km, 50km, 25km, 15km, 5km; the ticket page still shows the earlier dates",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "endDate": {
+      "value": "2026-09-06",
+      "reason": "Báo Pháp luật, race-day report (https://baophapluat.vn/hang-ngan-vdv-kham-pha-di-san-va-lan-toa-tinh-hoa-tai-yen-tu-ultra-trail.html): \"Diễn ra từ ngày 4 đến 6/9\", 5 cự ly 70km, 50km, 25km, 15km, 5km; the ticket page still shows the earlier dates",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "15km",
+          "meters": 15000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "25km",
+          "meters": 25000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "50km",
+          "meters": 50000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "70km",
+          "meters": 70000,
+          "type": "trail_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Báo Pháp luật, race-day report (https://baophapluat.vn/hang-ngan-vdv-kham-pha-di-san-va-lan-toa-tinh-hoa-tai-yen-tu-ultra-trail.html): \"Diễn ra từ ngày 4 đến 6/9\", 5 cự ly 70km, 50km, 25km, 15km, 5km; the ticket page still shows the earlier dates",
+      "at": "2026-12-25T08:40:53.597Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Di sản Văn hóa Thế giới Yên Tử, tỉnh Quảng Ninh",
+        "city": "Quảng Ninh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:40:53.597Z"
     }
   },
   "sources": [
@@ -163,9 +255,28 @@
           "name": "Great Race Vietnam"
         }
       }
+    },
+    {
+      "site": "baophapluat-vn",
+      "role": "reference",
+      "url": "https://baophapluat.vn/hang-ngan-vdv-kham-pha-di-san-va-lan-toa-tinh-hoa-tai-yen-tu-ultra-trail.html",
+      "lastCheckedAt": "2026-12-25T08:40:53.597Z",
+      "lastChangedAt": "2026-12-25T08:40:53.597Z",
+      "extracted": {
+        "facts": {
+          "name": "Yên Tử Ultra Trail 2026",
+          "date": "2026-09-04",
+          "endDate": "2026-09-06",
+          "participants": {
+            "count": 2000,
+            "quote": "thu hút khoảng 2.000 VĐV phong trào, chuyên nghiệp và các chân chạy quốc tế tham gia"
+          },
+          "note": "post-race report: held 4-6/9, not 21-23/8 as on the ticket page"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "conflicting",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:38:44.701Z"
+  "updatedAt": "2026-12-25T08:40:53.597Z"
 }
