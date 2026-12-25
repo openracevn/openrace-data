@@ -330,7 +330,7 @@ const NOT_A_COUNT = /\b(du kien|ky vong|muc tieu|huong toi|toi da|gioi han|suc c
  * hút khoảng 18.000 vận động viên", Hạ Long 2026). Without a quote, a count stays
  * (low confidence, see schema.ts).
  */
-function normalizeParticipants(v: unknown): SourceFacts["participants"] {
+export function normalizeParticipants(v: unknown): SourceFacts["participants"] {
   if (!isRecord(v)) return null;
   const { count, sourceUrl, quote } = v;
   if (typeof count !== "number" || !Number.isInteger(count) || count < 1) return null;
@@ -603,6 +603,10 @@ export function statesEdition(quote: string, n: number): boolean {
 
 /** Whether a quote holds this count: "18.000", "18,000", "18 000", "18000", "18 nghìn", "18K". */
 export function statesNumber(quote: string, count: number): boolean {
+  // "1,3 ngàn" first: folding turns the comma into a space.
+  for (const m of quote.matchAll(/(?<![\d.,])(\d+)[.,](\d{1,2})\s*(?:nghìn|ngàn|k\b)/giu)) {
+    if (Math.round(Number(`${m[1]}.${m[2]}`) * 1000) === count) return true;
+  }
   const q = foldVietnamese(quote);
   for (const m of q.matchAll(/(\d{1,3}(?:[., ]\d{3})+|\d+(?:[.,]\d+)?)\s*(nghin|ngan|k\b)?/g)) {
     const thousands = m[2] !== undefined;

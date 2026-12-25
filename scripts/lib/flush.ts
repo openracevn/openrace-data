@@ -8,8 +8,8 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } fro
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { archiveProblems } from "./archive-facts.ts";
-import { normalizeDistance } from "./extraction.ts";
+import { ARCHIVE_LISTS, archiveProblems } from "./archive-facts.ts";
+import { normalizeDistance, normalizeParticipants } from "./extraction.ts";
 import { CANONICAL_FIELDS, INDEX_PATH, IndexSchema, RACES_DIR, RaceSchema, upgradeRace, type CanonicalField } from "./schema.ts";
 import { isWaybackUrl, roleOf, siteForUrl, siteKeyForUrl, type SitesConfig } from "./sites.ts";
 import { canonicalSourceUrl } from "./slug.ts";
@@ -49,6 +49,8 @@ async function planOp(store: RaceStore, op: Op, config: SitesConfig, now: string
       throw new Error(`${reference} is on ${site.key}, which is read automatically; use npm run check -- --race <url>`);
     }
     const problems = archiveProblems(op.fields, normalizeDistance);
+    // A count its quote doesn't state is left out when read: say so now, not never.
+    if (op.fields.participants != null && normalizeParticipants(op.fields.participants) === null) problems.push("participants: the quote doesn't state this count");
     if (problems.length) throw new Error(`add ${reference}: ${problems.join("; ")}`);
     const index = IndexSchema.parse(JSON.parse((await store.read(INDEX_PATH)) ?? "[]"));
     await refuseLosingFacts(store, index, op.attachTo, reference, op.fields);
@@ -104,6 +106,14 @@ async function refuseLosingFacts(store: RaceStore, index: readonly { id: string;
       const before = (source.extracted as { facts?: Record<string, unknown> }).facts ?? {};
       const empty = (v: unknown) => v === null || v === undefined || (Array.isArray(v) && v.length === 0);
       const lost = Object.keys(before).filter((k) => k !== "note" && !empty(before[k]) && !Object.hasOwn(fields, k));
+      // Links that differ only after the "?" are one source here: the second add replaced the first's entries.
+      for (const list of ARCHIVE_LISTS) {
+        const about = (v: unknown) => (Array.isArray(v) ? v : []).map((e: Record<string, unknown>) => [normalizeDistance(String(e.distance ?? "")), e.division ?? "", e.place ?? ""].join(" ").trim());
+        if (!Object.hasOwn(fields, list)) continue;
+        const now = new Set(about(fields[list]));
+        const gone = about(before[list]).filter((k) => !now.has(k));
+        if (fields[list] !== null && gone.length) lost.push(`${list} (${gone.join(", ")})`);
+      }
       if (lost.length) throw new Error(`add ${url} is already a source of ${entry.slug} and would drop its ${lost.join(", ")}; repeat them in fields (or set them to null on purpose)`);
     }
   }

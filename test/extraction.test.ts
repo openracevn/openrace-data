@@ -221,6 +221,8 @@ describe("guesses the model makes on a race site", () => {
     assert.equal(read({ name: "X", date: "2025-11-22", participants: { count: 10000, quote: "hơn 10.000 người đăng ký" } }).participants?.count, 10000);
     assert.ok(statesNumber("gần 7 nghìn VĐV", 7000));
     assert.ok(statesNumber("12,500 runners", 12500));
+    assert.ok(statesNumber("quy tụ trên 1,3 ngàn vận động viên", 1300));
+    assert.ok(!statesNumber("quy tụ trên 1,3 ngàn vận động viên", 13000));
   });
 
   it("drops an elevation gain of 0", () => {

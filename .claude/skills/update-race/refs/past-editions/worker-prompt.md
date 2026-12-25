@@ -4,12 +4,14 @@ Unit: {{UNIT}}
 Target: {{TARGET}}
 Known gaps: {{GAPS}}
 
+`values.json` entries keep the staged value as JSON (the winner object, the count), never a sentence.
+
 Do:
 1. `npm run claim -- {{UNIT}} {{TARGET}}`, then `npm run -s gaps -- --series {{TARGET}}` (or `--race`), and read the race files (`data/races/`).
-2. Missing editions first, then each past edition: edition number, courses (with elevation gain), participants, winners and times, cut-offs, start time. Starters and finishers, course records and prize money: take them when a page you already read states them, never search for them (owner, 2026-12-25). Prices only when a page you already opened shows them. Skip an upcoming race.
-3. WebSearch in Vietnamese and English, several queries in parallel, then fetch and read the pages with `curl` (`--max-time 30`), Wayback included. Every stored value comes from a page you saved and read, never from a search summary.
+2. Missing editions first, then each past edition: edition number, courses (with elevation gain), participants, winners and times, cut-offs, start time. When the record covers several days and a page states the day of the main race, stage `mainDate`. Starters and finishers, course records and prize money: take them when a page you already read states them, never search for them (owner, 2026-12-25). Prices only when a page you already opened shows them. Skip an upcoming race.
+3. WebSearch in Vietnamese and English, several queries in parallel, then fetch and read the pages with `curl --compressed` (`--max-time 30`), Wayback included. Every stored value comes from a page you saved and read, never from a search summary.
 4. Before you stage a value, look at it again in the saved page: right edition (year), right distance, right division, digits exact.
-5. Write `.staging/{{UNIT}}.json` and run `npm run -s flush -- --dry-run --unit {{UNIT}}` until it is accepted. Read the ✓ line: it must name only your races.
+5. Write `.staging/{{UNIT}}.json` and run `npm run -s flush -- --dry-run --unit {{UNIT}}` until it is accepted. Read the ✓ line: it must name only your races. Links on one site that differ only after the `?` are one source to our tools: put their facts for one race in one `add`, each entry with its own `sourceUrl`.
 6. Write `.agent-read/{{UNIT}}/values.json`: one entry per value staged, `{ "race", "field", "value", "url", "file" (the saved page), "quote or place on the page" }`. Someone else checks a random sample against the saved files, so every `file` must exist.
 
 Time box: about 40 minutes. A fact with no source after two real attempts is a dead end: log it and go on. Every command has a limit (`--max-time`, `timeout`); never wait on one longer than 10 minutes, and kill it if it hangs.
