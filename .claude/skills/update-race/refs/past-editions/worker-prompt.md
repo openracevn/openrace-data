@@ -30,3 +30,5 @@ Learned in batches 2 and 3:
 - Races outside Vietnam are out of scope, except editions of a Vietnamese organizer's series: stop and say so.
 - Not a source: bestmarathon.vn (its pages carry wrong facts). Finisher counts come from the timing company's result page first.
 - A prize read from a table: put the row's own text in the quote ("Giải nhất 5.000.000"), and save the picture when the table is one.
+- A source's `date` is the day its own page states. Never copy the record's stored dates onto a source to avoid a date flag. When a page gives only the race day of a several-day event, stage that day and add a `set-many` with `mainDate`.
+- When a site answers 429, stop requesting it at once.
