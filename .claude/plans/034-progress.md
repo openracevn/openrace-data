@@ -109,16 +109,42 @@ Still open:
 
 | Series | On record | Missing | No edition number | No participants | No courses | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| `vietnam-festrival` | 3 | 2 | 2 | 2 | 2 | to do |
-| `bac-ninh-legacy-marathon` | 3 | 0 | 3 | 2 | 2 | to do |
-| `ironkids-viet-nam-in-da-nang` | 3 | 0 | 3 | 2 | 2 | to do |
-| `sunrise-sprint-viet-nam-in-phu-quoc` | 3 | 0 | 3 | 3 | 1 | to do |
-| `tet-run-mien-nam` | 3 | 0 | 3 | 2 | 2 | to do |
-| `brah-yang-trail-summit` | 2 | 0 | 2 | 2 | 2 | to do |
-| `dalat-music-night-run` | 2 | 0 | 2 | 2 | 2 | to do |
-| `ironkids-viet-nam-in-phu-quoc` | 3 | 0 | 2 | 3 | 1 | to do |
-| `ly-son-half-marathon` | 3 | 0 | 3 | 3 | 0 | to do |
-| `minh-dam-discovery-marathon` | 2 | 0 | 2 | 2 | 2 | to do |
+| `vietnam-festrival` | 3 | 2 | 2 | 2 | 2 | done |
+| `bac-ninh-legacy-marathon` | 3 | 0 | 3 | 2 | 2 | done |
+| `ironkids-viet-nam-in-da-nang` | 3 | 0 | 3 | 2 | 2 | done |
+| `sunrise-sprint-viet-nam-in-phu-quoc` | 3 | 0 | 3 | 3 | 1 | done |
+| `tet-run-mien-nam` | 3 | 0 | 3 | 2 | 2 | done |
+| `brah-yang-trail-summit` | 2 | 0 | 2 | 2 | 2 | done |
+| `dalat-music-night-run` | 2 | 0 | 2 | 2 | 2 | done |
+| `ironkids-viet-nam-in-phu-quoc` | 3 | 0 | 2 | 3 | 1 | done |
+| `ly-son-half-marathon` | 3 | 0 | 3 | 3 | 0 | done |
+| `minh-dam-discovery-marathon` | 2 | 0 | 2 | 2 | 2 | done |
+
+### Batch 3 review (2026-12-25)
+
+Data commit `86dc0f8`. Past races of the 10 series, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Past races on record | 23 | 40 |
+| Edition number | 1 | 16 |
+| Participants | 0 | 23 |
+| Winners | 0 | 13 |
+| Finishers per distance | 0 | 1 |
+| Cut-offs | 0 | 10 |
+| Prizes | 0 | 5 |
+| Weather | 0 | 40 |
+| Flags | - | 2 |
+
+Checks: every winner entry found on its saved page; 20 random values and every prize table read against their pages, none wrong. The 12 IRONKIDS races are children's races: no winners, by rule.
+
+Still open:
+- Minh Đạm 2022 and Sunrise Sprint Phú Quốc 2022: only announcements found, so not added (Minh Đạm 2023 is called the 3rd edition, so 2022 probably ran).
+- Minh Đạm 2024: PetroTimes names S2C Entertainment as organizer, the record says Secret Sport.
+- Tết Run 2025: no count; VnExpress's 2,000 are visitors, VTC's 2,100 may cover two cities.
+- Vietnam FesTRIval 2025 and 2026: no page states edition 3 or 4.
+- `bac-ninh-legacy-marathon-2027` has organizer `cong-ty-dha-viet-nam`, while its name and series say Zaha: check.
+- Left out as a source: bestmarathon.vn, its pages carry wrong facts.
 
 ## Batch 4
 

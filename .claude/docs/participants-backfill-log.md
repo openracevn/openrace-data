@@ -129,3 +129,25 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 - halong-bay-half-marathon-2015
 - halong-bay-heritage-marathon-2017
 - the-lakes-race-2022
+
+## 2026-12-25: plan 034 batch 3 (past editions of 10 series)
+
+23 of 40 past races have a count. Not found:
+
+- 2018-ironkids-viet-nam-in-da-nang
+- 2019-ironkids-viet-nam-in-da-nang
+- 2022-ironkids-viet-nam-in-phu-quoc
+- 2023-ironkids-viet-nam-in-phu-quoc
+- 2025-ironkids-viet-nam-in-da-nang
+- 2025-ironkids-viet-nam-in-phu-quoc
+- 2025-sunrise-sprint-viet-nam-in-phu-quoc
+- 2026-sunrise-sprint-viet-nam-in-phu-quoc
+- brah-yang-trail-summit-2026
+- dalat-music-night-run-2025
+- ironkids-phu-quoc-2024
+- minh-dam-discovery-marathon-2021
+- sunrise-sprint-phu-quoc-2024
+- sunrise-sprint-viet-nam-in-phu-quoc-2023
+- tet-run-mien-nam-2025
+- tet-run-mien-nam-2026
+- vietnam-festrival-2023

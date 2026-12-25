@@ -28,3 +28,5 @@ Learned in batches 2 and 3:
 - A past edition needs a page that confirms it was held; an announcement alone isn't enough.
 - A participant count is about this race's runners: not visitors ("du khách"), not several cities together, not a planned number.
 - Races outside Vietnam are out of scope, except editions of a Vietnamese organizer's series: stop and say so.
+- Not a source: bestmarathon.vn (its pages carry wrong facts). Finisher counts come from the timing company's result page first.
+- A prize read from a table: put the row's own text in the quote ("Giải nhất 5.000.000"), and save the picture when the table is one.
