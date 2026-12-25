@@ -12,10 +12,29 @@
   "organizerId": "cong-ty-co-phan-su-kien-va-trien-lam-eventure",
   "organizer": "Công Ty Cổ Phần Sự Kiện và Triển Lãm EVENTURE",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "2km",
+      "meters": 2000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "4km",
+      "meters": 4000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "8km",
+      "meters": 8000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Công viên Cảnh Đồi, Phú Mỹ Hưng, Quận 7, Thành phố Hồ Chí Minh",
-    "city": null
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.7291854,
@@ -135,6 +154,68 @@
     }
   ],
   "participants": null,
+  "prizes": [
+    {
+      "distance": "4km",
+      "division": "overall",
+      "place": 1,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/11/07/content_actiup_7description_vi"
+    },
+    {
+      "distance": "4km",
+      "division": "overall",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/11/07/content_actiup_7description_vi"
+    },
+    {
+      "distance": "4km",
+      "division": "overall",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/11/07/content_actiup_7description_vi"
+    },
+    {
+      "distance": "2km",
+      "division": "overall",
+      "place": 1,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/11/07/content_actiup_7description_vi"
+    },
+    {
+      "distance": "2km",
+      "division": "overall",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/11/07/content_actiup_7description_vi"
+    },
+    {
+      "distance": "2km",
+      "division": "overall",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/11/07/content_actiup_7description_vi"
+    }
+  ],
+  "weather": {
+    "date": "2025-02-22",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24,
+    "temperatureMaxC": 28.7,
+    "humidityAvgPercent": 87,
+    "rainMm": 0,
+    "windMaxKmh": 5.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7291854&longitude=106.7195474&start_date=2025-02-22&end_date=2025-02-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +224,108 @@
       ],
       "reason": "inferred from race name/price-tier text (chạy); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "2km",
+          "meters": 2000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "4km",
+          "meters": 4000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "8km",
+          "meters": 8000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "ActiUp seller's page text (three distances) and pictures: https://pix.actiup.net/2024/12/10/actiup_event_description_3107 https://pix.raceez.com/2024/11/07/content_actiup_7description_vi",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "prizes": {
+      "value": [
+        {
+          "distance": "4km",
+          "division": "overall",
+          "place": 1,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/11/07/content_actiup_7description_vi"
+        },
+        {
+          "distance": "4km",
+          "division": "overall",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/11/07/content_actiup_7description_vi"
+        },
+        {
+          "distance": "4km",
+          "division": "overall",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/11/07/content_actiup_7description_vi"
+        },
+        {
+          "distance": "2km",
+          "division": "overall",
+          "place": 1,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/11/07/content_actiup_7description_vi"
+        },
+        {
+          "distance": "2km",
+          "division": "overall",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/11/07/content_actiup_7description_vi"
+        },
+        {
+          "distance": "2km",
+          "division": "overall",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/11/07/content_actiup_7description_vi"
+        }
+      ],
+      "reason": "ActiUp seller's page text (three distances) and pictures: https://pix.actiup.net/2024/12/10/actiup_event_description_3107 https://pix.raceez.com/2024/11/07/content_actiup_7description_vi",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên Cảnh Đồi, Phú Mỹ Hưng, Quận 7, Thành phố Hồ Chí Minh",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-02-22",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24,
+        "temperatureMaxC": 28.7,
+        "humidityAvgPercent": 87,
+        "rainMm": 0,
+        "windMaxKmh": 5.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7291854&longitude=106.7195474&start_date=2025-02-22&end_date=2025-02-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:04:42.551Z"
     }
   },
   "sources": [
@@ -177,5 +360,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:04:42.551Z"
 }

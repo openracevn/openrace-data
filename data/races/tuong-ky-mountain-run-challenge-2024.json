@@ -3,7 +3,7 @@
   "slug": "tuong-ky-mountain-run-challenge",
   "name": "Tương Kỳ Mountain Run Challenge",
   "types": [
-    "other"
+    "trail_run"
   ],
   "date": "2024-12-29",
   "endDate": null,
@@ -12,16 +12,35 @@
   "organizerId": "cong-ty-co-phan-secret-sport-events",
   "organizer": "CÔNG TY CỔ PHẦN SECRET SPORT EVENTS",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "15km",
+      "meters": 15000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "25km",
+      "meters": 25000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Thành Phố Vũng Tàu",
-    "city": null
+    "venue": "Sân vận động Lam Sơn",
+    "city": "Vũng Tàu"
   },
   "geo": {
-    "lat": 10.348189,
-    "lng": 107.0753349,
+    "lat": 10.3523688,
+    "lng": 107.0736469,
     "source": "manual",
-    "precision": "ward",
+    "precision": "venue",
     "current": {
       "province": "79",
       "ward": "26506"
@@ -29,84 +48,84 @@
     "legacy": {
       "province": "77",
       "district": "747",
-      "ward": "26506"
+      "ward": "26515"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 97.7,
+        "km": 97.9,
         "minutes": 91,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1586.3,
+        "km": 1586.6,
         "minutes": 1219,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 883.1,
+        "km": 883.3,
         "minutes": 712,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 407,
+        "km": 407.3,
         "minutes": 322,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 311.9,
+        "km": 312.2,
         "minutes": 253,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 251.7,
+        "km": 252,
         "minutes": 215,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1613.5,
+        "km": 1613.7,
         "minutes": 1249,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 979.8,
+        "km": 980,
         "minutes": 789,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1.7,
+        "km": 2,
         "minutes": 3,
         "method": "road",
         "near": true
       },
       "quy-nhon": {
-        "km": 595.3,
+        "km": 595.6,
         "minutes": 490,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 414.1,
+        "km": 414.4,
         "minutes": 327,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1924.4,
+        "km": 1924.7,
         "minutes": 1454,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1670.1,
+        "km": 1670.4,
         "minutes": 1281,
         "method": "road",
         "near": false
@@ -135,8 +154,400 @@
     }
   ],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "5km",
+      "minutes": 120,
+      "sourceUrl": "https://pix.raceez.com/2024/09/30/content_actiup_3description_vi"
+    },
+    {
+      "distance": "25km",
+      "minutes": 480,
+      "sourceUrl": "https://pix.raceez.com/2024/09/30/content_actiup_3description_vi"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "25km",
+      "division": "men",
+      "place": 1,
+      "amount": 2500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "25km",
+      "division": "men",
+      "place": 2,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "25km",
+      "division": "men",
+      "place": 3,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "place": 1,
+      "amount": 2500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "place": 2,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "place": 3,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "15km",
+      "division": "men",
+      "place": 1,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "15km",
+      "division": "men",
+      "place": 2,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "15km",
+      "division": "men",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "15km",
+      "division": "women",
+      "place": 1,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "15km",
+      "division": "women",
+      "place": 2,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "15km",
+      "division": "women",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+    }
+  ],
+  "weather": {
+    "date": "2024-12-29",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 24.1,
+    "temperatureMaxC": 28.3,
+    "humidityAvgPercent": 76,
+    "rainMm": 0.1,
+    "windMaxKmh": 15.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.3523688&longitude=107.0736469&start_date=2024-12-29&end_date=2024-12-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "15km",
+          "meters": 15000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "25km",
+          "meters": 25000,
+          "type": "trail_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "ActiUp seller's page text (distances, mountain trail) and schedule/prize pictures: https://pix.raceez.com/2024/09/30/content_actiup_3description_vi https://pix.actiup.net/2024/12/25/actiup_event_description_8676",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "5km",
+          "minutes": 120,
+          "sourceUrl": "https://pix.raceez.com/2024/09/30/content_actiup_3description_vi"
+        },
+        {
+          "distance": "25km",
+          "minutes": 480,
+          "sourceUrl": "https://pix.raceez.com/2024/09/30/content_actiup_3description_vi"
+        }
+      ],
+      "reason": "ActiUp seller's page text (distances, mountain trail) and schedule/prize pictures: https://pix.raceez.com/2024/09/30/content_actiup_3description_vi https://pix.actiup.net/2024/12/25/actiup_event_description_8676",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "prizes": {
+      "value": [
+        {
+          "distance": "25km",
+          "division": "men",
+          "place": 1,
+          "amount": 2500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "25km",
+          "division": "men",
+          "place": 2,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "25km",
+          "division": "men",
+          "place": 3,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "25km",
+          "division": "women",
+          "place": 1,
+          "amount": 2500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "25km",
+          "division": "women",
+          "place": 2,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "25km",
+          "division": "women",
+          "place": 3,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "15km",
+          "division": "men",
+          "place": 1,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "15km",
+          "division": "men",
+          "place": 2,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "15km",
+          "division": "men",
+          "place": 3,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "15km",
+          "division": "women",
+          "place": 1,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "15km",
+          "division": "women",
+          "place": 2,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "15km",
+          "division": "women",
+          "place": 3,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 1,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 1,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2024/12/25/actiup_event_description_8676"
+        }
+      ],
+      "reason": "ActiUp seller's page text (distances, mountain trail) and schedule/prize pictures: https://pix.raceez.com/2024/09/30/content_actiup_3description_vi https://pix.actiup.net/2024/12/25/actiup_event_description_8676",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Sân vận động Lam Sơn",
+        "city": "Vũng Tàu"
+      },
+      "reason": "ActiUp seller's page text (distances, mountain trail) and schedule/prize pictures: https://pix.raceez.com/2024/09/30/content_actiup_3description_vi https://pix.actiup.net/2024/12/25/actiup_event_description_8676",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "types": {
+      "value": [
+        "trail_run"
+      ],
+      "reason": "ActiUp seller's page text (distances, mountain trail) and schedule/prize pictures: https://pix.raceez.com/2024/09/30/content_actiup_3description_vi https://pix.actiup.net/2024/12/25/actiup_event_description_8676",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-12-29",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 24.1,
+        "temperatureMaxC": 28.3,
+        "humidityAvgPercent": 76,
+        "rainMm": 0.1,
+        "windMaxKmh": 15.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.3523688&longitude=107.0736469&start_date=2024-12-29&end_date=2024-12-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T09:04:42.551Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -169,5 +580,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:04:42.551Z"
 }

@@ -7,106 +7,132 @@
   ],
   "date": "2025-02-23",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "vietnam-mtb-series",
   "organizer": "Vietnam MTB Series",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "city_trail",
+      "elevationGain": 210
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "city_trail",
+      "elevationGain": 619
+    },
+    {
+      "label": "25km",
+      "meters": 25000,
+      "type": "city_trail",
+      "elevationGain": 1307
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "city_trail",
+      "elevationGain": 1896
+    }
+  ],
   "location": {
-    "venue": "Tam Đảo, Vĩnh Phúc",
-    "city": null
+    "venue": "Công viên trung tâm thị trấn Tam Đảo",
+    "city": "Vĩnh Phúc"
   },
   "geo": {
-    "lat": 21.3459316,
-    "lng": 105.607728,
-    "source": "nominatim",
-    "precision": "venue",
+    "lat": 21.4546863,
+    "lng": 105.6448651,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "25",
-      "ward": "08869"
+      "ward": "08911"
     },
     "legacy": {
       "province": "26",
-      "district": "247",
-      "ward": "08878"
+      "district": "248",
+      "ward": "08908"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1567.5,
-        "minutes": 1167,
+        "km": 1586.1,
+        "minutes": 1193,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 56.5,
-        "minutes": 48,
+        "km": 73,
+        "minutes": 65,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 845,
-        "minutes": 655,
+        "km": 864.9,
+        "minutes": 681,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1348.8,
-        "minutes": 1042,
+        "km": 1367.4,
+        "minutes": 1072,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1476.2,
-        "minutes": 1160,
+        "km": 1480.8,
+        "minutes": 1191,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1678.4,
-        "minutes": 1286,
+        "km": 1697.4,
+        "minutes": 1315,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 153.8,
-        "minutes": 119,
+        "km": 182.4,
+        "minutes": 141,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 742.8,
-        "minutes": 572,
+        "km": 762.6,
+        "minutes": 596,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1658.5,
-        "minutes": 1249,
+        "km": 1677,
+        "minutes": 1276,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 1156.8,
-        "minutes": 881,
+        "km": 1174.9,
+        "minutes": 908,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 1353.6,
-        "minutes": 1079,
+        "km": 1373.4,
+        "minutes": 1105,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 263.2,
-        "minutes": 215,
+        "km": 278.8,
+        "minutes": 233,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 210.5,
-        "minutes": 150,
+        "km": 227,
+        "minutes": 171,
         "method": "road",
         "near": false
       }
@@ -115,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -122,8 +153,561 @@
     }
   ],
   "links": [],
-  "flags": [],
-  "overrides": {},
+  "participants": {
+    "count": 1400,
+    "sourceUrl": "https://vietnamnews.vn/sports/1692723/tiny-hi-wins-mitsubishi-motors-viet-nam-tam-dao-city-trail.html",
+    "quote": "helped about 1,400 marathoners run a unique route",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Lê Tấn Hi",
+      "time": "5:04:06",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1692723/tiny-hi-wins-mitsubishi-motors-viet-nam-tam-dao-city-trail.html",
+      "quote": "Runner Lê Tấn Hi won the first season of the Mitsubishi Motors Việt Nam"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Ngô Thị Thanh Loan",
+      "time": "5:55:36",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1692723/tiny-hi-wins-mitsubishi-motors-viet-nam-tam-dao-city-trail.html",
+      "quote": "it was Ngô Thị Thanh Loan the winner who ran the course in 5:55.36"
+    },
+    {
+      "distance": "25km",
+      "division": "men",
+      "name": "Trương Văn Quân",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1692723/tiny-hi-wins-mitsubishi-motors-viet-nam-tam-dao-city-trail.html",
+      "quote": "In the 25km categories, Trương Văn Quân took the men's title"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "name": "Nguyễn Thị Hà",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1692723/tiny-hi-wins-mitsubishi-motors-viet-nam-tam-dao-city-trail.html",
+      "quote": "Nguyễn Thị Hà bagged the women's"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "5km",
+      "minutes": 120,
+      "sourceUrl": "https://pix.actiup.net/2025/01/13/actiup_event_description_8257"
+    },
+    {
+      "distance": "10km",
+      "minutes": 210,
+      "sourceUrl": "https://pix.actiup.net/2025/01/13/actiup_event_description_3234"
+    },
+    {
+      "distance": "25km",
+      "minutes": 360,
+      "sourceUrl": "https://pix.actiup.net/2025/01/13/actiup_event_description_6653"
+    },
+    {
+      "distance": "42km",
+      "minutes": 540,
+      "sourceUrl": "https://pix.actiup.net/2025/01/13/actiup_event_description_9637"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "25km",
+      "division": "men",
+      "place": 1,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "25km",
+      "division": "men",
+      "place": 2,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "25km",
+      "division": "men",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "place": 1,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "place": 2,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 1,
+      "amount": 9000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 2,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 3,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 1,
+      "amount": 9000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 2,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 3,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+    }
+  ],
+  "weather": {
+    "date": "2025-02-23",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 9.8,
+    "temperatureMaxC": 10.8,
+    "humidityAvgPercent": 95,
+    "rainMm": 0.6,
+    "windMaxKmh": 10.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.4546863&longitude=105.6448651&start_date=2025-02-23&end_date=2025-02-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "participants-conflict: sources state 1400, 2500 participants"
+  ],
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "city_trail",
+          "elevationGain": 210
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "city_trail",
+          "elevationGain": 619
+        },
+        {
+          "label": "25km",
+          "meters": 25000,
+          "type": "city_trail",
+          "elevationGain": 1307
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "city_trail",
+          "elevationGain": 1896
+        }
+      ],
+      "reason": "ActiUp seller's course, schedule and prize pictures: https://pix.actiup.net/2025/01/13/actiup_event_description_8257 https://pix.actiup.net/2025/01/13/actiup_event_description_3234 https://pix.actiup.net/2025/01/13/actiup_event_description_6653 https://pix.actiup.net/2025/01/13/actiup_event_description_9637 https://pix.actiup.net/2025/01/15/actiup_event_description_3825 https://pix.actiup.net/2025/01/15/actiup_event_description_4403",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "5km",
+          "minutes": 120,
+          "sourceUrl": "https://pix.actiup.net/2025/01/13/actiup_event_description_8257"
+        },
+        {
+          "distance": "10km",
+          "minutes": 210,
+          "sourceUrl": "https://pix.actiup.net/2025/01/13/actiup_event_description_3234"
+        },
+        {
+          "distance": "25km",
+          "minutes": 360,
+          "sourceUrl": "https://pix.actiup.net/2025/01/13/actiup_event_description_6653"
+        },
+        {
+          "distance": "42km",
+          "minutes": 540,
+          "sourceUrl": "https://pix.actiup.net/2025/01/13/actiup_event_description_9637"
+        }
+      ],
+      "reason": "ActiUp seller's course, schedule and prize pictures: https://pix.actiup.net/2025/01/13/actiup_event_description_8257 https://pix.actiup.net/2025/01/13/actiup_event_description_3234 https://pix.actiup.net/2025/01/13/actiup_event_description_6653 https://pix.actiup.net/2025/01/13/actiup_event_description_9637 https://pix.actiup.net/2025/01/15/actiup_event_description_3825 https://pix.actiup.net/2025/01/15/actiup_event_description_4403",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "prizes": {
+      "value": [
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 1,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 2,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 3,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 1,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 2,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 3,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 1,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 2,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 3,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 1,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 2,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 3,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "25km",
+          "division": "men",
+          "place": 1,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "25km",
+          "division": "men",
+          "place": 2,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "25km",
+          "division": "men",
+          "place": 3,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "25km",
+          "division": "women",
+          "place": 1,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "25km",
+          "division": "women",
+          "place": 2,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "25km",
+          "division": "women",
+          "place": 3,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "42km",
+          "division": "men",
+          "place": 1,
+          "amount": 9000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "42km",
+          "division": "men",
+          "place": 2,
+          "amount": 6000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "42km",
+          "division": "men",
+          "place": 3,
+          "amount": 4000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "42km",
+          "division": "women",
+          "place": 1,
+          "amount": 9000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "42km",
+          "division": "women",
+          "place": 2,
+          "amount": 6000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        },
+        {
+          "distance": "42km",
+          "division": "women",
+          "place": 3,
+          "amount": 4000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/01/15/actiup_event_description_3825"
+        }
+      ],
+      "reason": "ActiUp seller's course, schedule and prize pictures: https://pix.actiup.net/2025/01/13/actiup_event_description_8257 https://pix.actiup.net/2025/01/13/actiup_event_description_3234 https://pix.actiup.net/2025/01/13/actiup_event_description_6653 https://pix.actiup.net/2025/01/13/actiup_event_description_9637 https://pix.actiup.net/2025/01/15/actiup_event_description_3825 https://pix.actiup.net/2025/01/15/actiup_event_description_4403",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên trung tâm thị trấn Tam Đảo",
+        "city": "Vĩnh Phúc"
+      },
+      "reason": "ActiUp seller's course, schedule and prize pictures: https://pix.actiup.net/2025/01/13/actiup_event_description_8257 https://pix.actiup.net/2025/01/13/actiup_event_description_3234 https://pix.actiup.net/2025/01/13/actiup_event_description_6653 https://pix.actiup.net/2025/01/13/actiup_event_description_9637 https://pix.actiup.net/2025/01/15/actiup_event_description_3825 https://pix.actiup.net/2025/01/15/actiup_event_description_4403",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-02-23",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 9.8,
+        "temperatureMaxC": 10.8,
+        "humidityAvgPercent": 95,
+        "rainMm": 0.6,
+        "windMaxKmh": 10.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.4546863&longitude=105.6448651&start_date=2025-02-23&end_date=2025-02-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:04:42.551Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -147,9 +731,74 @@
           "name": "Vietnam MTB Series"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1692723/tiny-hi-wins-mitsubishi-motors-viet-nam-tam-dao-city-trail.html",
+      "lastCheckedAt": "2026-12-25T09:04:42.551Z",
+      "lastChangedAt": "2026-12-25T09:04:42.551Z",
+      "extracted": {
+        "facts": {
+          "name": "Mitsubishi Motors Việt Nam – Tam Đảo City Trail 2025",
+          "date": "2025-02-23",
+          "edition": 1,
+          "participants": {
+            "count": 1400,
+            "quote": "helped about 1,400 marathoners run a unique route"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Lê Tấn Hi",
+              "time": "5:04:06",
+              "quote": "Runner Lê Tấn Hi won the first season of the Mitsubishi Motors Việt Nam"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Ngô Thị Thanh Loan",
+              "time": "5:55:36",
+              "quote": "it was Ngô Thị Thanh Loan the winner who ran the course in 5:55.36"
+            },
+            {
+              "distance": "25km",
+              "division": "men",
+              "name": "Trương Văn Quân",
+              "quote": "In the 25km categories, Trương Văn Quân took the men's title"
+            },
+            {
+              "distance": "25km",
+              "division": "women",
+              "name": "Nguyễn Thị Hà",
+              "quote": "Nguyễn Thị Hà bagged the women's"
+            }
+          ],
+          "note": "VietnamNews post-race report: winners, field, first season"
+        }
+      }
+    },
+    {
+      "site": "mitsubishi-motors-com-vn",
+      "role": "reference",
+      "url": "https://mitsubishi-motors.com.vn/en/news/hanh-trinh-chinh-phuc-tam-dao-city-trail-n151560.html",
+      "lastCheckedAt": "2026-12-25T09:04:42.551Z",
+      "lastChangedAt": "2026-12-25T09:04:42.551Z",
+      "extracted": {
+        "facts": {
+          "name": "Mitsubishi Motors Vietnam – Tam Dao City Trail 2025",
+          "date": "2025-02-23",
+          "participants": {
+            "count": 2500,
+            "quote": "attracting nearly 2,500 domestic and international athletes across four distances"
+          },
+          "note": "Sponsor's post-race article: field (disagrees with VietnamNews' 1,400; both staged)"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T06:49:38.787Z"
+  "updatedAt": "2026-12-25T09:04:42.551Z"
 }

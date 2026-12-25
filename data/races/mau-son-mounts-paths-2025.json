@@ -7,106 +7,138 @@
   ],
   "date": "2025-02-15",
   "endDate": "2025-02-16",
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "race-jungle",
   "organizer": "Race Jungle",
-  "edition": null,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": 147
+    },
+    {
+      "label": "25km",
+      "meters": 25000,
+      "type": "trail_run",
+      "elevationGain": 375
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "trail_run",
+      "elevationGain": 960
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "trail_run",
+      "elevationGain": 2430
+    },
+    {
+      "label": "100km",
+      "meters": 100000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Mẫu Sơn - Lạng Sơn",
-    "city": null
+    "venue": "Thành phố Lạng Sơn",
+    "city": "Lạng Sơn"
   },
   "geo": {
-    "lat": 21.8388911,
-    "lng": 106.9566834,
-    "source": "nominatim",
-    "precision": "venue",
+    "lat": 21.8510536,
+    "lng": 106.7621812,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "20",
-      "ward": "06196"
+      "ward": "05977"
     },
     "legacy": {
       "province": "20",
-      "district": "183",
-      "ward": "06238"
+      "district": "178",
+      "ward": "05977"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1671.2,
-        "minutes": 1297,
+        "km": 1640.4,
+        "minutes": 1258,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 184.9,
-        "minutes": 171,
+        "km": 155,
+        "minutes": 129,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 948.7,
-        "minutes": 785,
+        "km": 919.2,
+        "minutes": 746,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1452.5,
-        "minutes": 1171,
+        "km": 1421.8,
+        "minutes": 1136,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1579.9,
-        "minutes": 1290,
+        "km": 1535.2,
+        "minutes": 1255,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1782.1,
-        "minutes": 1416,
+        "km": 1751.8,
+        "minutes": 1379,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 213.8,
-        "minutes": 181,
+        "km": 205.5,
+        "minutes": 156,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 846.5,
-        "minutes": 702,
+        "km": 817,
+        "minutes": 660,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1762.1,
-        "minutes": 1378,
+        "km": 1731.4,
+        "minutes": 1341,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 1260.5,
-        "minutes": 1011,
+        "km": 1229.3,
+        "minutes": 973,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 1457.2,
-        "minutes": 1208,
+        "km": 1427.8,
+        "minutes": 1169,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 508.3,
-        "minutes": 392,
+        "km": 465.7,
+        "minutes": 343,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 185.7,
-        "minutes": 163,
+        "km": 177.4,
+        "minutes": 136,
         "method": "road",
         "near": false
       }
@@ -115,6 +147,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -122,6 +159,46 @@
     }
   ],
   "links": [],
+  "participants": null,
+  "cutoffs": [
+    {
+      "distance": "10km",
+      "minutes": 600,
+      "sourceUrl": "https://actiup.net/vi/event/mau-son-mounts-paths-2025"
+    },
+    {
+      "distance": "25km",
+      "minutes": 660,
+      "sourceUrl": "https://actiup.net/vi/event/mau-son-mounts-paths-2025"
+    },
+    {
+      "distance": "42km",
+      "minutes": 780,
+      "sourceUrl": "https://actiup.net/vi/event/mau-son-mounts-paths-2025"
+    },
+    {
+      "distance": "70km",
+      "minutes": 1080,
+      "sourceUrl": "https://actiup.net/vi/event/mau-son-mounts-paths-2025"
+    },
+    {
+      "distance": "100km",
+      "minutes": 1440,
+      "sourceUrl": "https://actiup.net/vi/event/mau-son-mounts-paths-2025"
+    }
+  ],
+  "weather": {
+    "date": "2025-02-15",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 17.3,
+    "temperatureMaxC": 25.1,
+    "humidityAvgPercent": 80,
+    "rainMm": 1.7,
+    "windMaxKmh": 12.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.8510536&longitude=106.7621812&start_date=2025-02-15&end_date=2025-02-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -130,6 +207,102 @@
       ],
       "reason": "inferred from race name/price-tier text (mount paths); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "trail_run",
+          "elevationGain": 147
+        },
+        {
+          "label": "25km",
+          "meters": 25000,
+          "type": "trail_run",
+          "elevationGain": 375
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "trail_run",
+          "elevationGain": 960
+        },
+        {
+          "label": "70km",
+          "meters": 70000,
+          "type": "trail_run",
+          "elevationGain": 2430
+        },
+        {
+          "label": "100km",
+          "meters": 100000,
+          "type": "trail_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "ActiUp seller's page text ('mùa giải thứ 02', time limits) and course/schedule pictures: https://pix.raceez.com/2024/08/09/content_actiup_4description_vi https://pix.raceez.com/2024/08/09/content_actiup_4description_vi_20240809114007. https://pix.raceez.com/2024/08/09/content_actiup_4description_vi_20240809114016. https://pix.raceez.com/2024/08/09/content_actiup_4description_vi_20240809114023. https://pix.raceez.com/2024/08/08/content_actiup_2description_vi",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "10km",
+          "minutes": 600,
+          "sourceUrl": "https://actiup.net/vi/event/mau-son-mounts-paths-2025"
+        },
+        {
+          "distance": "25km",
+          "minutes": 660,
+          "sourceUrl": "https://actiup.net/vi/event/mau-son-mounts-paths-2025"
+        },
+        {
+          "distance": "42km",
+          "minutes": 780,
+          "sourceUrl": "https://actiup.net/vi/event/mau-son-mounts-paths-2025"
+        },
+        {
+          "distance": "70km",
+          "minutes": 1080,
+          "sourceUrl": "https://actiup.net/vi/event/mau-son-mounts-paths-2025"
+        },
+        {
+          "distance": "100km",
+          "minutes": 1440,
+          "sourceUrl": "https://actiup.net/vi/event/mau-son-mounts-paths-2025"
+        }
+      ],
+      "reason": "ActiUp seller's page text ('mùa giải thứ 02', time limits) and course/schedule pictures: https://pix.raceez.com/2024/08/09/content_actiup_4description_vi https://pix.raceez.com/2024/08/09/content_actiup_4description_vi_20240809114007. https://pix.raceez.com/2024/08/09/content_actiup_4description_vi_20240809114016. https://pix.raceez.com/2024/08/09/content_actiup_4description_vi_20240809114023. https://pix.raceez.com/2024/08/08/content_actiup_2description_vi",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "edition": {
+      "value": 2,
+      "reason": "ActiUp seller's page text ('mùa giải thứ 02', time limits) and course/schedule pictures: https://pix.raceez.com/2024/08/09/content_actiup_4description_vi https://pix.raceez.com/2024/08/09/content_actiup_4description_vi_20240809114007. https://pix.raceez.com/2024/08/09/content_actiup_4description_vi_20240809114016. https://pix.raceez.com/2024/08/09/content_actiup_4description_vi_20240809114023. https://pix.raceez.com/2024/08/08/content_actiup_2description_vi",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Thành phố Lạng Sơn",
+        "city": "Lạng Sơn"
+      },
+      "reason": "ActiUp seller's page text ('mùa giải thứ 02', time limits) and course/schedule pictures: https://pix.raceez.com/2024/08/09/content_actiup_4description_vi https://pix.raceez.com/2024/08/09/content_actiup_4description_vi_20240809114007. https://pix.raceez.com/2024/08/09/content_actiup_4description_vi_20240809114016. https://pix.raceez.com/2024/08/09/content_actiup_4description_vi_20240809114023. https://pix.raceez.com/2024/08/08/content_actiup_2description_vi",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-02-15",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 17.3,
+        "temperatureMaxC": 25.1,
+        "humidityAvgPercent": 80,
+        "rainMm": 1.7,
+        "windMaxKmh": 12.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.8510536&longitude=106.7621812&start_date=2025-02-15&end_date=2025-02-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T09:04:42.551Z"
     }
   },
   "sources": [
@@ -160,5 +333,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:04:42.551Z"
 }

@@ -11,11 +11,18 @@
   "seriesId": null,
   "organizerId": "cathay-life-vietnam",
   "organizer": "Cathay Life Vietnam",
-  "edition": null,
-  "courses": [],
+  "edition": 4,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Công Viên Cảnh Đồi Hồ Bán Nguyệt, Quận 7, TP. Hồ Chí Minh",
-    "city": null
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.73785,
@@ -128,7 +135,31 @@
     }
   ],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 1500,
+    "sourceUrl": "https://znews.vn/hon-1500-nguoi-tham-gia-giai-cathay-run-2024-cathay-vital-stride-post1516872.html",
+    "quote": "hơn 1.500 vận động viên đã tích cực tham gia hoạt động giao lưu và chinh phục cung đường 5 km",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "5km",
+      "minutes": 60,
+      "sourceUrl": "https://pix.raceez.com/2024/10/14/content_actiup_2description_vi"
+    }
+  ],
+  "weather": {
+    "date": "2024-12-07",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.2,
+    "temperatureMaxC": 27.6,
+    "humidityAvgPercent": 91,
+    "rainMm": 1.2,
+    "windMaxKmh": 9.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.73785&longitude=106.729695&start_date=2024-12-07&end_date=2024-12-07&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -137,6 +168,53 @@
       ],
       "reason": "inferred from race name/price-tier text (run); no source states an explicit type",
       "at": "2026-09-26T13:13:01.883Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "ActiUp seller's schedule picture: https://pix.raceez.com/2024/10/14/content_actiup_2description_vi",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "5km",
+          "minutes": 60,
+          "sourceUrl": "https://pix.raceez.com/2024/10/14/content_actiup_2description_vi"
+        }
+      ],
+      "reason": "ActiUp seller's schedule picture: https://pix.raceez.com/2024/10/14/content_actiup_2description_vi",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công Viên Cảnh Đồi Hồ Bán Nguyệt, Quận 7, TP. Hồ Chí Minh",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-12-07",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.2,
+        "temperatureMaxC": 27.6,
+        "humidityAvgPercent": 91,
+        "rainMm": 1.2,
+        "windMaxKmh": 9.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.73785&longitude=106.729695&start_date=2024-12-07&end_date=2024-12-07&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:04:42.551Z"
     }
   },
   "sources": [
@@ -162,9 +240,28 @@
           "name": "Cathay Life Vietnam"
         }
       }
+    },
+    {
+      "site": "znews-vn",
+      "role": "reference",
+      "url": "https://znews.vn/hon-1500-nguoi-tham-gia-giai-cathay-run-2024-cathay-vital-stride-post1516872.html",
+      "lastCheckedAt": "2026-12-25T09:04:42.551Z",
+      "lastChangedAt": "2026-12-25T09:04:42.551Z",
+      "extracted": {
+        "facts": {
+          "name": "Cathay Run 2024",
+          "date": "2024-12-07",
+          "edition": 4,
+          "participants": {
+            "count": 1500,
+            "quote": "hơn 1.500 vận động viên đã tích cực tham gia hoạt động giao lưu và chinh phục cung đường 5 km"
+          },
+          "note": "Znews post-race article: field, fourth year"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:04:42.551Z"
 }

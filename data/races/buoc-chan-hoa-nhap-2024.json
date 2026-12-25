@@ -7,106 +7,132 @@
   ],
   "date": "2024-11-24",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "hoi-nguoi-khuyet-tat-thanh-pho-can-tho",
   "organizer": "HỘI NGƯỜI KHUYẾT TẬT THÀNH PHỐ CẦN THƠ",
-  "edition": null,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "500m",
+      "meters": 500,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "2km",
+      "meters": 2000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Đường Sông Hậu, Phường Cái Khế, Quận Ninh Kiều, Thành phố Cần Thơ",
-    "city": null
+    "venue": "Công viên Sông Hậu, đường Sông Hậu, phường Cái Khế, quận Ninh Kiều",
+    "city": "Cần Thơ"
   },
   "geo": {
-    "lat": 10.0321481,
-    "lng": 105.7664361,
-    "source": "nominatim",
+    "lat": 10.0456493,
+    "lng": 105.7928778,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "92",
-      "ward": "31135"
+      "ward": "31120"
     },
     "legacy": {
       "province": "92",
       "district": "916",
-      "ward": "31144"
+      "ward": "31117"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 172.7,
+        "km": 172.4,
         "minutes": 139,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1607.6,
-        "minutes": 1254,
+        "km": 1608.7,
+        "minutes": 1260,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 1022.4,
-        "minutes": 780,
+        "km": 1022.1,
+        "minutes": 784,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 581.8,
-        "minutes": 431,
+        "km": 577.1,
+        "minutes": 446,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 465.4,
-        "minutes": 359,
+        "km": 465.1,
+        "minutes": 361,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 3.4,
-        "minutes": 6,
+        "km": 1.8,
+        "minutes": 3,
         "method": "road",
         "near": true
       },
       "hai-phong": {
-        "km": 1641.7,
-        "minutes": 1281,
+        "km": 1635.9,
+        "minutes": 1290,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 1105,
-        "minutes": 854,
+        "km": 1105.4,
+        "minutes": 860,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 264.9,
-        "minutes": 223,
+        "km": 254.3,
+        "minutes": 218,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 787.7,
-        "minutes": 594,
+        "km": 765.4,
+        "minutes": 614,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 518.4,
-        "minutes": 392,
+        "km": 518.1,
+        "minutes": 395,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1916.2,
-        "minutes": 1490,
+        "km": 1946.8,
+        "minutes": 1495,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1691.4,
-        "minutes": 1314,
+        "km": 1692.5,
+        "minutes": 1322,
         "method": "road",
         "near": false
       }
@@ -115,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,8 +159,382 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://baovanhoa.vn/the-thao/gan-2000-van-dong-vien-tham-gia-giai-the-thao-thien-nguyen-buoc-chan-hoa-nhap-112820.html",
+    "quote": "Tham gia giải có gần 2.000 vận động viên đến từ các tỉnh, thành và TP Cần Thơ",
+    "confidence": "medium"
+  },
+  "prizes": [
+    {
+      "distance": "2km",
+      "division": "men",
+      "place": 1,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "2km",
+      "division": "men",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "2km",
+      "division": "men",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "2km",
+      "division": "women",
+      "place": 1,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "2km",
+      "division": "women",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "2km",
+      "division": "women",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 1,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 1,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+    }
+  ],
+  "weather": {
+    "date": "2024-11-24",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.8,
+    "temperatureMaxC": 29.5,
+    "humidityAvgPercent": 85,
+    "rainMm": 0,
+    "windMaxKmh": 13.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.0456493&longitude=105.7928778&start_date=2024-11-24&end_date=2024-11-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "500m",
+          "meters": 500,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "2km",
+          "meters": 2000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "ActiUp seller's page text ('Mùa 2', distances) and pictures: https://pix.raceez.com/2024/06/28/content_actiup_3description_vi https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526.",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "prizes": {
+      "value": [
+        {
+          "distance": "2km",
+          "division": "men",
+          "place": 1,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "2km",
+          "division": "men",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "2km",
+          "division": "men",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "2km",
+          "division": "women",
+          "place": 1,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "2km",
+          "division": "women",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "2km",
+          "division": "women",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 1,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 1,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 1,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 1,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526."
+        }
+      ],
+      "reason": "ActiUp seller's page text ('Mùa 2', distances) and pictures: https://pix.raceez.com/2024/06/28/content_actiup_3description_vi https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526.",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên Sông Hậu, đường Sông Hậu, phường Cái Khế, quận Ninh Kiều",
+        "city": "Cần Thơ"
+      },
+      "reason": "ActiUp seller's page text ('Mùa 2', distances) and pictures: https://pix.raceez.com/2024/06/28/content_actiup_3description_vi https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526.",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "edition": {
+      "value": 2,
+      "reason": "ActiUp seller's page text ('Mùa 2', distances) and pictures: https://pix.raceez.com/2024/06/28/content_actiup_3description_vi https://pix.raceez.com/2024/06/28/content_actiup_6description_vi_20240628155526.",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-24",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.8,
+        "temperatureMaxC": 29.5,
+        "humidityAvgPercent": 85,
+        "rainMm": 0,
+        "windMaxKmh": 13.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.0456493&longitude=105.7928778&start_date=2024-11-24&end_date=2024-11-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:04:42.551Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -157,9 +562,27 @@
           "name": "HỘI NGƯỜI KHUYẾT TẬT THÀNH PHỐ CẦN THƠ"
         }
       }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/gan-2000-van-dong-vien-tham-gia-giai-the-thao-thien-nguyen-buoc-chan-hoa-nhap-112820.html",
+      "lastCheckedAt": "2026-12-25T09:04:42.551Z",
+      "lastChangedAt": "2026-12-25T09:04:42.551Z",
+      "extracted": {
+        "facts": {
+          "name": "Bước chân hòa nhập 2024",
+          "date": "2024-11-24",
+          "participants": {
+            "count": 2000,
+            "quote": "Tham gia giải có gần 2.000 vận động viên đến từ các tỉnh, thành và TP Cần Thơ"
+          },
+          "note": "Báo Văn Hóa post-race report: field"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T06:49:38.787Z"
+  "updatedAt": "2026-12-25T09:04:42.551Z"
 }

@@ -16,10 +16,29 @@
     "clb-htr-ha-tinh-runners"
   ],
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Khu du lịch biển Thiên Cầm, huyện Cẩm Xuyên, tỉnh Hà Tĩnh",
-    "city": null
+    "city": "Hà Tĩnh"
   },
   "geo": {
     "lat": 18.2771383,
@@ -132,7 +151,24 @@
     }
   ],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 750,
+    "sourceUrl": "https://baohatinh.vn/soi-noi-tranh-tai-giai-chay-thien-cam-half-marathon-post284314.html",
+    "quote": "750 vận động viên trong và ngoài tỉnh đã có mặt để tham dự giải chạy Thiên Cầm Half Marathon 2025",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2025-03-16",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 18.4,
+    "temperatureMaxC": 20.2,
+    "humidityAvgPercent": 82,
+    "rainMm": 1.1,
+    "windMaxKmh": 26.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=18.2771383&longitude=106.098072&start_date=2025-03-16&end_date=2025-03-16&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -154,6 +190,30 @@
       ],
       "reason": "organizer cleanup (plan 013): \"UBND huyện Cẩm Xuyên - HATINH RACE - CLB HTR-Hà Tĩnh Runners\" packed several bodies into one entity; primary organizer hatinh-race, co-organizers ubnd-huyen-cam-xuyen, clb-htr-ha-tinh-runners",
       "at": "2026-09-28T12:41:20.828Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Khu du lịch biển Thiên Cầm, huyện Cẩm Xuyên, tỉnh Hà Tĩnh",
+        "city": "Hà Tĩnh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-03-16",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 18.4,
+        "temperatureMaxC": 20.2,
+        "humidityAvgPercent": 82,
+        "rainMm": 1.1,
+        "windMaxKmh": 26.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=18.2771383&longitude=106.098072&start_date=2025-03-16&end_date=2025-03-16&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:04:42.551Z"
     }
   },
   "sources": [
@@ -179,9 +239,32 @@
           "name": "UBND huyện Cẩm Xuyên - HATINH RACE - CLB HTR-Hà Tĩnh Runners"
         }
       }
+    },
+    {
+      "site": "baohatinh-vn",
+      "role": "reference",
+      "url": "https://baohatinh.vn/soi-noi-tranh-tai-giai-chay-thien-cam-half-marathon-post284314.html",
+      "lastCheckedAt": "2026-12-25T09:04:42.551Z",
+      "lastChangedAt": "2026-12-25T09:04:42.551Z",
+      "extracted": {
+        "facts": {
+          "name": "Thiên Cầm Half Marathon 2025",
+          "date": "2025-03-16",
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "participants": {
+            "count": 750,
+            "quote": "750 vận động viên trong và ngoài tỉnh đã có mặt để tham dự giải chạy Thiên Cầm Half Marathon 2025"
+          },
+          "note": "Báo Hà Tĩnh post-race report, 16/3/2025"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:04:42.551Z"
 }

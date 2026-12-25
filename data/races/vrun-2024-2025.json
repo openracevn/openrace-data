@@ -15,10 +15,17 @@
     "vecom"
   ],
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Vinhomes Grand Park - Nguyễn Xiển, phường Long Thạnh Mỹ, Thành phố Thủ Đức",
-    "city": null
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.8395793,
@@ -158,6 +165,26 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Hiệp hội Thương mại điện tử Việt Nam (VECOM) và Mạng lưới Quan hệ Công chúng Việt Nam (VNPR)\" packed several bodies into one entity; primary organizer vnpr, co-organizers vecom",
       "at": "2026-09-28T12:41:20.873Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller race page. https://actiup.net/vi/event/vrun-2024",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Vinhomes Grand Park - Nguyễn Xiển, phường Long Thạnh Mỹ, Thành phố Thủ Đức",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:04:42.551Z"
     }
   },
   "sources": [
@@ -192,5 +219,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:04:42.551Z"
 }

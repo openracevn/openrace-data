@@ -7,19 +7,133 @@
   ],
   "date": "2024-11-30",
   "endDate": "2024-12-01",
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "cong-ty-co-phan-tropiad",
   "organizer": "CÔNG TY CỔ PHẦN TROPIAD",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "42km",
+      "meters": 42000,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "84km",
+      "meters": 84000,
+      "type": "other",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Tánh Linh-Tà Pao- Đa Mi-Bảo Lâm",
-    "city": null
+    "venue": "Trung tâm huyện Tánh Linh",
+    "city": "Bình Thuận"
   },
-  "geo": null,
+  "geo": {
+    "lat": 11.0862344,
+    "lng": 107.6671257,
+    "source": "manual",
+    "precision": "ward",
+    "current": {
+      "province": "68",
+      "ward": "23149"
+    },
+    "legacy": {
+      "province": "60",
+      "district": "599",
+      "ward": "23149"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 148.4,
+        "minutes": 114,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 1575.8,
+        "minutes": 1228,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 818.9,
+        "minutes": 620,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 327,
+        "minutes": 259,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 194.5,
+        "minutes": 153,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 314,
+        "minutes": 244,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 1603,
+        "minutes": 1258,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 902.2,
+        "minutes": 696,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 159.1,
+        "minutes": 126,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 515.2,
+        "minutes": 427,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 316,
+        "minutes": 231,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 1919,
+        "minutes": 1463,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 1659.6,
+        "minutes": 1290,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -27,8 +141,64 @@
     }
   ],
   "links": [],
+  "participants": null,
+  "weather": {
+    "date": "2024-11-30",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 21.8,
+    "temperatureMaxC": 27.8,
+    "humidityAvgPercent": 82,
+    "rainMm": 0.2,
+    "windMaxKmh": 5.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0862344&longitude=107.6671257&start_date=2024-11-30&end_date=2024-11-30&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "42km",
+          "meters": 42000,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "84km",
+          "meters": 84000,
+          "type": "other",
+          "elevationGain": null
+        }
+      ],
+      "reason": "ActiUp seller's page text: distances and route start",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Trung tâm huyện Tánh Linh",
+        "city": "Bình Thuận"
+      },
+      "reason": "ActiUp seller's page text: distances and route start",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-30",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 21.8,
+        "temperatureMaxC": 27.8,
+        "humidityAvgPercent": 82,
+        "rainMm": 0.2,
+        "windMaxKmh": 5.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0862344&longitude=107.6671257&start_date=2024-11-30&end_date=2024-11-30&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:04:42.551Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -57,5 +227,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T06:49:38.787Z"
+  "updatedAt": "2026-12-25T09:04:42.551Z"
 }

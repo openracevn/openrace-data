@@ -12,10 +12,29 @@
   "organizerId": "bozo-ventures",
   "organizer": "BOZO VENTURES",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "14.3km",
+      "meters": 14300,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "21.4km",
+      "meters": 21400,
+      "type": "other",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Dalat Wonder Resort, Lâm Đồng",
-    "city": null
+    "city": "Đà Lạt"
   },
   "geo": {
     "lat": 11.8956162,
@@ -155,8 +174,69 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2025-03-01",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 14.2,
+    "temperatureMaxC": 25.7,
+    "humidityAvgPercent": 51,
+    "rainMm": 0,
+    "windMaxKmh": 12.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.8956162&longitude=108.4145574&start_date=2025-03-01&end_date=2025-03-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "14.3km",
+          "meters": 14300,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "21.4km",
+          "meters": 21400,
+          "type": "other",
+          "elevationGain": null
+        }
+      ],
+      "reason": "MTR run distances in the seller price table (Hybrid Games and Swim Run have no distance there). https://actiup.net/vi/event/sufferfest",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Dalat Wonder Resort, Lâm Đồng",
+        "city": "Đà Lạt"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-03-01",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 14.2,
+        "temperatureMaxC": 25.7,
+        "humidityAvgPercent": 51,
+        "rainMm": 0,
+        "windMaxKmh": 12.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.8956162&longitude=108.4145574&start_date=2025-03-01&end_date=2025-03-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:04:42.551Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -206,5 +286,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:04:42.551Z"
 }

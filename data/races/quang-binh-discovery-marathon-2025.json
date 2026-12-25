@@ -7,106 +7,132 @@
   ],
   "date": "2025-03-08",
   "endDate": "2025-03-09",
+  "mainDate": "2025-03-09",
   "seriesId": null,
   "organizerId": "race-jungle",
   "organizer": "Race Jungle",
-  "edition": null,
-  "courses": [],
+  "edition": 5,
+  "courses": [
+    {
+      "label": "6km",
+      "meters": 6000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "25km",
+      "meters": 25000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Bố Trạch, Quảng Bình",
-    "city": null
+    "venue": "Trung tâm du lịch Phong Nha-Kẻ Bàng, huyện Bố Trạch",
+    "city": "Quảng Bình"
   },
   "geo": {
-    "lat": 17.8442841,
-    "lng": 106.44184,
-    "source": "nominatim",
-    "precision": "venue",
+    "lat": 17.6165443,
+    "lng": 106.295637,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "44",
-      "ward": "19057"
+      "ward": "19138"
     },
     "legacy": {
       "province": "44",
-      "district": "454",
-      "ward": "19042"
+      "district": "455",
+      "ward": "19165"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1093,
-        "minutes": 828,
+        "km": 1079,
+        "minutes": 815,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 441.3,
-        "minutes": 354,
+        "km": 483.3,
+        "minutes": 399,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 329.7,
-        "minutes": 265,
+        "km": 315.7,
+        "minutes": 257,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 833.5,
-        "minutes": 651,
+        "km": 818.3,
+        "minutes": 648,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 960.9,
-        "minutes": 769,
+        "km": 931.7,
+        "minutes": 767,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1203.9,
-        "minutes": 948,
+        "km": 1190.3,
+        "minutes": 936,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 475.4,
-        "minutes": 381,
+        "km": 510.5,
+        "minutes": 429,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 227.4,
-        "minutes": 182,
+        "km": 213.5,
+        "minutes": 172,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1184,
-        "minutes": 910,
+        "km": 1169.9,
+        "minutes": 898,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 641.4,
-        "minutes": 491,
+        "km": 625.8,
+        "minutes": 484,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 838.2,
-        "minutes": 688,
+        "km": 824.2,
+        "minutes": 681,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 749.8,
-        "minutes": 590,
+        "km": 826.5,
+        "minutes": 634,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 525.1,
-        "minutes": 414,
+        "km": 567.1,
+        "minutes": 461,
         "method": "road",
         "near": false
       }
@@ -115,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -122,6 +153,98 @@
     }
   ],
   "links": [],
+  "participants": {
+    "count": 1300,
+    "sourceUrl": "https://vietnamplus.vn/gan-1300-van-dong-vien-tham-gia-giai-marathon-kham-pha-quang-binh-post1019558.vnp",
+    "quote": "thu hút gần 1.300 vận động viên chuyên nghiệp và phong trào tham gia tranh tài",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Riley Liam",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1300-van-dong-vien-tham-gia-giai-marathon-kham-pha-quang-binh-post1019558.vnp",
+      "quote": "cự ly 42km dành cho nam, giải Nhất, Nhì, Ba lần lượt được trao cho các vận động viên: Riley Liam"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Nguyễn Thị Trà Giang",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1300-van-dong-vien-tham-gia-giai-marathon-kham-pha-quang-binh-post1019558.vnp",
+      "quote": "thuộc về các vận động viên: Nguyễn Thị Trà Giang"
+    },
+    {
+      "distance": "25km",
+      "division": "men",
+      "name": "Nguyễn Hải Đăng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1300-van-dong-vien-tham-gia-giai-marathon-kham-pha-quang-binh-post1019558.vnp",
+      "quote": "Ở cự ly 25km nam, giải Nhất, Nhì, Ba thuộc về các vận động viên: Nguyễn Hải Đăng"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "name": "Ngô Ngọc Diệp",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1300-van-dong-vien-tham-gia-giai-marathon-kham-pha-quang-binh-post1019558.vnp",
+      "quote": "cự ly 25km nữ lần lượt là Ngô Ngọc Diệp"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Hoàng Tấn Việt",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1300-van-dong-vien-tham-gia-giai-marathon-kham-pha-quang-binh-post1019558.vnp",
+      "quote": "cự ly 10km nam lần lượt được trao cho các vận động viên: Hoàng Tấn Việt"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Katie Carter",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1300-van-dong-vien-tham-gia-giai-marathon-kham-pha-quang-binh-post1019558.vnp",
+      "quote": "Cự ly 10km nữ, giải Nhất, Nhì, Ba lần lượt thuộc về các vận động viên: Katie Carter"
+    },
+    {
+      "distance": "6km",
+      "division": "men",
+      "name": "Trần Minh Quý",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1300-van-dong-vien-tham-gia-giai-marathon-kham-pha-quang-binh-post1019558.vnp",
+      "quote": "Cự ly 6km nam, các giải Nhất, Nhì, Ba lần lượt được trao cho các vận động viên: Trần Minh Quý"
+    },
+    {
+      "distance": "6km",
+      "division": "women",
+      "name": "Phạm Thị Lý",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1300-van-dong-vien-tham-gia-giai-marathon-kham-pha-quang-binh-post1019558.vnp",
+      "quote": "Cự ly 6km nữ, giải Nhất thuộc về vận động viên Phạm Thị Lý"
+    }
+  ],
+  "weather": {
+    "date": "2025-03-09",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 17.2,
+    "temperatureMaxC": 19.4,
+    "humidityAvgPercent": 90,
+    "rainMm": 0.2,
+    "windMaxKmh": 12.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=17.6165443&longitude=106.295637&start_date=2025-03-09&end_date=2025-03-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -130,6 +253,40 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Trung tâm du lịch Phong Nha-Kẻ Bàng, huyện Bố Trạch",
+        "city": "Quảng Bình"
+      },
+      "reason": "post-race report: https://www.vietnamplus.vn/gan-1300-van-dong-vien-tham-gia-giai-marathon-kham-pha-quang-binh-post1019558.vnp",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "mainDate": {
+      "value": "2025-03-09",
+      "reason": "post-race report: https://www.vietnamplus.vn/gan-1300-van-dong-vien-tham-gia-giai-marathon-kham-pha-quang-binh-post1019558.vnp",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "edition": {
+      "value": 5,
+      "reason": "seller race page says season 5. https://actiup.net/vi/event/quang-binh-discovery-marathon-2025",
+      "at": "2026-12-25T09:04:42.551Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-03-09",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 17.2,
+        "temperatureMaxC": 19.4,
+        "humidityAvgPercent": 90,
+        "rainMm": 0.2,
+        "windMaxKmh": 12.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=17.6165443&longitude=106.295637&start_date=2025-03-09&end_date=2025-03-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:04:42.551Z"
     }
   },
   "sources": [
@@ -156,9 +313,83 @@
           "name": "Race Jungle"
         }
       }
+    },
+    {
+      "site": "vietnamplus-vn",
+      "role": "reference",
+      "url": "https://vietnamplus.vn/gan-1300-van-dong-vien-tham-gia-giai-marathon-kham-pha-quang-binh-post1019558.vnp",
+      "lastCheckedAt": "2026-12-25T09:04:42.551Z",
+      "lastChangedAt": "2026-12-25T09:04:42.551Z",
+      "extracted": {
+        "facts": {
+          "name": "Quang Binh Discovery Marathon 2025",
+          "date": "2025-03-09",
+          "distances": [
+            "6km",
+            "10km",
+            "25km",
+            "42km"
+          ],
+          "participants": {
+            "count": 1300,
+            "quote": "thu hút gần 1.300 vận động viên chuyên nghiệp và phong trào tham gia tranh tài"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Riley Liam",
+              "quote": "cự ly 42km dành cho nam, giải Nhất, Nhì, Ba lần lượt được trao cho các vận động viên: Riley Liam"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nguyễn Thị Trà Giang",
+              "quote": "thuộc về các vận động viên: Nguyễn Thị Trà Giang"
+            },
+            {
+              "distance": "25km",
+              "division": "men",
+              "name": "Nguyễn Hải Đăng",
+              "quote": "Ở cự ly 25km nam, giải Nhất, Nhì, Ba thuộc về các vận động viên: Nguyễn Hải Đăng"
+            },
+            {
+              "distance": "25km",
+              "division": "women",
+              "name": "Ngô Ngọc Diệp",
+              "quote": "cự ly 25km nữ lần lượt là Ngô Ngọc Diệp"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Hoàng Tấn Việt",
+              "quote": "cự ly 10km nam lần lượt được trao cho các vận động viên: Hoàng Tấn Việt"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Katie Carter",
+              "quote": "Cự ly 10km nữ, giải Nhất, Nhì, Ba lần lượt thuộc về các vận động viên: Katie Carter"
+            },
+            {
+              "distance": "6km",
+              "division": "men",
+              "name": "Trần Minh Quý",
+              "quote": "Cự ly 6km nam, các giải Nhất, Nhì, Ba lần lượt được trao cho các vận động viên: Trần Minh Quý"
+            },
+            {
+              "distance": "6km",
+              "division": "women",
+              "name": "Phạm Thị Lý",
+              "quote": "Cự ly 6km nữ, giải Nhất thuộc về vận động viên Phạm Thị Lý"
+            }
+          ],
+          "note": "VietnamPlus post-race report, 9/3/2025"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:04:42.551Z"
 }
