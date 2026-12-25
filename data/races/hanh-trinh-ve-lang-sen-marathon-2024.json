@@ -7,6 +7,7 @@
   ],
   "date": "2024-06-09",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-the-thao-win-viet-nam",
   "organizer": "CÔNG TY TNHH THỂ THAO WIN VIỆT NAM",
@@ -17,93 +18,97 @@
     "city": null
   },
   "geo": {
-    "lat": 19.1976001,
-    "lng": 105.060676,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 18.6756324,
+    "lng": 105.5634578,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "40",
-      "ward": null
+      "ward": "17971"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "40",
+      "district": "430",
+      "ward": "17971"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 953.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1201.7,
+        "minutes": 908,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 219.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 301.6,
+        "minutes": 239,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 483.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 489.2,
+        "minutes": 397,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 891.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 991.7,
+        "minutes": 788,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 884.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1105.1,
+        "minutes": 907,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1021.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1313,
+        "minutes": 1029,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 249.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 328.8,
+        "minutes": 269,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 405.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 386.9,
+        "minutes": 312,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1008,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1292.6,
+        "minutes": 990,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 748.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 799.2,
+        "minutes": 625,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 792.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 997.7,
+        "minutes": 821,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 371.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 644.8,
+        "minutes": 474,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 287.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 385.4,
+        "minutes": 301,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +116,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,6 +134,7 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
   "flags": [],
   "overrides": {
     "types": {
@@ -165,5 +176,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:09:54.897Z"
 }
