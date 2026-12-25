@@ -7,6 +7,7 @@
   ],
   "date": "2024-05-05",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "skechers-friendship-walk",
   "organizerId": "skechers-viet-nam",
   "organizer": "SKECHERS VIETNAM",
@@ -17,93 +18,97 @@
     "city": null
   },
   "geo": {
-    "lat": 10.7737261,
-    "lng": 106.7166008,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 10.770489,
+    "lng": 106.712074,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "79",
-      "ward": null
+      "ward": "27094"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "79",
+      "district": "769",
+      "ward": "27118"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 4.1,
+        "minutes": 6,
+        "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1144,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1495.8,
+        "minutes": 1138,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 610.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 862.6,
+        "minutes": 655,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 315.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 406.9,
+        "minutes": 309,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 228.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 294.9,
+        "minutes": 223,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 130.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 172.2,
+        "minutes": 138,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1119.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1523,
+        "minutes": 1167,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 639.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 945.8,
+        "minutes": 731,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 62.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 94.3,
+        "minutes": 87,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 430.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 595.1,
+        "minutes": 476,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 254.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 358.6,
+        "minutes": 266,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1321.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1833.9,
+        "minutes": 1373,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1132.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1579.7,
+        "minutes": 1200,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +116,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -164,5 +174,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.809Z"
+  "updatedAt": "2026-12-25T07:43:08.778Z"
 }

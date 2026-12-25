@@ -7,6 +7,7 @@
   ],
   "date": "2025-08-17",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "save-turtles-run",
   "organizerId": "tap-doan-khach-san-akyn",
   "organizer": "Tập đoàn Khách sạn AKYN - Khách sạn The Secret Côn Đảo",
@@ -20,97 +21,93 @@
     "city": null
   },
   "geo": {
-    "lat": 10.4908509,
-    "lng": 107.1842843,
+    "lat": 8.6856447,
+    "lng": 106.6128558,
     "source": "nominatim",
     "precision": "venue",
     "current": {
       "province": "79",
-      "ward": "26560"
+      "ward": "26732"
     },
-    "legacy": {
-      "province": "77",
-      "district": "748",
-      "ward": "26560"
-    },
-    "access": "road",
+    "legacy": null,
+    "access": "flight_or_ferry",
     "fromPlaces": {
       "hcmc": {
-        "km": 75.8,
-        "minutes": 73,
-        "method": "road",
+        "km": 232.2,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "ha-noi": {
-        "km": 1555.1,
-        "minutes": 1197,
-        "method": "road",
+        "km": 1374.9,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "da-nang": {
-        "km": 878.9,
-        "minutes": 668,
-        "method": "road",
+        "km": 838.6,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "nha-trang": {
-        "km": 385.3,
-        "minutes": 284,
-        "method": "road",
+        "km": 485.7,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "da-lat": {
-        "km": 306.2,
-        "minutes": 223,
-        "method": "road",
+        "km": 413.5,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "can-tho": {
-        "km": 241.3,
-        "minutes": 201,
-        "method": "road",
+        "km": 175.1,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "hai-phong": {
-        "km": 1589.2,
-        "minutes": 1224,
-        "method": "road",
+        "km": 1352.1,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "hue": {
-        "km": 976.1,
-        "minutes": 743,
-        "method": "road",
+        "km": 871.4,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "vung-tau": {
-        "km": 22.3,
-        "minutes": 23,
-        "method": "road",
-        "near": true
+        "km": 191.7,
+        "minutes": null,
+        "method": "straight_line",
+        "near": false
       },
       "quy-nhon": {
-        "km": 591.1,
-        "minutes": 446,
-        "method": "road",
+        "km": 633.6,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 392.3,
-        "minutes": 303,
-        "method": "road",
+        "km": 469.2,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "sa-pa": {
-        "km": 1863.6,
-        "minutes": 1433,
-        "method": "road",
+        "km": 1546.5,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       },
       "ha-long": {
-        "km": 1638.9,
-        "minutes": 1257,
-        "method": "road",
+        "km": 1364.8,
+        "minutes": null,
+        "method": "straight_line",
         "near": false
       }
     }
@@ -118,6 +115,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -186,5 +188,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.801Z"
+  "updatedAt": "2026-12-25T07:43:08.778Z"
 }

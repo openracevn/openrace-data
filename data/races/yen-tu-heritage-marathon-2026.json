@@ -43,94 +43,98 @@
     "city": "Quảng Ninh"
   },
   "geo": {
-    "lat": 20.9562629,
-    "lng": 107.0763212,
+    "lat": 21.0420805,
+    "lng": 106.7178343,
     "source": "nominatim",
-    "precision": "province",
+    "precision": "ward",
     "current": {
       "province": "22",
-      "ward": null
+      "ward": "06832"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "22",
+      "district": "196",
+      "ward": "06832"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1133.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1539.3,
+        "minutes": 1161,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 127.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 123.2,
+        "minutes": 88,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 557.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 816.8,
+        "minutes": 649,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 995.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1320.6,
+        "minutes": 1036,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1013,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1448,
+        "minutes": 1154,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1222.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1650.2,
+        "minutes": 1281,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 42.2,
-        "minutes": null,
-        "method": "straight_line",
-        "near": false
+        "km": 27.2,
+        "minutes": 30,
+        "method": "road",
+        "near": true
       },
       "hue": {
-        "km": 502.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 714.6,
+        "minutes": 566,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1179.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1630.3,
+        "minutes": 1243,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 830.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1128.6,
+        "minutes": 876,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 927.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1325.3,
+        "minutes": 1073,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 367.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 423.3,
+        "minutes": 332,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 0.6,
-        "minutes": null,
-        "method": "straight_line",
-        "near": true
+        "km": 46.7,
+        "minutes": 52,
+        "method": "road",
+        "near": false
       }
     }
   },
@@ -864,6 +868,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -1772,5 +1781,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-22T21:05:15.116Z"
+  "updatedAt": "2026-12-25T07:43:08.778Z"
 }

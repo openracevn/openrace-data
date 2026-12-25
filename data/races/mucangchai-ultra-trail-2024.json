@@ -7,6 +7,7 @@
   ],
   "date": "2024-09-13",
   "endDate": "2024-09-14",
+  "mainDate": null,
   "seriesId": "mucangchai-ultra-trail",
   "organizerId": "viet-jungle",
   "organizer": "VIET JUNGLE",
@@ -16,10 +17,110 @@
     "venue": "Sân tiểu khuôn viên, Trung tâm huyện Mù Cang Chải",
     "city": null
   },
-  "geo": null,
+  "geo": {
+    "lat": 21.851612,
+    "lng": 104.089619,
+    "source": "manual",
+    "precision": "ward",
+    "current": {
+      "province": "15",
+      "ward": "04456"
+    },
+    "legacy": {
+      "province": "15",
+      "district": "137",
+      "ward": "04456"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 1754.7,
+        "minutes": 1311,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 284.9,
+        "minutes": 216,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 1033.5,
+        "minutes": 799,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 1536,
+        "minutes": 1189,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 1649.5,
+        "minutes": 1308,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 1866.1,
+        "minutes": 1432,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 399.9,
+        "minutes": 301,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 931.3,
+        "minutes": 714,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 1845.6,
+        "minutes": 1394,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 1343.6,
+        "minutes": 1026,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 1542,
+        "minutes": 1222,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 136.1,
+        "minutes": 98,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 444.5,
+        "minutes": 331,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -33,6 +134,7 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
   "flags": [],
   "overrides": {
     "types": {
@@ -75,5 +177,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T07:43:08.778Z"
 }

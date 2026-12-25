@@ -7,6 +7,7 @@
   ],
   "date": "2026-06-26",
   "endDate": "2026-06-28",
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
@@ -16,10 +17,110 @@
     "venue": "Đường Trần Bạch Đằng - Thủ Thiêm",
     "city": null
   },
-  "geo": null,
+  "geo": {
+    "lat": 10.778745,
+    "lng": 106.7153932,
+    "source": "nominatim",
+    "precision": "venue",
+    "current": {
+      "province": "79",
+      "ward": "27094"
+    },
+    "legacy": {
+      "province": "79",
+      "district": "769",
+      "ward": "27118"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 4.1,
+        "minutes": 7,
+        "method": "road",
+        "near": true
+      },
+      "ha-noi": {
+        "km": 1495.2,
+        "minutes": 1134,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 861.9,
+        "minutes": 651,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 411.6,
+        "minutes": 295,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 295.2,
+        "minutes": 223,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 172.7,
+        "minutes": 138,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 1529.4,
+        "minutes": 1161,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 944.6,
+        "minutes": 726,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 94.6,
+        "minutes": 87,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 617.4,
+        "minutes": 458,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 358,
+        "minutes": 263,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 1803.8,
+        "minutes": 1369,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 1579.1,
+        "minutes": 1193,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -33,6 +134,7 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
   "flags": [],
   "overrides": {
     "types": {
@@ -76,5 +178,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T07:43:08.778Z"
 }
