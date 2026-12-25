@@ -7,15 +7,40 @@
   ],
   "date": "2025-05-02",
   "endDate": "2025-05-03",
-  "mainDate": null,
+  "mainDate": "2025-05-03",
   "seriesId": null,
   "organizerId": "cong-ty-co-phan-secret-sport-events",
   "organizer": "CÔNG TY CỔ PHẦN SECRET SPORT EVENTS",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "25km",
+      "meters": 25000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "50km",
+      "meters": 50000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "An Lão - Bình Định",
-    "city": null
+    "city": "Bình Định"
   },
   "geo": {
     "lat": 14.6282673,
@@ -135,6 +160,40 @@
     }
   ],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "10km",
+      "minutes": 240,
+      "sourceUrl": "https://pix.actiup.net/2024/11/21/actiup_event_description_5234"
+    },
+    {
+      "distance": "25km",
+      "minutes": 420,
+      "sourceUrl": "https://pix.actiup.net/2024/11/21/actiup_event_description_5234"
+    },
+    {
+      "distance": "50km",
+      "minutes": 840,
+      "sourceUrl": "https://pix.actiup.net/2024/11/21/actiup_event_description_5234"
+    },
+    {
+      "distance": "70km",
+      "minutes": 1080,
+      "sourceUrl": "https://pix.actiup.net/2024/11/21/actiup_event_description_5234"
+    }
+  ],
+  "weather": {
+    "date": "2025-05-03",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 21.6,
+    "temperatureMaxC": 32.5,
+    "humidityAvgPercent": 73,
+    "rainMm": 1.3,
+    "windMaxKmh": 11.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=14.6282673&longitude=108.9205499&start_date=2025-05-03&end_date=2025-05-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +202,91 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:10:57.230Z"
+    },
+    "mainDate": {
+      "value": "2025-05-03",
+      "reason": "seller schedule on the ActiUp race page (starts and course closing times): https://pix.actiup.net/2024/11/21/actiup_event_description_5234",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "25km",
+          "meters": 25000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "50km",
+          "meters": 50000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "70km",
+          "meters": 70000,
+          "type": "trail_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller schedule on the ActiUp race page (starts and course closing times): https://pix.actiup.net/2024/11/21/actiup_event_description_5234",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "10km",
+          "minutes": 240,
+          "sourceUrl": "https://pix.actiup.net/2024/11/21/actiup_event_description_5234"
+        },
+        {
+          "distance": "25km",
+          "minutes": 420,
+          "sourceUrl": "https://pix.actiup.net/2024/11/21/actiup_event_description_5234"
+        },
+        {
+          "distance": "50km",
+          "minutes": 840,
+          "sourceUrl": "https://pix.actiup.net/2024/11/21/actiup_event_description_5234"
+        },
+        {
+          "distance": "70km",
+          "minutes": 1080,
+          "sourceUrl": "https://pix.actiup.net/2024/11/21/actiup_event_description_5234"
+        }
+      ],
+      "reason": "seller schedule on the ActiUp race page (starts and course closing times): https://pix.actiup.net/2024/11/21/actiup_event_description_5234",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "location": {
+      "value": {
+        "venue": "An Lão - Bình Định",
+        "city": "Bình Định"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-05-03",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 21.6,
+        "temperatureMaxC": 32.5,
+        "humidityAvgPercent": 73,
+        "rainMm": 1.3,
+        "windMaxKmh": 11.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=14.6282673&longitude=108.9205499&start_date=2025-05-03&end_date=2025-05-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
     }
   },
   "sources": [
@@ -178,5 +322,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

@@ -7,6 +7,7 @@
   ],
   "date": "2025-06-14",
   "endDate": "2025-06-15",
+  "mainDate": "2025-06-15",
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Đơn vị tổ chức: Hội Nhà báo Việt Nam & Hội Nhà báo TP.HCM - Đơn vị thực hiện: Nexus Sport Events - Nhà tài trợ chính: Agribank",
@@ -15,102 +16,127 @@
     "hoi-nha-bao-tp-hcm"
   ],
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "3.5km",
+      "meters": 3500,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21060,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Trung tâm TP. Hồ Chí Minh",
-    "city": null
+    "venue": "Đường Lê Lợi - Vòng xoay Cây Liễu",
+    "city": "Hồ Chí Minh"
   },
   "geo": {
-    "lat": 10.7561784,
-    "lng": 106.6694551,
-    "source": "nominatim",
-    "precision": "venue",
+    "lat": 10.7748218,
+    "lng": 106.7015426,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "79",
-      "ward": "27316"
+      "ward": "26740"
     },
     "legacy": {
       "province": "79",
-      "district": "774",
-      "ward": "27316"
+      "district": "760",
+      "ward": "26740"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 4,
-        "minutes": 6,
+        "km": 1.2,
+        "minutes": 2,
         "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1498.1,
-        "minutes": 1136,
+        "km": 1494.6,
+        "minutes": 1137,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 864.8,
+        "km": 861.3,
         "minutes": 653,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 417.3,
-        "minutes": 302,
+        "km": 409.2,
+        "minutes": 312,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 300.9,
-        "minutes": 230,
+        "km": 297.2,
+        "minutes": 227,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 166.2,
-        "minutes": 131,
+        "km": 170.9,
+        "minutes": 136,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1532.2,
-        "minutes": 1163,
+        "km": 1521.8,
+        "minutes": 1166,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 947.5,
-        "minutes": 728,
+        "km": 944.6,
+        "minutes": 729,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 100.3,
-        "minutes": 94,
+        "km": 96.6,
+        "minutes": 91,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 623.2,
-        "minutes": 465,
+        "km": 597.5,
+        "minutes": 480,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 360.8,
+        "km": 357.4,
         "minutes": 265,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1806.6,
-        "minutes": 1372,
+        "km": 1832.7,
+        "minutes": 1371,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1581.9,
-        "minutes": 1195,
+        "km": 1578.4,
+        "minutes": 1199,
         "method": "road",
         "near": false
       }
@@ -119,6 +145,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -132,7 +163,24 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 6000,
+    "sourceUrl": "https://giaoduc.net.vn/an-tuong-giai-di-bo-chay-bo-tu-hao-thanh-pho-toi-yeu-cup-agribank-2025-post252126.gd",
+    "quote": "gần 6.000 vận động viên đã cùng sải bước trên các tuyến đường",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2025-06-15",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.9,
+    "temperatureMaxC": 31.1,
+    "humidityAvgPercent": 85,
+    "rainMm": 0.2,
+    "windMaxKmh": 9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7748218&longitude=106.7015426&start_date=2025-06-15&end_date=2025-06-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -154,6 +202,65 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Đơn vị tổ chức: Hội Nhà báo Việt Nam & Hội Nhà báo TP.HCM - Đơn vị thực hiện: Nexus Sport Events - Nhà tài trợ chính: Agribank\" packed several bodies into one entity; primary organizer nexus-sport-events, co-organizers hoi-nha-bao-viet-nam, hoi-nha-bao-tp-hcm",
       "at": "2026-09-28T12:41:20.823Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "3.5km",
+          "meters": 3500,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21060,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller schedule on the ActiUp race page: https://pix.actiup.net/2025/06/10/1749553890495452/agenda-tuhaotptoiyeu.jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đường Lê Lợi - Vòng xoay Cây Liễu",
+        "city": "Hồ Chí Minh"
+      },
+      "reason": "seller schedule on the ActiUp race page: https://pix.actiup.net/2025/06/10/1749553890495452/agenda-tuhaotptoiyeu.jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "mainDate": {
+      "value": "2025-06-15",
+      "reason": "seller schedule on the ActiUp race page: https://pix.actiup.net/2025/06/10/1749553890495452/agenda-tuhaotptoiyeu.jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-06-15",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.9,
+        "temperatureMaxC": 31.1,
+        "humidityAvgPercent": 85,
+        "rainMm": 0.2,
+        "windMaxKmh": 9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7748218&longitude=106.7015426&start_date=2025-06-15&end_date=2025-06-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
     }
   },
   "sources": [
@@ -185,9 +292,27 @@
           "name": "Đơn vị tổ chức: Hội Nhà báo Việt Nam & Hội Nhà báo TP.HCM - Đơn vị thực hiện: Nexus Sport Events - Nhà tài trợ chính: Agribank"
         }
       }
+    },
+    {
+      "site": "giaoduc-net-vn",
+      "role": "reference",
+      "url": "https://giaoduc.net.vn/an-tuong-giai-di-bo-chay-bo-tu-hao-thanh-pho-toi-yeu-cup-agribank-2025-post252126.gd",
+      "lastCheckedAt": "2026-12-25T09:03:33.391Z",
+      "lastChangedAt": "2026-12-25T09:03:33.391Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải đi bộ - chạy bộ “Tự hào thành phố tôi yêu” Cúp Agribank 2025",
+          "date": "2025-06-15",
+          "participants": {
+            "count": 6000,
+            "quote": "gần 6.000 vận động viên đã cùng sải bước trên các tuyến đường"
+          },
+          "note": "Giáo dục Việt Nam post-race report, 19/06/2025"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.823Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

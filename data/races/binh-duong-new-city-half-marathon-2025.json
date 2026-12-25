@@ -7,15 +7,40 @@
   ],
   "date": "2025-04-26",
   "endDate": "2025-04-27",
-  "mainDate": null,
+  "mainDate": "2025-04-27",
   "seriesId": null,
   "organizerId": "cong-ty-co-phan-the-thao-huynh-thai-loc",
   "organizer": "CÔNG TY CỔ PHẦN THỂ THAO HUỲNH THÁI LỘC",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "1.2km",
+      "meters": 1200,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Thành phố mới Bình Dương",
-    "city": null
+    "city": "Bình Dương"
   },
   "geo": {
     "lat": 11.0564524,
@@ -134,7 +159,24 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://baovanhoa.vn/the-thao/hon-5000-van-dong-vien-tu-30-quoc-gia-tham-gia-giai-half-marathon-thanh-pho-moi-binh-duong-129660.html",
+    "quote": "Giải năm nay thu hút hơn 5.000 vận động viên là học sinh, sinh viên, cán bộ, công chức, viên chức, người lao động",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2025-04-27",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.6,
+    "temperatureMaxC": 30.8,
+    "humidityAvgPercent": 85,
+    "rainMm": 0,
+    "windMaxKmh": 11.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0564524&longitude=106.682031&start_date=2025-04-27&end_date=2025-04-27&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +185,65 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:11:45.311Z"
+    },
+    "mainDate": {
+      "value": "2025-04-27",
+      "reason": "seller schedule, race day 27.4.2025 (https://pix.actiup.net/2025/02/07/unnamed-(1).jpg); distances from Báo Văn Hóa (https://baovanhoa.vn/the-thao/hon-5000-van-dong-vien-tu-30-quoc-gia-tham-gia-giai-half-marathon-thanh-pho-moi-binh-duong-129660.html)",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "1.2km",
+          "meters": 1200,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller schedule, race day 27.4.2025 (https://pix.actiup.net/2025/02/07/unnamed-(1).jpg); distances from Báo Văn Hóa (https://baovanhoa.vn/the-thao/hon-5000-van-dong-vien-tu-30-quoc-gia-tham-gia-giai-half-marathon-thanh-pho-moi-binh-duong-129660.html)",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Thành phố mới Bình Dương",
+        "city": "Bình Dương"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-04-27",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.6,
+        "temperatureMaxC": 30.8,
+        "humidityAvgPercent": 85,
+        "rainMm": 0,
+        "windMaxKmh": 11.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0564524&longitude=106.682031&start_date=2025-04-27&end_date=2025-04-27&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
     }
   },
   "sources": [
@@ -174,9 +275,27 @@
           "name": "CÔNG TY CỔ PHẦN THỂ THAO HUỲNH THÁI LỘC"
         }
       }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/hon-5000-van-dong-vien-tu-30-quoc-gia-tham-gia-giai-half-marathon-thanh-pho-moi-binh-duong-129660.html",
+      "lastCheckedAt": "2026-12-25T09:03:33.391Z",
+      "lastChangedAt": "2026-12-25T09:03:33.391Z",
+      "extracted": {
+        "facts": {
+          "name": "Binh Duong New City Half Marathon 2025",
+          "date": "2025-04-26",
+          "participants": {
+            "count": 5000,
+            "quote": "Giải năm nay thu hút hơn 5.000 vận động viên là học sinh, sinh viên, cán bộ, công chức, viên chức, người lao động"
+          },
+          "note": "Báo Văn Hóa report of the opening day, 26/4/2025"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

@@ -7,15 +7,52 @@
   ],
   "date": "2025-07-05",
   "endDate": "2025-07-06",
-  "mainDate": null,
+  "mainDate": "2025-07-06",
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
-  "edition": null,
-  "courses": [],
+  "edition": 6,
+  "courses": [
+    {
+      "label": "1.2km",
+      "meters": 1200,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "2.4km",
+      "meters": 2400,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Thành phố Vị Thanh, tỉnh Hậu Giang",
-    "city": null
+    "city": "Vị Thanh"
   },
   "geo": {
     "lat": 9.7736561,
@@ -134,7 +171,90 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://vietnamnews.vn/sports/1720948/kiptoo-hoa-dominate-ca-n-tho-s-vietcombank-mekong-delta-marathon.html",
+    "quote": "featured about 5,000 local and international runners and runners with disabilities",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Edwin Yebei Kiptoo",
+      "time": "2:32:45",
+      "nationality": null,
+      "sourceUrl": "https://english.vov.vn/en/sports/vietcombank-mekong-delta-intl-marathon-2025-wraps-up-in-can-tho-post1212843.vov"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Hoang Thi Ngoc Hoa",
+      "time": "2:59:25",
+      "nationality": null,
+      "sourceUrl": "https://english.vov.vn/en/sports/vietcombank-mekong-delta-intl-marathon-2025-wraps-up-in-can-tho-post1212843.vov"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoang Nguyen Thanh",
+      "time": "1:14:56",
+      "nationality": null,
+      "sourceUrl": "https://english.vov.vn/en/sports/vietcombank-mekong-delta-intl-marathon-2025-wraps-up-in-can-tho-post1212843.vov"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyen Thi Ngoc Lan",
+      "time": "1:25:59",
+      "nationality": null,
+      "sourceUrl": "https://english.vov.vn/en/sports/vietcombank-mekong-delta-intl-marathon-2025-wraps-up-in-can-tho-post1212843.vov"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Do Duy Thang",
+      "time": "0:34:22",
+      "nationality": null,
+      "sourceUrl": "https://english.vov.vn/en/sports/vietcombank-mekong-delta-intl-marathon-2025-wraps-up-in-can-tho-post1212843.vov"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Le Thi Kim Phuong",
+      "time": "0:42:37",
+      "nationality": null,
+      "sourceUrl": "https://english.vov.vn/en/sports/vietcombank-mekong-delta-intl-marathon-2025-wraps-up-in-can-tho-post1212843.vov"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyen Van Khang",
+      "time": "0:16:31",
+      "nationality": null,
+      "sourceUrl": "https://english.vov.vn/en/sports/vietcombank-mekong-delta-intl-marathon-2025-wraps-up-in-can-tho-post1212843.vov"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyen Thi Kim Cuong",
+      "time": "0:19:39",
+      "nationality": null,
+      "sourceUrl": "https://english.vov.vn/en/sports/vietcombank-mekong-delta-intl-marathon-2025-wraps-up-in-can-tho-post1212843.vov"
+    }
+  ],
+  "weather": {
+    "date": "2025-07-06",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.2,
+    "temperatureMaxC": 28.5,
+    "humidityAvgPercent": 88,
+    "rainMm": 4,
+    "windMaxKmh": 17.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=9.7736561&longitude=105.4575636&start_date=2025-07-06&end_date=2025-07-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +263,82 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "1.2km",
+          "meters": 1200,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "2.4km",
+          "meters": 2400,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller schedule on the ActiUp race page: https://pix.actiup.net/2025/03/07/1741337926327421/mekong-agenda.jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "mainDate": {
+      "value": "2025-07-06",
+      "reason": "sixth Mekong Delta Marathon, held 6 July: https://vietnamnews.vn/sports/1720948/kiptoo-hoa-dominate-ca-n-tho-s-vietcombank-mekong-delta-marathon.html",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "edition": {
+      "value": 6,
+      "reason": "sixth Mekong Delta Marathon, held 6 July: https://vietnamnews.vn/sports/1720948/kiptoo-hoa-dominate-ca-n-tho-s-vietcombank-mekong-delta-marathon.html",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Thành phố Vị Thanh, tỉnh Hậu Giang",
+        "city": "Vị Thanh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-07-06",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.2,
+        "temperatureMaxC": 28.5,
+        "humidityAvgPercent": 88,
+        "rainMm": 4,
+        "windMaxKmh": 17.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=9.7736561&longitude=105.4575636&start_date=2025-07-06&end_date=2025-07-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
     }
   },
   "sources": [
@@ -174,9 +370,91 @@
           "name": "Nexus Sport Events"
         }
       }
+    },
+    {
+      "site": "english-vov-vn",
+      "role": "reference",
+      "url": "https://english.vov.vn/en/sports/vietcombank-mekong-delta-intl-marathon-2025-wraps-up-in-can-tho-post1212843.vov",
+      "lastCheckedAt": "2026-12-25T09:03:33.391Z",
+      "lastChangedAt": "2026-12-25T09:03:33.391Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietcombank Mekong Delta International Marathon 2025",
+          "date": "2025-07-06",
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyen Van Khang",
+              "time": "0:16:31"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyen Thi Kim Cuong",
+              "time": "0:19:39"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Do Duy Thang",
+              "time": "0:34:22"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Le Thi Kim Phuong",
+              "time": "0:42:37"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoang Nguyen Thanh",
+              "time": "1:14:56"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyen Thi Ngoc Lan",
+              "time": "1:25:59"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Edwin Yebei Kiptoo",
+              "time": "2:32:45"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoang Thi Ngoc Hoa",
+              "time": "2:59:25"
+            }
+          ],
+          "note": "VOV post-race report"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1720948/kiptoo-hoa-dominate-ca-n-tho-s-vietcombank-mekong-delta-marathon.html",
+      "lastCheckedAt": "2026-12-25T09:03:33.391Z",
+      "lastChangedAt": "2026-12-25T09:03:33.391Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietcombank Mekong Delta Marathon 2025",
+          "date": "2025-07-06",
+          "participants": {
+            "count": 5000,
+            "quote": "featured about 5,000 local and international runners and runners with disabilities"
+          },
+          "note": "Việt Nam News post-race report"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

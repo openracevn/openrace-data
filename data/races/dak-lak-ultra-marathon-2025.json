@@ -7,18 +7,25 @@
   ],
   "date": "2025-05-24",
   "endDate": "2025-05-25",
-  "mainDate": null,
+  "mainDate": "2025-05-24",
   "seriesId": null,
   "organizerId": "4miles",
   "organizer": "4 Miles & Vietnam Backyard Ultra",
   "coOrganizerIds": [
     "vietnam-backyard-ultra"
   ],
-  "edition": null,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "6.706km",
+      "meters": 6706,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Hồ Ea Cuôr Kăp, hẻm 171 Nguyễn Thái Binh, Hoà Thắng, Buôn Ma Thuột, Dak Lak",
-    "city": null
+    "city": "Buôn Ma Thuột"
   },
   "geo": {
     "lat": 12.6668723,
@@ -138,6 +145,18 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2025-05-24",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 21.6,
+    "temperatureMaxC": 28.9,
+    "humidityAvgPercent": 88,
+    "rainMm": 0.3,
+    "windMaxKmh": 6.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.6668723&longitude=108.1199878&start_date=2025-05-24&end_date=2025-05-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -158,6 +177,52 @@
       ],
       "reason": "organizer cleanup (plan 013): \"4 Miles & Vietnam Backyard Ultra\" packed several bodies into one entity; primary organizer 4miles, co-organizers vietnam-backyard-ultra",
       "at": "2026-09-28T12:41:20.702Z"
+    },
+    "mainDate": {
+      "value": "2025-05-24",
+      "reason": "seller race page (backyard loop of 6706m, \"MÙA 2\") and schedule image https://pix.actiup.net/2025/05/13/1747112191181955/ltsk-update-DL.jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "edition": {
+      "value": 2,
+      "reason": "seller race page (backyard loop of 6706m, \"MÙA 2\") and schedule image https://pix.actiup.net/2025/05/13/1747112191181955/ltsk-update-DL.jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "6.706km",
+          "meters": 6706,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller race page (backyard loop of 6706m, \"MÙA 2\") and schedule image https://pix.actiup.net/2025/05/13/1747112191181955/ltsk-update-DL.jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Hồ Ea Cuôr Kăp, hẻm 171 Nguyễn Thái Binh, Hoà Thắng, Buôn Ma Thuột, Dak Lak",
+        "city": "Buôn Ma Thuột"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-05-24",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 21.6,
+        "temperatureMaxC": 28.9,
+        "humidityAvgPercent": 88,
+        "rainMm": 0.3,
+        "windMaxKmh": 6.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.6668723&longitude=108.1199878&start_date=2025-05-24&end_date=2025-05-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
     }
   },
   "sources": [
@@ -193,5 +258,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

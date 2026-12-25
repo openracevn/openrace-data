@@ -12,10 +12,29 @@
   "organizerId": "great-race-vietnam",
   "organizer": "Great Race Vietnam",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Khu di tích lịch sử quốc gia Pò Hèn - Xã Hải Sơn - Thành Phố Móng Cái - Tỉnh Quảng Ninh - Việt Nam",
-    "city": null
+    "city": "Móng Cái"
   },
   "geo": {
     "lat": 21.6417572,
@@ -113,7 +132,107 @@
       }
     }
   },
-  "prices": [],
+  "prices": [
+    {
+      "distance": "5km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 249000,
+      "from": "2025-04-15",
+      "to": "2025-04-29",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "10km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 349000,
+      "from": "2025-04-15",
+      "to": "2025-04-29",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "21km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 449000,
+      "from": "2025-04-15",
+      "to": "2025-04-29",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "5km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 349000,
+      "from": "2025-04-30",
+      "to": "2025-05-07",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "10km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 449000,
+      "from": "2025-04-30",
+      "to": "2025-05-07",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "21km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 549000,
+      "from": "2025-04-30",
+      "to": "2025-05-07",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "5km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 449000,
+      "from": "2025-05-08",
+      "to": "2025-05-12",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "10km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 549000,
+      "from": "2025-05-08",
+      "to": "2025-05-12",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "21km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 649000,
+      "from": "2025-05-08",
+      "to": "2025-05-12",
+      "inferred": [],
+      "site": "actiup"
+    }
+  ],
   "currency": "VND",
   "registrationStatus": "closed",
   "registrationOpens": null,
@@ -135,6 +254,35 @@
     }
   ],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "5km",
+      "minutes": 180,
+      "sourceUrl": "https://pix.actiup.net/2025/04/14/1744604524280080/Ltsk-MC.png"
+    },
+    {
+      "distance": "10km",
+      "minutes": 180,
+      "sourceUrl": "https://pix.actiup.net/2025/04/14/1744604524280080/Ltsk-MC.png"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://pix.actiup.net/2025/04/14/1744604524280080/Ltsk-MC.png"
+    }
+  ],
+  "weather": {
+    "date": "2025-05-18",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.5,
+    "temperatureMaxC": 29.4,
+    "humidityAvgPercent": 93,
+    "rainMm": 2.8,
+    "windMaxKmh": 11.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.6417572&longitude=107.7626449&start_date=2025-05-18&end_date=2025-05-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +291,180 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller schedule (https://pix.actiup.net/2025/04/14/1744604524280080/Ltsk-MC.png; starts 05:30 and 06:00, all courses close 09:00) and price table (https://pix.actiup.net/2025/04/14/1744603684568030/MCHM25.png)",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "5km",
+          "minutes": 180,
+          "sourceUrl": "https://pix.actiup.net/2025/04/14/1744604524280080/Ltsk-MC.png"
+        },
+        {
+          "distance": "10km",
+          "minutes": 180,
+          "sourceUrl": "https://pix.actiup.net/2025/04/14/1744604524280080/Ltsk-MC.png"
+        },
+        {
+          "distance": "21km",
+          "minutes": 210,
+          "sourceUrl": "https://pix.actiup.net/2025/04/14/1744604524280080/Ltsk-MC.png"
+        }
+      ],
+      "reason": "seller schedule (https://pix.actiup.net/2025/04/14/1744604524280080/Ltsk-MC.png; starts 05:30 and 06:00, all courses close 09:00) and price table (https://pix.actiup.net/2025/04/14/1744603684568030/MCHM25.png)",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "prices": {
+      "value": [
+        {
+          "distance": "5km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 249000,
+          "from": "2025-04-15",
+          "to": "2025-04-29",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "10km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 349000,
+          "from": "2025-04-15",
+          "to": "2025-04-29",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "21km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 449000,
+          "from": "2025-04-15",
+          "to": "2025-04-29",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "5km",
+          "tier": "Regular",
+          "kind": "regular",
+          "audience": null,
+          "price": 349000,
+          "from": "2025-04-30",
+          "to": "2025-05-07",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "10km",
+          "tier": "Regular",
+          "kind": "regular",
+          "audience": null,
+          "price": 449000,
+          "from": "2025-04-30",
+          "to": "2025-05-07",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "21km",
+          "tier": "Regular",
+          "kind": "regular",
+          "audience": null,
+          "price": 549000,
+          "from": "2025-04-30",
+          "to": "2025-05-07",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "5km",
+          "tier": "Late",
+          "kind": "late",
+          "audience": null,
+          "price": 449000,
+          "from": "2025-05-08",
+          "to": "2025-05-12",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "10km",
+          "tier": "Late",
+          "kind": "late",
+          "audience": null,
+          "price": 549000,
+          "from": "2025-05-08",
+          "to": "2025-05-12",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "21km",
+          "tier": "Late",
+          "kind": "late",
+          "audience": null,
+          "price": 649000,
+          "from": "2025-05-08",
+          "to": "2025-05-12",
+          "inferred": [],
+          "site": "actiup"
+        }
+      ],
+      "reason": "seller schedule (https://pix.actiup.net/2025/04/14/1744604524280080/Ltsk-MC.png; starts 05:30 and 06:00, all courses close 09:00) and price table (https://pix.actiup.net/2025/04/14/1744603684568030/MCHM25.png)",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Khu di tích lịch sử quốc gia Pò Hèn - Xã Hải Sơn - Thành Phố Móng Cái - Tỉnh Quảng Ninh - Việt Nam",
+        "city": "Móng Cái"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-05-18",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.5,
+        "temperatureMaxC": 29.4,
+        "humidityAvgPercent": 93,
+        "rainMm": 2.8,
+        "windMaxKmh": 11.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.6417572&longitude=107.7626449&start_date=2025-05-18&end_date=2025-05-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
     }
   },
   "sources": [
@@ -177,5 +499,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

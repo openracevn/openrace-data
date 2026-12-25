@@ -7,15 +7,40 @@
   ],
   "date": "2025-08-02",
   "endDate": "2025-08-03",
-  "mainDate": null,
+  "mainDate": "2025-08-03",
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Quảng trường Khu Du lịch Sun World Bà Đen, Tây Ninh",
-    "city": null
+    "city": "Tây Ninh"
   },
   "geo": {
     "lat": 11.365,
@@ -134,7 +159,94 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 6000,
+    "sourceUrl": "https://en.qdnd.vn/culture-sports/sports/over-6-000-runners-join-baden-mountain-international-marathon-2025-581132",
+    "quote": "attracting more than 6,000 domestic and international runners",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Edwin Yebei Kiptoo",
+      "time": "2:34:55",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1722622/kiptoo-hoa-win-ba-den-mountain-international-marathon.html",
+      "quote": "Kenyan Edwin Yebei Kiptoo"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": "2:58:02",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1722622/kiptoo-hoa-win-ba-den-mountain-international-marathon.html",
+      "quote": "Hoàng Thị Ngọc Hoa continued their winning streak at the Bà Đen Mountain International Marathon 2025"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "1:13:04",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1722622/kiptoo-hoa-win-ba-den-mountain-international-marathon.html",
+      "quote": "Hoàng Nguyên Thanh (1:13.04)"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Ngọc Lan",
+      "time": "1:27:37",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1722622/kiptoo-hoa-win-ba-den-mountain-international-marathon.html",
+      "quote": "Nguyễn Thị Ngọc Lan (1:27.37)"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Le Huu Loc",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://en.qdnd.vn/culture-sports/sports/over-6-000-runners-join-baden-mountain-international-marathon-2025-581132"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Le Thi Kim Phuong",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://en.qdnd.vn/culture-sports/sports/over-6-000-runners-join-baden-mountain-international-marathon-2025-581132"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyen Trung Hieu",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://en.qdnd.vn/culture-sports/sports/over-6-000-runners-join-baden-mountain-international-marathon-2025-581132"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyen Thi Hiep",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://en.qdnd.vn/culture-sports/sports/over-6-000-runners-join-baden-mountain-international-marathon-2025-581132"
+    }
+  ],
+  "weather": {
+    "date": "2025-08-03",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.6,
+    "temperatureMaxC": 30.9,
+    "humidityAvgPercent": 87,
+    "rainMm": 0,
+    "windMaxKmh": 11,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.365&longitude=106.17&start_date=2025-08-03&end_date=2025-08-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +255,70 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:11:21.975Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller schedule on the ActiUp race page: https://pix.actiup.net/2025/04/04/1743734130127923/baden-agenda.jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "edition": {
+      "value": 3,
+      "reason": "Đại biểu Nhân dân, 01/08/2025, \"mùa thứ III\": https://daibieunhandan.vn/hon-6-000-van-dong-vien-tham-du-giai-chay-chuan-quoc-te-tai-nui-ba-den-10381846.html",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "mainDate": {
+      "value": "2025-08-03",
+      "reason": "42km raced on 3 August: https://en.qdnd.vn/culture-sports/sports/over-6-000-runners-join-baden-mountain-international-marathon-2025-581132",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường Khu Du lịch Sun World Bà Đen, Tây Ninh",
+        "city": "Tây Ninh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-08-03",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.6,
+        "temperatureMaxC": 30.9,
+        "humidityAvgPercent": 87,
+        "rainMm": 0,
+        "windMaxKmh": 11,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.365&longitude=106.17&start_date=2025-08-03&end_date=2025-08-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
     }
   },
   "sources": [
@@ -174,9 +350,93 @@
           "name": "Nexus Sport Events"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1722622/kiptoo-hoa-win-ba-den-mountain-international-marathon.html",
+      "lastCheckedAt": "2026-12-25T09:03:33.391Z",
+      "lastChangedAt": "2026-12-25T09:03:33.391Z",
+      "extracted": {
+        "facts": {
+          "name": "Bà Đen Mountain International Marathon 2025",
+          "date": "2025-08-03",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Edwin Yebei Kiptoo",
+              "time": "2:34:55",
+              "quote": "Kenyan Edwin Yebei Kiptoo"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "2:58:02",
+              "quote": "Hoàng Thị Ngọc Hoa continued their winning streak at the Bà Đen Mountain International Marathon 2025"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:13:04",
+              "quote": "Hoàng Nguyên Thanh (1:13.04)"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Ngọc Lan",
+              "time": "1:27:37",
+              "quote": "Nguyễn Thị Ngọc Lan (1:27.37)"
+            }
+          ],
+          "note": "Việt Nam News post-race report"
+        }
+      }
+    },
+    {
+      "site": "en-qdnd-vn",
+      "role": "reference",
+      "url": "https://en.qdnd.vn/culture-sports/sports/over-6-000-runners-join-baden-mountain-international-marathon-2025-581132",
+      "lastCheckedAt": "2026-12-25T09:03:33.391Z",
+      "lastChangedAt": "2026-12-25T09:03:33.391Z",
+      "extracted": {
+        "facts": {
+          "name": "BaDen Mountain International Marathon 2025",
+          "date": "2025-08-03",
+          "participants": {
+            "count": 6000,
+            "quote": "attracting more than 6,000 domestic and international runners"
+          },
+          "winners": [
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Le Huu Loc"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Le Thi Kim Phuong"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyen Trung Hieu"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyen Thi Hiep"
+            }
+          ],
+          "note": "QĐND post-race report"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

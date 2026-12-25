@@ -12,10 +12,35 @@
   "organizerId": "bolt-event",
   "organizer": "BOLT EVENT",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "Olympic",
+      "meters": null,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "Sprint",
+      "meters": null,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "Kids",
+      "meters": null,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "1.5km",
+      "meters": 1500,
+      "type": "open_water_swim",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Bãi biển Bảo Ninh, phường Đồng Hới, tỉnh Quảng Trị",
-    "city": null
+    "city": "Đồng Hới"
   },
   "geo": {
     "lat": 17.4655336,
@@ -135,8 +160,179 @@
     }
   ],
   "participants": null,
+  "winners": [
+    {
+      "distance": "Olympic",
+      "division": "men",
+      "name": "Hoàng Văn Hải",
+      "time": "1:05:04",
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/aqua-warriors-quang-tri-2025-vinh-danh-cac-nha-vo-dich-20250802124839416.htm",
+      "quote": "Hoàng Văn Hải (1 giờ 05 phút 04 giây)"
+    },
+    {
+      "distance": "Olympic",
+      "division": "women",
+      "name": "Nguyễn Thị Kim Cương",
+      "time": "1:14:56",
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/aqua-warriors-quang-tri-2025-vinh-danh-cac-nha-vo-dich-20250802124839416.htm",
+      "quote": "Nguyễn Thị Kim Cương (1 giờ 14 phút 56 giây)"
+    },
+    {
+      "distance": "Sprint",
+      "division": "men",
+      "name": "Vũ Đình Duân",
+      "time": "0:32:58",
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/aqua-warriors-quang-tri-2025-vinh-danh-cac-nha-vo-dich-20250802124839416.htm",
+      "quote": "Vũ Đình Duân (32 phút 58 giây)"
+    },
+    {
+      "distance": "Sprint",
+      "division": "women",
+      "name": "Lê Thị Như Quỳnh",
+      "time": "0:38:14",
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/aqua-warriors-quang-tri-2025-vinh-danh-cac-nha-vo-dich-20250802124839416.htm",
+      "quote": "Lê Thị Như Quỳnh (38 phút 14 giây)"
+    },
+    {
+      "distance": "1.5km",
+      "division": "men",
+      "name": "Võ Minh Tài",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/aqua-warriors-quang-tri-2025-vinh-danh-cac-nha-vo-dich-20250802124839416.htm",
+      "quote": "Võ Minh Tài"
+    },
+    {
+      "distance": "1.5km",
+      "division": "women",
+      "name": "Nguyễn Thu Trang",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/aqua-warriors-quang-tri-2025-vinh-danh-cac-nha-vo-dich-20250802124839416.htm",
+      "quote": "Nguyễn Thu Trang"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "Olympic",
+      "minutes": 165,
+      "sourceUrl": "https://pix.actiup.net/2025/07/02/1751427543182338/COT-(2).jpg"
+    },
+    {
+      "distance": "Sprint",
+      "minutes": 105,
+      "sourceUrl": "https://pix.actiup.net/2025/07/02/1751427543182338/COT-(2).jpg"
+    },
+    {
+      "distance": "Kids",
+      "minutes": 60,
+      "sourceUrl": "https://pix.actiup.net/2025/07/02/1751427543182338/COT-(2).jpg"
+    },
+    {
+      "distance": "1.5km",
+      "minutes": 60,
+      "sourceUrl": "https://pix.actiup.net/2025/07/02/1751427543182338/COT-(2).jpg"
+    }
+  ],
+  "weather": {
+    "date": "2025-08-02",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 29.1,
+    "temperatureMaxC": 33.2,
+    "humidityAvgPercent": 67,
+    "rainMm": 0,
+    "windMaxKmh": 19.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=17.4655336&longitude=106.6441253&start_date=2025-08-02&end_date=2025-08-02&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "Olympic",
+          "meters": null,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "Sprint",
+          "meters": null,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "Kids",
+          "meters": null,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "1.5km",
+          "meters": 1500,
+          "type": "open_water_swim",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller cut-off table (COT) on the ActiUp race page: https://pix.actiup.net/2025/07/02/1751427543182338/COT-(2).jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "Olympic",
+          "minutes": 165,
+          "sourceUrl": "https://pix.actiup.net/2025/07/02/1751427543182338/COT-(2).jpg"
+        },
+        {
+          "distance": "Sprint",
+          "minutes": 105,
+          "sourceUrl": "https://pix.actiup.net/2025/07/02/1751427543182338/COT-(2).jpg"
+        },
+        {
+          "distance": "Kids",
+          "minutes": 60,
+          "sourceUrl": "https://pix.actiup.net/2025/07/02/1751427543182338/COT-(2).jpg"
+        },
+        {
+          "distance": "1.5km",
+          "minutes": 60,
+          "sourceUrl": "https://pix.actiup.net/2025/07/02/1751427543182338/COT-(2).jpg"
+        }
+      ],
+      "reason": "seller cut-off table (COT) on the ActiUp race page: https://pix.actiup.net/2025/07/02/1751427543182338/COT-(2).jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Bãi biển Bảo Ninh, phường Đồng Hới, tỉnh Quảng Trị",
+        "city": "Đồng Hới"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-08-02",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 29.1,
+        "temperatureMaxC": 33.2,
+        "humidityAvgPercent": 67,
+        "rainMm": 0,
+        "windMaxKmh": 19.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=17.4655336&longitude=106.6441253&start_date=2025-08-02&end_date=2025-08-02&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -165,9 +361,65 @@
           "name": "BOLT EVENT"
         }
       }
+    },
+    {
+      "site": "dantri-com-vn",
+      "role": "reference",
+      "url": "https://dantri.com.vn/the-thao/aqua-warriors-quang-tri-2025-vinh-danh-cac-nha-vo-dich-20250802124839416.htm",
+      "lastCheckedAt": "2026-12-25T09:03:33.391Z",
+      "lastChangedAt": "2026-12-25T09:03:33.391Z",
+      "extracted": {
+        "facts": {
+          "name": "Aqua Warriors Quảng Trị 2025",
+          "date": "2025-08-02",
+          "winners": [
+            {
+              "distance": "Olympic",
+              "division": "men",
+              "name": "Hoàng Văn Hải",
+              "quote": "Hoàng Văn Hải (1 giờ 05 phút 04 giây)",
+              "time": "1:05:04"
+            },
+            {
+              "distance": "Olympic",
+              "division": "women",
+              "name": "Nguyễn Thị Kim Cương",
+              "quote": "Nguyễn Thị Kim Cương (1 giờ 14 phút 56 giây)",
+              "time": "1:14:56"
+            },
+            {
+              "distance": "Sprint",
+              "division": "men",
+              "name": "Vũ Đình Duân",
+              "quote": "Vũ Đình Duân (32 phút 58 giây)",
+              "time": "0:32:58"
+            },
+            {
+              "distance": "Sprint",
+              "division": "women",
+              "name": "Lê Thị Như Quỳnh",
+              "quote": "Lê Thị Như Quỳnh (38 phút 14 giây)",
+              "time": "0:38:14"
+            },
+            {
+              "distance": "1.5km",
+              "division": "men",
+              "name": "Võ Minh Tài",
+              "quote": "Võ Minh Tài"
+            },
+            {
+              "distance": "1.5km",
+              "division": "women",
+              "name": "Nguyễn Thu Trang",
+              "quote": "Nguyễn Thu Trang"
+            }
+          ],
+          "note": "Dân trí post-race results, 2/8/2025"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:38:44.701Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

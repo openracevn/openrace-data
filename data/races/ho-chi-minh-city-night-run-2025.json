@@ -7,19 +7,39 @@
   ],
   "date": "2025-05-17",
   "endDate": "2025-05-18",
+  "mainDate": "2025-05-18",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-dau-tu-thuong-mai-dich-vu-unique",
   "organizer": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE",
-  "edition": null,
-  "courses": [],
+  "edition": 4,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Cung Văn hóa Lao động TP. Hồ Chí Minh",
-    "city": null
+    "venue": "Đường Trương Định (Công viên Tao Đàn)",
+    "city": "Hồ Chí Minh"
   },
   "geo": {
-    "lat": 10.7764837,
-    "lng": 106.6925362,
-    "source": "nominatim",
+    "lat": 10.7745218,
+    "lng": 106.6928045,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "79",
@@ -33,80 +53,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1,
-        "minutes": 2,
+        "km": 0.7,
+        "minutes": 1,
         "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1495.1,
-        "minutes": 1133,
+        "km": 1494.9,
+        "minutes": 1137,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 861.8,
-        "minutes": 651,
+        "km": 861.6,
+        "minutes": 654,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 414.9,
-        "minutes": 298,
+        "km": 409.8,
+        "minutes": 313,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 298.5,
-        "minutes": 227,
+        "km": 297.8,
+        "minutes": 228,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 169.3,
-        "minutes": 134,
+        "km": 171,
+        "minutes": 137,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1529.3,
-        "minutes": 1160,
+        "km": 1522.1,
+        "minutes": 1167,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 944.5,
-        "minutes": 725,
+        "km": 944.9,
+        "minutes": 730,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 98,
-        "minutes": 90,
+        "km": 97.2,
+        "minutes": 92,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 620.8,
-        "minutes": 461,
+        "km": 598.1,
+        "minutes": 481,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 357.9,
-        "minutes": 263,
+        "km": 357.6,
+        "minutes": 266,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1803.7,
-        "minutes": 1369,
+        "km": 1833,
+        "minutes": 1372,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1579,
-        "minutes": 1193,
+        "km": 1578.7,
+        "minutes": 1199,
         "method": "road",
         "near": false
       }
@@ -115,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +153,97 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 4000,
+    "sourceUrl": "https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+    "quote": "More than 4,000 international and local runners took part in the fourth marathon edition",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Phạm Ngọc Phan",
+      "time": "1:12:20",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+      "quote": "Phạm Ngọc Phan and Phạm Thị Hồng Lệ are two new champions of the HCM City Night Run Eximbank 2025."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "1:22:43",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+      "quote": "Phạm Ngọc Phan and Phạm Thị Hồng Lệ are two new champions of the HCM City Night Run Eximbank 2025."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Terence Lai",
+      "time": "0:33:36",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+      "quote": "In the 10km classes, Terence Lai (33.36min) and Nguyễn Khánh Ly (40.23) topped"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Khánh Ly",
+      "time": "0:40:23",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+      "quote": "In the 10km classes, Terence Lai (33.36min) and Nguyễn Khánh Ly (40.23) topped"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Văn Khang",
+      "time": "0:16:04",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+      "quote": "In the 5km, top places went to Nguyễn Văn Khang (16.04)"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Ngọc Lan",
+      "time": "0:17:58",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+      "quote": "Nguyễn Thị Ngọc Lan (17.58)"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "5km",
+      "minutes": 60,
+      "sourceUrl": "https://pix.actiup.net/2025/05/07/1746586759792923/actiup_event_description_2831"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://pix.actiup.net/2025/05/07/1746586810944797/actiup_event_description_1871"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://pix.actiup.net/2025/05/07/1746586827794317/actiup_event_description_2024"
+    }
+  ],
+  "weather": {
+    "date": "2025-05-18",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26.2,
+    "temperatureMaxC": 31.8,
+    "humidityAvgPercent": 80,
+    "rainMm": 0,
+    "windMaxKmh": 9.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7745218&longitude=106.6928045&start_date=2025-05-18&end_date=2025-05-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +252,85 @@
       ],
       "reason": "inferred from race name/price-tier text (run); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "mainDate": {
+      "value": "2025-05-18",
+      "reason": "seller route maps (COT, start/finish Truong Dinh Street, \"4th edition\"): https://pix.actiup.net/2025/05/07/1746586759792923/actiup_event_description_2831 https://pix.actiup.net/2025/05/07/1746586810944797/actiup_event_description_1871 https://pix.actiup.net/2025/05/07/1746586827794317/actiup_event_description_2024; Việt Nam News, \"on May 18\": https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "edition": {
+      "value": 4,
+      "reason": "seller route maps (COT, start/finish Truong Dinh Street, \"4th edition\"): https://pix.actiup.net/2025/05/07/1746586759792923/actiup_event_description_2831 https://pix.actiup.net/2025/05/07/1746586810944797/actiup_event_description_1871 https://pix.actiup.net/2025/05/07/1746586827794317/actiup_event_description_2024; Việt Nam News, \"on May 18\": https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller route maps (COT, start/finish Truong Dinh Street, \"4th edition\"): https://pix.actiup.net/2025/05/07/1746586759792923/actiup_event_description_2831 https://pix.actiup.net/2025/05/07/1746586810944797/actiup_event_description_1871 https://pix.actiup.net/2025/05/07/1746586827794317/actiup_event_description_2024; Việt Nam News, \"on May 18\": https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "5km",
+          "minutes": 60,
+          "sourceUrl": "https://pix.actiup.net/2025/05/07/1746586759792923/actiup_event_description_2831"
+        },
+        {
+          "distance": "10km",
+          "minutes": 120,
+          "sourceUrl": "https://pix.actiup.net/2025/05/07/1746586810944797/actiup_event_description_1871"
+        },
+        {
+          "distance": "21km",
+          "minutes": 210,
+          "sourceUrl": "https://pix.actiup.net/2025/05/07/1746586827794317/actiup_event_description_2024"
+        }
+      ],
+      "reason": "seller route maps (COT, start/finish Truong Dinh Street, \"4th edition\"): https://pix.actiup.net/2025/05/07/1746586759792923/actiup_event_description_2831 https://pix.actiup.net/2025/05/07/1746586810944797/actiup_event_description_1871 https://pix.actiup.net/2025/05/07/1746586827794317/actiup_event_description_2024; Việt Nam News, \"on May 18\": https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đường Trương Định (Công viên Tao Đàn)",
+        "city": "Hồ Chí Minh"
+      },
+      "reason": "seller route maps (COT, start/finish Truong Dinh Street, \"4th edition\"): https://pix.actiup.net/2025/05/07/1746586759792923/actiup_event_description_2831 https://pix.actiup.net/2025/05/07/1746586810944797/actiup_event_description_1871 https://pix.actiup.net/2025/05/07/1746586827794317/actiup_event_description_2024; Việt Nam News, \"on May 18\": https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-05-18",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26.2,
+        "temperatureMaxC": 31.8,
+        "humidityAvgPercent": 80,
+        "rainMm": 0,
+        "windMaxKmh": 9.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7745218&longitude=106.6928045&start_date=2025-05-18&end_date=2025-05-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
     }
   },
   "sources": [
@@ -167,9 +362,71 @@
           "name": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1717944/phan-le-win-hcm-city-night-run-eximbank.html",
+      "lastCheckedAt": "2026-12-25T09:03:33.391Z",
+      "lastChangedAt": "2026-12-25T09:03:33.391Z",
+      "extracted": {
+        "facts": {
+          "name": "HCM City Night Run Eximbank 2025",
+          "date": "2025-05-18",
+          "participants": {
+            "count": 4000,
+            "quote": "More than 4,000 international and local runners took part in the fourth marathon edition"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Phạm Ngọc Phan",
+              "time": "1:12:20",
+              "quote": "Phạm Ngọc Phan and Phạm Thị Hồng Lệ are two new champions of the HCM City Night Run Eximbank 2025."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "1:22:43",
+              "quote": "Phạm Ngọc Phan and Phạm Thị Hồng Lệ are two new champions of the HCM City Night Run Eximbank 2025."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Terence Lai",
+              "time": "0:33:36",
+              "quote": "In the 10km classes, Terence Lai (33.36min) and Nguyễn Khánh Ly (40.23) topped"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Khánh Ly",
+              "time": "0:40:23",
+              "quote": "In the 10km classes, Terence Lai (33.36min) and Nguyễn Khánh Ly (40.23) topped"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Văn Khang",
+              "time": "0:16:04",
+              "quote": "In the 5km, top places went to Nguyễn Văn Khang (16.04)"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Ngọc Lan",
+              "time": "0:17:58",
+              "quote": "Nguyễn Thị Ngọc Lan (17.58)"
+            }
+          ],
+          "note": "Việt Nam News post-race report, 19/5/2025"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

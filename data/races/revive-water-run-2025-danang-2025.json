@@ -12,10 +12,23 @@
   "organizerId": "yeah1",
   "organizer": "YeaH1",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "obstacle_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "obstacle_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Công viên Biển Đông, Thành phố Đà Nẵng, Việt Nam",
-    "city": null
+    "city": "Đà Nẵng"
   },
   "geo": {
     "lat": 16.0683513,
@@ -129,8 +142,63 @@
   ],
   "links": [],
   "participants": null,
+  "weather": {
+    "date": "2025-08-09",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 27.8,
+    "temperatureMaxC": 35.9,
+    "humidityAvgPercent": 63,
+    "rainMm": 0,
+    "windMaxKmh": 4.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2025-08-09&end_date=2025-08-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "obstacle_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "obstacle_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller timeline and obstacle stations on the ActiUp race page: https://pix.actiup.net/2025/06/18/1750238301771407/timeline_3005.png",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên Biển Đông, Thành phố Đà Nẵng, Việt Nam",
+        "city": "Đà Nẵng"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-08-09",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 27.8,
+        "temperatureMaxC": 35.9,
+        "humidityAvgPercent": 63,
+        "rainMm": 0,
+        "windMaxKmh": 4.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2025-08-09&end_date=2025-08-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -158,5 +226,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

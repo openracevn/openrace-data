@@ -7,103 +7,139 @@
   ],
   "date": "2025-06-20",
   "endDate": "2025-06-22",
+  "mainDate": "2025-06-22",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-dv-dl-tm-trung-thang",
   "organizer": "CÔNG TY TNHH DV DL - TM TRUNG THẮNG",
-  "edition": null,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "500m",
+      "meters": 500,
+      "type": "open_water_swim",
+      "elevationGain": null
+    },
+    {
+      "label": "1km",
+      "meters": 1000,
+      "type": "open_water_swim",
+      "elevationGain": null
+    },
+    {
+      "label": "2km",
+      "meters": 2000,
+      "type": "open_water_swim",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "open_water_swim",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "open_water_swim",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Nha Trang",
-    "city": null
+    "venue": "Sailing Club Nha Trang",
+    "city": "Nha Trang"
   },
   "geo": {
-    "lat": 12.2388,
-    "lng": 109.1967,
-    "source": "place",
-    "precision": "province",
+    "lat": 12.2339656,
+    "lng": 109.1978692,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "56",
-      "ward": null
+      "ward": "22366"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "56",
+      "district": "568",
+      "ward": "22363"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 317.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 408.5,
+        "minutes": 308,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1040.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1273.2,
+        "minutes": 1010,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 437.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 502.9,
+        "minutes": 401,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 0,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1.3,
+        "minutes": 2,
+        "method": "road",
         "near": true
       },
       "da-lat": {
-        "km": 88.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 137.4,
+        "minutes": 132,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 445.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 574,
+        "minutes": 438,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 993.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1300.4,
+        "minutes": 1040,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 500.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 599.6,
+        "minutes": 478,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 312,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 404.5,
+        "minutes": 318,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 171,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 215.1,
+        "minutes": 180,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 134.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 192.8,
+        "minutes": 182,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1258,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1616.4,
+        "minutes": 1245,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 994.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1357,
+        "minutes": 1072,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +147,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,6 +165,71 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 800,
+    "sourceUrl": "https://news.baokhanhhoa.vn/sports/202506/appealing-sea-star-nha-trang-swimming-race-9884024",
+    "quote": "attracted more than 800 domestic and international participants",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyen Dang Khoa",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://news.baokhanhhoa.vn/sports/202506/appealing-sea-star-nha-trang-swimming-race-9884024",
+      "quote": "Nguyen Dang Khoa, a swimming coach at a swimming club in Ho Chi Minh City, has recently undergone a throat surgery. Managing to take part in Sea Star Nha Trang swimming race 2025 and finally achieved the first prize in 10km distance"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Vo Chi Trung",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://news.baokhanhhoa.vn/sports/202506/appealing-sea-star-nha-trang-swimming-race-9884024",
+      "quote": "Vo Chi Trung (from Ho Chi Minh City), who finished in top 10 at a sea swimming race in Thailand, took the first prize in 5km distance"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "500m",
+      "minutes": 30,
+      "sourceUrl": "https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg"
+    },
+    {
+      "distance": "1km",
+      "minutes": 45,
+      "sourceUrl": "https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg"
+    },
+    {
+      "distance": "2km",
+      "minutes": 90,
+      "sourceUrl": "https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg"
+    },
+    {
+      "distance": "5km",
+      "minutes": 165,
+      "sourceUrl": "https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg"
+    },
+    {
+      "distance": "10km",
+      "minutes": 330,
+      "sourceUrl": "https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg"
+    }
+  ],
+  "weather": {
+    "date": "2025-06-22",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.1,
+    "temperatureMaxC": 32,
+    "humidityAvgPercent": 74,
+    "rainMm": 0,
+    "windMaxKmh": 5.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2339656&longitude=109.1978692&start_date=2025-06-22&end_date=2025-06-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -132,6 +238,107 @@
       ],
       "reason": "inferred from race name/price-tier text (giải bơi); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "500m",
+          "meters": 500,
+          "type": "open_water_swim",
+          "elevationGain": null
+        },
+        {
+          "label": "1km",
+          "meters": 1000,
+          "type": "open_water_swim",
+          "elevationGain": null
+        },
+        {
+          "label": "2km",
+          "meters": 2000,
+          "type": "open_water_swim",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "open_water_swim",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "open_water_swim",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller cut-off table with race days on the ActiUp race page: https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "500m",
+          "minutes": 30,
+          "sourceUrl": "https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg"
+        },
+        {
+          "distance": "1km",
+          "minutes": 45,
+          "sourceUrl": "https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg"
+        },
+        {
+          "distance": "2km",
+          "minutes": 90,
+          "sourceUrl": "https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg"
+        },
+        {
+          "distance": "5km",
+          "minutes": 165,
+          "sourceUrl": "https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg"
+        },
+        {
+          "distance": "10km",
+          "minutes": 330,
+          "sourceUrl": "https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg"
+        }
+      ],
+      "reason": "seller cut-off table with race days on the ActiUp race page: https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "mainDate": {
+      "value": "2025-06-22",
+      "reason": "seller cut-off table with race days on the ActiUp race page: https://pix.actiup.net/2025/04/01/1743491646846913/COT.jpg",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Sailing Club Nha Trang",
+        "city": "Nha Trang"
+      },
+      "reason": "DTiNews, 20/06/2025: https://dtinews.dantri.com.vn/culture-and-sport/over-800-athletes-take-part-in-nha-trang-open-water-race-20250620200047355.htm",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "edition": {
+      "value": 2,
+      "reason": "\"second sedition\" (edition): https://news.baokhanhhoa.vn/sports/202506/appealing-sea-star-nha-trang-swimming-race-9884024",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-06-22",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.1,
+        "temperatureMaxC": 32,
+        "humidityAvgPercent": 74,
+        "rainMm": 0,
+        "windMaxKmh": 5.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2339656&longitude=109.1978692&start_date=2025-06-22&end_date=2025-06-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
     }
   },
   "sources": [
@@ -163,9 +370,41 @@
           "name": "CÔNG TY TNHH DV DL - TM TRUNG THẮNG"
         }
       }
+    },
+    {
+      "site": "news-baokhanhhoa-vn",
+      "role": "reference",
+      "url": "https://news.baokhanhhoa.vn/sports/202506/appealing-sea-star-nha-trang-swimming-race-9884024",
+      "lastCheckedAt": "2026-12-25T09:03:33.391Z",
+      "lastChangedAt": "2026-12-25T09:03:33.391Z",
+      "extracted": {
+        "facts": {
+          "name": "Sea Star Nha Trang swimming race 2025",
+          "date": "2025-06-20",
+          "participants": {
+            "count": 800,
+            "quote": "attracted more than 800 domestic and international participants"
+          },
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Vo Chi Trung",
+              "quote": "Vo Chi Trung (from Ho Chi Minh City), who finished in top 10 at a sea swimming race in Thailand, took the first prize in 5km distance"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyen Dang Khoa",
+              "quote": "Nguyen Dang Khoa, a swimming coach at a swimming club in Ho Chi Minh City, has recently undergone a throat surgery. Managing to take part in Sea Star Nha Trang swimming race 2025 and finally achieved the first prize in 10km distance"
+            }
+          ],
+          "note": "Báo Khánh Hòa post-race report, 25/06/2025"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

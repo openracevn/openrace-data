@@ -7,103 +7,108 @@
   ],
   "date": "2025-07-20",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "aeon-viet-nam",
   "organizer": "AEON Việt Nam",
   "edition": null,
   "courses": [],
   "location": {
-    "venue": "Huế",
-    "city": null
+    "venue": "AEON Huế",
+    "city": "Huế"
   },
   "geo": {
-    "lat": 16.4639321,
-    "lng": 107.5863388,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 16.45409,
+    "lng": 107.6152867,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "46",
-      "ward": null
+      "ward": "19815"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "46",
+      "district": "474",
+      "ward": "19815"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 640.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 941,
+        "minutes": 727,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 539.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 672,
+        "minutes": 538,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 81.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 93.9,
+        "minutes": 85,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 500.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 596.5,
+        "minutes": 475,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 511.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 709.9,
+        "minutes": 594,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 741,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1100.3,
+        "minutes": 856,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 496.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 699.2,
+        "minutes": 567,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 0.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 4,
+        "minutes": 5,
+        "method": "road",
         "near": true
       },
       "vung-tau": {
-        "km": 682.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 975.6,
+        "minutes": 784,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 346.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 404,
+        "minutes": 312,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 425,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 602.4,
+        "minutes": 509,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 761.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1015.2,
+        "minutes": 773,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 501.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 755.9,
+        "minutes": 600,
+        "method": "road",
         "near": false
       }
     }
@@ -123,6 +128,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -130,6 +140,19 @@
     }
   ],
   "links": [],
+  "participants": null,
+  "weather": {
+    "date": "2025-07-20",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26.2,
+    "temperatureMaxC": 27.4,
+    "humidityAvgPercent": 85,
+    "rainMm": 3.3,
+    "windMaxKmh": 8.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.45409&longitude=107.6152867&start_date=2025-07-20&end_date=2025-07-20&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -138,6 +161,30 @@
       ],
       "reason": "inferred from race name/price-tier text (ekiden); no source states an explicit type",
       "at": "2026-09-26T13:10:16.415Z"
+    },
+    "location": {
+      "value": {
+        "venue": "AEON Huế",
+        "city": "Huế"
+      },
+      "reason": "AEON Việt Nam press release, 15/09/2025: https://corp.aeon.com.vn/wp-content/uploads/2025/09/1209_AVN_TCBC_Recap-Ekiden-2025_VIE-Finalize.pdf",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-07-20",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26.2,
+        "temperatureMaxC": 27.4,
+        "humidityAvgPercent": 85,
+        "rainMm": 3.3,
+        "windMaxKmh": 8.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.45409&longitude=107.6152867&start_date=2025-07-20&end_date=2025-07-20&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
     }
   },
   "sources": [
@@ -190,5 +237,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-27T02:15:30.856Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

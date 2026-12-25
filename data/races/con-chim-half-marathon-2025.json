@@ -7,15 +7,46 @@
   ],
   "date": "2025-08-02",
   "endDate": "2025-08-03",
-  "mainDate": null,
+  "mainDate": "2025-08-03",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-stop-and-sports",
   "organizer": "CÔNG TY TNHH STOP AND SPORTS",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "600m",
+      "meters": 600,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "1.2km",
+      "meters": 1200,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Cồn Chim - Xã Phước Sơn, Tuy Phước, Bình Định",
-    "city": null
+    "city": "Bình Định"
   },
   "geo": {
     "lat": 13.8654286,
@@ -129,6 +160,35 @@
   ],
   "links": [],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "5km",
+      "minutes": 75,
+      "sourceUrl": "https://pix.actiup.net/2025/02/20/actiup_event_description_8541"
+    },
+    {
+      "distance": "10km",
+      "minutes": 150,
+      "sourceUrl": "https://pix.actiup.net/2025/02/20/actiup_event_description_8541"
+    },
+    {
+      "distance": "21km",
+      "minutes": 225,
+      "sourceUrl": "https://pix.actiup.net/2025/02/20/actiup_event_description_8541"
+    }
+  ],
+  "weather": {
+    "date": "2025-08-03",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 29.2,
+    "temperatureMaxC": 35.4,
+    "humidityAvgPercent": 60,
+    "rainMm": 0,
+    "windMaxKmh": 24,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=13.8654286&longitude=109.2322433&start_date=2025-08-03&end_date=2025-08-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -137,6 +197,97 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:13:43.247Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "600m",
+          "meters": 600,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "1.2km",
+          "meters": 1200,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller schedule (start and course-close times) and fee table on the ActiUp race page: https://pix.actiup.net/2025/02/20/actiup_event_description_8541",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "5km",
+          "minutes": 75,
+          "sourceUrl": "https://pix.actiup.net/2025/02/20/actiup_event_description_8541"
+        },
+        {
+          "distance": "10km",
+          "minutes": 150,
+          "sourceUrl": "https://pix.actiup.net/2025/02/20/actiup_event_description_8541"
+        },
+        {
+          "distance": "21km",
+          "minutes": 225,
+          "sourceUrl": "https://pix.actiup.net/2025/02/20/actiup_event_description_8541"
+        }
+      ],
+      "reason": "seller schedule (start and course-close times) and fee table on the ActiUp race page: https://pix.actiup.net/2025/02/20/actiup_event_description_8541",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "mainDate": {
+      "value": "2025-08-03",
+      "reason": "seller schedule (start and course-close times) and fee table on the ActiUp race page: https://pix.actiup.net/2025/02/20/actiup_event_description_8541",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "edition": {
+      "value": 1,
+      "reason": "Nhân Dân, 14/02/2025: first time the district holds the race: https://nhandan.vn/to-chuc-giai-chay-ve-tuoi-tho-tai-tuy-phuoc-post860028.html",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Cồn Chim - Xã Phước Sơn, Tuy Phước, Bình Định",
+        "city": "Bình Định"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-08-03",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 29.2,
+        "temperatureMaxC": 35.4,
+        "humidityAvgPercent": 60,
+        "rainMm": 0,
+        "windMaxKmh": 24,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=13.8654286&longitude=109.2322433&start_date=2025-08-03&end_date=2025-08-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
     }
   },
   "sources": [
@@ -167,5 +318,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:03:11.858Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }

@@ -7,19 +7,20 @@
   ],
   "date": "2025-06-15",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "aeon-viet-nam",
   "organizer": "AEON Việt Nam",
   "edition": null,
   "courses": [],
   "location": {
-    "venue": "AEON Hà Nội - Hà Đông",
-    "city": null
+    "venue": "AEON Hà Đông",
+    "city": "Hà Nội"
   },
   "geo": {
     "lat": 20.9894507,
     "lng": 105.7506251,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "01",
@@ -34,79 +35,79 @@
     "fromPlaces": {
       "hcmc": {
         "km": 1497,
-        "minutes": 1144,
+        "minutes": 1148,
         "method": "road",
         "near": false
       },
       "ha-noi": {
         "km": 14.3,
-        "minutes": 19,
+        "minutes": 20,
         "method": "road",
         "near": true
       },
       "da-nang": {
-        "km": 774.6,
-        "minutes": 632,
+        "km": 775.8,
+        "minutes": 635,
         "method": "road",
         "near": false
       },
       "nha-trang": {
         "km": 1278.4,
-        "minutes": 1019,
+        "minutes": 1026,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1405.8,
-        "minutes": 1137,
+        "km": 1391.8,
+        "minutes": 1145,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1607.9,
-        "minutes": 1263,
+        "km": 1608.4,
+        "minutes": 1269,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 118.2,
-        "minutes": 100,
+        "km": 128.3,
+        "minutes": 101,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 672.3,
-        "minutes": 549,
+        "km": 673.6,
+        "minutes": 550,
         "method": "road",
         "near": false
       },
       "vung-tau": {
         "km": 1588,
-        "minutes": 1226,
+        "minutes": 1231,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 1086.3,
-        "minutes": 858,
+        "km": 1085.9,
+        "minutes": 863,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 1283.1,
-        "minutes": 1056,
+        "km": 1284.4,
+        "minutes": 1059,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 315.5,
-        "minutes": 256,
+        "km": 314.6,
+        "minutes": 257,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 173.2,
-        "minutes": 130,
+        "km": 172.9,
+        "minutes": 131,
         "method": "road",
         "near": false
       }
@@ -127,6 +128,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -134,6 +140,19 @@
     }
   ],
   "links": [],
+  "participants": null,
+  "weather": {
+    "date": "2025-06-15",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 27.1,
+    "temperatureMaxC": 32.9,
+    "humidityAvgPercent": 86,
+    "rainMm": 0,
+    "windMaxKmh": 7.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9894507&longitude=105.7506251&start_date=2025-06-15&end_date=2025-06-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -142,6 +161,30 @@
       ],
       "reason": "inferred from race name/price-tier text (ekiden); no source states an explicit type",
       "at": "2026-09-26T13:10:00.189Z"
+    },
+    "location": {
+      "value": {
+        "venue": "AEON Hà Đông",
+        "city": "Hà Nội"
+      },
+      "reason": "AEON Việt Nam press release, 15/09/2025: https://corp.aeon.com.vn/wp-content/uploads/2025/09/1209_AVN_TCBC_Recap-Ekiden-2025_VIE-Finalize.pdf",
+      "at": "2026-12-25T09:03:33.391Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-06-15",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 27.1,
+        "temperatureMaxC": 32.9,
+        "humidityAvgPercent": 86,
+        "rainMm": 0,
+        "windMaxKmh": 7.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9894507&longitude=105.7506251&start_date=2025-06-15&end_date=2025-06-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:03:33.391Z"
     }
   },
   "sources": [
@@ -194,5 +237,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-27T02:15:30.856Z"
+  "updatedAt": "2026-12-25T09:03:33.391Z"
 }
