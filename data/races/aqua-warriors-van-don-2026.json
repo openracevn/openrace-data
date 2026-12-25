@@ -3,23 +3,168 @@
   "slug": "aqua-warriors-van-don-2026",
   "name": "Giải Aqua Warriors Vân Đồn năm 2026",
   "types": [
-    "other"
+    "aquathlon",
+    "open_water_swim"
   ],
   "date": "2026-09-12",
   "endDate": "2026-09-13",
+  "mainDate": null,
   "seriesId": "aqua-warriors-van-don",
   "organizerId": "bolt-event",
   "organizer": "Công ty Cổ phần sự kiện Bolt Event",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "26km",
+      "meters": 26000,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "18km",
+      "meters": 18000,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "11.5km",
+      "meters": 11500,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "5.75km",
+      "meters": 5750,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "2.3km",
+      "meters": 2300,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "1.15km",
+      "meters": 1150,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "3km",
+      "meters": 3000,
+      "type": "open_water_swim",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Bãi biển Vân Đồn",
-    "city": null
+    "city": "Quảng Ninh"
   },
-  "geo": null,
+  "geo": {
+    "lat": 21.0711296,
+    "lng": 107.4209946,
+    "source": "nominatim",
+    "precision": "ward",
+    "current": {
+      "province": "22",
+      "ward": "06994"
+    },
+    "legacy": {
+      "province": "22",
+      "district": "203",
+      "ward": "07015"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 1620.4,
+        "minutes": 1215,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 202.8,
+        "minutes": 139,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 899.2,
+        "minutes": 703,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 1401.8,
+        "minutes": 1089,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 1529.2,
+        "minutes": 1208,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 1731.5,
+        "minutes": 1336,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 97.2,
+        "minutes": 70,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 797,
+        "minutes": 620,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 1711.4,
+        "minutes": 1298,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 1209.8,
+        "minutes": 929,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 1407.8,
+        "minutes": 1127,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 511.1,
+        "minutes": 385,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 45.3,
+        "minutes": 41,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -33,13 +178,185 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://thanhnien.vn/aqua-warriors-van-don-2026-chinh-phuc-duong-dua-but-pha-gioi-han-bung-no-cam-xuc-185260914161114436.htm",
+    "quote": "Hơn 2.000 chiến binh đã đua tranh ở 8 nội dung thi đấu",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "26km",
+      "division": "women",
+      "name": "Nguyễn Thị Kim Cương",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://bongdaplus.vn/the-thao/nhung-nu-chien-binh-toa-sang-tai-aqua-warriors-van-don-2026-5167102609.html",
+      "quote": "cự ly Ultra Aqua Warriors dành cho nữ, Nguyễn Thị Kim Cương đứng thứ nhất"
+    },
+    {
+      "distance": "18km",
+      "division": "women",
+      "name": "Nguyễn Thị Hồng Hạnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://bongdaplus.vn/the-thao/nhung-nu-chien-binh-toa-sang-tai-aqua-warriors-van-don-2026-5167102609.html",
+      "quote": "trong bảng xếp hạng chung cuộc nữ, Nguyễn Thị Hồng Hạnh"
+    },
+    {
+      "distance": "11.5km",
+      "division": "women",
+      "name": "Đỗ Thị Thanh Thảo",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://bongdaplus.vn/the-thao/nhung-nu-chien-binh-toa-sang-tai-aqua-warriors-van-don-2026-5167102609.html",
+      "quote": "Ở nội dung Olympic Aqua Warriors, Đỗ Thị Thanh Thảo là VĐV đứng đầu"
+    },
+    {
+      "distance": "3km",
+      "division": "team",
+      "name": "Nguyễn Triển – Nhật Quang – Hà Trang - Chiến Thắng",
+      "time": "0:56:37",
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/aqua-warriors-van-don-2026-nhung-chien-binh-nhi-va-giai-boi-dong-doi-cung-viet-nen-cau-chuyen-post1875868.tpo",
+      "quote": "Bộ tứ Nguyễn Triển – Nhật Quang – Hà Trang - Chiến Thắng là đội bơi vô địch ở nội dung này"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "26km",
+      "minutes": 420,
+      "sourceUrl": "https://docs.google.com/document/d/1L3btroqM1-702pSfV-tG65UHN59lxX07/edit"
+    },
+    {
+      "distance": "18km",
+      "minutes": 280,
+      "sourceUrl": "https://docs.google.com/document/d/1L3btroqM1-702pSfV-tG65UHN59lxX07/edit"
+    },
+    {
+      "distance": "11.5km",
+      "minutes": 165,
+      "sourceUrl": "https://docs.google.com/document/d/1L3btroqM1-702pSfV-tG65UHN59lxX07/edit"
+    },
+    {
+      "distance": "5.75km",
+      "minutes": 105,
+      "sourceUrl": "https://docs.google.com/document/d/1L3btroqM1-702pSfV-tG65UHN59lxX07/edit"
+    },
+    {
+      "distance": "3km",
+      "minutes": 90,
+      "sourceUrl": "https://docs.google.com/document/d/1L3btroqM1-702pSfV-tG65UHN59lxX07/edit"
+    },
+    {
+      "distance": "2.3km",
+      "minutes": 80,
+      "sourceUrl": "https://docs.google.com/document/d/1L3btroqM1-702pSfV-tG65UHN59lxX07/edit"
+    },
+    {
+      "distance": "1.15km",
+      "minutes": 60,
+      "sourceUrl": "https://docs.google.com/document/d/1L3btroqM1-702pSfV-tG65UHN59lxX07/edit"
+    }
+  ],
+  "weather": {
+    "date": "2026-09-12",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.1,
+    "temperatureMaxC": 28.1,
+    "humidityAvgPercent": 64,
+    "rainMm": 0,
+    "windMaxKmh": 14.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0711296&longitude=107.4209946&start_date=2026-09-12&end_date=2026-09-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
       "value": "bolt-event",
       "reason": "organizer cleanup (plan 013): \"Công ty Cổ phần sự kiện Bolt Event\" is a duplicate or role-text variant of bolt-event",
       "at": "2026-09-28T12:41:20.657Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "26km",
+          "meters": 26000,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "18km",
+          "meters": 18000,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "11.5km",
+          "meters": 11500,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "5.75km",
+          "meters": 5750,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "2.3km",
+          "meters": 2300,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "1.15km",
+          "meters": 1150,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "3km",
+          "meters": 3000,
+          "type": "open_water_swim",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses named Ultra/Full/Olympic/Sprint/Junior/Kids Aqua Warriors, label = swim + run total; source https://docs.google.com/document/d/1L3btroqM1-702pSfV-tG65UHN59lxX07/edit.",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "types": {
+      "value": [
+        "aquathlon",
+        "open_water_swim"
+      ],
+      "reason": "courses named Ultra/Full/Olympic/Sprint/Junior/Kids Aqua Warriors, label = swim + run total; source https://docs.google.com/document/d/1L3btroqM1-702pSfV-tG65UHN59lxX07/edit.",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Bãi biển Vân Đồn",
+        "city": "Quảng Ninh"
+      },
+      "reason": "city filled in: Vân Đồn is in Quảng Ninh, as the other editions say",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-09-12",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.1,
+        "temperatureMaxC": 28.1,
+        "humidityAvgPercent": 64,
+        "rainMm": 0,
+        "windMaxKmh": 14.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0711296&longitude=107.4209946&start_date=2026-09-12&end_date=2026-09-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -71,9 +388,128 @@
           "name": "Công ty Cổ phần sự kiện Bolt Event"
         }
       }
+    },
+    {
+      "site": "thanhnien-vn",
+      "role": "reference",
+      "url": "https://thanhnien.vn/aqua-warriors-van-don-2026-chinh-phuc-duong-dua-but-pha-gioi-han-bung-no-cam-xuc-185260914161114436.htm",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Aqua Warriors Vân Đồn 2026",
+          "date": "2026-09-12",
+          "participants": {
+            "count": 2000,
+            "quote": "Hơn 2.000 chiến binh đã đua tranh ở 8 nội dung thi đấu"
+          },
+          "note": "Thanh Niên post-race article"
+        }
+      }
+    },
+    {
+      "site": "bongdaplus-vn",
+      "role": "reference",
+      "url": "https://bongdaplus.vn/the-thao/nhung-nu-chien-binh-toa-sang-tai-aqua-warriors-van-don-2026-5167102609.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Aqua Warriors Vân Đồn 2026",
+          "date": "2026-09-12",
+          "winners": [
+            {
+              "distance": "26km",
+              "division": "women",
+              "name": "Nguyễn Thị Kim Cương",
+              "quote": "cự ly Ultra Aqua Warriors dành cho nữ, Nguyễn Thị Kim Cương đứng thứ nhất"
+            },
+            {
+              "distance": "18km",
+              "division": "women",
+              "name": "Nguyễn Thị Hồng Hạnh",
+              "quote": "trong bảng xếp hạng chung cuộc nữ, Nguyễn Thị Hồng Hạnh"
+            },
+            {
+              "distance": "11.5km",
+              "division": "women",
+              "name": "Đỗ Thị Thanh Thảo",
+              "quote": "Ở nội dung Olympic Aqua Warriors, Đỗ Thị Thanh Thảo là VĐV đứng đầu"
+            }
+          ],
+          "note": "Bóng Đá Plus post-race article: women's winners"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/aqua-warriors-van-don-2026-nhung-chien-binh-nhi-va-giai-boi-dong-doi-cung-viet-nen-cau-chuyen-post1875868.tpo",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Aqua Warriors Vân Đồn 2026",
+          "date": "2026-09-12",
+          "winners": [
+            {
+              "distance": "3km",
+              "division": "team",
+              "name": "Nguyễn Triển – Nhật Quang – Hà Trang - Chiến Thắng",
+              "quote": "Bộ tứ Nguyễn Triển – Nhật Quang – Hà Trang - Chiến Thắng là đội bơi vô địch ở nội dung này",
+              "time": "0:56:37"
+            }
+          ],
+          "note": "Tiền Phong: team relay result"
+        }
+      }
+    },
+    {
+      "site": "docs-google-com",
+      "role": "reference",
+      "url": "https://docs.google.com/document/d/1L3btroqM1-702pSfV-tG65UHN59lxX07/edit",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Aqua Warriors Vân Đồn 2026",
+          "date": "2026-09-12",
+          "cutoffs": [
+            {
+              "distance": "26km",
+              "minutes": 420
+            },
+            {
+              "distance": "18km",
+              "minutes": 280
+            },
+            {
+              "distance": "11.5km",
+              "minutes": 165
+            },
+            {
+              "distance": "5.75km",
+              "minutes": 105
+            },
+            {
+              "distance": "2.3km",
+              "minutes": 80
+            },
+            {
+              "distance": "1.15km",
+              "minutes": 60
+            },
+            {
+              "distance": "3km",
+              "minutes": 90
+            }
+          ],
+          "note": "organizer's 2026 rules (linked from ActiUp): cut-offs"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.657Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

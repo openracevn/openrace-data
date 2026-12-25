@@ -268,6 +268,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -281,7 +286,82 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 4500,
+    "sourceUrl": "https://tuoitre.vn/hon-4500-nguoi-du-giai-chay-gemadept-tai-phu-my-hung-gop-suc-xay-diem-truong-o-dien-bien-100261025065343959.htm",
+    "quote": "Ngày 25-10, hơn 4.500 người tham gia giải chạy Gemadept Run 2026 tại khu đô thị Phú Mỹ Hưng (TP.HCM)",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Huỳnh Anh Khôi",
+      "time": "1:10:33",
+      "nationality": null,
+      "sourceUrl": "https://qdnd.vn/the-thao/trong-nuoc/giai-chay-tao-nguon-luc-thuc-hien-cong-trinh-diem-truong-mam-non-tai-dien-bien-1061984",
+      "quote": "ở cự ly 21km, về nhất nam là vận động viên Huỳnh Anh Khôi (thành tích 1 giờ 10 phút 33 giây)"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Đoàn Thu Hằng",
+      "time": "1:24:26",
+      "nationality": null,
+      "sourceUrl": "https://qdnd.vn/the-thao/trong-nuoc/giai-chay-tao-nguon-luc-thuc-hien-cong-trinh-diem-truong-mam-non-tai-dien-bien-1061984",
+      "quote": "về nhất nữ là vận động viên Đoàn Thu Hằng (thành tích 1 giờ 24 phút 26 giây)"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lê Hữu Lộc",
+      "time": "0:34:29",
+      "nationality": null,
+      "sourceUrl": "https://qdnd.vn/the-thao/trong-nuoc/giai-chay-tao-nguon-luc-thuc-hien-cong-trinh-diem-truong-mam-non-tai-dien-bien-1061984",
+      "quote": "ở cự ly 10km, về nhất nam là vận động viên Lê Hữu Lộc (thành tích 34 phút 29 giây)"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Thị Ngọc Lan",
+      "time": "0:38:30",
+      "nationality": null,
+      "sourceUrl": "https://qdnd.vn/the-thao/trong-nuoc/giai-chay-tao-nguon-luc-thuc-hien-cong-trinh-diem-truong-mam-non-tai-dien-bien-1061984",
+      "quote": "về nhất nữ là vận động viên Nguyễn Thị Ngọc Lan (thành tích 38 phút 30 giây)"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 240,
+      "sourceUrl": "https://gmdrun.gemadept.com.vn/su-kien/quy-dinh-dieu-le",
+      "quote": "Thời gian kết thúc cuộc đua tối đa là 02h45’-5KM; 03h00’-10KM; 04h00’-21KM tính từ thời điểm bắt đầu cuộc đua."
+    },
+    {
+      "distance": "10km",
+      "minutes": 180,
+      "sourceUrl": "https://gmdrun.gemadept.com.vn/su-kien/quy-dinh-dieu-le",
+      "quote": "Thời gian kết thúc cuộc đua tối đa là 02h45’-5KM; 03h00’-10KM; 04h00’-21KM tính từ thời điểm bắt đầu cuộc đua."
+    },
+    {
+      "distance": "5km",
+      "minutes": 165,
+      "sourceUrl": "https://gmdrun.gemadept.com.vn/su-kien/quy-dinh-dieu-le",
+      "quote": "Thời gian kết thúc cuộc đua tối đa là 02h45’-5KM; 03h00’-10KM; 04h00’-21KM tính từ thời điểm bắt đầu cuộc đua."
+    }
+  ],
+  "weather": {
+    "date": "2026-10-25",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 25.8,
+    "temperatureMaxC": 28.5,
+    "humidityAvgPercent": 90,
+    "rainMm": 0,
+    "windMaxKmh": 4.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7258082&longitude=106.7238126&start_date=2026-10-25&end_date=2026-10-25&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "seriesId": {
@@ -426,6 +506,22 @@
       ],
       "reason": "series: organizer home gmdrun.gemadept.com.vn says 'Mùa giải thứ 5 của Gemadept Run' (2026 season, Hải Phòng + HCMC) and the ActiUp price image reads '5TH EDITION GEMADEPT RUN HO CHI MINH CITY'; earlier HCMC editions gemadept-run-2024 and gemadept-run (2025) are already in series gemadept-run. Prices: organizer's 'Bảng giá vé' for HCMC at https://gmdrun.gemadept.com.vn/su-kien/thong-tin-chung/ (all 4 phases x 3 distances; ActiUp image shows the same phases with 21km sold out in every phase, Late 10km 910.000 / 5km 750.000 match). Group discounts (not tiers): 10-20 runners 5%, 21-50 10%, 51-100 15%, >100 20%, from Early Bird on. Ages: 5km 10+, 10km 12+, 21km 16+ (quy-dinh-dieu-le).",
       "at": "2026-10-13T02:12:57.272Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-10-25",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 25.8,
+        "temperatureMaxC": 28.5,
+        "humidityAvgPercent": 90,
+        "rainMm": 0,
+        "windMaxKmh": 4.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7258082&longitude=106.7238126&start_date=2026-10-25&end_date=2026-10-25&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -659,9 +755,117 @@
           "note": "organizer's own event page (gmdrun.gemadept.com.vn, Thông tin chung): Gemadept Run HCMC, Expo 24.10.2026, Race Day 25.10.2026, 21/10/5KM, 'Bảng giá vé' Super Early Bird 01/06–05/06, Early Bird 06/06–30/06, Regular 01/07–30/09, Late 01/10–11/10"
         }
       }
+    },
+    {
+      "site": "tuoitre-vn",
+      "role": "reference",
+      "url": "https://tuoitre.vn/hon-4500-nguoi-du-giai-chay-gemadept-tai-phu-my-hung-gop-suc-xay-diem-truong-o-dien-bien-100261025065343959.htm",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "GEMADEPT RUN HCMC 2026",
+          "date": "2026-10-25",
+          "participants": {
+            "count": 4500,
+            "quote": "Ngày 25-10, hơn 4.500 người tham gia giải chạy Gemadept Run 2026 tại khu đô thị Phú Mỹ Hưng (TP.HCM)"
+          },
+          "note": "newspaper recap: HCMC runner count"
+        }
+      }
+    },
+    {
+      "site": "qdnd-vn",
+      "role": "reference",
+      "url": "https://qdnd.vn/the-thao/trong-nuoc/giai-chay-tao-nguon-luc-thuc-hien-cong-trinh-diem-truong-mam-non-tai-dien-bien-1061984",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "GEMADEPT RUN HCMC 2026",
+          "date": "2026-10-25",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi",
+              "time": "1:10:33",
+              "quote": "ở cự ly 21km, về nhất nam là vận động viên Huỳnh Anh Khôi (thành tích 1 giờ 10 phút 33 giây)"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "time": "1:24:26",
+              "quote": "về nhất nữ là vận động viên Đoàn Thu Hằng (thành tích 1 giờ 24 phút 26 giây)"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lê Hữu Lộc",
+              "time": "0:34:29",
+              "quote": "ở cự ly 10km, về nhất nam là vận động viên Lê Hữu Lộc (thành tích 34 phút 29 giây)"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Thị Ngọc Lan",
+              "time": "0:38:30",
+              "quote": "về nhất nữ là vận động viên Nguyễn Thị Ngọc Lan (thành tích 38 phút 30 giây)"
+            }
+          ],
+          "note": "newspaper recap: winners and times"
+        }
+      }
+    },
+    {
+      "site": "gemadept-run",
+      "role": "reference",
+      "url": "https://gmdrun.gemadept.com.vn/su-kien/quy-dinh-dieu-le",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "GEMADEPT RUN HCMC 2026",
+          "date": "2026-10-25",
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 165,
+              "quote": "Thời gian kết thúc cuộc đua tối đa là 02h45’-5KM; 03h00’-10KM; 04h00’-21KM tính từ thời điểm bắt đầu cuộc đua."
+            },
+            {
+              "distance": "10km",
+              "minutes": 180,
+              "quote": "Thời gian kết thúc cuộc đua tối đa là 02h45’-5KM; 03h00’-10KM; 04h00’-21KM tính từ thời điểm bắt đầu cuộc đua."
+            },
+            {
+              "distance": "21km",
+              "minutes": 240,
+              "quote": "Thời gian kết thúc cuộc đua tối đa là 02h45’-5KM; 03h00’-10KM; 04h00’-21KM tính từ thời điểm bắt đầu cuộc đua."
+            }
+          ],
+          "note": "organizer's 2026 rules: time limits"
+        }
+      }
+    },
+    {
+      "site": "sportstats-one",
+      "role": "reference",
+      "url": "https://sportstats.one/event/gemadept-run",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "GEMADEPT RUN HCMC 2026",
+          "date": "2026-10-25",
+          "startTime": "03:30",
+          "note": "timing company's event page: first start"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-10-22T21:01:39.571Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

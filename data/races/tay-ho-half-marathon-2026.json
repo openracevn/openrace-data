@@ -7,11 +7,31 @@
   ],
   "date": "2026-04-10",
   "endDate": "2026-04-12",
+  "mainDate": null,
   "seriesId": "tay-ho-half-marathon",
   "organizerId": "vrace-cong-ty-co-phan-vu-media",
   "organizer": "VRace (Công ty Cổ phần Vũ Media)",
-  "edition": null,
-  "courses": [],
+  "edition": 6,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "15km",
+      "meters": 15000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Không gian văn hóa sáng tạo Tây Hồ (phố đi bộ Trịnh Công Sơn trước đây), Tây Hồ, Hà Nội",
     "city": null
@@ -115,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +153,100 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 10000,
+    "sourceUrl": "https://vietnamnews.vn/sports/1779410/iconic-west-lake-run-boosts-ha-noi-s-sporting-appeal.html",
+    "quote": "among more than 10,000 runners competing",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Trung Cường",
+      "time": "1:12:35",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1779410/iconic-west-lake-run-boosts-ha-noi-s-sporting-appeal.html",
+      "quote": "Nguyễn Thị Oanh and Nguyễn Trung Cường had no worthy rivals in the Tay Ho Half Marathon 2026"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": "1:18:26",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1779410/iconic-west-lake-run-boosts-ha-noi-s-sporting-appeal.html",
+      "quote": "Nguyễn Thị Oanh and Nguyễn Trung Cường had no worthy rivals in the Tay Ho Half Marathon 2026"
+    },
+    {
+      "distance": "15km",
+      "division": "men",
+      "name": "Hoàng Viết Vĩ Ly",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1779410/iconic-west-lake-run-boosts-ha-noi-s-sporting-appeal.html",
+      "quote": "In the 15km, Hoàng Viết Vĩ Ly and Đồng Thị Mộng Thơ were the men's and women's champions"
+    },
+    {
+      "distance": "15km",
+      "division": "women",
+      "name": "Đồng Thị Mộng Thơ",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1779410/iconic-west-lake-run-boosts-ha-noi-s-sporting-appeal.html",
+      "quote": "In the 15km, Hoàng Viết Vĩ Ly and Đồng Thị Mộng Thơ were the men's and women's champions"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Tẩn Láo Lở",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1779410/iconic-west-lake-run-boosts-ha-noi-s-sporting-appeal.html",
+      "quote": "Tẩn Láo Lở and Phạm Thị Bạn won the men's and women's 5km."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Phạm Thị Bạn",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1779410/iconic-west-lake-run-boosts-ha-noi-s-sporting-appeal.html",
+      "quote": "Tẩn Láo Lở and Phạm Thị Bạn won the men's and women's 5km."
+    }
+  ],
+  "courseRecords": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "time": "1:06:18",
+      "holder": "Nguyễn Trung Cường",
+      "year": 2025,
+      "sourceUrl": "https://vietnamnews.vn/sports/1779180/tay-ho-half-marathon-2026-powered-by-bim-group.html",
+      "quote": "Last year, Nguyễn Trung Cường won the men's 21km category with his result the current record of the tournament"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "time": "1:15:44",
+      "holder": null,
+      "year": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1779180/tay-ho-half-marathon-2026-powered-by-bim-group.html",
+      "quote": "The two milestones to beat are 1hr 6.18min in the men's side and 1:15.44 in the women's."
+    }
+  ],
+  "weather": {
+    "date": "2026-04-10",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.3,
+    "temperatureMaxC": 31.3,
+    "humidityAvgPercent": 86,
+    "rainMm": 0,
+    "windMaxKmh": 6.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0627805&longitude=105.8184637&start_date=2026-04-10&end_date=2026-04-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +255,22 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-04-10",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.3,
+        "temperatureMaxC": 31.3,
+        "humidityAvgPercent": 86,
+        "rainMm": 0,
+        "windMaxKmh": 6.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0627805&longitude=105.8184637&start_date=2026-04-10&end_date=2026-04-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -167,9 +302,126 @@
           "name": "VRace (Công ty Cổ phần Vũ Media)"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1779180/tay-ho-half-marathon-2026-powered-by-bim-group.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Tay Ho Half Marathon 2026",
+          "date": "2026-04-12",
+          "distances": [
+            "5km",
+            "15km",
+            "21km"
+          ],
+          "edition": 6,
+          "courseRecords": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "time": "1:06:18",
+              "holder": "Nguyễn Trung Cường",
+              "year": 2025,
+              "quote": "Last year, Nguyễn Trung Cường won the men's 21km category with his result the current record of the tournament"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "time": "1:15:44",
+              "quote": "The two milestones to beat are 1hr 6.18min in the men's side and 1:15.44 in the women's."
+            }
+          ],
+          "note": "pre-race article: sixth edition, distances, records to beat"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1779410/iconic-west-lake-run-boosts-ha-noi-s-sporting-appeal.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Tay Ho Half Marathon 2026",
+          "date": "2026-04-12",
+          "participants": {
+            "count": 10000,
+            "quote": "among more than 10,000 runners competing"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "time": "1:12:35",
+              "quote": "Nguyễn Thị Oanh and Nguyễn Trung Cường had no worthy rivals in the Tay Ho Half Marathon 2026"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "time": "1:18:26",
+              "quote": "Nguyễn Thị Oanh and Nguyễn Trung Cường had no worthy rivals in the Tay Ho Half Marathon 2026"
+            },
+            {
+              "distance": "15km",
+              "division": "men",
+              "name": "Hoàng Viết Vĩ Ly",
+              "quote": "In the 15km, Hoàng Viết Vĩ Ly and Đồng Thị Mộng Thơ were the men's and women's champions"
+            },
+            {
+              "distance": "15km",
+              "division": "women",
+              "name": "Đồng Thị Mộng Thơ",
+              "quote": "In the 15km, Hoàng Viết Vĩ Ly and Đồng Thị Mộng Thơ were the men's and women's champions"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Tẩn Láo Lở",
+              "quote": "Tẩn Láo Lở and Phạm Thị Bạn won the men's and women's 5km."
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Phạm Thị Bạn",
+              "quote": "Tẩn Láo Lở and Phạm Thị Bạn won the men's and women's 5km."
+            }
+          ],
+          "note": "post-race recap (it says 10km where other pages say 15km, distances not taken)"
+        }
+      }
+    },
+    {
+      "site": "en-baobacninhtv-vn",
+      "role": "reference",
+      "url": "https://en.baobacninhtv.vn/nguyen-thi-oanh-wins-tay-ho-half-marathon-2026-postid443257.bbg",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Tay Ho Half Marathon 2026",
+          "date": "2026-04-12",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "time": "1:12:36",
+              "quote": "Nguyen Trung Cuong secured first place with a time of 1 hour 12 minutes 36 seconds"
+            }
+          ],
+          "note": "second recap: men 21km time 1:12:36"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

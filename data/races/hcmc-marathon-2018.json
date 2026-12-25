@@ -145,6 +145,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -153,7 +158,41 @@
     "quote": "8.500 người tham gia Marathon TP.HCM 2018",
     "confidence": "medium"
   },
-  "flags": [],
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Nguyễn Quốc Dũng",
+      "time": "2:42:55",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://tdtt.gov.vn/the-thao-trong-nuoc/id/21214/soi-dong-giai-marathon-hcmc-2018",
+      "quote": "VĐV Nguyễn Quốc Dũng của Việt Nam đã về nhất với thành tích 2h42’55” khi chinh phục đường chạy 42km chuyên nghiệp."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "3:08:39",
+      "nationality": null,
+      "sourceUrl": "https://tdtt.gov.vn/the-thao-trong-nuoc/id/21214/soi-dong-giai-marathon-hcmc-2018",
+      "quote": "VĐV Phạm Thị Hồng Lệ đoạt giải nhất hệ chuyên nghiệp 42km với thành tích 3h08’39”."
+    }
+  ],
+  "weather": {
+    "date": "2018-01-14",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.3,
+    "temperatureMaxC": 26.8,
+    "humidityAvgPercent": 62,
+    "rainMm": 0,
+    "windMaxKmh": 9.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7411061&longitude=106.7213432&start_date=2018-01-14&end_date=2018-01-14&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 42km men: tdtt-gov-vn Nguyễn Quốc Dũng 2:42:55; vietnamnews-vn Ngô Dũng"
+  ],
   "overrides": {
     "organizerId": {
       "value": "pulse-active",
@@ -167,6 +206,22 @@
       ],
       "reason": "news.tuoitre.vn 'over 8000 join intl marathon event in ho chi minh city' (5th edition): 'annual event jointly organized by the Ho Chi Minh City Athletics Federation and Pulse Active ... in association with the municipal Department of Culture and Sports'; saigoneer.com 2018-01-09: 'This marathon is brought to you by Pulse Active, endorsed by the HCMC Department of Culture and Sports, and supported by the Association of Athletics Federations in HCMC'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2018-01-14",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.3,
+        "temperatureMaxC": 26.8,
+        "humidityAvgPercent": 62,
+        "rainMm": 0,
+        "windMaxKmh": 9.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7411061&longitude=106.7213432&start_date=2018-01-14&end_date=2018-01-14&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -174,26 +229,43 @@
       "site": "tdtt-gov-vn",
       "role": "reference",
       "url": "https://tdtt.gov.vn/the-thao-trong-nuoc/id/21214/soi-dong-giai-marathon-hcmc-2018",
-      "lastCheckedAt": "2026-09-28T16:42:40.823Z",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
       "lastChangedAt": "2026-09-28T16:42:40.823Z",
       "extracted": {
         "facts": {
           "name": "HCMC Marathon 2018",
           "date": "2018-01-14",
-          "edition": 5,
+          "venue": "Phú Mỹ Hưng, Quận 7",
+          "city": "TP.HCM",
+          "organizer": "Pulse Active",
+          "types": [
+            "road_run"
+          ],
           "distances": [
             "42km",
             "21km",
             "10km",
             "5km"
           ],
-          "venue": "Phú Mỹ Hưng, Quận 7",
-          "types": [
-            "road_run"
+          "edition": 5,
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Nguyễn Quốc Dũng",
+              "time": "2:42:55",
+              "nationality": "Vietnam",
+              "quote": "VĐV Nguyễn Quốc Dũng của Việt Nam đã về nhất với thành tích 2h42’55” khi chinh phục đường chạy 42km chuyên nghiệp."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "3:08:39",
+              "quote": "VĐV Phạm Thị Hồng Lệ đoạt giải nhất hệ chuyên nghiệp 42km với thành tích 3h08’39”."
+            }
           ],
-          "organizer": "Pulse Active",
-          "city": "TP.HCM",
-          "note": "Cục TDTT recap: Giải Marathon TP.HCM (HCMC Run) lần thứ 5 - 2018 held 14/1 at Phú Mỹ Hưng, 42/21/10/5km. race-research HCMC Marathon series history."
+          "note": "Cục TDTT recap: lần thứ 5, professional 42km winners"
         }
       }
     },
@@ -215,9 +287,31 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/421145/dung-le-win-hcm-city-marathon-race.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "HCMC Marathon 2018",
+          "date": "2018-01-14",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Ngô Dũng",
+              "quote": "Vietnamese Ngô Dũng won the men’s professional 42km category, with a time of 2hr 42min"
+            }
+          ],
+          "note": "race recap: names the men's winner differently"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-28T16:42:40.823Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

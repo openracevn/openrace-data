@@ -137,6 +137,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -145,6 +150,80 @@
     "quote": "11.000 người chạy khai xuân tại HCMC Marathon 2024",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Robert Hudson",
+      "time": "2:33:33",
+      "nationality": "United Kingdom",
+      "sourceUrl": "https://vietnamnews.vn/sports/1639244/hudson-le-wins-hcm-city-s-first-marathon-of-2024.html",
+      "quote": "Robert Hudson and Phạm Thị Hồng Lệ won the 11th HCM City Marathon"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "2:57:55",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1639244/hudson-le-wins-hcm-city-s-first-marathon-of-2024.html",
+      "quote": "Phạm Thị Hồng Lệ who retired from the national team earlier this month, crossed the women's 42km finish line in first place with a time of 2:57.55."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Phạm Ngọc Phan",
+      "time": "1:12:13",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1639244/hudson-le-wins-hcm-city-s-first-marathon-of-2024.html",
+      "quote": "The winners of the 21km categories were Phạm Ngọc Phan (1:12.13) in the men's race"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lê Thị Yến Như",
+      "time": "1:24:41",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1639244/hudson-le-wins-hcm-city-s-first-marathon-of-2024.html",
+      "quote": "and Lê Thị Yến Như (1:24.41) in the women's."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lý Phi Hải",
+      "time": "0:34:59",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1639244/hudson-le-wins-hcm-city-s-first-marathon-of-2024.html",
+      "quote": "Lý Phi Hải (34.59min) and Lê Thị Kim Phượng (39.48) topped the men's and women's 10km"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Lê Thị Kim Phượng",
+      "time": "0:39:48",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1639244/hudson-le-wins-hcm-city-s-first-marathon-of-2024.html",
+      "quote": "Lý Phi Hải (34.59min) and Lê Thị Kim Phượng (39.48) topped the men's and women's 10km"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Chí Kiên",
+      "time": "0:16:11",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1639244/hudson-le-wins-hcm-city-s-first-marathon-of-2024.html",
+      "quote": "Nguyễn Chí Kiên (16.11) and Fushia Emily Clayton (20.07) secured men's and women's 5km titles."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Fushia Emily Clayton",
+      "time": "0:20:07",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1639244/hudson-le-wins-hcm-city-s-first-marathon-of-2024.html",
+      "quote": "Nguyễn Chí Kiên (16.11) and Fushia Emily Clayton (20.07) secured men's and women's 5km titles."
+    }
+  ],
   "flags": [],
   "overrides": {
     "organizerId": {
@@ -199,9 +278,82 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1639244/hudson-le-wins-hcm-city-s-first-marathon-of-2024.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "HCMC Marathon 2024",
+          "date": "2024-01-14",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Robert Hudson",
+              "time": "2:33:33",
+              "nationality": "United Kingdom",
+              "quote": "Robert Hudson and Phạm Thị Hồng Lệ won the 11th HCM City Marathon"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "2:57:55",
+              "quote": "Phạm Thị Hồng Lệ who retired from the national team earlier this month, crossed the women's 42km finish line in first place with a time of 2:57.55."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Phạm Ngọc Phan",
+              "time": "1:12:13",
+              "quote": "The winners of the 21km categories were Phạm Ngọc Phan (1:12.13) in the men's race"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lê Thị Yến Như",
+              "time": "1:24:41",
+              "quote": "and Lê Thị Yến Như (1:24.41) in the women's."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lý Phi Hải",
+              "time": "0:34:59",
+              "quote": "Lý Phi Hải (34.59min) and Lê Thị Kim Phượng (39.48) topped the men's and women's 10km"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Lê Thị Kim Phượng",
+              "time": "0:39:48",
+              "quote": "Lý Phi Hải (34.59min) and Lê Thị Kim Phượng (39.48) topped the men's and women's 10km"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Chí Kiên",
+              "time": "0:16:11",
+              "quote": "Nguyễn Chí Kiên (16.11) and Fushia Emily Clayton (20.07) secured men's and women's 5km titles."
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Fushia Emily Clayton",
+              "time": "0:20:07",
+              "quote": "Nguyễn Chí Kiên (16.11) and Fushia Emily Clayton (20.07) secured men's and women's 5km titles."
+            }
+          ],
+          "note": "Viet Nam News: winners of the 11th edition"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-28T16:39:03.028Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

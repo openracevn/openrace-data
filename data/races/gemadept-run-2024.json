@@ -7,11 +7,25 @@
   ],
   "date": "2024-10-24",
   "endDate": "2024-10-27",
+  "mainDate": "2024-10-27",
   "seriesId": "gemadept-run",
   "organizerId": "gemadept",
   "organizer": "GEMADEPT",
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Khu Đô Thị Sala, TP. Thủ Đức",
     "city": null
@@ -115,6 +129,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -133,6 +152,38 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 4000,
+    "sourceUrl": "https://baodautu.vn/4000-van-dong-vien-tham-du-giai-gemadept-run-2024-d228459.html",
+    "quote": "Giải chạy năm nay đã thu hút sự tham gia của gần 4.000 vận động viên",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "10km",
+      "minutes": 150,
+      "sourceUrl": "https://web.archive.org/web/20240908195125id_/https://gmdrun.gemadept.com.vn/su-kien/quy-dinh-dieu-le",
+      "quote": "Thời gian kết thúc cuộc đua tối đa là một 01h30’ / 5KM & 02h30’ / 10KM tính từ thời điểm người chạy cuối cùng vượt qua vạch xuất phát."
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://web.archive.org/web/20240908195125id_/https://gmdrun.gemadept.com.vn/su-kien/quy-dinh-dieu-le",
+      "quote": "Thời gian kết thúc cuộc đua tối đa là một 01h30’ / 5KM & 02h30’ / 10KM tính từ thời điểm người chạy cuối cùng vượt qua vạch xuất phát."
+    }
+  ],
+  "weather": {
+    "date": "2024-10-27",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.1,
+    "temperatureMaxC": 25.9,
+    "humidityAvgPercent": 91,
+    "rainMm": 6.3,
+    "windMaxKmh": 12.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8204691&longitude=106.8139074&start_date=2024-10-27&end_date=2024-10-27&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -141,6 +192,27 @@
       ],
       "reason": "inferred from race name/price-tier text (run); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "mainDate": {
+      "value": "2024-10-27",
+      "reason": "baodautu.vn and tinnhanhchungkhoan.vn both report the race on the morning of 27/10; the stored days also cover the lead-up",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-10-27",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.1,
+        "temperatureMaxC": 25.9,
+        "humidityAvgPercent": 91,
+        "rainMm": 6.3,
+        "windMaxKmh": 12.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8204691&longitude=106.8139074&start_date=2024-10-27&end_date=2024-10-27&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -176,9 +248,59 @@
           "name": "GEMADEPT"
         }
       }
+    },
+    {
+      "site": "baodautu-vn",
+      "role": "reference",
+      "url": "https://baodautu.vn/4000-van-dong-vien-tham-du-giai-gemadept-run-2024-d228459.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "GEMADEPT RUN 2024",
+          "date": "2024-10-27",
+          "edition": 3,
+          "distances": [
+            "5km",
+            "10km"
+          ],
+          "startTime": "05:30",
+          "participants": {
+            "count": 4000,
+            "quote": "Giải chạy năm nay đã thu hút sự tham gia của gần 4.000 vận động viên"
+          },
+          "note": "newspaper recap: 3rd edition, runner count, start time"
+        }
+      }
+    },
+    {
+      "site": "gemadept-run",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20240908195125id_/https://gmdrun.gemadept.com.vn/su-kien/quy-dinh-dieu-le",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "GEMADEPT RUN 2024",
+          "date": "2024-10-27",
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 90,
+              "quote": "Thời gian kết thúc cuộc đua tối đa là một 01h30’ / 5KM & 02h30’ / 10KM tính từ thời điểm người chạy cuối cùng vượt qua vạch xuất phát."
+            },
+            {
+              "distance": "10km",
+              "minutes": 150,
+              "quote": "Thời gian kết thúc cuộc đua tối đa là một 01h30’ / 5KM & 02h30’ / 10KM tính từ thời điểm người chạy cuối cùng vượt qua vạch xuất phát."
+            }
+          ],
+          "note": "Wayback of the organizer's 2024 rules: time limits"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

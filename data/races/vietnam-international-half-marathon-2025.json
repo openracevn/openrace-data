@@ -12,7 +12,26 @@
   "organizerId": "lien-doan-dien-kinh-viet-nam",
   "organizer": "Liên Đoàn Điền Kinh Việt Nam",
   "edition": 3,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Hồ Hoàn Kiếm, Quận Hoàn Kiếm, Hà Nội",
     "city": null
@@ -116,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -129,8 +153,77 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://baolaocai.vn/nguyen-thi-oanh-lan-thu-hai-pha-ky-luc-quoc-gia-21km-post395591.html",
+    "quote": "5.000 vận động viên đã tham gia giải.",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Trung Cường",
+      "time": "1:09:44",
+      "nationality": null,
+      "sourceUrl": "https://baolaocai.vn/nguyen-thi-oanh-lan-thu-hai-pha-ky-luc-quoc-gia-21km-post395591.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": "1:13:22",
+      "nationality": null,
+      "sourceUrl": "https://baolaocai.vn/nguyen-thi-oanh-lan-thu-hai-pha-ky-luc-quoc-gia-21km-post395591.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lương Đức Phước",
+      "time": "0:32:43",
+      "nationality": null,
+      "sourceUrl": "https://vietnammarathon.com/vietnam-international-half-marathon-2025-oanh-in-lai-pha-ky-luc-quoc-gia"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "0:35:27",
+      "nationality": null,
+      "sourceUrl": "https://vietnammarathon.com/vietnam-international-half-marathon-2025-oanh-in-lai-pha-ky-luc-quoc-gia"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lê Văn Thao",
+      "time": "0:15:11",
+      "nationality": null,
+      "sourceUrl": "https://vietnammarathon.com/vietnam-international-half-marathon-2025-oanh-in-lai-pha-ky-luc-quoc-gia"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Bùi Thị Thu Hà",
+      "time": "0:16:48",
+      "nationality": null,
+      "sourceUrl": "https://vietnammarathon.com/vietnam-international-half-marathon-2025-oanh-in-lai-pha-ky-luc-quoc-gia"
+    }
+  ],
+  "weather": {
+    "date": "2025-01-01",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 13.5,
+    "temperatureMaxC": 19.5,
+    "humidityAvgPercent": 85,
+    "rainMm": 0,
+    "windMaxKmh": 6.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.024432&longitude=105.8548261&start_date=2025-01-01&end_date=2025-01-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "sources disagree on race day: actiup 2026-01-01, baolaocai-vn 2025-01-01, vietnamnews-vn 2025-01-01, vietnammarathon-com 2025-01-01"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -148,6 +241,22 @@
       "value": 3,
       "reason": "baolaocai.vn/nguyen-thi-oanh-lan-thu-hai-pha-ky-luc-quoc-gia-21km-post395591.html: 'trong năm thứ 3 tổ chức, Giải bán Marathon quốc tế Việt Nam 2025'",
       "at": "2026-11-19T10:28:22.617Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-01-01",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 13.5,
+        "temperatureMaxC": 19.5,
+        "humidityAvgPercent": 85,
+        "rainMm": 0,
+        "windMaxKmh": 6.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.024432&longitude=105.8548261&start_date=2025-01-01&end_date=2025-01-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -178,9 +287,108 @@
           "name": "Liên Đoàn Điền Kinh Việt Nam"
         }
       }
+    },
+    {
+      "site": "baolaocai-vn",
+      "role": "reference",
+      "url": "https://baolaocai.vn/nguyen-thi-oanh-lan-thu-hai-pha-ky-luc-quoc-gia-21km-post395591.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Bán Marathon Quốc Tế Việt Nam 2025 tài trợ bởi Herbalife",
+          "date": "2025-01-01",
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "participants": {
+            "count": 5000,
+            "quote": "5.000 vận động viên đã tham gia giải."
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "time": "1:09:44"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "time": "1:13:22"
+            }
+          ],
+          "note": "post-race report of the 2025 race"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1689986/oanh-continues-to-set-national-running-record.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Bán Marathon Quốc Tế Việt Nam 2025 tài trợ bởi Herbalife",
+          "date": "2025-01-01",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "time": "1:13:13"
+            }
+          ],
+          "note": "another time for the 2025 women's half"
+        }
+      }
+    },
+    {
+      "site": "vietnammarathon-com",
+      "role": "reference",
+      "url": "https://vietnammarathon.com/vietnam-international-half-marathon-2025-oanh-in-lai-pha-ky-luc-quoc-gia",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Bán Marathon Quốc Tế Việt Nam 2025 tài trợ bởi Herbalife",
+          "date": "2025-01-01",
+          "winners": [
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lương Đức Phước",
+              "time": "0:32:43"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "0:35:27"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lê Văn Thao",
+              "time": "0:15:11"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Bùi Thị Thu Hà",
+              "time": "0:16:48"
+            }
+          ],
+          "note": "post-race report with the 10km and 5km winners"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "conflicting",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:28:22.617Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

@@ -11,7 +11,7 @@
   "seriesId": "halong-bay-heritage-marathon",
   "organizerId": "cong-ty-dha-viet-nam",
   "organizer": "Công ty DHA Việt Nam",
-  "edition": null,
+  "edition": 6,
   "courses": [
     {
       "label": "5km",
@@ -522,6 +522,11 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -529,6 +534,84 @@
     "sourceUrl": "https://nhandan.vn/nhip-song-the-thao/hon-2-500-nguoi-tham-gia-giai-marathon-quoc-te-di-san-vinh-ha-long-625359/",
     "quote": "Hơn 2.500 người tham gia Giải Marathon quốc tế Di sản vịnh Hạ Long",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Ha Van Nhat",
+      "time": "2:53:05",
+      "nationality": null,
+      "sourceUrl": "https://web.archive.org/web/20210124204411/http://halongmarathon.com/1152/announcement-final-results-updated.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Pham Nguyen To Phuong",
+      "time": "4:21:03",
+      "nationality": null,
+      "sourceUrl": "https://web.archive.org/web/20210124204411/http://halongmarathon.com/1152/announcement-final-results-updated.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Le Trung Duc",
+      "time": "1:16:00",
+      "nationality": null,
+      "sourceUrl": "https://web.archive.org/web/20210124204411/http://halongmarathon.com/1152/announcement-final-results-updated.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Doan Thu Hang",
+      "time": "1:28:56",
+      "nationality": null,
+      "sourceUrl": "https://web.archive.org/web/20210124204411/http://halongmarathon.com/1152/announcement-final-results-updated.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyen Van Lai",
+      "time": "0:34:54",
+      "nationality": null,
+      "sourceUrl": "https://web.archive.org/web/20210124204411/http://halongmarathon.com/1152/announcement-final-results-updated.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Le Thi Lan",
+      "time": "0:42:56",
+      "nationality": null,
+      "sourceUrl": "https://web.archive.org/web/20210124204411/http://halongmarathon.com/1152/announcement-final-results-updated.html"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyen Tung Luu",
+      "time": "0:19:19",
+      "nationality": null,
+      "sourceUrl": "https://web.archive.org/web/20210124204411/http://halongmarathon.com/1152/announcement-final-results-updated.html"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Tran Thi Thu Hang",
+      "time": "0:21:54",
+      "nationality": null,
+      "sourceUrl": "https://web.archive.org/web/20210124204411/http://halongmarathon.com/1152/announcement-final-results-updated.html"
+    }
+  ],
+  "weather": {
+    "date": "2020-11-22",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 21.8,
+    "temperatureMaxC": 27.2,
+    "humidityAvgPercent": 87,
+    "rainMm": 0,
+    "windMaxKmh": 11.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9454443&longitude=107.1073079&start_date=2020-11-22&end_date=2020-11-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -644,6 +727,22 @@
       },
       "reason": "Wayback 20201028200924 halongmarathon.com: same course text, start/finish Quang Ninh Fair and Exhibition Palace. Point = stored Ha Long city point from halong-bay-heritage-marathon-2025 (city-level).",
       "at": "2026-12-07T05:02:39.478Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2020-11-22",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 21.8,
+        "temperatureMaxC": 27.2,
+        "humidityAvgPercent": 87,
+        "rainMm": 0,
+        "windMaxKmh": 11.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9454443&longitude=107.1073079&start_date=2020-11-22&end_date=2020-11-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -856,9 +955,88 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "halong-marathon",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20210124204411/http://halongmarathon.com/1152/announcement-final-results-updated.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Halong Bay Heritage Marathon 2020",
+          "date": "2020-11-22",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Ha Van Nhat",
+              "time": "2:53:05"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Pham Nguyen To Phuong",
+              "time": "4:21:03"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Le Trung Duc",
+              "time": "1:16:00"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Doan Thu Hang",
+              "time": "1:28:56"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyen Van Lai",
+              "time": "0:34:54"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Le Thi Lan",
+              "time": "0:42:56"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyen Tung Luu",
+              "time": "0:19:19"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Tran Thi Thu Hang",
+              "time": "0:21:54"
+            }
+          ],
+          "note": "organizer's final results 2020"
+        }
+      }
+    },
+    {
+      "site": "en-qdnd-vn",
+      "role": "reference",
+      "url": "https://en.qdnd.vn/culture-sports/sports/halong-bay-international-heritage-marathon-kicks-off-524462",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Halong Bay Heritage Marathon 2020",
+          "date": "2020-11-22",
+          "edition": 6,
+          "note": "VNA recap: sixth of its kind"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-27T02:46:50.958Z",
-  "updatedAt": "2026-12-07T05:02:39.478Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

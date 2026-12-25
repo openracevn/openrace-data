@@ -3,7 +3,7 @@
   "slug": "aqua-warriors-halong-bay-2024",
   "name": "AQUA WARRIORS HALONG BAY 2024",
   "types": [
-    "other"
+    "aquathlon"
   ],
   "date": "2024-04-14",
   "endDate": null,
@@ -11,8 +11,39 @@
   "seriesId": "aqua-warriors-halong-bay",
   "organizerId": "bolt-event",
   "organizer": "BOLT EVENT",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "18km",
+      "meters": 18000,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "11.5km",
+      "meters": 11500,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "5.75km",
+      "meters": 5750,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "2.3km",
+      "meters": 2300,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "1.15km",
+      "meters": 1150,
+      "type": "aquathlon",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Thành phố Hạ Long",
     "city": null
@@ -116,6 +147,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -129,9 +165,106 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 1500,
+    "sourceUrl": "https://vietnamnews.vn/sports/1653938/ha-i-cuong-top-aqua-warriors-ha-long-bay-event.html",
+    "quote": "The two-day event featured some 1,500 athletes",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "18km",
+      "division": "men",
+      "name": "Hoàng Văn Hải",
+      "time": "1:42:35",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653938/ha-i-cuong-top-aqua-warriors-ha-long-bay-event.html",
+      "quote": "Hoàng Văn Hải overcame title favourites"
+    },
+    {
+      "distance": "18km",
+      "division": "women",
+      "name": "Nguyễn Thị Kim Cương",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653938/ha-i-cuong-top-aqua-warriors-ha-long-bay-event.html",
+      "quote": "Nguyễn Thị Kim Cương proved her power to win the first Aqua Warriors Hạ Long Bay aquathlon tournament"
+    }
+  ],
+  "weather": {
+    "date": "2024-04-14",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.4,
+    "temperatureMaxC": 27.2,
+    "humidityAvgPercent": 93,
+    "rainMm": 0.7,
+    "windMaxKmh": 8.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9379565&longitude=107.1275055&start_date=2024-04-14&end_date=2024-04-14&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "18km",
+          "meters": 18000,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "11.5km",
+          "meters": 11500,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "5.75km",
+          "meters": 5750,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "2.3km",
+          "meters": 2300,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "1.15km",
+          "meters": 1150,
+          "type": "aquathlon",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses as listed on https://vietnamnews.vn/sports/1653938/ha-i-cuong-top-aqua-warriors-ha-long-bay-event.html",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "types": {
+      "value": [
+        "aquathlon"
+      ],
+      "reason": "courses as listed on https://vietnamnews.vn/sports/1653938/ha-i-cuong-top-aqua-warriors-ha-long-bay-event.html",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-04-14",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.4,
+        "temperatureMaxC": 27.2,
+        "humidityAvgPercent": 93,
+        "rainMm": 0.7,
+        "windMaxKmh": 8.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9379565&longitude=107.1275055&start_date=2024-04-14&end_date=2024-04-14&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -159,9 +292,43 @@
           "name": "BOLT EVENT"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1653938/ha-i-cuong-top-aqua-warriors-ha-long-bay-event.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "AQUA WARRIORS HALONG BAY 2024",
+          "date": "2024-04-14",
+          "edition": 1,
+          "participants": {
+            "count": 1500,
+            "quote": "The two-day event featured some 1,500 athletes"
+          },
+          "winners": [
+            {
+              "distance": "18km",
+              "division": "men",
+              "name": "Hoàng Văn Hải",
+              "time": "1:42:35",
+              "quote": "Hoàng Văn Hải overcame title favourites"
+            },
+            {
+              "distance": "18km",
+              "division": "women",
+              "name": "Nguyễn Thị Kim Cương",
+              "quote": "Nguyễn Thị Kim Cương proved her power to win the first Aqua Warriors Hạ Long Bay aquathlon tournament"
+            }
+          ],
+          "note": "Viet Nam News post-race recap of the first Ha Long edition"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-20T03:20:47.043Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

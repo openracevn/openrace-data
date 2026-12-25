@@ -40,21 +40,180 @@
   ],
   "location": {
     "venue": "Quang Ninh Museum Library",
-    "city": null
+    "city": "Hạ Long"
   },
-  "geo": null,
+  "geo": {
+    "lat": 20.9486771,
+    "lng": 107.0975562,
+    "source": "nominatim",
+    "precision": "venue",
+    "current": {
+      "province": "22",
+      "ward": "06685"
+    },
+    "legacy": {
+      "province": "22",
+      "district": "193",
+      "ward": "06694"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 1578.3,
+        "minutes": 1200,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 160.7,
+        "minutes": 115,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 857.1,
+        "minutes": 688,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 1359.6,
+        "minutes": 1078,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 1473,
+        "minutes": 1197,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 1689.6,
+        "minutes": 1321,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 55.1,
+        "minutes": 47,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 754.8,
+        "minutes": 602,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 1669.2,
+        "minutes": 1283,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 1167.2,
+        "minutes": 915,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 1365.6,
+        "minutes": 1111,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 469,
+        "minutes": 363,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 2.1,
+        "minutes": 3,
+        "method": "road",
+        "near": true
+      }
+    }
+  },
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 800,
+    "sourceUrl": "https://en.qdnd.vn/culture-sports/culture/over-800-athletes-to-race-at-ha-long-bay-heritage-marathon-475601",
+    "quote": "More than 800 Vietnamese and foreign runners have registered to compete at the 2016 Ha Long Bay Heritage Marathon",
+    "confidence": "medium"
+  },
+  "prizes": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 1,
+      "amount": 25000000,
+      "currency": "VND",
+      "sourceUrl": "https://en.qdnd.vn/culture-sports/culture/over-800-athletes-to-race-at-ha-long-bay-heritage-marathon-475601"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 1,
+      "amount": 25000000,
+      "currency": "VND",
+      "sourceUrl": "https://en.qdnd.vn/culture-sports/culture/over-800-athletes-to-race-at-ha-long-bay-heritage-marathon-475601"
+    }
+  ],
+  "weather": {
+    "date": "2016-11-26",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 14.7,
+    "temperatureMaxC": 15.6,
+    "humidityAvgPercent": 73,
+    "rainMm": 0.4,
+    "windMaxKmh": 27.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9486771&longitude=107.0975562&start_date=2016-11-26&end_date=2016-11-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
       "value": "cong-ty-dha-viet-nam",
       "reason": "Wayback 20161005062804 of halongmarathon.com: 'News from Organizer ... Hanoi Tourist building, No.18 Ly Thuong Kiet ... halongrace@dhavietnam.vn'. DHA Vietnam is the trade name of CÔNG TY TNHH ĐỨC HƯƠNG ANH (halongmarathon.com Wayback 20221102155926: 'CÔNG TY TNHH ĐỨC HƯƠNG ANH (DHA VIỆT NAM)').",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quang Ninh Museum Library",
+        "city": "Hạ Long"
+      },
+      "reason": "city filled in: the Quảng Ninh museum is in Hạ Long",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2016-11-26",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 14.7,
+        "temperatureMaxC": 15.6,
+        "humidityAvgPercent": 73,
+        "rainMm": 0.4,
+        "windMaxKmh": 27.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9486771&longitude=107.0975562&start_date=2016-11-26&end_date=2016-11-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -82,9 +241,43 @@
           "note": "Wayback snapshot of halongmarathon.com, 2016-10-05: 'RACE DAY: 26-11-2016', distances 42/21/10/2km, venue Quang Ninh Museum Library (start/finish)"
         }
       }
+    },
+    {
+      "site": "en-qdnd-vn",
+      "role": "reference",
+      "url": "https://en.qdnd.vn/culture-sports/culture/over-800-athletes-to-race-at-ha-long-bay-heritage-marathon-475601",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Halong Bay Heritage Marathon 2016",
+          "date": "2016-11-26",
+          "participants": {
+            "count": 800,
+            "quote": "More than 800 Vietnamese and foreign runners have registered to compete at the 2016 Ha Long Bay Heritage Marathon"
+          },
+          "prizes": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 1,
+              "amount": 25000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 1,
+              "amount": 25000000,
+              "currency": "VND"
+            }
+          ],
+          "note": "pre-race report: registrations and prizes"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-27T02:44:54.772Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

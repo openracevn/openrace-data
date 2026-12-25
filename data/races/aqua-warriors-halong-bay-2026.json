@@ -3,7 +3,8 @@
   "slug": "aqua-warriors-halong-bay-2026",
   "name": "AQUA WARRIORS HALONG BAY 2026",
   "types": [
-    "other"
+    "triathlon",
+    "aquathlon"
   ],
   "date": "2026-04-11",
   "endDate": "2026-04-12",
@@ -11,8 +12,51 @@
   "seriesId": "aqua-warriors-halong-bay",
   "organizerId": "bolt-event",
   "organizer": "BOLT EVENT",
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "103km",
+      "meters": 103000,
+      "type": "triathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "Olympic",
+      "meters": 51500,
+      "type": "triathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "18km",
+      "meters": 18000,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "11.5km",
+      "meters": 11500,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "5.75km",
+      "meters": 5750,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "2.3km",
+      "meters": 2300,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "1.15km",
+      "meters": 1150,
+      "type": "aquathlon",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Thành phố Hạ Long",
     "city": null
@@ -116,6 +160,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -129,9 +178,185 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
-  "flags": [],
-  "overrides": {},
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://tienphong.vn/hang-nghin-chien-binh-boi-dap-chay-tren-cung-duong-dep-nhat-ha-long-tai-aqua-warriors-halong-bay-2026-camel-cup-post1835104.tpo",
+    "quote": "được 2000 VĐV thể hiện rõ ở Aqua Warriors HaLong Bay 2026",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "103km",
+      "division": "men",
+      "name": "Lucas Budin",
+      "time": null,
+      "nationality": "Slovakia",
+      "sourceUrl": "https://tienphong.vn/aqua-warriors-ha-long-bay-camel-cup-2026-cuoc-dua-kich-tinh-va-bung-no-cam-xuc-post1835102.tpo",
+      "quote": "nam VĐV Lucas Budin đến từ Slovakia là người cán đích đầu tiên"
+    },
+    {
+      "distance": "103km",
+      "division": "women",
+      "name": "Nguyễn Thị Kim Cương",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/hang-nghin-chien-binh-boi-dap-chay-tren-cung-duong-dep-nhat-ha-long-tai-aqua-warriors-halong-bay-2026-camel-cup-post1835104.tpo",
+      "quote": "Ở nội dung T103 Enduro Trialthlon, Nguyễn Thị Kim Cương là nữ VĐV về đích sớm nhất"
+    },
+    {
+      "distance": "Olympic",
+      "division": "women",
+      "name": "Hạnh Nguyễn",
+      "time": "2:30:17",
+      "nationality": null,
+      "sourceUrl": "https://phunuvietnam.vn/nu-chien-binh-tai-cuoc-dua-the-thao-day-thu-thach-ben-bo-vinh-ha-long-238260414114513123.htm",
+      "quote": "nữ VĐV Hạnh Nguyễn là người về đích đầu tiên"
+    },
+    {
+      "distance": "18km",
+      "division": "women",
+      "name": "Trần Hà Trang",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://phunuvietnam.vn/nu-chien-binh-tai-cuoc-dua-the-thao-day-thu-thach-ben-bo-vinh-ha-long-238260414114513123.htm",
+      "quote": "nữ VĐV Trần Hà Trang cán đích ở vị trí số 1 dành cho nữ"
+    },
+    {
+      "distance": "11.5km",
+      "division": "women",
+      "name": "Tôn Nữ Mỹ Ngọc",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://phunuvietnam.vn/nu-chien-binh-tai-cuoc-dua-the-thao-day-thu-thach-ben-bo-vinh-ha-long-238260414114513123.htm",
+      "quote": "Tôn Nữ Mỹ Ngọc là nữ VĐV về đích đầu tiên ở nội dung này"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "103km",
+      "minutes": 495,
+      "sourceUrl": "https://aquawarriors.com.vn/regulations-aqua-warriors-ha-long-2026"
+    },
+    {
+      "distance": "Olympic",
+      "minutes": 270,
+      "sourceUrl": "https://aquawarriors.com.vn/regulations-aqua-warriors-ha-long-2026"
+    },
+    {
+      "distance": "18km",
+      "minutes": 280,
+      "sourceUrl": "https://aquawarriors.com.vn/regulations-aqua-warriors-ha-long-2026"
+    },
+    {
+      "distance": "11.5km",
+      "minutes": 165,
+      "sourceUrl": "https://aquawarriors.com.vn/regulations-aqua-warriors-ha-long-2026"
+    },
+    {
+      "distance": "5.75km",
+      "minutes": 105,
+      "sourceUrl": "https://aquawarriors.com.vn/regulations-aqua-warriors-ha-long-2026"
+    },
+    {
+      "distance": "2.3km",
+      "minutes": 80,
+      "sourceUrl": "https://aquawarriors.com.vn/regulations-aqua-warriors-ha-long-2026"
+    },
+    {
+      "distance": "1.15km",
+      "minutes": 60,
+      "sourceUrl": "https://aquawarriors.com.vn/regulations-aqua-warriors-ha-long-2026"
+    }
+  ],
+  "weather": {
+    "date": "2026-04-11",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 25.6,
+    "temperatureMaxC": 31.7,
+    "humidityAvgPercent": 71,
+    "rainMm": 0,
+    "windMaxKmh": 13.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9379565&longitude=107.1275055&start_date=2026-04-11&end_date=2026-04-11&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "participants-conflict: sources state 2000, 3000 participants"
+  ],
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "103km",
+          "meters": 103000,
+          "type": "triathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "Olympic",
+          "meters": 51500,
+          "type": "triathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "18km",
+          "meters": 18000,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "11.5km",
+          "meters": 11500,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "5.75km",
+          "meters": 5750,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "2.3km",
+          "meters": 2300,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "1.15km",
+          "meters": 1150,
+          "type": "aquathlon",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses as listed on https://aquawarriors.com.vn/regulations-aqua-warriors-ha-long-2026/",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "types": {
+      "value": [
+        "triathlon",
+        "aquathlon"
+      ],
+      "reason": "courses as listed on https://aquawarriors.com.vn/regulations-aqua-warriors-ha-long-2026/",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-04-11",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 25.6,
+        "temperatureMaxC": 31.7,
+        "humidityAvgPercent": 71,
+        "rainMm": 0,
+        "windMaxKmh": 13.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9379565&longitude=107.1275055&start_date=2026-04-11&end_date=2026-04-11&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -161,9 +386,156 @@
           "name": "BOLT EVENT"
         }
       }
+    },
+    {
+      "site": "aquawarriors-com-vn",
+      "role": "reference",
+      "url": "https://aquawarriors.com.vn/regulations-aqua-warriors-ha-long-2026",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "AQUA WARRIORS HALONG BAY 2026",
+          "date": "2026-04-11",
+          "cutoffs": [
+            {
+              "distance": "103km",
+              "minutes": 495
+            },
+            {
+              "distance": "Olympic",
+              "minutes": 270
+            },
+            {
+              "distance": "18km",
+              "minutes": 280
+            },
+            {
+              "distance": "11.5km",
+              "minutes": 165
+            },
+            {
+              "distance": "5.75km",
+              "minutes": 105
+            },
+            {
+              "distance": "2.3km",
+              "minutes": 80
+            },
+            {
+              "distance": "1.15km",
+              "minutes": 60
+            }
+          ],
+          "note": "organizer's 2026 regulations: finish time limits"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/hang-nghin-chien-binh-boi-dap-chay-tren-cung-duong-dep-nhat-ha-long-tai-aqua-warriors-halong-bay-2026-camel-cup-post1835104.tpo",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "AQUA WARRIORS HALONG BAY 2026",
+          "date": "2026-04-11",
+          "edition": 3,
+          "participants": {
+            "count": 2000,
+            "quote": "được 2000 VĐV thể hiện rõ ở Aqua Warriors HaLong Bay 2026"
+          },
+          "winners": [
+            {
+              "distance": "103km",
+              "division": "women",
+              "name": "Nguyễn Thị Kim Cương",
+              "quote": "Ở nội dung T103 Enduro Trialthlon, Nguyễn Thị Kim Cương là nữ VĐV về đích sớm nhất"
+            }
+          ],
+          "note": "Tien Phong post-race recap"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/aqua-warriors-ha-long-bay-camel-cup-2026-cuoc-dua-kich-tinh-va-bung-no-cam-xuc-post1835102.tpo",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "AQUA WARRIORS HALONG BAY 2026",
+          "date": "2026-04-11",
+          "winners": [
+            {
+              "distance": "103km",
+              "division": "men",
+              "name": "Lucas Budin",
+              "nationality": "Slovakia",
+              "quote": "nam VĐV Lucas Budin đến từ Slovakia là người cán đích đầu tiên"
+            }
+          ],
+          "note": "Tien Phong race-day report: first finishers"
+        }
+      }
+    },
+    {
+      "site": "phunuvietnam-vn",
+      "role": "reference",
+      "url": "https://phunuvietnam.vn/nu-chien-binh-tai-cuoc-dua-the-thao-day-thu-thach-ben-bo-vinh-ha-long-238260414114513123.htm",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "AQUA WARRIORS HALONG BAY 2026",
+          "date": "2026-04-11",
+          "winners": [
+            {
+              "distance": "Olympic",
+              "division": "women",
+              "name": "Hạnh Nguyễn",
+              "time": "2:30:17",
+              "quote": "nữ VĐV Hạnh Nguyễn là người về đích đầu tiên"
+            },
+            {
+              "distance": "18km",
+              "division": "women",
+              "name": "Trần Hà Trang",
+              "quote": "nữ VĐV Trần Hà Trang cán đích ở vị trí số 1 dành cho nữ"
+            },
+            {
+              "distance": "11.5km",
+              "division": "women",
+              "name": "Tôn Nữ Mỹ Ngọc",
+              "quote": "Tôn Nữ Mỹ Ngọc là nữ VĐV về đích đầu tiên ở nội dung này"
+            }
+          ],
+          "note": "Phu Nu Viet Nam: women first finishers"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/camel-beer-tiep-suc-ban-linh-cho-hang-ngan-chien-binh-tai-aqua-warriors-halong-bay-2026-post1834937.tpo",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "AQUA WARRIORS HALONG BAY 2026",
+          "date": "2026-04-11",
+          "participants": {
+            "count": 3000,
+            "quote": "gần 3000 vận động viên tại ngày hội Expo Day – Aqua Warriors Halong Bay 2026"
+          },
+          "note": "Disagrees with the 2000 of the recap: sponsor says nearly 3000 at Expo Day"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-20T03:20:47.043Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

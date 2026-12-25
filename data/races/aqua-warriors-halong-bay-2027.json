@@ -12,7 +12,7 @@
   "seriesId": "aqua-warriors-halong-bay",
   "organizerId": "cong-ty-co-phan-su-kien-bolt",
   "organizer": "Công ty Cổ phần Sự kiện BOLT",
-  "edition": 1,
+  "edition": null,
   "courses": [
     {
       "label": "55km",
@@ -2946,6 +2946,11 @@
       ],
       "reason": "ActiUp price poster https://pix.actiup.net/2026/10/29/1793262911072223/HL.jpg (race day 03/04-04/04/2027; ActiUp API start_date 2027-04-03) lists 12 courses x SEB/EB/Standard/Late; tiers were stored with distance = a leg length (10km, 2km, 1.5km...). Mapped by the poster's own legs to the same course labels as the iRace tiers; relay rows are group. iRace tiers and all prices/dates unchanged.",
       "at": "2026-12-07T03:59:00.888Z"
+    },
+    "edition": {
+      "value": null,
+      "reason": "1 was read from a line about the first year of the duathlon; 2026 was already the third season and no page numbers 2027",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -4268,5 +4273,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-10-12T17:48:31.011Z",
-  "updatedAt": "2026-12-20T21:11:00.843Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

@@ -15,8 +15,27 @@
     "lien-doan-dien-kinh-viet-nam",
     "ubnd-thanh-pho-ha-noi"
   ],
-  "edition": null,
-  "courses": [],
+  "edition": 4,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Hồ Thiền Quang, Hà Nội",
     "city": null
@@ -120,6 +139,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -133,8 +157,94 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 7000,
+    "sourceUrl": "https://baovanhoa.vn/the-thao/7000-van-dong-vien-lan-toa-gia-tri-nhan-van-trong-ngay-dau-nam-moi-194409.html",
+    "quote": "Giải đấu năm nay thu hút gần 7.000 vận động viên trong nước và quốc tế",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "1:07:42",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/7000-van-dong-vien-lan-toa-gia-tri-nhan-van-trong-ngay-dau-nam-moi-194409.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": "1:16:37",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/7000-van-dong-vien-lan-toa-gia-tri-nhan-van-trong-ngay-dau-nam-moi-194409.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Tong Van Hoan",
+      "time": "0:32:59",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/nguyen-thi-oanh-secures-fourth-consecutive-new-year-s-marathon-crown-2478429.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Bùi Thu Hằng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/7000-van-dong-vien-lan-toa-gia-tri-nhan-van-trong-ngay-dau-nam-moi-194409.html"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lương Đức Phước",
+      "time": "0:15:19",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/nguyen-thi-oanh-secures-fourth-consecutive-new-year-s-marathon-crown-2478429.html"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Bùi Thị Thu Hà",
+      "time": "0:17:42",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/nguyen-thi-oanh-secures-fourth-consecutive-new-year-s-marathon-crown-2478429.html"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://vietnaminternationalhalfmarathon.vn/dieu-le-giai"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://vietnaminternationalhalfmarathon.vn/dieu-le-giai"
+    },
+    {
+      "distance": "5km",
+      "minutes": 60,
+      "sourceUrl": "https://vietnaminternationalhalfmarathon.vn/dieu-le-giai"
+    }
+  ],
+  "weather": {
+    "date": "2026-01-01",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 18.3,
+    "temperatureMaxC": 19.7,
+    "humidityAvgPercent": 96,
+    "rainMm": 3.5,
+    "windMaxKmh": 12.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0184311&longitude=105.8457655&start_date=2026-01-01&end_date=2026-01-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 10km women: baovanhoa-vn Bùi Thu Hằng; vietnamnet-vn Đoàn Thu Hằng 0:37:15"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -155,6 +265,22 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Liên đoàn điền kinh Việt Nam - Ủy ban nhân dân Thành phố Hà Nội - VietContent\" packed several bodies into one entity; primary organizer vietcontent, co-organizers lien-doan-dien-kinh-viet-nam, ubnd-thanh-pho-ha-noi",
       "at": "2026-09-28T12:41:20.854Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-01-01",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 18.3,
+        "temperatureMaxC": 19.7,
+        "humidityAvgPercent": 96,
+        "rainMm": 3.5,
+        "windMaxKmh": 12.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0184311&longitude=105.8457655&start_date=2026-01-01&end_date=2026-01-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -185,9 +311,143 @@
           "name": "Liên đoàn điền kinh Việt Nam - Ủy ban nhân dân Thành phố Hà Nội - VietContent"
         }
       }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/7000-van-dong-vien-lan-toa-gia-tri-nhan-van-trong-ngay-dau-nam-moi-194409.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải bán marathon Quốc tế Việt Nam 2026 tài trợ bởi Herbalife",
+          "date": "2026-01-01",
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "edition": 4,
+          "participants": {
+            "count": 7000,
+            "quote": "Giải đấu năm nay thu hút gần 7.000 vận động viên trong nước và quốc tế"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:07:42"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "time": "1:16:37"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lương Đức Phước"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Bùi Thị Thu Hà"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Bùi Thu Hằng"
+            }
+          ],
+          "note": "post-race report of the 2026 race"
+        }
+      }
+    },
+    {
+      "site": "vietnamnet-vn",
+      "role": "reference",
+      "url": "https://vietnamnet.vn/en/nguyen-thi-oanh-secures-fourth-consecutive-new-year-s-marathon-crown-2478429.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải bán marathon Quốc tế Việt Nam 2026 tài trợ bởi Herbalife",
+          "date": "2026-01-01",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:07:43"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "time": "1:16:38"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "time": "0:37:15"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Tong Van Hoan",
+              "time": "0:32:59"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lương Đức Phước",
+              "time": "0:15:19"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Bùi Thị Thu Hà",
+              "time": "0:17:42"
+            }
+          ],
+          "note": "second report: times, 10km winners; differs on the 10km women's winner name"
+        }
+      }
+    },
+    {
+      "site": "vietnaminternationalhalfmarathon-vn",
+      "role": "reference",
+      "url": "https://vietnaminternationalhalfmarathon.vn/dieu-le-giai",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải bán marathon Quốc tế Việt Nam 2026 tài trợ bởi Herbalife",
+          "date": "2026-01-01",
+          "startTime": "04:00",
+          "cutoffs": [
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            },
+            {
+              "distance": "5km",
+              "minutes": 60
+            }
+          ],
+          "note": "organizer's 2026 rules, article 4 table: start times and closing times (limit = closing minus start)"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-16T21:01:42.381Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

@@ -274,6 +274,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -293,6 +298,107 @@
     "quote": "Gần 15.000 VĐV dự Giải Marathon Quốc tế Di sản Hạ Long 2025",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Kennedy Kiprop Chelimo",
+      "time": "2:13:57",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/nhieu-vdv-viet-nam-xac-lap-ky-luc-ca-nhan-183403.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Caroline Jepkemei Kimosop",
+      "time": "2:43:26",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/nhieu-vdv-viet-nam-xac-lap-ky-luc-ca-nhan-183403.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Edwin Yebei Kiptoo",
+      "time": "1:11:23",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/nhieu-vdv-viet-nam-xac-lap-ky-luc-ca-nhan-183403.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Doãn Thị Oanh",
+      "time": "1:19:53",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/nhieu-vdv-viet-nam-xac-lap-ky-luc-ca-nhan-183403.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Văn Khang",
+      "time": "0:34:13",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/nhieu-vdv-viet-nam-xac-lap-ky-luc-ca-nhan-183403.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Lê Thị Thanh Quỳnh",
+      "time": "0:40:48",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/nhieu-vdv-viet-nam-xac-lap-ky-luc-ca-nhan-183403.html"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Vũ Minh Thắng",
+      "time": "0:16:27",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/nhieu-vdv-viet-nam-xac-lap-ky-luc-ca-nhan-183403.html"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Trưởng Mành Trang",
+      "time": "0:19:24",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/nhieu-vdv-viet-nam-xac-lap-ky-luc-ca-nhan-183403.html"
+    }
+  ],
+  "courseRecords": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "time": "2:13:57",
+      "holder": "Kennedy Kiprop Chelimo",
+      "year": 2025,
+      "sourceUrl": "https://vietnamnews.vn/sports/1730282/ha-long-heritage-international-marathon-unites-global-runners-in-record-breaking-moments.html",
+      "quote": "smashing the race record with an astonishing time of 02:13:57"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 390,
+      "sourceUrl": "https://halongmarathon.com/en/official-cut-off-time-cot-announcement-halong-bay-heritage-marathon-2025"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://halongmarathon.com/en/official-cut-off-time-cot-announcement-halong-bay-heritage-marathon-2025"
+    }
+  ],
+  "weather": {
+    "date": "2025-11-23",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 15.3,
+    "temperatureMaxC": 22.7,
+    "humidityAvgPercent": 67,
+    "rainMm": 0,
+    "windMaxKmh": 8.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9454443&longitude=107.1073079&start_date=2025-11-23&end_date=2025-11-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -301,6 +407,22 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-11-23",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 15.3,
+        "temperatureMaxC": 22.7,
+        "humidityAvgPercent": 67,
+        "rainMm": 0,
+        "windMaxKmh": 8.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9454443&longitude=107.1073079&start_date=2025-11-23&end_date=2025-11-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -469,9 +591,122 @@
           "note": "Organizer recap headline; another organizer post says 14.000 VĐV"
         }
       }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/nhieu-vdv-viet-nam-xac-lap-ky-luc-ca-nhan-183403.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Halong Bay Heritage Marathon 2025",
+          "date": "2025-11-23",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Kennedy Kiprop Chelimo",
+              "time": "2:13:57"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Caroline Jepkemei Kimosop",
+              "time": "2:43:26"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Edwin Yebei Kiptoo",
+              "time": "1:11:23"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Doãn Thị Oanh",
+              "time": "1:19:53"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Văn Khang",
+              "time": "0:34:13"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Lê Thị Thanh Quỳnh",
+              "time": "0:40:48"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Vũ Minh Thắng",
+              "time": "0:16:27"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Trưởng Mành Trang",
+              "time": "0:19:24"
+            }
+          ],
+          "note": "post-race recap: winners"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1730282/ha-long-heritage-international-marathon-unites-global-runners-in-record-breaking-moments.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Halong Bay Heritage Marathon 2025",
+          "date": "2025-11-23",
+          "courseRecords": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "time": "2:13:57",
+              "holder": "Kennedy Kiprop Chelimo",
+              "year": 2025,
+              "quote": "smashing the race record with an astonishing time of 02:13:57"
+            }
+          ],
+          "note": "recap: race record"
+        }
+      }
+    },
+    {
+      "site": "halong-marathon",
+      "role": "official",
+      "url": "https://halongmarathon.com/en/official-cut-off-time-cot-announcement-halong-bay-heritage-marathon-2025",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Halong Bay Heritage Marathon 2025",
+          "date": "2025-11-23",
+          "startTime": "04:00",
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 390
+            },
+            {
+              "distance": "21km",
+              "minutes": 210
+            }
+          ],
+          "note": "organizer's cut-off poster"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-20T03:20:47.043Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

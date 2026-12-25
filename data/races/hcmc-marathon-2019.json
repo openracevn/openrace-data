@@ -144,6 +144,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -151,6 +156,73 @@
     "sourceUrl": "https://congthuong.vn/hon-9000-van-dong-vien-tham-gia-hcmc-marathon-2019-114706.html",
     "quote": "Hơn 9.000 vận động viên tham gia HCMC Marathon 2019",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Che Change Chia",
+      "time": "2:35:00",
+      "nationality": "Taiwan",
+      "sourceUrl": "https://en.vietnamplus.vn/hcm-city-marathon-2019-draws-over-9-000-runners/145073.vnp",
+      "quote": "In the men's full marathon, Che Change Chia from Taiwan(China) came first at 2:35:00"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Dorflinger Simon",
+      "time": "1:13:51",
+      "nationality": "Germany",
+      "sourceUrl": "https://en.vietnamplus.vn/hcm-city-marathon-2019-draws-over-9-000-runners/145073.vnp",
+      "quote": "Dorflinger Simon from Germany won the men's 21km event at 1:13:51"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Le Huu Loc",
+      "time": "0:35:35",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://en.vietnamplus.vn/hcm-city-marathon-2019-draws-over-9-000-runners/145073.vnp",
+      "quote": "Vietnam's Le Huu Loc took the first place at men's 10km event at 35:35."
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 420,
+      "sourceUrl": "https://web.archive.org/web/20190718202451id_/https://hcmcrun.com/en/cut-off-time-en",
+      "quote": "4:00am 42KM Start ... 11:00am Cut off time 42KM"
+    },
+    {
+      "distance": "21km",
+      "minutes": 240,
+      "sourceUrl": "https://web.archive.org/web/20190718202451id_/https://hcmcrun.com/en/cut-off-time-en",
+      "quote": "4:20am 21KM Start ... 8:20am Cut off time 21KM"
+    },
+    {
+      "distance": "10km",
+      "minutes": 150,
+      "sourceUrl": "https://web.archive.org/web/20190718202451id_/https://hcmcrun.com/en/cut-off-time-en",
+      "quote": "6:30am 10KM Start ... 9:00am Cut off time 10KM"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://web.archive.org/web/20190718202451id_/https://hcmcrun.com/en/cut-off-time-en",
+      "quote": "7:30am 5KM Start ... 9:00am Cut off time 5KM"
+    }
+  ],
+  "weather": {
+    "date": "2019-01-13",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 23.4,
+    "temperatureMaxC": 27.5,
+    "humidityAvgPercent": 77,
+    "rainMm": 0,
+    "windMaxKmh": 6.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7411061&longitude=106.7213432&start_date=2019-01-13&end_date=2019-01-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -165,6 +237,22 @@
       ],
       "reason": "pulse.vn/tiep-noi-truyen-thong-cua-marathon-tp-ho-chi-minh-lan-thu-vi-2019: 'Đơn vị tổ chức, công ty Pulse Active ... Cty Pulse Active cũng là đơn vị đại diện BTC HCMC Marathon'; congthuong.vn: 'Giải đấu do Liên đoàn điền kinh TP. Hồ Chí Minh tổ chức'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2019-01-13",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 23.4,
+        "temperatureMaxC": 27.5,
+        "humidityAvgPercent": 77,
+        "rainMm": 0,
+        "windMaxKmh": 6.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7411061&longitude=106.7213432&start_date=2019-01-13&end_date=2019-01-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -213,9 +301,86 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "en-vietnamplus-vn",
+      "role": "reference",
+      "url": "https://en.vietnamplus.vn/hcm-city-marathon-2019-draws-over-9-000-runners/145073.vnp",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "HCMC Marathon 2019",
+          "date": "2019-01-13",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Che Change Chia",
+              "time": "2:35:00",
+              "nationality": "Taiwan",
+              "quote": "In the men's full marathon, Che Change Chia from Taiwan(China) came first at 2:35:00"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Dorflinger Simon",
+              "time": "1:13:51",
+              "nationality": "Germany",
+              "quote": "Dorflinger Simon from Germany won the men's 21km event at 1:13:51"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Le Huu Loc",
+              "time": "0:35:35",
+              "nationality": "Vietnam",
+              "quote": "Vietnam's Le Huu Loc took the first place at men's 10km event at 35:35."
+            }
+          ],
+          "note": "VietnamPlus recap: men's winners"
+        }
+      }
+    },
+    {
+      "site": "hcmcrun-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20190718202451id_/https://hcmcrun.com/en/cut-off-time-en",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "HCMC Marathon 2019",
+          "date": "2019-01-13",
+          "startTime": "04:00",
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 420,
+              "quote": "4:00am 42KM Start ... 11:00am Cut off time 42KM"
+            },
+            {
+              "distance": "21km",
+              "minutes": 240,
+              "quote": "4:20am 21KM Start ... 8:20am Cut off time 21KM"
+            },
+            {
+              "distance": "10km",
+              "minutes": 150,
+              "quote": "6:30am 10KM Start ... 9:00am Cut off time 10KM"
+            },
+            {
+              "distance": "5km",
+              "minutes": 90,
+              "quote": "7:30am 5KM Start ... 9:00am Cut off time 5KM"
+            }
+          ],
+          "note": "Organizer's cut-off page headed HCMC MARATHON 2019 (Wayback); limits are cut-off time minus start time"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-28T16:36:56.674Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

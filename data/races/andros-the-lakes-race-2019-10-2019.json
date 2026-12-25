@@ -12,7 +12,32 @@
   "organizerId": "the-lakes-race",
   "organizer": null,
   "edition": 2,
-  "courses": [],
+  "courses": [
+    {
+      "label": "1.8km",
+      "meters": 1800,
+      "type": "city_trail",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "city_trail",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "city_trail",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "city_trail",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Hồ Đá, Khu đô thị Đại học Quốc gia TP.HCM, Thủ Đức",
     "city": "Hồ Chí Minh"
@@ -130,6 +155,11 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -137,8 +167,27 @@
     }
   ],
   "links": [],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 1447,
+    "sourceUrl": "https://web.archive.org/web/20210122001611/https://www.thelakesrace.com/viet---participants-list.html",
+    "quote": "1447 participants",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2019-10-20",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.4,
+    "temperatureMaxC": 28.7,
+    "humidityAvgPercent": 90,
+    "rainMm": 2.3,
+    "windMaxKmh": 6.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8505674&longitude=106.7585291&start_date=2019-10-20&end_date=2019-10-20&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "participants-conflict: sources state 1447, 1000 participants"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -151,6 +200,22 @@
       "value": "the-lakes-race",
       "reason": "Edition 2 (October 2019) per the organizer's own Previous Editions page (androslakesrace.com, Wayback 2025-02-12: https://web.archive.org/web/20250212015802/https://androslakesrace.com/previous-editions.html); same organizerId as the series' other editions",
       "at": "2026-12-07T05:02:39.478Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2019-10-20",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.4,
+        "temperatureMaxC": 28.7,
+        "humidityAvgPercent": 90,
+        "rainMm": 2.3,
+        "windMaxKmh": 6.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8505674&longitude=106.7585291&start_date=2019-10-20&end_date=2019-10-20&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -191,9 +256,68 @@
           "note": "cleanup: retag off openrace to the real host."
         }
       }
+    },
+    {
+      "site": "thelakesrace-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20210122001611/https://www.thelakesrace.com/viet---participants-list.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Run For Orphans - The Lakes Race 2019",
+          "date": "2019-10-20",
+          "participants": {
+            "count": 1447,
+            "quote": "1447 participants"
+          },
+          "note": "organizer's participants list (Wayback), block 'VOL 2'; Le Petit Journal also states 1447"
+        }
+      }
+    },
+    {
+      "site": "andros-vietnam-com",
+      "role": "reference",
+      "url": "https://andros-vietnam.com/andros-sponsored-the-lakes-race",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Run For Orphans - The Lakes Race 2019",
+          "date": "2019-10-20",
+          "participants": {
+            "count": 1000,
+            "quote": "This year, around 1000 races turned up at the race, along with 162 orphans."
+          },
+          "note": "sponsor's recap of 20 October 2019, disagrees with the organizer's 1447"
+        }
+      }
+    },
+    {
+      "site": "livescore-123go-vn",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20220121012632/https://livescore.123go.vn/lakesracerfo2019",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Run For Orphans - The Lakes Race 2019",
+          "date": "2019-10-20",
+          "distances": [
+            "21km",
+            "10km",
+            "5km",
+            "1.8km"
+          ],
+          "types": [
+            "city_trail"
+          ],
+          "note": "timing company's result page (Wayback) lists the distances"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-25T06:44:22.797Z",
-  "updatedAt": "2026-12-07T05:02:39.478Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

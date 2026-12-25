@@ -215,12 +215,104 @@
     "quote": "Giải marathon TP.HCM 2026 khép lại thành công với 11.000 VĐV tham dự",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Huỳnh Anh Khôi",
+      "time": "2:25:44",
+      "nationality": null,
+      "sourceUrl": "https://voh.com.vn/the-thao/marathon-tphcm-lan-13-khep-lai-mo-man-2026-643457.html",
+      "quote": "Ở nội dung Marathon Chung cuộc nam, Huỳnh Anh Khôi đã có màn bứt phá ấn tượng để cán đích đầu tiên với thành tích 2:25:44."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "2:46:18",
+      "nationality": null,
+      "sourceUrl": "https://voh.com.vn/the-thao/marathon-tphcm-lan-13-khep-lai-mo-man-2026-643457.html",
+      "quote": "VĐV Phạm Thị Hồng Lệ ... xuất sắc cán đích đầu tiên với thành tích 2:46:18."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "1:08:31",
+      "nationality": null,
+      "sourceUrl": "https://voh.com.vn/the-thao/marathon-tphcm-lan-13-khep-lai-mo-man-2026-643457.html",
+      "quote": "Cự ly Bán marathon nam (21km) chứng kiến chiến thắng thuyết phục của Hoàng Nguyên Thanh với thành tích 1:08:31."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": "1:20:56",
+      "nationality": null,
+      "sourceUrl": "https://voh.com.vn/the-thao/marathon-tphcm-lan-13-khep-lai-mo-man-2026-643457.html",
+      "quote": "VĐV Hoàng Thị Ngọc Hoa xuất sắc giành vị trí Nhất với thành tích 1:20:56."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Trung Cường",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://voh.com.vn/the-thao/marathon-tphcm-lan-13-khep-lai-mo-man-2026-643457.html",
+      "quote": "Ở cự ly 10 km nam, Nguyễn Trung Cường ... xuất sắc giành chiến thắng chung cuộc."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Tran Thi Duyen",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://english.vov.vn/en/sports/nearly-11000-runners-take-part-in-ho-chi-minh-city-marathon-post1260605.vov",
+      "quote": "In the women's 10km, Tran Thi Duyen took the first prize"
+    }
+  ],
+  "weather": {
+    "date": "2026-01-11",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 21,
+    "temperatureMaxC": 23.2,
+    "humidityAvgPercent": 80,
+    "rainMm": 0,
+    "windMaxKmh": 5.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.77132&longitude=106.70582&start_date=2026-01-11&end_date=2026-01-11&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
       "value": "pulse-active",
       "reason": "vietnamnews.vn/sports/1763457 (2026 HCM City Marathon): 'According to Lê Thị Thanh Thủy of Pulse Active, the event operator, the marathon is being managed through an integrated system'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên 30/4, Lê Duẩn, Quận 1",
+        "city": "TP.HCM"
+      },
+      "reason": "city filled in: placed on Lê Duẩn street",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-01-11",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 21,
+        "temperatureMaxC": 23.2,
+        "humidityAvgPercent": 80,
+        "rainMm": 0,
+        "windMaxKmh": 5.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.77132&longitude=106.70582&start_date=2026-01-11&end_date=2026-01-11&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -312,9 +404,82 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "voh-com-vn",
+      "role": "reference",
+      "url": "https://voh.com.vn/the-thao/marathon-tphcm-lan-13-khep-lai-mo-man-2026-643457.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "HCMC Marathon 2026",
+          "date": "2026-01-11",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi",
+              "time": "2:25:44",
+              "quote": "Ở nội dung Marathon Chung cuộc nam, Huỳnh Anh Khôi đã có màn bứt phá ấn tượng để cán đích đầu tiên với thành tích 2:25:44."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "2:46:18",
+              "quote": "VĐV Phạm Thị Hồng Lệ ... xuất sắc cán đích đầu tiên với thành tích 2:46:18."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:08:31",
+              "quote": "Cự ly Bán marathon nam (21km) chứng kiến chiến thắng thuyết phục của Hoàng Nguyên Thanh với thành tích 1:08:31."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "1:20:56",
+              "quote": "VĐV Hoàng Thị Ngọc Hoa xuất sắc giành vị trí Nhất với thành tích 1:20:56."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "quote": "Ở cự ly 10 km nam, Nguyễn Trung Cường ... xuất sắc giành chiến thắng chung cuộc."
+            }
+          ],
+          "note": "VOH recap: overall winners"
+        }
+      }
+    },
+    {
+      "site": "english-vov-vn",
+      "role": "reference",
+      "url": "https://english.vov.vn/en/sports/nearly-11000-runners-take-part-in-ho-chi-minh-city-marathon-post1260605.vov",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "HCMC Marathon 2026",
+          "date": "2026-01-11",
+          "startTime": "03:00",
+          "winners": [
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Tran Thi Duyen",
+              "quote": "In the women's 10km, Tran Thi Duyen took the first prize"
+            }
+          ],
+          "note": "VOV English: 10km women's winner and 3:00 first start"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-28T16:40:23.377Z",
-  "updatedAt": "2026-12-25T07:09:38.972Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

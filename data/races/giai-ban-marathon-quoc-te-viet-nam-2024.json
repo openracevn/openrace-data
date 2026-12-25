@@ -11,8 +11,27 @@
   "seriesId": "vietnam-international-half-marathon",
   "organizerId": "lien-doan-dien-kinh-viet-nam",
   "organizer": "Liên Đoàn Điền Kinh Việt Nam",
-  "edition": null,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Hà Nội, Việt Nam",
     "city": null
@@ -112,6 +131,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -130,7 +154,62 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://baovanhoa.vn/the-thao/pha-hai-ky-luc-quoc-gia-tai-giai-ban-marathon-quoc-te-viet-nam-2024-55324.html",
+    "quote": "giải thu hút tới gần 5.000 VĐV đăng ký tham gia",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "1:06:39",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/pha-hai-ky-luc-quoc-gia-tai-giai-ban-marathon-quoc-te-viet-nam-2024-55324.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": "1:15:10",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/pha-hai-ky-luc-quoc-gia-tai-giai-ban-marathon-quoc-te-viet-nam-2024-55324.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Trung Cường",
+      "time": "0:31:57",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/pha-hai-ky-luc-quoc-gia-tai-giai-ban-marathon-quoc-te-viet-nam-2024-55324.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Phạm Thị Huệ",
+      "time": "0:35:48",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/pha-hai-ky-luc-quoc-gia-tai-giai-ban-marathon-quoc-te-viet-nam-2024-55324.html"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Hoàng Viết Vĩ Ly",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1638716/oanh-sets-vihm-record-race-walking-debuts-in-capital.html"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Bùi Thị Thu Hà",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1638716/oanh-sets-vihm-record-race-walking-debuts-in-capital.html"
+    }
+  ],
   "flags": [],
   "overrides": {
     "types": {
@@ -177,9 +256,85 @@
           "name": "Liên Đoàn Điền Kinh Việt Nam"
         }
       }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/pha-hai-ky-luc-quoc-gia-tai-giai-ban-marathon-quoc-te-viet-nam-2024-55324.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI BÁN MARATHON QUỐC TẾ VIỆT NAM 2024 TÀI TRỢ BỞI HERBALIFE",
+          "date": "2024-01-01",
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "participants": {
+            "count": 5000,
+            "quote": "giải thu hút tới gần 5.000 VĐV đăng ký tham gia"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:06:39"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "time": "1:15:10"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "time": "0:31:57"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phạm Thị Huệ",
+              "time": "0:35:48"
+            }
+          ],
+          "note": "post-race report of the 2024 race"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1638716/oanh-sets-vihm-record-race-walking-debuts-in-capital.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI BÁN MARATHON QUỐC TẾ VIỆT NAM 2024 TÀI TRỢ BỞI HERBALIFE",
+          "date": "2024-01-01",
+          "edition": 2,
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Hoàng Viết Vĩ Ly"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Bùi Thị Thu Hà"
+            }
+          ],
+          "note": "states 2024 was the second edition; 5km winners"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:28:22.617Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

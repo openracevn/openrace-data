@@ -11,100 +11,129 @@
   "seriesId": "can-tho-heritage-marathon",
   "organizerId": "cong-ty-dha-viet-nam",
   "organizer": "Công ty DHA Việt Nam",
-  "edition": null,
-  "courses": [],
+  "edition": 5,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Quảng trường công viên Sông Hậu - TP Cần Thơ",
-    "city": null
+    "city": "Cần Thơ"
   },
   "geo": {
-    "lat": 10.034,
-    "lng": 105.788,
-    "source": "place",
-    "precision": "province",
+    "lat": 10.0456493,
+    "lng": 105.7928778,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "92",
-      "ward": null
+      "ward": "31120"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "92",
+      "district": "916",
+      "ward": "31117"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 129,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 172.4,
+        "minutes": 139,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1222.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1608.7,
+        "minutes": 1260,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 720.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1022.1,
+        "minutes": 784,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 445.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 577.1,
+        "minutes": 446,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 359,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 465.1,
+        "minutes": 361,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 0,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1.8,
+        "minutes": 3,
+        "method": "road",
         "near": true
       },
       "hai-phong": {
-        "km": 1206,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1635.9,
+        "minutes": 1290,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 741.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1105.4,
+        "minutes": 860,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 146,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 254.3,
+        "minutes": 218,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 559.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 765.4,
+        "minutes": 614,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 381.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 518.1,
+        "minutes": 395,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1383.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1946.8,
+        "minutes": 1495,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1221.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1692.5,
+        "minutes": 1322,
+        "method": "road",
         "near": false
       }
     }
@@ -112,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -125,7 +159,98 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 10000,
+    "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-du-giai-marathon-quoc-te-di-san-can-tho-2025-a195802.html",
+    "quote": "Giải Marathon Quốc tế Di sản Cần Thơ 2025 có sự tham gia của 10.000 vận động viên (VĐV) trong và ngoài nước",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Huỳnh Anh Khôi",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-du-giai-marathon-quoc-te-di-san-can-tho-2025-a195802.html",
+      "quote": "giải Nhất nam VĐV Huỳnh Anh Khôi"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Lê Thị Hà",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-du-giai-marathon-quoc-te-di-san-can-tho-2025-a195802.html",
+      "quote": "Cự ly full marathon, giải Nhất nữ VĐV Lê Thị Hà"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Lý Nhân Tín",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-du-giai-marathon-quoc-te-di-san-can-tho-2025-a195802.html",
+      "quote": "giải Nhất nam VĐV Lý Nhân Tín"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Khánh Ly",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-du-giai-marathon-quoc-te-di-san-can-tho-2025-a195802.html",
+      "quote": "Cự ly bán marathon, giải Nhất nữ VĐV Nguyễn Khánh Ly"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Mao Quốc Tiến",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-du-giai-marathon-quoc-te-di-san-can-tho-2025-a195802.html",
+      "quote": "giải Nhất nam VĐV Mao Quốc Tiến"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Lê Thị Kim Phượng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-du-giai-marathon-quoc-te-di-san-can-tho-2025-a195802.html",
+      "quote": "Cự ly 10km, giải Nhất nữ VĐV Lê Thị Kim Phượng"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Văn Khang",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-du-giai-marathon-quoc-te-di-san-can-tho-2025-a195802.html",
+      "quote": "giải Nhất nam VĐV Nguyễn Văn Khang"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Đặng Yến Huỳnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-du-giai-marathon-quoc-te-di-san-can-tho-2025-a195802.html",
+      "quote": "ở cự ly 5km, giải Nhất nữ VĐV Nguyễn Đặng Yến Huỳnh"
+    }
+  ],
+  "weather": {
+    "date": "2025-12-21",
+    "fromHour": 2,
+    "toHour": 7,
+    "temperatureMinC": 22.5,
+    "temperatureMaxC": 24,
+    "humidityAvgPercent": 98,
+    "rainMm": 0,
+    "windMaxKmh": 4.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.0456493&longitude=105.7928778&start_date=2025-12-21&end_date=2025-12-21&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -139,6 +264,130 @@
       "value": "can-tho-heritage-marathon",
       "reason": "organizer page canthomarathon.com/cuoc-dua/ links the 2024 and 2025 editions as earlier years of this race",
       "at": "2026-10-13T02:12:57.272Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường công viên Sông Hậu - TP Cần Thơ",
+        "city": "Cần Thơ"
+      },
+      "reason": "city filled in: the venue text names Cần Thơ; same park as 2022 and 2023",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 10.0456493,
+        "lng": 105.7928778,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "92",
+          "ward": "31120"
+        },
+        "legacy": {
+          "province": "92",
+          "district": "916",
+          "ward": "31117"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 172.4,
+            "minutes": 139,
+            "method": "road",
+            "near": false
+          },
+          "ha-noi": {
+            "km": 1608.7,
+            "minutes": 1260,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 1022.1,
+            "minutes": 784,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 577.1,
+            "minutes": 446,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 465.1,
+            "minutes": 361,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 1.8,
+            "minutes": 3,
+            "method": "road",
+            "near": true
+          },
+          "hai-phong": {
+            "km": 1635.9,
+            "minutes": 1290,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 1105.4,
+            "minutes": 860,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 254.3,
+            "minutes": 218,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 765.4,
+            "minutes": 614,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 518.1,
+            "minutes": 395,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 1946.8,
+            "minutes": 1495,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 1692.5,
+            "minutes": 1322,
+            "method": "road",
+            "near": false
+          }
+        }
+      },
+      "reason": "city stated by the Báo Cần Thơ recap (Cần Thơ, công viên Sông Hậu); point taken from the stored Công viên Sông Hậu entry. https://baocantho.com.vn/10-000-van-dong-vien-du-giai-marathon-quoc-te-di-san-can-tho-2025-a195802.html",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-12-21",
+        "fromHour": 2,
+        "toHour": 7,
+        "temperatureMinC": 22.5,
+        "temperatureMaxC": 24,
+        "humidityAvgPercent": 98,
+        "rainMm": 0,
+        "windMaxKmh": 4.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.0456493&longitude=105.7928778&start_date=2025-12-21&end_date=2025-12-21&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 2:00-7:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -169,9 +418,99 @@
           "name": "Công ty DHA Việt Nam"
         }
       }
+    },
+    {
+      "site": "baocantho-com-vn",
+      "role": "reference",
+      "url": "https://baocantho.com.vn/10-000-van-dong-vien-du-giai-marathon-quoc-te-di-san-can-tho-2025-a195802.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI MARATHON QUỐC TẾ DI SẢN CẦN THƠ 2025",
+          "date": "2025-12-21",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "startTime": "02:30",
+          "participants": {
+            "count": 10000,
+            "quote": "Giải Marathon Quốc tế Di sản Cần Thơ 2025 có sự tham gia của 10.000 vận động viên (VĐV) trong và ngoài nước"
+          },
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Đặng Yến Huỳnh",
+              "quote": "ở cự ly 5km, giải Nhất nữ VĐV Nguyễn Đặng Yến Huỳnh"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Văn Khang",
+              "quote": "giải Nhất nam VĐV Nguyễn Văn Khang"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Lê Thị Kim Phượng",
+              "quote": "Cự ly 10km, giải Nhất nữ VĐV Lê Thị Kim Phượng"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Mao Quốc Tiến",
+              "quote": "giải Nhất nam VĐV Mao Quốc Tiến"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Khánh Ly",
+              "quote": "Cự ly bán marathon, giải Nhất nữ VĐV Nguyễn Khánh Ly"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Lý Nhân Tín",
+              "quote": "giải Nhất nam VĐV Lý Nhân Tín"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lê Thị Hà",
+              "quote": "Cự ly full marathon, giải Nhất nữ VĐV Lê Thị Hà"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi",
+              "quote": "giải Nhất nam VĐV Huỳnh Anh Khôi"
+            }
+          ],
+          "note": "Báo Cần Thơ recap of 2025"
+        }
+      }
+    },
+    {
+      "site": "phunuonline-com-vn",
+      "role": "reference",
+      "url": "https://phunuonline.com.vn/giai-marathon-quoc-te-di-san-can-tho-2025-thu-hut-gan-10-000-van-dong-vien-tham-gia-a1570062.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI MARATHON QUỐC TẾ DI SẢN CẦN THƠ 2025",
+          "date": "2025-12-21",
+          "edition": 5,
+          "note": "Báo Phụ Nữ recap: 5th season"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-10-13T02:12:57.272Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

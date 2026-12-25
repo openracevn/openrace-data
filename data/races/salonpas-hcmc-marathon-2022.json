@@ -145,6 +145,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -152,6 +157,38 @@
     "sourceUrl": "https://voh.com.vn/tin-tp-ho-chi-minh/hon-7-500-vdv-tranh-tai-o-giai-hcmc-marathon-2022-431746.html",
     "quote": "Hơn 7.500 VĐV tranh tài ở giải HCMC Marathon 2022",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Lý Phi Hải",
+      "time": "2:40:35",
+      "nationality": null,
+      "sourceUrl": "https://voh.com.vn/the-thao/ron-rang-duong-chay-marathon-thanh-pho-ho-chi-minh-2022-432101.html",
+      "quote": "Lý Phi Hải (nam) với 2 giờ 40 phút 35 giây"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Nguyễn Thụy Ý Tiên",
+      "time": "3:19:23",
+      "nationality": null,
+      "sourceUrl": "https://voh.com.vn/the-thao/ron-rang-duong-chay-marathon-thanh-pho-ho-chi-minh-2022-432101.html",
+      "quote": "Nguyễn Thụy Ý Tiên (nữ) với 3 giờ 19 phút 23 giây"
+    }
+  ],
+  "weather": {
+    "date": "2022-04-17",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.2,
+    "temperatureMaxC": 30.4,
+    "humidityAvgPercent": 85,
+    "rainMm": 0,
+    "windMaxKmh": 14.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7411061&longitude=106.7213432&start_date=2022-04-17&end_date=2022-04-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -172,6 +209,22 @@
       ],
       "reason": "voh.com.vn/the-thao/giai-marathon-tphcm-2022-khai-mac-soi-noi-va-hao-hung-431968.html: 'do Sở Văn hóa và Thể thao Thành phố, phối hợp cùng Liên đoàn Điền kinh TPHCM và các đơn vị liên quan tổ chức'; svhtt.hochiminhcity.gov.vn (Salonpas HCMC Marathon 2022): 'ông Bady Phạm, Giám đốc Điều hành của Pulse Active ... Giải Salonpas HCMC Marathon không chỉ là một hoạt động truyền thống hàng năm' (the operator speaks for the event); e.vnexpress.net photos credited 'Pulse Active'. Medium: no 2022 page uses the words 'organised by Pulse Active'; same series and brand as 2021 and 2023, where it does.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2022-04-17",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.2,
+        "temperatureMaxC": 30.4,
+        "humidityAvgPercent": 85,
+        "rainMm": 0,
+        "windMaxKmh": 14.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7411061&longitude=106.7213432&start_date=2022-04-17&end_date=2022-04-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -222,9 +275,39 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "voh-com-vn",
+      "role": "reference",
+      "url": "https://voh.com.vn/the-thao/ron-rang-duong-chay-marathon-thanh-pho-ho-chi-minh-2022-432101.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Salonpas HCMC Marathon 2022",
+          "date": "2022-04-16",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Lý Phi Hải",
+              "time": "2:40:35",
+              "quote": "Lý Phi Hải (nam) với 2 giờ 40 phút 35 giây"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nguyễn Thụy Ý Tiên",
+              "time": "3:19:23",
+              "quote": "Nguyễn Thụy Ý Tiên (nữ) với 3 giờ 19 phút 23 giây"
+            }
+          ],
+          "note": "VOH recap: professional 42km winners"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-28T16:38:13.134Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

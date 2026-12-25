@@ -11,7 +11,7 @@
   "seriesId": "hcmc-marathon",
   "organizerId": "pulse-active",
   "organizer": "Pulse Active",
-  "edition": null,
+  "edition": 2,
   "courses": [
     {
       "label": "5km",
@@ -135,9 +135,69 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 6348,
+    "sourceUrl": "https://runsociety.com/races/more-than-6300-runners-conquered-the-bridge-at-hcmc-run-2015",
+    "quote": "Ho Chi Minh City Run 2015 powered by La Vie was a pounding success, bringing together 6,348 runners of all ages.",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyen Hoang Thanh",
+      "time": "1:11:17",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/thanh-thuy-win-hcm-city-run-events-E121562.html",
+      "quote": "Nguyen Hoang Thanh won the gold medal in the men's 21km professional category at the HCM City Run on Sunday."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Le Thi Thuy",
+      "time": "1:24:36",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/thanh-thuy-win-hcm-city-run-events-E121562.html",
+      "quote": "In the women's category, Le Thi Thuy won the pro pool (1:24.36)"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyen Dang Duc Bao",
+      "time": "0:34:39",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/thanh-thuy-win-hcm-city-run-events-E121562.html",
+      "quote": "National team member Nguyen Dang Duc Bao finished first in the men's 10km professional event (34.39)"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Pham Thi Quyen Tram",
+      "time": "0:41:17",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/thanh-thuy-win-hcm-city-run-events-E121562.html",
+      "quote": "Pham Thi Quyen Tram won the women's 10km professional gold medal (41.17)"
+    }
+  ],
+  "weather": {
+    "date": "2015-01-18",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 22.1,
+    "temperatureMaxC": 26.1,
+    "humidityAvgPercent": 76,
+    "rainMm": 0,
+    "windMaxKmh": 2.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7411061&longitude=106.7213432&start_date=2015-01-18&end_date=2015-01-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "seriesId": {
@@ -149,6 +209,22 @@
       "value": "pulse-active",
       "reason": "phumyhung.vn/khoi-dong-giai-chay-viet-da-tp-hcm: 'Giải việt dã TP HCM 2015 do Pulse Active tổ chức' and 'Thông tin đơn vị tổ chức Công ty TNHH PULSE ACTIVE'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2015-01-18",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 22.1,
+        "temperatureMaxC": 26.1,
+        "humidityAvgPercent": 76,
+        "rainMm": 0,
+        "windMaxKmh": 2.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7411061&longitude=106.7213432&start_date=2015-01-18&end_date=2015-01-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -176,9 +252,86 @@
           "note": "Phú Mỹ Hưng's announcement of Giải chạy việt dã TP.HCM 2015: states race day 18/01/2015, 5/10/21km, venue. race-research HCMC Marathon series history."
         }
       }
+    },
+    {
+      "site": "thanhtra-com-vn",
+      "role": "reference",
+      "url": "https://thanhtra.com.vn/van-hoa-the-thao-BE2162E3A/chinh-phuc-cau-phu-my-7D7F9C9B.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "HCMC Run 2015",
+          "date": "2015-01-18",
+          "edition": 2,
+          "note": "Preview states 'lần 2 - HCMC Run 2015'"
+        }
+      }
+    },
+    {
+      "site": "runsociety-com",
+      "role": "reference",
+      "url": "https://runsociety.com/races/more-than-6300-runners-conquered-the-bridge-at-hcmc-run-2015",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "HCMC Run 2015",
+          "date": "2015-01-18",
+          "participants": {
+            "count": 6348,
+            "quote": "Ho Chi Minh City Run 2015 powered by La Vie was a pounding success, bringing together 6,348 runners of all ages."
+          },
+          "note": "Post-race recap: 6,348 runners"
+        }
+      }
+    },
+    {
+      "site": "vietnamnet-vn",
+      "role": "reference",
+      "url": "https://vietnamnet.vn/en/thanh-thuy-win-hcm-city-run-events-E121562.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "HCMC Run 2015",
+          "date": "2015-01-18",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyen Hoang Thanh",
+              "time": "1:11:17",
+              "quote": "Nguyen Hoang Thanh won the gold medal in the men's 21km professional category at the HCM City Run on Sunday."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Le Thi Thuy",
+              "time": "1:24:36",
+              "quote": "In the women's category, Le Thi Thuy won the pro pool (1:24.36)"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyen Dang Duc Bao",
+              "time": "0:34:39",
+              "quote": "National team member Nguyen Dang Duc Bao finished first in the men's 10km professional event (34.39)"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Pham Thi Quyen Tram",
+              "time": "0:41:17",
+              "quote": "Pham Thi Quyen Tram won the women's 10km professional gold medal (41.17)"
+            }
+          ],
+          "note": "Post-race recap of the second HCM City Run: professional winners"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-28T16:32:10.848Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

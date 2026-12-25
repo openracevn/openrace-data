@@ -40,9 +40,104 @@
   ],
   "location": {
     "venue": "Fair and Exhibition of Quang Ninh Province",
-    "city": null
+    "city": "Hạ Long"
   },
-  "geo": null,
+  "geo": {
+    "lat": 20.9486771,
+    "lng": 107.0975562,
+    "source": "nominatim",
+    "precision": "ward",
+    "current": {
+      "province": "22",
+      "ward": "06685"
+    },
+    "legacy": {
+      "province": "22",
+      "district": "193",
+      "ward": "06694"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 1578.3,
+        "minutes": 1200,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 160.7,
+        "minutes": 115,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 857.1,
+        "minutes": 688,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 1359.6,
+        "minutes": 1078,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 1473,
+        "minutes": 1197,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 1689.6,
+        "minutes": 1321,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 55.1,
+        "minutes": 47,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 754.8,
+        "minutes": 602,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 1669.2,
+        "minutes": 1283,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 1167.2,
+        "minutes": 915,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 1365.6,
+        "minutes": 1111,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 469,
+        "minutes": 363,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 2.1,
+        "minutes": 3,
+        "method": "road",
+        "near": true
+      }
+    }
+  },
   "prices": [
     {
       "distance": "5km",
@@ -212,6 +307,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -281,12 +381,84 @@
     "quote": "Khoảng 9.100 người tham gia Giải Marathon Quốc tế Di sản Hạ Long 2023",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Đặng Anh Quyết",
+      "time": "2:37:39",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1636791/le-and-quyet-win-ha-long-bay-heritage-marathon.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "2:54:23",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1636791/le-and-quyet-win-ha-long-bay-heritage-marathon.html",
+      "quote": "secured first place in the women’s 42km category with an impressive time of 2:54.23"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Trung Cường",
+      "time": "1:11:58",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1636791/le-and-quyet-win-ha-long-bay-heritage-marathon.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Huệ",
+      "time": "1:19:42",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1636791/le-and-quyet-win-ha-long-bay-heritage-marathon.html",
+      "quote": "Phạm Thị Huệ claimed the title in the women's 21km category, completing the race in 1:19.42"
+    }
+  ],
+  "weather": {
+    "date": "2023-11-19",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 15.2,
+    "temperatureMaxC": 24.4,
+    "humidityAvgPercent": 52,
+    "rainMm": 0,
+    "windMaxKmh": 7.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9486771&longitude=107.0975562&start_date=2023-11-19&end_date=2023-11-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
       "value": "cong-ty-dha-viet-nam",
       "reason": "organizer cleanup (plan 013): \"DHA Vietnam | Ban tổ chức sự kiện\" is a duplicate or role-text variant of cong-ty-dha-viet-nam",
       "at": "2026-09-28T12:41:20.739Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Fair and Exhibition of Quang Ninh Province",
+        "city": "Hạ Long"
+      },
+      "reason": "city filled in: the province's exhibition hall is in Hạ Long, beside the museum",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2023-11-19",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 15.2,
+        "temperatureMaxC": 24.4,
+        "humidityAvgPercent": 52,
+        "rainMm": 0,
+        "windMaxKmh": 7.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9486771&longitude=107.0975562&start_date=2023-11-19&end_date=2023-11-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -596,9 +768,51 @@
           "note": "Headline of news recap states the count"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1636791/le-and-quyet-win-ha-long-bay-heritage-marathon.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Halong Bay Heritage Marathon 2023",
+          "date": "2023-11-19",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Đặng Anh Quyết",
+              "time": "2:37:39"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "2:54:23",
+              "quote": "secured first place in the women’s 42km category with an impressive time of 2:54.23"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "time": "1:11:58"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Huệ",
+              "time": "1:19:42",
+              "quote": "Phạm Thị Huệ claimed the title in the women's 21km category, completing the race in 1:19.42"
+            }
+          ],
+          "note": "post-race recap: winners"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-27T02:49:56.839Z",
-  "updatedAt": "2026-09-28T14:36:25.648Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

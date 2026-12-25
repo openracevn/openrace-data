@@ -1,0 +1,281 @@
+{
+  "id": "d386a357-2d1b-45f7-8a24-476dbb930d7e",
+  "slug": "gemadept-run-2023",
+  "name": "Gemadept Run 2023",
+  "types": [
+    "road_run"
+  ],
+  "date": "2023-10-22",
+  "endDate": null,
+  "mainDate": null,
+  "seriesId": "gemadept-run",
+  "organizerId": "gemadept",
+  "organizer": "GEMADEPT",
+  "edition": 2,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
+  "location": {
+    "venue": "Khu Đô Thị Sala, TP. Thủ Đức",
+    "city": "TP.HCM"
+  },
+  "geo": {
+    "lat": 10.8204691,
+    "lng": 106.8139074,
+    "source": "nominatim",
+    "precision": "venue",
+    "current": {
+      "province": "79",
+      "ward": "26857"
+    },
+    "legacy": {
+      "province": "79",
+      "district": "769",
+      "ward": "26854"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 19,
+        "minutes": 23,
+        "method": "road",
+        "near": true
+      },
+      "ha-noi": {
+        "km": 1498.7,
+        "minutes": 1137,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 865.4,
+        "minutes": 654,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 408,
+        "minutes": 295,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 285.3,
+        "minutes": 222,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 183.7,
+        "minutes": 149,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 1532.9,
+        "minutes": 1164,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 948.1,
+        "minutes": 729,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 91.1,
+        "minutes": 86,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 613.9,
+        "minutes": 457,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 361.5,
+        "minutes": 266,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 1807.3,
+        "minutes": 1373,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 1582.6,
+        "minutes": 1196,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
+  "prices": [],
+  "currency": "VND",
+  "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
+  "registrations": [],
+  "links": [],
+  "participants": {
+    "count": 1000,
+    "sourceUrl": "https://vir.com.vn/gemadept-run-2023-attracts-more-than-1000-participants-106240.html",
+    "quote": "The event, which saw the participation of more than 1,000 runners",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://web.archive.org/web/20240225040534id_/http://gmdrun.gemadept.com.vn/su-kien/quy-dinh-dieu-le",
+      "quote": "Thời gian kết thúc cuộc đua tối đa là một (01) giờ ba mươi (30) phút tính từ thời điểm người chạy cuối cùng vượt qua vạch xuất phát."
+    }
+  ],
+  "weather": {
+    "date": "2023-10-22",
+    "fromHour": 6,
+    "toHour": 11,
+    "temperatureMinC": 24.4,
+    "temperatureMaxC": 30.9,
+    "humidityAvgPercent": 82,
+    "rainMm": 0.2,
+    "windMaxKmh": 6.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8204691&longitude=106.8139074&start_date=2023-10-22&end_date=2023-10-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [],
+  "overrides": {
+    "organizerId": {
+      "value": "gemadept",
+      "reason": "newspaper recap of the 2nd Gemadept Run",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "seriesId": {
+      "value": "gemadept-run",
+      "reason": "newspaper recap of the 2nd Gemadept Run",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Khu Đô Thị Sala, TP. Thủ Đức",
+        "city": "TP.HCM"
+      },
+      "reason": "city filled in: Thủ Đức is in TP.HCM",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2023-10-22",
+        "fromHour": 6,
+        "toHour": 11,
+        "temperatureMinC": 24.4,
+        "temperatureMaxC": 30.9,
+        "humidityAvgPercent": 82,
+        "rainMm": 0.2,
+        "windMaxKmh": 6.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8204691&longitude=106.8139074&start_date=2023-10-22&end_date=2023-10-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 6:00-11:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
+    }
+  },
+  "sources": [
+    {
+      "site": "tinnhanhchungkhoan-vn",
+      "role": "reference",
+      "url": "https://tinnhanhchungkhoan.vn/giai-gemadept-run-2023-thu-hut-hon-nghin-van-dong-vien-tham-du-post332230.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "types": [
+            "road_run"
+          ],
+          "organizer": "GEMADEPT",
+          "venue": "Khu Đô Thị Sala, TP. Thủ Đức",
+          "name": "Gemadept Run 2023",
+          "date": "2023-10-22",
+          "edition": 2,
+          "distances": [
+            "5km"
+          ],
+          "note": "newspaper recap of the 2nd Gemadept Run"
+        }
+      }
+    },
+    {
+      "site": "vir-com-vn",
+      "role": "reference",
+      "url": "https://vir.com.vn/gemadept-run-2023-attracts-more-than-1000-participants-106240.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Gemadept Run 2023",
+          "date": "2023-10-22",
+          "participants": {
+            "count": 1000,
+            "quote": "The event, which saw the participation of more than 1,000 runners"
+          },
+          "note": "VIR recap with the runner count"
+        }
+      }
+    },
+    {
+      "site": "gemadept-run",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20240225063039id_/http://gmdrun.gemadept.com.vn/su-kien/thong-tin-chung",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Gemadept Run 2023",
+          "date": "2023-10-22",
+          "distances": [
+            "5km"
+          ],
+          "startTime": "06:30",
+          "note": "Wayback of the organizer's 2023 information page: 5km, start 06:30"
+        }
+      }
+    },
+    {
+      "site": "gemadept-run",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20240225040534id_/http://gmdrun.gemadept.com.vn/su-kien/quy-dinh-dieu-le",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Gemadept Run 2023",
+          "date": "2023-10-22",
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 90,
+              "quote": "Thời gian kết thúc cuộc đua tối đa là một (01) giờ ba mươi (30) phút tính từ thời điểm người chạy cuối cùng vượt qua vạch xuất phát."
+            }
+          ],
+          "note": "Wayback of the organizer's 2023 rules: time limit"
+        }
+      }
+    }
+  ],
+  "confidence": "multi-sourced",
+  "createdAt": "2026-12-25T07:09:55.444Z",
+  "updatedAt": "2026-12-25T07:09:55.444Z"
+}

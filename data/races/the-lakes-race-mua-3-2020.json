@@ -11,8 +11,39 @@
   "seriesId": "andros-the-lakes-race",
   "organizerId": "the-lakes-race",
   "organizer": null,
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "1.6km",
+      "meters": 1600,
+      "type": "city_trail",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "city_trail",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "city_trail",
+      "elevationGain": null
+    },
+    {
+      "label": "15km",
+      "meters": 15000,
+      "type": "city_trail",
+      "elevationGain": null
+    },
+    {
+      "label": "600m",
+      "meters": 600,
+      "type": "city_trail",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Hồ Đá, Làng Đại học Thủ Đức",
     "city": "Hồ Chí Minh"
@@ -116,13 +147,30 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
-    "count": 1000,
-    "sourceUrl": "https://ezland.vn/the-lakes-race-chay-vi-mot-tuong-lai-tot-hon-cho-tre-mo-coi",
-    "quote": "hơn 1000 người tham dự",
-    "confidence": "medium"
+    "count": 1208,
+    "sourceUrl": "https://web.archive.org/web/20210414110248/https://www.thelakesrace.com/participants-list.html",
+    "quote": "1208 participants ++",
+    "confidence": "high"
+  },
+  "weather": {
+    "date": "2020-11-15",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.1,
+    "temperatureMaxC": 28.6,
+    "humidityAvgPercent": 84,
+    "rainMm": 1.7,
+    "windMaxKmh": 10,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8505674&longitude=106.7585291&start_date=2020-11-15&end_date=2020-11-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -250,6 +298,27 @@
       },
       "reason": "Edition 3 (November 2020) per the organizer's Previous Editions page (Wayback 2025-02-12: https://web.archive.org/web/20250212015802/https://androslakesrace.com/previous-editions.html). Venue from ezland.vn recap of the 15/11/2020 race ('Hồ Đá – Làng Đại học Thủ Đức', https://ezland.vn/the-lakes-race-chay-vi-mot-tuong-lai-tot-hon-cho-tre-mo-coi). Geo reuses the point stored on the-lakes-race-2022 (Hồ Đá, Thủ Đức, Hồ Chí Minh).",
       "at": "2026-12-07T05:02:39.478Z"
+    },
+    "edition": {
+      "value": 3,
+      "reason": "organizer's Previous Editions page lists 'Third Edition - November 2020': https://thelakesrace.com/previous-editions.html",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2020-11-15",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.1,
+        "temperatureMaxC": 28.6,
+        "humidityAvgPercent": 84,
+        "rainMm": 1.7,
+        "windMaxKmh": 10,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8505674&longitude=106.7585291&start_date=2020-11-15&end_date=2020-11-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -271,9 +340,51 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "thelakesrace-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20210414110248/https://www.thelakesrace.com/participants-list.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "The Lakes Race (Mùa 3)",
+          "date": "2020-11-15",
+          "participants": {
+            "count": 1208,
+            "quote": "1208 participants ++"
+          },
+          "note": "organizer's participants list (Wayback), block 'VOL 3'"
+        }
+      }
+    },
+    {
+      "site": "livescore-123go-vn",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20210518052251/https://livescore.123go.vn/the-lakes-race-2020v3",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "The Lakes Race (Mùa 3)",
+          "date": "2020-11-15",
+          "distances": [
+            "15km",
+            "10km",
+            "5km",
+            "1.6km",
+            "600m"
+          ],
+          "types": [
+            "city_trail"
+          ],
+          "note": "timing company's result page (Wayback) lists the distances"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-25T06:48:34.476Z",
-  "updatedAt": "2026-12-07T05:02:39.478Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

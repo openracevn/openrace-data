@@ -11,7 +11,7 @@
   "seriesId": "can-tho-heritage-marathon",
   "organizerId": "cong-ty-dha-viet-nam",
   "organizer": "DHA Vietnam",
-  "edition": null,
+  "edition": 6,
   "courses": [
     {
       "label": "5km",
@@ -376,6 +376,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -448,7 +453,231 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 9000,
+    "sourceUrl": "https://tuoitre.vn/doan-thu-hang-ve-nhat-cu-ly-21km-giai-marathon-di-san-quoc-te-can-tho-100261220113413743.htm",
+    "quote": "thu hút khoảng 9.000 vận động viên tham gia",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Huỳnh Anh Khôi",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/doan-thu-hang-ve-nhat-cu-ly-21km-giai-marathon-di-san-quoc-te-can-tho-100261220113413743.htm",
+      "quote": "Cự ly 21km, giải nhất thuộc về hai vận động viên Huỳnh Anh Khôi và Đoàn Thu Hằng."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Đoàn Thu Hằng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/doan-thu-hang-ve-nhat-cu-ly-21km-giai-marathon-di-san-quoc-te-can-tho-100261220113413743.htm",
+      "quote": "Cự ly 21km, giải nhất thuộc về hai vận động viên Huỳnh Anh Khôi và Đoàn Thu Hằng."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lê Thái Anh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/doan-thu-hang-ve-nhat-cu-ly-21km-giai-marathon-di-san-quoc-te-can-tho-100261220113413743.htm",
+      "quote": "Cự ly 10km, hai vận động viên Lê Thái Anh và Phạm Thị Thúy Hạnh về nhất."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Phạm Thị Thúy Hạnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/doan-thu-hang-ve-nhat-cu-ly-21km-giai-marathon-di-san-quoc-te-can-tho-100261220113413743.htm",
+      "quote": "Cự ly 10km, hai vận động viên Lê Thái Anh và Phạm Thị Thúy Hạnh về nhất."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Văn Khang",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/doan-thu-hang-ve-nhat-cu-ly-21km-giai-marathon-di-san-quoc-te-can-tho-100261220113413743.htm",
+      "quote": "Kết quả ở cự ly 5km, hai vận động viên Nguyễn Văn Khang và Nguyễn Đặng Yến Huỳnh về nhất."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Đặng Yến Huỳnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/doan-thu-hang-ve-nhat-cu-ly-21km-giai-marathon-di-san-quoc-te-can-tho-100261220113413743.htm",
+      "quote": "Kết quả ở cự ly 5km, hai vận động viên Nguyễn Văn Khang và Nguyễn Đặng Yến Huỳnh về nhất."
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://canthomarathon.com/thong-bao-thoi-gian-xuat-phat-va-thoi-gian-dong-duong-chay-cot-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://canthomarathon.com/thong-bao-thoi-gian-xuat-phat-va-thoi-gian-dong-duong-chay-cot-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://canthomarathon.com/thong-bao-thoi-gian-xuat-phat-va-thoi-gian-dong-duong-chay-cot-marathon-quoc-te-di-san-can-tho-2026"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 1,
+      "amount": 15000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 2,
+      "amount": 8000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 1,
+      "amount": 15000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 2,
+      "amount": 8000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026"
+    }
+  ],
   "flags": [],
   "overrides": {
     "seriesId": {
@@ -1018,9 +1247,237 @@
           "name": "DHA Vietnam"
         }
       }
+    },
+    {
+      "site": "tuoitre-vn",
+      "role": "reference",
+      "url": "https://tuoitre.vn/doan-thu-hang-ve-nhat-cu-ly-21km-giai-marathon-di-san-quoc-te-can-tho-100261220113413743.htm",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Marathon Quốc tế Di sản Cần Thơ 2026",
+          "date": "2026-12-20",
+          "edition": 6,
+          "participants": {
+            "count": 9000,
+            "quote": "thu hút khoảng 9.000 vận động viên tham gia"
+          },
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Văn Khang",
+              "quote": "Kết quả ở cự ly 5km, hai vận động viên Nguyễn Văn Khang và Nguyễn Đặng Yến Huỳnh về nhất."
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Đặng Yến Huỳnh",
+              "quote": "Kết quả ở cự ly 5km, hai vận động viên Nguyễn Văn Khang và Nguyễn Đặng Yến Huỳnh về nhất."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lê Thái Anh",
+              "quote": "Cự ly 10km, hai vận động viên Lê Thái Anh và Phạm Thị Thúy Hạnh về nhất."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "quote": "Cự ly 10km, hai vận động viên Lê Thái Anh và Phạm Thị Thúy Hạnh về nhất."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi",
+              "quote": "Cự ly 21km, giải nhất thuộc về hai vận động viên Huỳnh Anh Khôi và Đoàn Thu Hằng."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "quote": "Cự ly 21km, giải nhất thuộc về hai vận động viên Huỳnh Anh Khôi và Đoàn Thu Hằng."
+            }
+          ],
+          "note": "Tuổi Trẻ recap, 20/12/2026"
+        }
+      }
+    },
+    {
+      "site": "canthomarathon-com",
+      "role": "reference",
+      "url": "https://canthomarathon.com/thong-bao-thoi-gian-xuat-phat-va-thoi-gian-dong-duong-chay-cot-marathon-quoc-te-di-san-can-tho-2026",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Marathon Quốc tế Di sản Cần Thơ 2026",
+          "date": "2026-12-20",
+          "startTime": "04:00",
+          "cutoffs": [
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            },
+            {
+              "distance": "5km",
+              "minutes": 90
+            }
+          ],
+          "note": "organizer's start and cut-off notice (table is an image on the page)"
+        }
+      }
+    },
+    {
+      "site": "canthomarathon-com",
+      "role": "reference",
+      "url": "https://canthomarathon.com/cong-bo-co-cau-giai-thuong-chinh-thuc-giai-marathon-quoc-te-di-san-can-tho-2026",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Marathon Quốc tế Di sản Cần Thơ 2026",
+          "date": "2026-12-20",
+          "prizes": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 1,
+              "amount": 15000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 2,
+              "amount": 8000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 3,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 1,
+              "amount": 15000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 2,
+              "amount": 8000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 3,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 1,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 1,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 1,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 2,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 3,
+              "amount": 1000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 1,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 2,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 3,
+              "amount": 1000000,
+              "currency": "VND"
+            }
+          ],
+          "note": "organizer's prize announcement (overall table is an image on the page)"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:20:34.970Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

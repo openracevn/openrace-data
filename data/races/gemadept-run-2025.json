@@ -7,11 +7,25 @@
   ],
   "date": "2025-10-25",
   "endDate": "2025-10-26",
+  "mainDate": "2025-10-26",
   "seriesId": "gemadept-run",
   "organizerId": "gemadept",
   "organizer": "GEMADEPT",
-  "edition": null,
-  "courses": [],
+  "edition": 4,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Khu đô thị Sala, Phường An Khánh, TP. Hồ Chí Minh",
     "city": null
@@ -115,6 +129,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +147,24 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://baodautu.vn/giai-gemadept-run-2025-quy-tu-5000-nguoi-chay-bo-gop-suc-ho-tro-dong-bao-vung-thien-tai-d422685.html",
+    "quote": "Sáng 26/10, tại Khu đô thị Sala (TP.HCM), gần 5.000 vận động viên tham gia Giải Gemadept Run 2025",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2025-10-26",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.3,
+    "temperatureMaxC": 28,
+    "humidityAvgPercent": 90,
+    "rainMm": 0.6,
+    "windMaxKmh": 5.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7718613&longitude=106.7247815&start_date=2025-10-26&end_date=2025-10-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +173,27 @@
       ],
       "reason": "inferred from race name/price-tier text (giải chạy); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "mainDate": {
+      "value": "2025-10-26",
+      "reason": "baodautu.vn and tinnhanhchungkhoan.vn both report the race on the morning of 26/10; the stored days also cover the lead-up",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-10-26",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.3,
+        "temperatureMaxC": 28,
+        "humidityAvgPercent": 90,
+        "rainMm": 0.6,
+        "windMaxKmh": 5.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7718613&longitude=106.7247815&start_date=2025-10-26&end_date=2025-10-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -167,9 +225,32 @@
           "name": "GEMADEPT"
         }
       }
+    },
+    {
+      "site": "baodautu-vn",
+      "role": "reference",
+      "url": "https://baodautu.vn/giai-gemadept-run-2025-quy-tu-5000-nguoi-chay-bo-gop-suc-ho-tro-dong-bao-vung-thien-tai-d422685.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Gemadept Run",
+          "date": "2025-10-26",
+          "edition": 4,
+          "distances": [
+            "5km",
+            "10km"
+          ],
+          "participants": {
+            "count": 5000,
+            "quote": "Sáng 26/10, tại Khu đô thị Sala (TP.HCM), gần 5.000 vận động viên tham gia Giải Gemadept Run 2025"
+          },
+          "note": "newspaper recap: 4th edition, HCMC runner count"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

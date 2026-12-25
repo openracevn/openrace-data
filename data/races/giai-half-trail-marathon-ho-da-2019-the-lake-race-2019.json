@@ -34,96 +34,100 @@
   ],
   "location": {
     "venue": "Hồ Đá, Đông Hòa, Dĩ An, Bình Dương",
-    "city": null
+    "city": "Bình Dương"
   },
   "geo": {
-    "lat": 11.1826156,
-    "lng": 106.6738179,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 10.87538,
+    "lng": 106.8007,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "79",
-      "ward": null
+      "ward": "25951"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "74",
+      "district": "724",
+      "ward": "25957"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 45.7,
-        "minutes": null,
-        "method": "straight_line",
-        "near": false
+        "km": 22,
+        "minutes": 23,
+        "method": "road",
+        "near": true
       },
       "ha-noi": {
-        "km": 1098.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1493.1,
+        "minutes": 1136,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 567.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 859.8,
+        "minutes": 652,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 298.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 410.5,
+        "minutes": 317,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 210.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 277.1,
+        "minutes": 218,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 160.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 189,
+        "minutes": 156,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1074.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1520.3,
+        "minutes": 1165,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 595.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 943.1,
+        "minutes": 728,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 103.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 97.9,
+        "minutes": 95,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 399.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 598.7,
+        "minutes": 484,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 221.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 355.8,
+        "minutes": 264,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1276.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1831.2,
+        "minutes": 1370,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1087.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1576.9,
+        "minutes": 1197,
+        "method": "road",
         "near": false
       }
     }
@@ -165,9 +169,31 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 625,
+    "sourceUrl": "https://thelakesrace.com/participants-list.html",
+    "quote": "625 participants",
+    "confidence": "high"
+  },
+  "weather": {
+    "date": "2019-04-07",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.8,
+    "temperatureMaxC": 32.7,
+    "humidityAvgPercent": 70,
+    "rainMm": 0,
+    "windMaxKmh": 13.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.87538&longitude=106.8007&start_date=2019-04-07&end_date=2019-04-07&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "seriesId": {
@@ -215,6 +241,30 @@
       "value": "the-lakes-race",
       "reason": "Edition 1 (April 2019) per the organizer's own Previous Editions page (androslakesrace.com, Wayback 2025-02-12: https://web.archive.org/web/20250212015802/https://androslakesrace.com/previous-editions.html); organizer of all editions: Athlete Trotter, same organizerId as the series' other editions",
       "at": "2026-12-07T05:02:39.478Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Hồ Đá, Đông Hòa, Dĩ An, Bình Dương",
+        "city": "Bình Dương"
+      },
+      "reason": "city filled in: the venue text names Đông Hòa, Dĩ An",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2019-04-07",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.8,
+        "temperatureMaxC": 32.7,
+        "humidityAvgPercent": 70,
+        "rainMm": 0,
+        "windMaxKmh": 13.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.87538&longitude=106.8007&start_date=2019-04-07&end_date=2019-04-07&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -261,9 +311,45 @@
           "note": "cleanup: retag off openrace to the real (archived) host."
         }
       }
+    },
+    {
+      "site": "thelakesrace-com",
+      "role": "reference",
+      "url": "https://thelakesrace.com/participants-list.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Half Trail Marathon Hồ Đá 2019 (The Lake Race)",
+          "date": "2019-04-07",
+          "participants": {
+            "count": 625,
+            "quote": "625 participants"
+          },
+          "note": "organizer's participants list, block 'VOL 1'"
+        }
+      }
+    },
+    {
+      "site": "lepetitjournal-com",
+      "role": "reference",
+      "url": "https://lepetitjournal.com/ho-chi-minh/lakes-race-courez-pour-les-orphelins-de-saigon-286948",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Half Trail Marathon Hồ Đá 2019 (The Lake Race)",
+          "date": "2019-04-07",
+          "participants": {
+            "count": 627,
+            "quote": "Lors de la première édition, en avril 2019, ils étaient 627 participants, dont 125 orphelins"
+          },
+          "note": "Le Petit Journal, says 627 for April 2019 (organizer page says 625)"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-25T06:47:41.570Z",
-  "updatedAt": "2026-12-07T05:02:39.478Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

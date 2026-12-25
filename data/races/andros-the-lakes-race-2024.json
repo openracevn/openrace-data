@@ -313,6 +313,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -325,10 +330,22 @@
   ],
   "links": [],
   "participants": {
-    "count": 2500,
-    "sourceUrl": "https://cellphones.com.vn/sforum/giai-chay-lakes-race",
-    "quote": "Giải chạy năm 2024 đã vô cùng thành công với sự tham dự của 532 trẻ mồ côi và 2.500 vận động viên",
-    "confidence": "medium"
+    "count": 3000,
+    "sourceUrl": "https://tuoitrenews.vn/news/ttnewsstyle/20240528/nearly-600-orphans-join-charity-run-in-ho-chi-minh-city/80107.html",
+    "quote": "saw approximately 3,000 participants, including nearly 600 orphans.",
+    "confidence": "high"
+  },
+  "weather": {
+    "date": "2024-05-26",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.2,
+    "temperatureMaxC": 31.9,
+    "humidityAvgPercent": 86,
+    "rainMm": 0.2,
+    "windMaxKmh": 4.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.2603292&longitude=106.5555371&start_date=2024-05-26&end_date=2024-05-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -545,6 +562,22 @@
       ],
       "reason": "Andros Lakes Race: user says every edition is city trail; course types follow. Distances unchanged.",
       "at": "2026-09-28T16:08:18.750Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-05-26",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.2,
+        "temperatureMaxC": 31.9,
+        "humidityAvgPercent": 86,
+        "rainMm": 0.2,
+        "windMaxKmh": 4.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.2603292&longitude=106.5555371&start_date=2024-05-26&end_date=2024-05-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -611,9 +644,27 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "tuoitrenews-vn",
+      "role": "reference",
+      "url": "https://tuoitrenews.vn/news/ttnewsstyle/20240528/nearly-600-orphans-join-charity-run-in-ho-chi-minh-city/80107.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Andros The Lakes Race - Vol 6",
+          "date": "2024-05-26",
+          "participants": {
+            "count": 3000,
+            "quote": "saw approximately 3,000 participants, including nearly 600 orphans."
+          },
+          "note": "Tuoi Tre News post-race article"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T16:08:18.750Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

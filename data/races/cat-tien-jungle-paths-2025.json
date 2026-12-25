@@ -7,11 +7,43 @@
   ],
   "date": "2025-04-26",
   "endDate": "2025-04-27",
+  "mainDate": null,
   "seriesId": "cat-tien-jungle-paths",
   "organizerId": "race-jungle",
   "organizer": "Race Jungle",
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": 79
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": 79
+    },
+    {
+      "label": "21km",
+      "meters": 21000,
+      "type": "trail_run",
+      "elevationGain": 214
+    },
+    {
+      "label": "50km",
+      "meters": 50000,
+      "type": "trail_run",
+      "elevationGain": 317
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "trail_run",
+      "elevationGain": 408
+    }
+  ],
   "location": {
     "venue": "Vườn Quốc gia Cát Tiên, Tân Phú, Đồng Nai",
     "city": null
@@ -115,6 +147,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +165,99 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://baodongnai.com.vn/khoang-2-ngan-nguoi-tham-gia-giai-chay-ch-alpha-cat-tien-jungle-paths-2025-184243.html",
+    "quote": "Giải chạy năm nay quy tụ khoảng 2 ngàn vận động viên trong nước và quốc tế tham gia",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "70km",
+      "division": "men",
+      "name": "Tuan Kiet Dau",
+      "time": "11:21:03",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120768"
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "name": "Nguyen Thi Bich Ngoc",
+      "time": "12:45:42",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120768"
+    },
+    {
+      "distance": "50km",
+      "division": "men",
+      "name": "Le Quang Hoa",
+      "time": "10:41:03",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120769"
+    },
+    {
+      "distance": "50km",
+      "division": "women",
+      "name": "Tran Hong Nhung",
+      "time": "12:34:40",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120769"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "70km",
+      "starters": null,
+      "finishers": 44,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120768"
+    },
+    {
+      "distance": "50km",
+      "starters": null,
+      "finishers": 158,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120769"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "70km",
+      "minutes": 900,
+      "sourceUrl": "https://racejungle.com/products/cat-tien-jungle-paths-2025"
+    },
+    {
+      "distance": "50km",
+      "minutes": 780,
+      "sourceUrl": "https://racejungle.com/products/cat-tien-jungle-paths-2025"
+    },
+    {
+      "distance": "21km",
+      "minutes": 660,
+      "sourceUrl": "https://racejungle.com/products/cat-tien-jungle-paths-2025"
+    },
+    {
+      "distance": "10km",
+      "minutes": 600,
+      "sourceUrl": "https://racejungle.com/products/cat-tien-jungle-paths-2025"
+    },
+    {
+      "distance": "5km",
+      "minutes": 585,
+      "sourceUrl": "https://racejungle.com/products/cat-tien-jungle-paths-2025"
+    }
+  ],
+  "weather": {
+    "date": "2025-04-26",
+    "fromHour": 4,
+    "toHour": 15,
+    "temperatureMinC": 23.7,
+    "temperatureMaxC": 32.7,
+    "humidityAvgPercent": 75,
+    "rainMm": 0.9,
+    "windMaxKmh": 8.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.2679691&longitude=107.4298962&start_date=2025-04-26&end_date=2025-04-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +266,58 @@
       ],
       "reason": "inferred from race name/price-tier text (jungle path); no source states an explicit type",
       "at": "2026-09-26T13:12:43.464Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "trail_run",
+          "elevationGain": 79
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "trail_run",
+          "elevationGain": 79
+        },
+        {
+          "label": "21km",
+          "meters": 21000,
+          "type": "trail_run",
+          "elevationGain": 214
+        },
+        {
+          "label": "50km",
+          "meters": 50000,
+          "type": "trail_run",
+          "elevationGain": 317
+        },
+        {
+          "label": "70km",
+          "meters": 70000,
+          "type": "trail_run",
+          "elevationGain": 408
+        }
+      ],
+      "reason": "elevation gain per distance on the organizer's page https://racejungle.com/products/cat-tien-jungle-paths-2025",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-04-26",
+        "fromHour": 4,
+        "toHour": 15,
+        "temperatureMinC": 23.7,
+        "temperatureMaxC": 32.7,
+        "humidityAvgPercent": 75,
+        "rainMm": 0.9,
+        "windMaxKmh": 8.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.2679691&longitude=107.4298962&start_date=2025-04-26&end_date=2025-04-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-15:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -167,9 +349,136 @@
           "name": "Race Jungle"
         }
       }
+    },
+    {
+      "site": "racejungle-com",
+      "role": "reference",
+      "url": "https://racejungle.com/products/cat-tien-jungle-paths-2025",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "CAT TIEN JUNGLE PATHS 2025",
+          "date": "2025-04-26",
+          "endDate": "2025-04-27",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "50km",
+            "70km"
+          ],
+          "startTime": "04:00",
+          "cutoffs": [
+            {
+              "distance": "70km",
+              "minutes": 900
+            },
+            {
+              "distance": "50km",
+              "minutes": 780
+            },
+            {
+              "distance": "21km",
+              "minutes": 660
+            },
+            {
+              "distance": "10km",
+              "minutes": 600
+            },
+            {
+              "distance": "5km",
+              "minutes": 585
+            }
+          ],
+          "note": "organizer's event page: distances, start time, time limits"
+        }
+      }
+    },
+    {
+      "site": "baodongnai-com-vn",
+      "role": "reference",
+      "url": "https://baodongnai.com.vn/khoang-2-ngan-nguoi-tham-gia-giai-chay-ch-alpha-cat-tien-jungle-paths-2025-184243.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "CAT TIEN JUNGLE PATHS 2025",
+          "date": "2025-04-26",
+          "endDate": "2025-04-27",
+          "edition": 3,
+          "participants": {
+            "count": 2000,
+            "quote": "Giải chạy năm nay quy tụ khoảng 2 ngàn vận động viên trong nước và quốc tế tham gia"
+          },
+          "note": "Bao Dong Nai recap: edition, turnout"
+        }
+      }
+    },
+    {
+      "site": "statistik-d-u-v-org",
+      "role": "reference",
+      "url": "https://statistik.d-u-v.org/getresultevent.php",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "CAT TIEN JUNGLE PATHS 2025",
+          "date": "2025-04-26",
+          "endDate": "2025-04-27",
+          "edition": 3,
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Tuan Kiet Dau",
+              "time": "11:21:03",
+              "nationality": "Vietnam",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120768"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Nguyen Thi Bich Ngoc",
+              "time": "12:45:42",
+              "nationality": "Vietnam",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120768"
+            },
+            {
+              "distance": "50km",
+              "division": "men",
+              "name": "Le Quang Hoa",
+              "time": "10:41:03",
+              "nationality": "Vietnam",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120769"
+            },
+            {
+              "distance": "50km",
+              "division": "women",
+              "name": "Tran Hong Nhung",
+              "time": "12:34:40",
+              "nationality": "Vietnam",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120769"
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "70km",
+              "finishers": 44,
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120768"
+            },
+            {
+              "distance": "50km",
+              "finishers": 158,
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120769"
+            }
+          ],
+          "note": "DUV results 70km: edition, finishers, winners"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:12:43.464Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

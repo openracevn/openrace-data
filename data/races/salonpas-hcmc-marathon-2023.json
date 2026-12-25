@@ -15,7 +15,7 @@
     "lien-doan-dien-kinh-thanh-pho-ho-chi-minh",
     "so-van-hoa-va-the-thao-tp-ho-chi-minh"
   ],
-  "edition": null,
+  "edition": 10,
   "courses": [
     {
       "label": "5km",
@@ -145,6 +145,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -153,7 +158,59 @@
     "quote": "Hơn 10.000 người tham gia giải marathon Thành phố Chí Minh năm 2023",
     "confidence": "medium"
   },
-  "flags": [],
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "2:33:47",
+      "nationality": null,
+      "sourceUrl": "https://nld.com.vn/the-thao/nha-vo-dich-sea-games-dang-quang-giai-marathon-tp-hcm-2023-20230108133622508.htm",
+      "quote": "Hoàng Nguyên Thanh hoàn tất \"cú đúp\" cho đội điền kinh Bình Phước khi anh giành chiến thắng ở cự ly 42,195km dành cho nam VĐV chuyên nghiệp với thành tích 2 giờ 33 phút 47 giây."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": "3:05:43",
+      "nationality": null,
+      "sourceUrl": "https://nld.com.vn/the-thao/nha-vo-dich-sea-games-dang-quang-giai-marathon-tp-hcm-2023-20230108133622508.htm",
+      "quote": "Kỷ lục gia Hoàng Thị Ngọc Hoa (tỉnh Bình Phước) ... đã về đích trước tiên với thành tích 3 giờ 05 phút 43 giây."
+    }
+  ],
+  "courseRecords": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "time": "2:31:12",
+      "holder": "Hoàng Nguyên Thanh",
+      "year": 2021,
+      "sourceUrl": "https://nld.com.vn/the-thao/nha-vo-dich-sea-games-dang-quang-giai-marathon-tp-hcm-2023-20230108133622508.htm"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "time": "2:49:23",
+      "holder": "Hoàng Thị Ngọc Hoa",
+      "year": 2021,
+      "sourceUrl": "https://nld.com.vn/the-thao/nha-vo-dich-sea-games-dang-quang-giai-marathon-tp-hcm-2023-20230108133622508.htm"
+    }
+  ],
+  "weather": {
+    "date": "2023-01-08",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 21,
+    "temperatureMaxC": 25,
+    "humidityAvgPercent": 86,
+    "rainMm": 0.2,
+    "windMaxKmh": 9.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7411061&longitude=106.7213432&start_date=2023-01-08&end_date=2023-01-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 42km men: nld-com-vn Hoàng Nguyên Thanh 2:33:47; vietnamnews-vn Lê Văn Tuấn 2:32:40"
+  ],
   "overrides": {
     "seriesId": {
       "value": "hcmc-marathon",
@@ -172,6 +229,22 @@
       ],
       "reason": "vietnamnews.vn/sports/1447721: 'The marathon is organised by the HCM City Athletics Federation and Pulse Active ... along with the Department of Culture and Sports'; vietnamplus.vn 840000: 'Sở Văn hóa và Thể thao, Liên đoàn Điền kinh Thành phố Hồ Chí Minh cùng Công ty Pulse Active tổ chức khai mạc'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2023-01-08",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 21,
+        "temperatureMaxC": 25,
+        "humidityAvgPercent": 86,
+        "rainMm": 0.2,
+        "windMaxKmh": 9.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7411061&longitude=106.7213432&start_date=2023-01-08&end_date=2023-01-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -221,9 +294,87 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "nld-com-vn",
+      "role": "reference",
+      "url": "https://nld.com.vn/the-thao/nha-vo-dich-sea-games-dang-quang-giai-marathon-tp-hcm-2023-20230108133622508.htm",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Salonpas HCMC Marathon 2023",
+          "date": "2023-01-07",
+          "edition": 10,
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "2:33:47",
+              "quote": "Hoàng Nguyên Thanh hoàn tất \"cú đúp\" cho đội điền kinh Bình Phước khi anh giành chiến thắng ở cự ly 42,195km dành cho nam VĐV chuyên nghiệp với thành tích 2 giờ 33 phút 47 giây."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "3:05:43",
+              "quote": "Kỷ lục gia Hoàng Thị Ngọc Hoa (tỉnh Bình Phước) ... đã về đích trước tiên với thành tích 3 giờ 05 phút 43 giây."
+            }
+          ],
+          "courseRecords": [
+            {
+              "distance": "42km",
+              "division": "women",
+              "time": "2:49:23",
+              "holder": "Hoàng Thị Ngọc Hoa",
+              "year": 2021
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "time": "2:31:12",
+              "holder": "Hoàng Nguyên Thanh",
+              "year": 2021
+            }
+          ],
+          "note": "NLD recap: 10th edition, 42km winners, race records"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1448209/tuan-wins-hcm-city-marathon-after-thanh-takes-wrong-turn.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Salonpas HCMC Marathon 2023",
+          "date": "2023-01-07",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Lê Văn Tuấn",
+              "time": "2:32:40",
+              "nationality": "Vietnam",
+              "quote": "Lê Văn Tuấn topped in the 10th HCM City Marathon yesterday"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "3:05:43",
+              "quote": "On the women's elite marathon, SEA Games bronze medallist Hoàng Thị Ngọc Hoa came first after 3:05.43."
+            }
+          ],
+          "note": "Viet Nam News: Tuấn won the elite marathon after Thanh took a wrong turn (disagrees with NLD)"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-28T16:38:38.721Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

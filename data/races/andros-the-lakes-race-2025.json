@@ -153,6 +153,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -176,6 +181,18 @@
     "sourceUrl": "https://www.fvhospital.com/tin-tuc/benh-vien-fv-phong-kham-acc-dong-hanh-cung-andros-lakes-race-2025-chay-vi-suc-khoe-va-lan-toa-yeu-thuong/",
     "quote": "quy tụ hơn 2.500 vận động viên cùng 500 trẻ mồ côi",
     "confidence": "medium"
+  },
+  "weather": {
+    "date": "2025-06-01",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.2,
+    "temperatureMaxC": 29.3,
+    "humidityAvgPercent": 92,
+    "rainMm": 0,
+    "windMaxKmh": 8.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.2603292&longitude=106.5555371&start_date=2025-06-01&end_date=2025-06-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -237,6 +254,22 @@
       ],
       "reason": "Distances from CCI France Vietnam event page (children 600m/1.8km/2.2km; all ages 5/15/25km), same on FV Hospital recap",
       "at": "2026-09-28T16:03:42.844Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-06-01",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.2,
+        "temperatureMaxC": 29.3,
+        "humidityAvgPercent": 92,
+        "rainMm": 0,
+        "windMaxKmh": 8.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.2603292&longitude=106.5555371&start_date=2025-06-01&end_date=2025-06-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -308,5 +341,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T16:03:42.844Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

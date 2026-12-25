@@ -3,7 +3,8 @@
   "slug": "aqua-warriors-halong-bay-2025",
   "name": "AQUA WARRIORS HALONG BAY 2025",
   "types": [
-    "other"
+    "triathlon",
+    "aquathlon"
   ],
   "date": "2025-04-12",
   "endDate": "2025-04-13",
@@ -11,8 +12,45 @@
   "seriesId": "aqua-warriors-halong-bay",
   "organizerId": "bolt-event",
   "organizer": "BOLT EVENT",
-  "edition": null,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "Olympic",
+      "meters": 51500,
+      "type": "triathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "18km",
+      "meters": 18000,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "11.5km",
+      "meters": 11500,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "5.75km",
+      "meters": 5750,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "2.3km",
+      "meters": 2300,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "1.15km",
+      "meters": 1150,
+      "type": "aquathlon",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Thành phố Hạ Long",
     "city": null
@@ -116,6 +154,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -129,9 +172,181 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://aquawarriors.com.vn/aqua-warriors-halong-bay-2025-vinh-danh-nhung-nguoi-chien-thang",
+    "quote": "gần 2.000 VĐV trong nước và quốc tế tham dự",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "Olympic",
+      "division": "men",
+      "name": "Brewster Anthony Daniel",
+      "time": "2:19:28",
+      "nationality": "Australia",
+      "sourceUrl": "https://aquawarriors.com.vn/aqua-warriors-halong-bay-2025-vinh-danh-nhung-nguoi-chien-thang",
+      "quote": "VĐV người Australia, Brewster Anthony Daniel cán đích đầu tiên Olympic Triathon Solo dành cho nam"
+    },
+    {
+      "distance": "Olympic",
+      "division": "women",
+      "name": "Nguyễn Thị Thu Trang",
+      "time": "2:32:26",
+      "nationality": null,
+      "sourceUrl": "https://aquawarriors.com.vn/aqua-warriors-halong-bay-2025-vinh-danh-nhung-nguoi-chien-thang",
+      "quote": "VĐV Nguyễn Thị Thu Trang về nhất Olympic Triathlon Solo dành cho nữ với thành tích 2 giờ 32 phút 26 giây"
+    },
+    {
+      "distance": "18km",
+      "division": "men",
+      "name": "Nguyễn Văn Dũng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://aquawarriors.com.vn/aqua-warriors-halong-bay-2025-vinh-danh-nhung-nguoi-chien-thang",
+      "quote": "VĐV Nguyễn Văn Dũng là VĐV cán đích đầu tiên nội dung dành cho nam"
+    },
+    {
+      "distance": "18km",
+      "division": "women",
+      "name": "Ngô Thu Hà",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://aquawarriors.com.vn/aqua-warriors-halong-bay-2025-vinh-danh-nhung-nguoi-chien-thang",
+      "quote": "VĐV Ngô Thu Hà xuất sắc về nhất nội dung này dành cho nữ"
+    },
+    {
+      "distance": "11.5km",
+      "division": "men",
+      "name": "Nguyễn Ngọc Trung Đô",
+      "time": "1:18:16",
+      "nationality": null,
+      "sourceUrl": "https://aquawarriors.com.vn/aqua-warriors-halong-bay-2025-vinh-danh-nhung-nguoi-chien-thang",
+      "quote": "VĐV Nguyễn Ngọc Trung Đô đã về nhất nội dung dành cho nam với thành tích 1 giờ 18 phút 16 giây"
+    },
+    {
+      "distance": "11.5km",
+      "division": "women",
+      "name": "Lê Thị Hà My",
+      "time": "1:34:08",
+      "nationality": null,
+      "sourceUrl": "https://aquawarriors.com.vn/aqua-warriors-halong-bay-2025-vinh-danh-nhung-nguoi-chien-thang",
+      "quote": "VĐV Lê Thị Hà My cán đích đầu tiên thành tích dành cho nữ với thời gian 1 giờ 34 phút 8 giây"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "Olympic",
+      "minutes": 270,
+      "sourceUrl": "https://aquawarriors.com.vn/dieu-le-giai-aqua-warriors-ha-long"
+    },
+    {
+      "distance": "18km",
+      "minutes": 280,
+      "sourceUrl": "https://aquawarriors.com.vn/dieu-le-giai-aqua-warriors-ha-long"
+    },
+    {
+      "distance": "11.5km",
+      "minutes": 165,
+      "sourceUrl": "https://aquawarriors.com.vn/dieu-le-giai-aqua-warriors-ha-long"
+    },
+    {
+      "distance": "5.75km",
+      "minutes": 105,
+      "sourceUrl": "https://aquawarriors.com.vn/dieu-le-giai-aqua-warriors-ha-long"
+    },
+    {
+      "distance": "2.3km",
+      "minutes": 80,
+      "sourceUrl": "https://aquawarriors.com.vn/dieu-le-giai-aqua-warriors-ha-long"
+    },
+    {
+      "distance": "1.15km",
+      "minutes": 60,
+      "sourceUrl": "https://aquawarriors.com.vn/dieu-le-giai-aqua-warriors-ha-long"
+    }
+  ],
+  "weather": {
+    "date": "2025-04-12",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 22.7,
+    "temperatureMaxC": 28.8,
+    "humidityAvgPercent": 86,
+    "rainMm": 12.9,
+    "windMaxKmh": 21,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9379565&longitude=107.1275055&start_date=2025-04-12&end_date=2025-04-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "Olympic",
+          "meters": 51500,
+          "type": "triathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "18km",
+          "meters": 18000,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "11.5km",
+          "meters": 11500,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "5.75km",
+          "meters": 5750,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "2.3km",
+          "meters": 2300,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "1.15km",
+          "meters": 1150,
+          "type": "aquathlon",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses as listed on https://aquawarriors.com.vn/dieu-le-giai-aqua-warriors-ha-long/",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "types": {
+      "value": [
+        "triathlon",
+        "aquathlon"
+      ],
+      "reason": "courses as listed on https://aquawarriors.com.vn/dieu-le-giai-aqua-warriors-ha-long/",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-04-12",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 22.7,
+        "temperatureMaxC": 28.8,
+        "humidityAvgPercent": 86,
+        "rainMm": 12.9,
+        "windMaxKmh": 21,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9379565&longitude=107.1275055&start_date=2025-04-12&end_date=2025-04-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -161,9 +376,125 @@
           "name": "BOLT EVENT"
         }
       }
+    },
+    {
+      "site": "aquawarriors-com-vn",
+      "role": "reference",
+      "url": "https://aquawarriors.com.vn/dieu-le-giai-aqua-warriors-ha-long",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "AQUA WARRIORS HALONG BAY 2025",
+          "date": "2025-04-12",
+          "cutoffs": [
+            {
+              "distance": "Olympic",
+              "minutes": 270
+            },
+            {
+              "distance": "18km",
+              "minutes": 280
+            },
+            {
+              "distance": "11.5km",
+              "minutes": 165
+            },
+            {
+              "distance": "5.75km",
+              "minutes": 105
+            },
+            {
+              "distance": "2.3km",
+              "minutes": 80
+            },
+            {
+              "distance": "1.15km",
+              "minutes": 60
+            }
+          ],
+          "note": "organizer's 2025 rules, last modified 2025-04-08 (before the race)"
+        }
+      }
+    },
+    {
+      "site": "aquawarriors-com-vn",
+      "role": "reference",
+      "url": "https://aquawarriors.com.vn/aqua-warriors-halong-bay-2025-vinh-danh-nhung-nguoi-chien-thang",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "AQUA WARRIORS HALONG BAY 2025",
+          "date": "2025-04-12",
+          "participants": {
+            "count": 2000,
+            "quote": "gần 2.000 VĐV trong nước và quốc tế tham dự"
+          },
+          "winners": [
+            {
+              "distance": "Olympic",
+              "division": "men",
+              "name": "Brewster Anthony Daniel",
+              "time": "2:19:28",
+              "nationality": "Australia",
+              "quote": "VĐV người Australia, Brewster Anthony Daniel cán đích đầu tiên Olympic Triathon Solo dành cho nam"
+            },
+            {
+              "distance": "Olympic",
+              "division": "women",
+              "name": "Nguyễn Thị Thu Trang",
+              "time": "2:32:26",
+              "quote": "VĐV Nguyễn Thị Thu Trang về nhất Olympic Triathlon Solo dành cho nữ với thành tích 2 giờ 32 phút 26 giây"
+            },
+            {
+              "distance": "18km",
+              "division": "men",
+              "name": "Nguyễn Văn Dũng",
+              "quote": "VĐV Nguyễn Văn Dũng là VĐV cán đích đầu tiên nội dung dành cho nam"
+            },
+            {
+              "distance": "18km",
+              "division": "women",
+              "name": "Ngô Thu Hà",
+              "quote": "VĐV Ngô Thu Hà xuất sắc về nhất nội dung này dành cho nữ"
+            },
+            {
+              "distance": "11.5km",
+              "division": "men",
+              "name": "Nguyễn Ngọc Trung Đô",
+              "time": "1:18:16",
+              "quote": "VĐV Nguyễn Ngọc Trung Đô đã về nhất nội dung dành cho nam với thành tích 1 giờ 18 phút 16 giây"
+            },
+            {
+              "distance": "11.5km",
+              "division": "women",
+              "name": "Lê Thị Hà My",
+              "time": "1:34:08",
+              "quote": "VĐV Lê Thị Hà My cán đích đầu tiên thành tích dành cho nữ với thời gian 1 giờ 34 phút 8 giây"
+            }
+          ],
+          "note": "Dan Tri recap on the series site: winners"
+        }
+      }
+    },
+    {
+      "site": "aquawarriors-com-vn",
+      "role": "reference",
+      "url": "https://aquawarriors.com.vn/giai-dau-aqua-warriors-halong-bay-2025-tro-lai-voi-thay-doi-moi",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "AQUA WARRIORS HALONG BAY 2025",
+          "date": "2025-04-12",
+          "edition": 2,
+          "note": "Dan Tri on the series site: 2025 is the second season"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-20T03:20:47.043Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

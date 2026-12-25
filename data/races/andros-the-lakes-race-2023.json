@@ -274,6 +274,11 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -281,7 +286,24 @@
     }
   ],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://ticket.irace.vn/the-lakes-race-vol-6",
+    "quote": "Chúng tôi đã mời và tài trợ cho 438 bé đến từ các mái ấm tình thương được tham gia cuộc vui cùng với 2000 vận động viên.",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2023-06-04",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.4,
+    "temperatureMaxC": 30.8,
+    "humidityAvgPercent": 88,
+    "rainMm": 0.6,
+    "windMaxKmh": 11.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8505674&longitude=106.7585291&start_date=2023-06-04&end_date=2023-06-04&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "edition": {
@@ -468,6 +490,32 @@
       "value": "the-lakes-race",
       "reason": "Edition 5 (June 2023) per the organizer's own Previous Editions page (androslakesrace.com, Wayback 2025-02-12: https://web.archive.org/web/20250212015802/https://androslakesrace.com/previous-editions.html); same organizerId as the series' other editions",
       "at": "2026-12-07T05:02:39.478Z"
+    },
+    "participants": {
+      "value": {
+        "count": 2000,
+        "quote": "Chúng tôi đã mời và tài trợ cho 438 bé đến từ các mái ấm tình thương được tham gia cuộc vui cùng với 2000 vận động viên.",
+        "sourceUrl": "https://ticket.irace.vn/the-lakes-race-vol-6",
+        "confidence": "medium"
+      },
+      "reason": "seller's Vol 6 page looks back at the previous edition (438 invited children, the Vol 5 figure Le Petit Journal gives for 4 June 2023) before announcing Vol 6: https://ticket.irace.vn/the-lakes-race-vol-6",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2023-06-04",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.4,
+        "temperatureMaxC": 30.8,
+        "humidityAvgPercent": 88,
+        "rainMm": 0.6,
+        "windMaxKmh": 11.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8505674&longitude=106.7585291&start_date=2023-06-04&end_date=2023-06-04&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -510,5 +558,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-25T06:49:26.358Z",
-  "updatedAt": "2026-12-07T05:02:39.478Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

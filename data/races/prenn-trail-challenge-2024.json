@@ -11,8 +11,45 @@
   "seriesId": "prenn-trail-summit",
   "organizerId": "cong-ty-tnhh-dau-tu-thuong-mai-dich-vu-unique",
   "organizer": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE",
-  "edition": null,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "3km",
+      "meters": 3000,
+      "type": "trail_run",
+      "elevationGain": 270
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": 370
+    },
+    {
+      "label": "25km",
+      "meters": 25000,
+      "type": "trail_run",
+      "elevationGain": 1109
+    },
+    {
+      "label": "55km",
+      "meters": 55000,
+      "type": "trail_run",
+      "elevationGain": 2384
+    },
+    {
+      "label": "100km",
+      "meters": 100000,
+      "type": "trail_run",
+      "elevationGain": 4546
+    },
+    {
+      "label": "182km",
+      "meters": 182000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Chân đèo Prenn, Phường 3, Thành Phố Đà Lạt, Tỉnh Lâm Đồng",
     "city": null
@@ -116,6 +153,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -123,8 +165,131 @@
     }
   ],
   "links": [],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 750,
+    "sourceUrl": "https://baolamdong.vn/nhung-thu-thach-moi-tai-cac-giai-chay-dia-hinh-da-lat-2025-394750.html",
+    "quote": "Trong năm 2024, giải đấu này có trên 750 VĐV trong nước và nước ngoài tham dự",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "182km",
+      "division": "men",
+      "name": "Trần Minh Tuyên",
+      "time": "38:18:05",
+      "nationality": null,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/182km"
+    },
+    {
+      "distance": "182km",
+      "division": "women",
+      "name": "Kamiyaw Risa",
+      "time": "49:07:25",
+      "nationality": null,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/182km"
+    },
+    {
+      "distance": "100km",
+      "division": "men",
+      "name": "Trần Văn Nghĩa",
+      "time": "14:48:58",
+      "nationality": null,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/100km"
+    },
+    {
+      "distance": "100km",
+      "division": "women",
+      "name": "Truong Vo Bich Phuong",
+      "time": "20:04:04",
+      "nationality": null,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/100km"
+    },
+    {
+      "distance": "55km",
+      "division": "men",
+      "name": "Jeff Campbell",
+      "time": "5:24:11",
+      "nationality": null,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/55km"
+    },
+    {
+      "distance": "55km",
+      "division": "women",
+      "name": "Nguyễn Thị Kim Anh",
+      "time": "7:45:10",
+      "nationality": null,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/55km"
+    },
+    {
+      "distance": "25km",
+      "division": "men",
+      "name": "Bzhekshiev Rustam",
+      "time": "2:16:53",
+      "nationality": null,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/25km"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "name": "Grafova Aleksandra",
+      "time": "3:02:46",
+      "nationality": null,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/25km"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Đăng Quang",
+      "time": "0:54:55",
+      "nationality": null,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/10km"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Bơ Nah Ria Ma Triều",
+      "time": "1:24:37",
+      "nationality": null,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/10km"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "100km",
+      "minutes": 1740,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024"
+    },
+    {
+      "distance": "55km",
+      "minutes": 1080,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024"
+    },
+    {
+      "distance": "10km",
+      "minutes": 300,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024"
+    },
+    {
+      "distance": "3km",
+      "minutes": 120,
+      "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024"
+    }
+  ],
+  "weather": {
+    "date": "2024-12-19",
+    "fromHour": 19,
+    "toHour": 23,
+    "temperatureMinC": 13.2,
+    "temperatureMaxC": 14.2,
+    "humidityAvgPercent": 95,
+    "rainMm": 0,
+    "windMaxKmh": 22.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9230787&longitude=108.4440079&start_date=2024-12-19&end_date=2024-12-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 182km women: prenntrailchallenge-vn Kamiyaw Risa 49:07:25; asiatrailmaster-com Risa Kamiya"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -137,6 +302,22 @@
       "value": "prenn-trail-summit",
       "reason": "Same trail race in Lâm Đồng by Unique Events & Media; uactive.vn lists Prenn Trail Summit with the Dec 2024 edition as 'mùa 2' (renamed from Prenn Trail Challenge).",
       "at": "2026-12-07T04:37:00.263Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-12-19",
+        "fromHour": 19,
+        "toHour": 23,
+        "temperatureMinC": 13.2,
+        "temperatureMaxC": 14.2,
+        "humidityAvgPercent": 95,
+        "rainMm": 0,
+        "windMaxKmh": 22.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9230787&longitude=108.4440079&start_date=2024-12-19&end_date=2024-12-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 19:00-23:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -162,9 +343,209 @@
           "name": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE"
         }
       }
+    },
+    {
+      "site": "prenntrailchallenge-vn",
+      "role": "reference",
+      "url": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Prenn Trail Summit 2024",
+          "date": "2024-12-19",
+          "endDate": "2024-12-22",
+          "distances": [
+            "3km",
+            "10km",
+            "25km",
+            "55km",
+            "100km",
+            "182km"
+          ],
+          "courses": [
+            {
+              "distance": "3km",
+              "type": "trail_run",
+              "elevationGain": 270
+            },
+            {
+              "distance": "10km",
+              "type": "trail_run",
+              "elevationGain": 370
+            },
+            {
+              "distance": "25km",
+              "type": "trail_run",
+              "elevationGain": 1109
+            },
+            {
+              "distance": "55km",
+              "type": "trail_run",
+              "elevationGain": 2384
+            },
+            {
+              "distance": "100km",
+              "type": "trail_run",
+              "elevationGain": 4546
+            },
+            {
+              "distance": "182km",
+              "type": "trail_run"
+            }
+          ],
+          "startTime": "19:00",
+          "cutoffs": [
+            {
+              "distance": "100km",
+              "minutes": 1740
+            },
+            {
+              "distance": "55km",
+              "minutes": 1080
+            },
+            {
+              "distance": "10km",
+              "minutes": 300
+            },
+            {
+              "distance": "3km",
+              "minutes": 120
+            }
+          ],
+          "winners": [
+            {
+              "distance": "182km",
+              "division": "men",
+              "name": "Trần Minh Tuyên",
+              "time": "38:18:05",
+              "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/182km"
+            },
+            {
+              "distance": "182km",
+              "division": "women",
+              "name": "Kamiyaw Risa",
+              "time": "49:07:25",
+              "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/182km"
+            },
+            {
+              "distance": "100km",
+              "division": "men",
+              "name": "Trần Văn Nghĩa",
+              "time": "14:48:58",
+              "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/100km"
+            },
+            {
+              "distance": "100km",
+              "division": "women",
+              "name": "Truong Vo Bich Phuong",
+              "time": "20:04:04",
+              "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/100km"
+            },
+            {
+              "distance": "55km",
+              "division": "men",
+              "name": "Jeff Campbell",
+              "time": "5:24:11",
+              "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/55km"
+            },
+            {
+              "distance": "55km",
+              "division": "women",
+              "name": "Nguyễn Thị Kim Anh",
+              "time": "7:45:10",
+              "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/55km"
+            },
+            {
+              "distance": "25km",
+              "division": "men",
+              "name": "Bzhekshiev Rustam",
+              "time": "2:16:53",
+              "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/25km"
+            },
+            {
+              "distance": "25km",
+              "division": "women",
+              "name": "Grafova Aleksandra",
+              "time": "3:02:46",
+              "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/25km"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Đăng Quang",
+              "time": "0:54:55",
+              "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/10km"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Bơ Nah Ria Ma Triều",
+              "time": "1:24:37",
+              "sourceUrl": "https://prenntrailchallenge.vn/vi/result/prenn-trail-summit-2024/10km"
+            }
+          ],
+          "note": "organizer's results page for the 2024 edition: courses, elevation gain, time limits, start, winners"
+        }
+      }
+    },
+    {
+      "site": "kinhdoanhdoisong-vn",
+      "role": "reference",
+      "url": "https://kinhdoanhdoisong.vn/Giai-chay-dia-hinh-PRENN-TRAIL-SUMMIT-mua-2-tro-lai-xac-lap-cu-ly-thi-dau-dai-nhat-Viet-Nam",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Prenn Trail Summit 2024",
+          "date": "2024-12-19",
+          "edition": 2,
+          "note": "press: 'mùa 2'"
+        }
+      }
+    },
+    {
+      "site": "baolamdong-vn",
+      "role": "reference",
+      "url": "https://baolamdong.vn/nhung-thu-thach-moi-tai-cac-giai-chay-dia-hinh-da-lat-2025-394750.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Prenn Trail Summit 2024",
+          "date": "2024-12-19",
+          "participants": {
+            "count": 750,
+            "quote": "Trong năm 2024, giải đấu này có trên 750 VĐV trong nước và nước ngoài tham dự"
+          },
+          "note": "Báo Lâm Đồng (2025) states the 2024 turnout"
+        }
+      }
+    },
+    {
+      "site": "asiatrailmaster-com",
+      "role": "reference",
+      "url": "https://asiatrailmaster.com/news/2024/12/22/prenn-trail-summit-campbell-unstoppable-risa-kamiya-inherits-180k-win",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Prenn Trail Summit 2024",
+          "date": "2024-12-19",
+          "winners": [
+            {
+              "distance": "182km",
+              "division": "women",
+              "name": "Risa Kamiya",
+              "quote": "the official race win went to Japan’s Risa Kamiya"
+            }
+          ],
+          "note": "ATM recap: another spelling of the 182km women's winner"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-07T04:37:00.263Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

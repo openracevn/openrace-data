@@ -40,9 +40,104 @@
   ],
   "location": {
     "venue": "Cung Quy hoạch, Hội chợ và Triển lãm Tỉnh Quảng Ninh",
-    "city": null
+    "city": "Hạ Long"
   },
-  "geo": null,
+  "geo": {
+    "lat": 20.9486771,
+    "lng": 107.0975562,
+    "source": "nominatim",
+    "precision": "ward",
+    "current": {
+      "province": "22",
+      "ward": "06685"
+    },
+    "legacy": {
+      "province": "22",
+      "district": "193",
+      "ward": "06694"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 1578.3,
+        "minutes": 1200,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 160.7,
+        "minutes": 115,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 857.1,
+        "minutes": 688,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 1359.6,
+        "minutes": 1078,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 1473,
+        "minutes": 1197,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 1689.6,
+        "minutes": 1321,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 55.1,
+        "minutes": 47,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 754.8,
+        "minutes": 602,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 1669.2,
+        "minutes": 1283,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 1167.2,
+        "minutes": 915,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 1365.6,
+        "minutes": 1111,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 469,
+        "minutes": 363,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 2.1,
+        "minutes": 3,
+        "method": "road",
+        "near": true
+      }
+    }
+  },
   "prices": [
     {
       "distance": "5km",
@@ -212,6 +307,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -231,6 +331,68 @@
     "quote": "Sôi động ngày hội của hơn 13.500 runner bên bờ Di sản",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "2:38:46",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1687225/thanh-and-le-claim-victory-at-ha-long-bay-heritage-marathon.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "2:59:03",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1687225/thanh-and-le-claim-victory-at-ha-long-bay-heritage-marathon.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Dương Minh Hùng",
+      "time": "1:11:44",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1687225/thanh-and-le-claim-victory-at-ha-long-bay-heritage-marathon.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Đoàn Thu Hằng",
+      "time": "1:29:06",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1687225/thanh-and-le-claim-victory-at-ha-long-bay-heritage-marathon.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Viết Ái",
+      "time": "0:34:59",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1687225/thanh-and-le-claim-victory-at-ha-long-bay-heritage-marathon.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Bùi Thị Ngân",
+      "time": "0:40:11",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1687225/thanh-and-le-claim-victory-at-ha-long-bay-heritage-marathon.html"
+    }
+  ],
+  "weather": {
+    "date": "2024-11-17",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 21.2,
+    "temperatureMaxC": 30.3,
+    "humidityAvgPercent": 68,
+    "rainMm": 0.1,
+    "windMaxKmh": 10.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9486771&longitude=107.0975562&start_date=2024-11-17&end_date=2024-11-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -244,6 +406,30 @@
       "value": "halong-bay-heritage-marathon",
       "reason": "same organizer/race family as halong-bay-heritage-marathon-2025/2026 and the retired giai-marathon-quoc-te-di-san-ha-long-2026 duplicate; unify all editions under one series",
       "at": "2026-09-27T02:36:47.734Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Cung Quy hoạch, Hội chợ và Triển lãm Tỉnh Quảng Ninh",
+        "city": "Hạ Long"
+      },
+      "reason": "city filled in: the province's exhibition hall is in Hạ Long, beside the museum",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-17",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 21.2,
+        "temperatureMaxC": 30.3,
+        "humidityAvgPercent": 68,
+        "rainMm": 0.1,
+        "windMaxKmh": 10.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9486771&longitude=107.0975562&start_date=2024-11-17&end_date=2024-11-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -432,9 +618,61 @@
           "note": "Headline of news recap states the count"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1687225/thanh-and-le-claim-victory-at-ha-long-bay-heritage-marathon.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Marathon Quốc tế Di sản Hạ Long 2024",
+          "date": "2024-11-17",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "2:38:46"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "2:59:03"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Dương Minh Hùng",
+              "time": "1:11:44"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "time": "1:29:06"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Viết Ái",
+              "time": "0:34:59"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Bùi Thị Ngân",
+              "time": "0:40:11"
+            }
+          ],
+          "note": "post-race recap: winners, 10th season"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T14:36:25.648Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

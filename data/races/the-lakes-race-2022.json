@@ -147,6 +147,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -155,6 +160,18 @@
   ],
   "links": [],
   "participants": null,
+  "weather": {
+    "date": "2022-05-15",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26.2,
+    "temperatureMaxC": 31.3,
+    "humidityAvgPercent": 84,
+    "rainMm": 0.7,
+    "windMaxKmh": 10.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8505674&longitude=106.7585291&start_date=2022-05-15&end_date=2022-05-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "edition": {
@@ -214,6 +231,22 @@
       "value": "the-lakes-race",
       "reason": "Duplicate organizer: athlete-trotter and the-lakes-race are the same company. The organizer's Previous Editions page (androslakesrace.com, Wayback 2025-02-12) names Athlete Trotter for every edition; the-lakes-race holds the other 8 editions and the series, so it is kept (renamed Athlete Trotter).",
       "at": "2026-12-07T05:09:44.235Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2022-05-15",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26.2,
+        "temperatureMaxC": 31.3,
+        "humidityAvgPercent": 84,
+        "rainMm": 0.7,
+        "windMaxKmh": 10.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8505674&longitude=106.7585291&start_date=2022-05-15&end_date=2022-05-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -244,5 +277,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-25T06:48:59.089Z",
-  "updatedAt": "2026-12-07T05:09:44.235Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

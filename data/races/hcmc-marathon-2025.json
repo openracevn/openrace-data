@@ -135,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -143,12 +148,116 @@
     "quote": "Hơn 10.000 vận động viên Giải Marathon TPHCM lần thứ 12 năm 2025",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Adrian Bednarek",
+      "time": "2:30:57",
+      "nationality": "Poland",
+      "sourceUrl": "https://vietnamnews.vn/sports/1690525/van-and-bednarek-secure-top-awards-of-hcm-city-marathon-2025.html",
+      "quote": "Nguyễn Thị Thúy Vân and Adrian Bednarek took top places on the podium at the 2025 HCM City Marathon"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Nguyễn Thị Thúy Vân",
+      "time": "3:00:15",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1690525/van-and-bednarek-secure-top-awards-of-hcm-city-marathon-2025.html",
+      "quote": "Nguyễn Thị Thúy Vân and Adrian Bednarek took top places on the podium at the 2025 HCM City Marathon"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Trương Trí Tâm",
+      "time": "1:10:25",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1690525/van-and-bednarek-secure-top-awards-of-hcm-city-marathon-2025.html",
+      "quote": "Trương Trí Tâm (1:10.25), Terence Lai (1:10.28) and Triệu Tiến Luyện (1:10.33) were top three finishers"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lê Thị Yến Như",
+      "time": "1:19:42",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1690525/van-and-bednarek-secure-top-awards-of-hcm-city-marathon-2025.html",
+      "quote": "Vietnamese Lê Thị Yến Như (1:19.42) ... took gold"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Văn Khang",
+      "time": "0:33:27",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1690525/van-and-bednarek-secure-top-awards-of-hcm-city-marathon-2025.html",
+      "quote": "The winners of the 10km events were Nguyễn Văn Khang (33.27min) on the men's side"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Phạm Thị Thúy Hạnh",
+      "time": "0:39:24",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1690525/van-and-bednarek-secure-top-awards-of-hcm-city-marathon-2025.html",
+      "quote": "and Phạm Thị Thúy Hạnh (39.24min) in the women's."
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 390,
+      "sourceUrl": "https://web.archive.org/web/20240519175338id_/https://www.hcmcmarathon.com/race-info",
+      "quote": "3:00AM 42,195Km Starts ... 9:30AM 42,195Km – COT (Cut-off-time)"
+    },
+    {
+      "distance": "21km",
+      "minutes": 240,
+      "sourceUrl": "https://web.archive.org/web/20240519175338id_/https://www.hcmcmarathon.com/race-info",
+      "quote": "3:30AM 21Km Starts ... 7:30AM 21Km – COT (Cut-off-time)"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://web.archive.org/web/20240519175338id_/https://www.hcmcmarathon.com/race-info",
+      "quote": "5:00AM 10KM Starts ... 7:00AM 10KM – COT (Cut-off-time)"
+    }
+  ],
+  "weather": {
+    "date": "2025-01-12",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 21.2,
+    "temperatureMaxC": 23.2,
+    "humidityAvgPercent": 66,
+    "rainMm": 0,
+    "windMaxKmh": 10.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7864539&longitude=106.7041972&start_date=2025-01-12&end_date=2025-01-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
       "value": "pulse-active",
       "reason": "vietnamnews.vn/sports/1690356 (HCMC Marathon 2025 preview): 'According to statistics from Pulse Active, the organisers of the tournament, each year the event has a new running cohort of around a third'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-01-12",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 21.2,
+        "temperatureMaxC": 23.2,
+        "humidityAvgPercent": 66,
+        "rainMm": 0,
+        "windMaxKmh": 10.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7864539&longitude=106.7041972&start_date=2025-01-12&end_date=2025-01-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -196,9 +305,100 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1690525/van-and-bednarek-secure-top-awards-of-hcm-city-marathon-2025.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "HCMC Marathon 2025",
+          "date": "2025-01-12",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Adrian Bednarek",
+              "time": "2:30:57",
+              "nationality": "Poland",
+              "quote": "Nguyễn Thị Thúy Vân and Adrian Bednarek took top places on the podium at the 2025 HCM City Marathon"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nguyễn Thị Thúy Vân",
+              "time": "3:00:15",
+              "quote": "Nguyễn Thị Thúy Vân and Adrian Bednarek took top places on the podium at the 2025 HCM City Marathon"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Trương Trí Tâm",
+              "time": "1:10:25",
+              "quote": "Trương Trí Tâm (1:10.25), Terence Lai (1:10.28) and Triệu Tiến Luyện (1:10.33) were top three finishers"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lê Thị Yến Như",
+              "time": "1:19:42",
+              "quote": "Vietnamese Lê Thị Yến Như (1:19.42) ... took gold"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Văn Khang",
+              "time": "0:33:27",
+              "quote": "The winners of the 10km events were Nguyễn Văn Khang (33.27min) on the men's side"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "time": "0:39:24",
+              "quote": "and Phạm Thị Thúy Hạnh (39.24min) in the women's."
+            }
+          ],
+          "note": "Viet Nam News: winners of the 12th edition"
+        }
+      }
+    },
+    {
+      "site": "hcmc-marathon",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20240519175338id_/https://www.hcmcmarathon.com/race-info",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "HCMC Marathon 2025",
+          "date": "2025-01-12",
+          "startTime": "03:00",
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 390,
+              "quote": "3:00AM 42,195Km Starts ... 9:30AM 42,195Km – COT (Cut-off-time)"
+            },
+            {
+              "distance": "21km",
+              "minutes": 240,
+              "quote": "3:30AM 21Km Starts ... 7:30AM 21Km – COT (Cut-off-time)"
+            },
+            {
+              "distance": "10km",
+              "minutes": 120,
+              "quote": "5:00AM 10KM Starts ... 7:00AM 10KM – COT (Cut-off-time)"
+            }
+          ],
+          "note": "Organizer's race-info page for 12/1/2025 (Wayback); limits are cut-off time minus start time"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-28T16:39:28.238Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

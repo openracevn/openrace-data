@@ -226,6 +226,11 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -234,12 +239,96 @@
     "quote": "Hơn 5.000 người tham gia giải chạy Halong Bay Heritage Marathon 2022",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Đặng Anh Quyết",
+      "time": "2:45:48",
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/halong-bay-heritage-marathon-2022-khep-lai-mua-giai-thanh-cong-10297118.html",
+      "quote": "Đặng Anh Quyết đã đăng quang với thành tích 2 giờ 45 phút 48 giây (2:45:48)"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Thái Thị Hồng",
+      "time": "3:21:13",
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/halong-bay-heritage-marathon-2022-khep-lai-mua-giai-thanh-cong-10297118.html",
+      "quote": "VĐV Thái Thị Hồng giành chức vô địch với thành tích 3:21:13"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Vương Xuân Hồng Quang",
+      "time": "1:20:04",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1394755/quyet-and-hong-win-ha-long-bay-heritage-marathon.html",
+      "quote": "the winner belonged to Vương Xuân Hồng Quang with a time of 1:20.04"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Lụa",
+      "time": "1:38:39",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1394755/quyet-and-hong-win-ha-long-bay-heritage-marathon.html",
+      "quote": "Nguyễn Thị Lụa triumphed in the women's side with a time of 1:38.39"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyen Minh Ngoc",
+      "time": "0:36:53",
+      "nationality": null,
+      "sourceUrl": "https://en.qdnd.vn/culture-sports/sports/nearly-6-000-athletes-join-ha-long-bay-heritage-marathon-2022-546648",
+      "quote": "Runner Nguyen Minh Ngoc won the 10km race for men at 36 minutes 53 seconds"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Bui Thi Nguyet",
+      "time": "0:46:26",
+      "nationality": null,
+      "sourceUrl": "https://en.qdnd.vn/culture-sports/sports/nearly-6-000-athletes-join-ha-long-bay-heritage-marathon-2022-546648",
+      "quote": "runner Bui Thi Nguyet came first in the 10km event for women at 46 minutes 26 seconds"
+    }
+  ],
+  "weather": {
+    "date": "2022-11-13",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 22.5,
+    "temperatureMaxC": 26.9,
+    "humidityAvgPercent": 83,
+    "rainMm": 0.1,
+    "windMaxKmh": 15.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9379565&longitude=107.1275055&start_date=2022-11-13&end_date=2022-11-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
       "value": "cong-ty-dha-viet-nam",
       "reason": "Wayback 20220110132844 of halongmarathon.com: 'DUCHUONGANH COMPANY, LTD, 5th floor, V+ mall, 505 Minh Khai ... Tax code 0102563058, halongrace@dhavietnam.vn'; Wayback 20221102155926: 'BAN TỔ CHỨC ... CÔNG TY TNHH ĐỨC HƯƠNG ANH (DHA VIỆT NAM)'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2022-11-13",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 22.5,
+        "temperatureMaxC": 26.9,
+        "humidityAvgPercent": 83,
+        "rainMm": 0.1,
+        "windMaxKmh": 15.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9379565&longitude=107.1275055&start_date=2022-11-13&end_date=2022-11-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -317,9 +406,99 @@
           "note": "Headline of news recap states the count"
         }
       }
+    },
+    {
+      "site": "daibieunhandan-vn",
+      "role": "reference",
+      "url": "https://daibieunhandan.vn/halong-bay-heritage-marathon-2022-khep-lai-mua-giai-thanh-cong-10297118.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Halong Bay Heritage Marathon 2022",
+          "date": "2022-11-13",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Đặng Anh Quyết",
+              "time": "2:45:48",
+              "quote": "Đặng Anh Quyết đã đăng quang với thành tích 2 giờ 45 phút 48 giây (2:45:48)"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Thái Thị Hồng",
+              "time": "3:21:13",
+              "quote": "VĐV Thái Thị Hồng giành chức vô địch với thành tích 3:21:13"
+            }
+          ],
+          "note": "post-race recap: 42km winners"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1394755/quyet-and-hong-win-ha-long-bay-heritage-marathon.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Halong Bay Heritage Marathon 2022",
+          "date": "2022-11-13",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Vương Xuân Hồng Quang",
+              "time": "1:20:04",
+              "quote": "the winner belonged to Vương Xuân Hồng Quang with a time of 1:20.04"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Lụa",
+              "time": "1:38:39",
+              "quote": "Nguyễn Thị Lụa triumphed in the women's side with a time of 1:38.39"
+            }
+          ],
+          "note": "post-race recap: 21km winners"
+        }
+      }
+    },
+    {
+      "site": "en-qdnd-vn",
+      "role": "reference",
+      "url": "https://en.qdnd.vn/culture-sports/sports/nearly-6-000-athletes-join-ha-long-bay-heritage-marathon-2022-546648",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Halong Bay Heritage Marathon 2022",
+          "date": "2022-11-13",
+          "winners": [
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyen Minh Ngoc",
+              "time": "0:36:53",
+              "quote": "Runner Nguyen Minh Ngoc won the 10km race for men at 36 minutes 53 seconds"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Bui Thi Nguyet",
+              "time": "0:46:26",
+              "quote": "runner Bui Thi Nguyet came first in the 10km event for women at 46 minutes 26 seconds"
+            }
+          ],
+          "note": "post-race recap: 10km winners"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-27T02:50:56.279Z",
-  "updatedAt": "2026-11-20T03:20:47.043Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

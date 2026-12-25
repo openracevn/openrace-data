@@ -11,7 +11,7 @@
   "seriesId": "halong-bay-heritage-marathon",
   "organizerId": "cong-ty-dha-viet-nam",
   "organizer": "Công ty DHA Việt Nam",
-  "edition": null,
+  "edition": 1,
   "courses": [
     {
       "label": "5km",
@@ -129,9 +129,96 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": null,
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Florian Deichmann",
+      "time": "1:26:24",
+      "nationality": "Germany",
+      "sourceUrl": "https://web.archive.org/web/20170706234152/http://halongmarathon.com/race-results-2015",
+      "quote": "with the top time in the man’s division was Florian Deichmann from Germany with a time of 1.26.24"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Pham Thi Hue",
+      "time": "1:25:07",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://web.archive.org/web/20170706234152/http://halongmarathon.com/race-results-2015",
+      "quote": "Pham Thi Hue from Vietnam. Hue posted a good time of 1.25.07"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 1,
+      "amount": 1000,
+      "currency": "USD",
+      "sourceUrl": "https://web.archive.org/web/20170706234152/http://halongmarathon.com/race-results-2015"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 2,
+      "amount": 600,
+      "currency": "USD",
+      "sourceUrl": "https://web.archive.org/web/20170706234152/http://halongmarathon.com/race-results-2015"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 3,
+      "amount": 300,
+      "currency": "USD",
+      "sourceUrl": "https://web.archive.org/web/20170706234152/http://halongmarathon.com/race-results-2015"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 1,
+      "amount": 1000,
+      "currency": "USD",
+      "sourceUrl": "https://web.archive.org/web/20170706234152/http://halongmarathon.com/race-results-2015"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 2,
+      "amount": 600,
+      "currency": "USD",
+      "sourceUrl": "https://web.archive.org/web/20170706234152/http://halongmarathon.com/race-results-2015"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 3,
+      "amount": 300,
+      "currency": "USD",
+      "sourceUrl": "https://web.archive.org/web/20170706234152/http://halongmarathon.com/race-results-2015"
+    }
+  ],
+  "weather": {
+    "date": "2015-11-28",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 19.5,
+    "temperatureMaxC": 21.2,
+    "humidityAvgPercent": 75,
+    "rainMm": 0,
+    "windMaxKmh": 13.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9454443&longitude=107.1073079&start_date=2015-11-28&end_date=2015-11-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "seriesId": {
@@ -251,6 +338,22 @@
       },
       "reason": "Wayback 20150816143407 halongmarathon.com/tin-tuc/race-info.html: 'Venue: Ha Long city, Quang Ninh province; Start/Finish Tran Quoc Nghien street'. Point = stored Ha Long city point from halong-bay-heritage-marathon-2025 (city-level, no venue-level point exists).",
       "at": "2026-12-07T05:02:39.478Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2015-11-28",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 19.5,
+        "temperatureMaxC": 21.2,
+        "humidityAvgPercent": 75,
+        "rainMm": 0,
+        "windMaxKmh": 13.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9454443&longitude=107.1073079&start_date=2015-11-28&end_date=2015-11-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -275,9 +378,100 @@
           "note": "Wayback snapshot of halongmarathon.com, 2015-08-01: 'Saturday November 28th 2015' countdown, distances 21km/5km, name 'Halong Bay Half Marathon'"
         }
       }
+    },
+    {
+      "site": "halong-marathon",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20151219084616/http://halongmarathon.com:80/halong-bay-half-marathon/the-first-place-prize-goes-to-pham-thi-hue.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Halong Bay Half Marathon 2015",
+          "date": "2015-11-28",
+          "edition": 1,
+          "note": "organizer's 2015 article: inaugural year"
+        }
+      }
+    },
+    {
+      "site": "halong-marathon",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20170706234152/http://halongmarathon.com/race-results-2015",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Halong Bay Half Marathon 2015",
+          "date": "2015-11-28",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Florian Deichmann",
+              "time": "1:26:24",
+              "nationality": "Germany",
+              "quote": "with the top time in the man’s division was Florian Deichmann from Germany with a time of 1.26.24"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Pham Thi Hue",
+              "time": "1:25:07",
+              "nationality": "Vietnam",
+              "quote": "Pham Thi Hue from Vietnam. Hue posted a good time of 1.25.07"
+            }
+          ],
+          "prizes": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 1,
+              "amount": 1000,
+              "currency": "USD"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 2,
+              "amount": 600,
+              "currency": "USD"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 3,
+              "amount": 300,
+              "currency": "USD"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 1,
+              "amount": 1000,
+              "currency": "USD"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 2,
+              "amount": 600,
+              "currency": "USD"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 3,
+              "amount": 300,
+              "currency": "USD"
+            }
+          ],
+          "note": "organizer's 2015 results article"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-27T02:44:22.383Z",
-  "updatedAt": "2026-12-07T05:02:39.478Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

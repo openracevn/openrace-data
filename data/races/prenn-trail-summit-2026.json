@@ -11,7 +11,7 @@
   "seriesId": "prenn-trail-summit",
   "organizerId": "cong-ty-tnhh-dau-tu-thuong-mai-dich-vu-unique",
   "organizer": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE",
-  "edition": null,
+  "edition": 4,
   "courses": [
     {
       "label": "3km",
@@ -64,96 +64,100 @@
   ],
   "location": {
     "venue": "Chân đèo Prenn, Phường 3, Thành Phố Đà Lạt, Tỉnh Lâm Đồng",
-    "city": "Lâm Đồng"
+    "city": "Đà Lạt"
   },
   "geo": {
-    "lat": 11.6614957,
-    "lng": 108.1335279,
+    "lat": 11.9230787,
+    "lng": 108.4440079,
     "source": "nominatim",
-    "precision": "province",
+    "precision": "venue",
     "current": {
       "province": "68",
-      "ward": null
+      "ward": "24781"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "68",
+      "district": "672",
+      "ward": "24793"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 185.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 293.7,
+        "minutes": 229,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1069.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1400.1,
+        "minutes": 1117,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 489.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 630.6,
+        "minutes": 515,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 132.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 137,
+        "minutes": 131,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 45.7,
-        "minutes": null,
-        "method": "straight_line",
-        "near": false
+        "km": 2.5,
+        "minutes": 4,
+        "method": "road",
+        "near": true
       },
       "can-tho": {
-        "km": 313.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 459.2,
+        "minutes": 357,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1032.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1434.2,
+        "minutes": 1144,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 537.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 727.8,
+        "minutes": 590,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 185.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 323.1,
+        "minutes": 244,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 263.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 342.9,
+        "minutes": 294,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 112.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 195.7,
+        "minutes": 183,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1271.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1708.7,
+        "minutes": 1353,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1039.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1483.9,
+        "minutes": 1177,
+        "method": "road",
         "near": false
       }
     }
@@ -514,6 +518,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -527,13 +536,144 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://tienphong.vn/chong-vo-dich-cu-ly-173km-vo-a-quan-100km-tai-duong-chay-khac-nghiet-nhat-lam-dong-post1902598.tpo",
+    "quote": "thu hút gần 2.000 vận động viên (VĐV) đến từ 24 quốc gia tranh tài",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "250km",
+      "division": "men",
+      "name": "Tran Van Nghia",
+      "time": "60:53:29",
+      "nationality": null,
+      "sourceUrl": "https://asiatrailmaster.com/news/2026/12/14/prenn-trail-summit-blanka-wong"
+    },
+    {
+      "distance": "250km",
+      "division": "women",
+      "name": "Chizuru Ofuchi",
+      "time": "69:51:10",
+      "nationality": null,
+      "sourceUrl": "https://asiatrailmaster.com/news/2026/12/14/prenn-trail-summit-blanka-wong"
+    },
+    {
+      "distance": "100mi",
+      "division": "men",
+      "name": "Đậu Tuấn Kiệt",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/chong-vo-dich-cu-ly-173km-vo-a-quan-100km-tai-duong-chay-khac-nghiet-nhat-lam-dong-post1902598.tpo"
+    },
+    {
+      "distance": "100mi",
+      "division": "women",
+      "name": "Nguyễn Thị Loan",
+      "time": "47:10:51",
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/chong-vo-dich-cu-ly-173km-vo-a-quan-100km-tai-duong-chay-khac-nghiet-nhat-lam-dong-post1902598.tpo"
+    },
+    {
+      "distance": "100km",
+      "division": "men",
+      "name": "Furudate Manabu",
+      "time": "18:04:54",
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/chong-vo-dich-cu-ly-173km-vo-a-quan-100km-tai-duong-chay-khac-nghiet-nhat-lam-dong-post1902598.tpo"
+    },
+    {
+      "distance": "100km",
+      "division": "women",
+      "name": "Nguyễn Đặng Quỳnh Như",
+      "time": "20:14:37",
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/chong-vo-dich-cu-ly-173km-vo-a-quan-100km-tai-duong-chay-khac-nghiet-nhat-lam-dong-post1902598.tpo"
+    },
+    {
+      "distance": "75km",
+      "division": "men",
+      "name": "Ivan Grigorev",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://asiatrailmaster.com/news/2026/12/14/prenn-trail-summit-blanka-wong"
+    },
+    {
+      "distance": "75km",
+      "division": "women",
+      "name": "Kon Tap Trang",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://asiatrailmaster.com/news/2026/12/14/prenn-trail-summit-blanka-wong"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "250km",
+      "minutes": 4500,
+      "sourceUrl": "https://tienphong.vn/chong-vo-dich-cu-ly-173km-vo-a-quan-100km-tai-duong-chay-khac-nghiet-nhat-lam-dong-post1902598.tpo"
+    },
+    {
+      "distance": "100mi",
+      "minutes": 3300,
+      "sourceUrl": "https://asiatrailmaster.com/news/2026/1/26/prenn-trail-summit"
+    },
+    {
+      "distance": "100km",
+      "minutes": 1740,
+      "sourceUrl": "https://asiatrailmaster.com/news/2026/1/26/prenn-trail-summit"
+    },
+    {
+      "distance": "75km",
+      "minutes": 1440,
+      "sourceUrl": "https://asiatrailmaster.com/news/2026/1/26/prenn-trail-summit"
+    }
+  ],
+  "weather": {
+    "date": "2026-12-09",
+    "fromHour": 13,
+    "toHour": 23,
+    "temperatureMinC": 14.7,
+    "temperatureMaxC": 21.6,
+    "humidityAvgPercent": 88,
+    "rainMm": 3.7,
+    "windMaxKmh": 10.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9230787&longitude=108.4440079&start_date=2026-12-09&end_date=2026-12-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "cutoffs-conflict: 250km: tienphong-vn 4500 minutes; asiatrailmaster-com 4380 minutes"
+  ],
   "overrides": {
     "seriesId": {
       "value": "prenn-trail-summit",
       "reason": "Same name and organizer (Unique Events & Media).",
       "at": "2026-12-07T04:37:00.263Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Chân đèo Prenn, Phường 3, Thành Phố Đà Lạt, Tỉnh Lâm Đồng",
+        "city": "Đà Lạt"
+      },
+      "reason": "city filled in: the venue text names Đà Lạt; same start as earlier editions",
+      "at": "2026-12-25T07:09:55.444Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-12-09",
+        "fromHour": 13,
+        "toHour": 23,
+        "temperatureMinC": 14.7,
+        "temperatureMaxC": 21.6,
+        "humidityAvgPercent": 88,
+        "rainMm": 3.7,
+        "windMaxKmh": 10.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9230787&longitude=108.4440079&start_date=2026-12-09&end_date=2026-12-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 13:00-23:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -931,9 +1071,157 @@
           }
         ]
       }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/chong-vo-dich-cu-ly-173km-vo-a-quan-100km-tai-duong-chay-khac-nghiet-nhat-lam-dong-post1902598.tpo",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Prenn Trail Summit 2026",
+          "date": "2026-12-09",
+          "endDate": "2026-12-13",
+          "edition": 4,
+          "participants": {
+            "count": 2000,
+            "quote": "thu hút gần 2.000 vận động viên (VĐV) đến từ 24 quốc gia tranh tài"
+          },
+          "cutoffs": [
+            {
+              "distance": "250km",
+              "minutes": 4500
+            }
+          ],
+          "winners": [
+            {
+              "distance": "250km",
+              "division": "men",
+              "name": "Trần Văn Nghĩa",
+              "quote": "VĐV Trần Văn Nghĩa xuất sắc cán đích đầu tiên ở cự ly 250km"
+            },
+            {
+              "distance": "100mi",
+              "division": "men",
+              "name": "Đậu Tuấn Kiệt"
+            },
+            {
+              "distance": "100mi",
+              "division": "women",
+              "name": "Nguyễn Thị Loan",
+              "time": "47:10:51"
+            },
+            {
+              "distance": "100km",
+              "division": "men",
+              "name": "Furudate Manabu",
+              "time": "18:04:54"
+            },
+            {
+              "distance": "100km",
+              "division": "women",
+              "name": "Nguyễn Đặng Quỳnh Như",
+              "time": "20:14:37"
+            }
+          ],
+          "note": "Tiền Phong recap: fourth season, nearly 2,000 runners, winners, 250km time limit"
+        }
+      }
+    },
+    {
+      "site": "asiatrailmaster-com",
+      "role": "reference",
+      "url": "https://asiatrailmaster.com/news/2026/12/14/prenn-trail-summit-blanka-wong",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Prenn Trail Summit 2026",
+          "date": "2026-12-09",
+          "winners": [
+            {
+              "distance": "250km",
+              "division": "men",
+              "name": "Tran Van Nghia",
+              "time": "60:53:29"
+            },
+            {
+              "distance": "250km",
+              "division": "women",
+              "name": "Chizuru Ofuchi",
+              "time": "69:51:10"
+            },
+            {
+              "distance": "100mi",
+              "division": "men",
+              "name": "Dau Tuan Kiet"
+            },
+            {
+              "distance": "100mi",
+              "division": "women",
+              "name": "Nguyen Thi Loan"
+            },
+            {
+              "distance": "100km",
+              "division": "men",
+              "name": "Furudate Manabu"
+            },
+            {
+              "distance": "100km",
+              "division": "women",
+              "name": "Nguyen Dang Quynh Nhu"
+            },
+            {
+              "distance": "75km",
+              "division": "men",
+              "name": "Ivan Grigorev"
+            },
+            {
+              "distance": "75km",
+              "division": "women",
+              "name": "Kon Tap Trang"
+            }
+          ],
+          "note": "ATM recap: winners"
+        }
+      }
+    },
+    {
+      "site": "asiatrailmaster-com",
+      "role": "reference",
+      "url": "https://asiatrailmaster.com/news/2026/1/26/prenn-trail-summit",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Prenn Trail Summit 2026",
+          "date": "2026-12-09",
+          "startTime": "13:00",
+          "cutoffs": [
+            {
+              "distance": "250km",
+              "minutes": 4380
+            },
+            {
+              "distance": "100mi",
+              "minutes": 3300
+            },
+            {
+              "distance": "100km",
+              "minutes": 1740
+            },
+            {
+              "distance": "75km",
+              "minutes": 1440
+            }
+          ],
+          "note": "ATM preview: time limits and first start"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-07T04:37:00.263Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

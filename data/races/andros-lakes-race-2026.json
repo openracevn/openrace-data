@@ -292,6 +292,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -304,6 +309,18 @@
   ],
   "links": [],
   "participants": null,
+  "weather": {
+    "date": "2026-04-18",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26.1,
+    "temperatureMaxC": 33.2,
+    "humidityAvgPercent": 68,
+    "rainMm": 0,
+    "windMaxKmh": 9.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8505674&longitude=106.7585291&start_date=2026-04-18&end_date=2026-04-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [
     "sources disagree on race day: irace 2026-04-18, actiup 2026-04-19"
   ],
@@ -515,6 +532,22 @@
       "value": "2026-04-18",
       "reason": "ticket.irace.vn/andros-lakes-race-8th (organizer Athlete Trotter's ticket page) is titled '18-19/04/2026': a two-day event. irace.vn write-up says 'Ngày đua 15:00 - 18/04/2026'; ActiUp API start/end 2026-04-19. Both fit 18-19 Apr, so the sellers do not truly conflict. No main day stated, mainDate left unset.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-04-18",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26.1,
+        "temperatureMaxC": 33.2,
+        "humidityAvgPercent": 68,
+        "rainMm": 0,
+        "windMaxKmh": 9.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8505674&longitude=106.7585291&start_date=2026-04-18&end_date=2026-04-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -570,5 +603,5 @@
   ],
   "confidence": "conflicting",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

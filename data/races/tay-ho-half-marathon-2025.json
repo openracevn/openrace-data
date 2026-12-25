@@ -7,11 +7,31 @@
   ],
   "date": "2025-04-13",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "tay-ho-half-marathon",
   "organizerId": "vrace-cong-ty-co-phan-vu-media",
   "organizer": "VRace (Công ty Cổ phần Vũ Media)",
-  "edition": null,
-  "courses": [],
+  "edition": 5,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "15km",
+      "meters": 15000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Không gian văn hóa sáng tạo Tây Hồ (phố đi bộ Trịnh Công Sơn trước đây), Tây Hồ, Hà Nội",
     "city": null
@@ -115,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +153,62 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 12000,
+    "sourceUrl": "https://vietnamnews.vn/sports/1695753/runners-set-new-records-at-tay-ho-half-marathon-2025.html",
+    "quote": "More than 12,000 runners, including 1,000 foreigners, took part in the fifth Tây Hồ Half Marathon",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Trung Cường",
+      "time": "1:06:17",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1695753/runners-set-new-records-at-tay-ho-half-marathon-2025.html",
+      "quote": "Nguyễn Trung Cường and Nguyễn Thị Oanh won the male and female categories"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": "1:15:43",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1695753/runners-set-new-records-at-tay-ho-half-marathon-2025.html",
+      "quote": "Nguyễn Trung Cường and Nguyễn Thị Oanh won the male and female categories"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lương Đức Phước",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1695753/runners-set-new-records-at-tay-ho-half-marathon-2025.html",
+      "quote": "The winners of the 5km categories were Lương Đức Phước"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Trần Trang Phương Linh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1695753/runners-set-new-records-at-tay-ho-half-marathon-2025.html",
+      "quote": "winners of the 5km categories were Lương Đức Phước, SEA Games 32's 800m and 1,500m champion, and Trần Trang Phương Linh"
+    }
+  ],
+  "weather": {
+    "date": "2025-04-13",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 19.4,
+    "temperatureMaxC": 24.2,
+    "humidityAvgPercent": 71,
+    "rainMm": 0.1,
+    "windMaxKmh": 13.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0627805&longitude=105.8184637&start_date=2025-04-13&end_date=2025-04-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +217,22 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-04-13",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 19.4,
+        "temperatureMaxC": 24.2,
+        "humidityAvgPercent": 71,
+        "rainMm": 0.1,
+        "windMaxKmh": 13.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0627805&longitude=105.8184637&start_date=2025-04-13&end_date=2025-04-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -166,9 +263,75 @@
           "name": "VRace (Công ty Cổ phần Vũ Media)"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1695503/tay-ho-half-marathon-returns-celebrating-fifth-anniversary-with-exciting-changes.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Tay Ho Half Marathon 2025",
+          "date": "2025-04-13",
+          "distances": [
+            "5km",
+            "15km",
+            "21km"
+          ],
+          "edition": 5,
+          "note": "pre-race article: fifth edition, three distances"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1695753/runners-set-new-records-at-tay-ho-half-marathon-2025.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Tay Ho Half Marathon 2025",
+          "date": "2025-04-13",
+          "participants": {
+            "count": 12000,
+            "quote": "More than 12,000 runners, including 1,000 foreigners, took part in the fifth Tây Hồ Half Marathon"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "time": "1:06:17",
+              "quote": "Nguyễn Trung Cường and Nguyễn Thị Oanh won the male and female categories"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "time": "1:15:43",
+              "quote": "Nguyễn Trung Cường and Nguyễn Thị Oanh won the male and female categories"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lương Đức Phước",
+              "quote": "The winners of the 5km categories were Lương Đức Phước"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Trần Trang Phương Linh",
+              "quote": "winners of the 5km categories were Lương Đức Phước, SEA Games 32's 800m and 1,500m champion, and Trần Trang Phương Linh"
+            }
+          ],
+          "note": "post-race recap (its \"10km\" winners conflict with the 5/15/21km line-up, left out)"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }

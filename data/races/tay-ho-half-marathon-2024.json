@@ -7,11 +7,31 @@
   ],
   "date": "2024-04-14",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "tay-ho-half-marathon",
   "organizerId": "vrace-cong-ty-co-phan-vu-media",
   "organizer": "VRace (Công ty Cổ phần Vũ Media)",
-  "edition": null,
-  "courses": [],
+  "edition": 4,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "15km",
+      "meters": 15000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Không gian văn hóa sáng tạo Tây Hồ (phố đi bộ Trịnh Công Sơn trước đây), Tây Hồ, Hà Nội",
     "city": null
@@ -115,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +153,100 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 10000,
+    "sourceUrl": "https://vietnamnews.vn/sports/1653901/runners-set-new-records-at-tay-ho-half-marathon-2024.html",
+    "quote": "The 2024 Tây Hồ Half Marathon featured a record of more than 10,000 runners in three distance categories.",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Kiptoo Edwin",
+      "time": "1:11:10",
+      "nationality": "Kenya",
+      "sourceUrl": "https://vietnamnews.vn/sports/1653901/runners-set-new-records-at-tay-ho-half-marathon-2024.html",
+      "quote": "Kiptoo Edwin and Phạm Thị Hồng Lệ set new records at the fourth Tây Hồ Half Marathon 2024"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "1:18:49",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653901/runners-set-new-records-at-tay-ho-half-marathon-2024.html",
+      "quote": "Kiptoo Edwin and Phạm Thị Hồng Lệ set new records at the fourth Tây Hồ Half Marathon 2024"
+    },
+    {
+      "distance": "15km",
+      "division": "men",
+      "name": "Lê Văn Thao",
+      "time": "0:49:52",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653901/runners-set-new-records-at-tay-ho-half-marathon-2024.html",
+      "quote": "Lê Văn Thao topped the men's podium (49.52)"
+    },
+    {
+      "distance": "15km",
+      "division": "women",
+      "name": "Đoàn Thị Hằng",
+      "time": "0:56:52",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653901/runners-set-new-records-at-tay-ho-half-marathon-2024.html",
+      "quote": "Đoàn Thị Hằng won the women's title (56.52min)"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lương Đức Phước",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653901/runners-set-new-records-at-tay-ho-half-marathon-2024.html",
+      "quote": "winners of the men's and women's 5km, Lương Đức Phước and Lê Thị Thanh Nga"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Lê Thị Thanh Nga",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653901/runners-set-new-records-at-tay-ho-half-marathon-2024.html",
+      "quote": "winners of the men's and women's 5km, Lương Đức Phước and Lê Thị Thanh Nga"
+    }
+  ],
+  "courseRecords": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "time": "1:11:10",
+      "holder": "Kiptoo Edwin",
+      "year": 2024,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653901/runners-set-new-records-at-tay-ho-half-marathon-2024.html",
+      "quote": "Kiptoo Edwin and Phạm Thị Hồng Lệ set new records"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "time": "1:18:49",
+      "holder": "Phạm Thị Hồng Lệ",
+      "year": 2024,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653901/runners-set-new-records-at-tay-ho-half-marathon-2024.html",
+      "quote": "Kiptoo Edwin and Phạm Thị Hồng Lệ set new records"
+    }
+  ],
+  "weather": {
+    "date": "2024-04-14",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.8,
+    "temperatureMaxC": 27.8,
+    "humidityAvgPercent": 89,
+    "rainMm": 0.1,
+    "windMaxKmh": 10.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0627805&longitude=105.8184637&start_date=2024-04-14&end_date=2024-04-14&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +255,22 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-04-14",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.8,
+        "temperatureMaxC": 27.8,
+        "humidityAvgPercent": 89,
+        "rainMm": 0.1,
+        "windMaxKmh": 10.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0627805&longitude=105.8184637&start_date=2024-04-14&end_date=2024-04-14&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:09:55.444Z"
     }
   },
   "sources": [
@@ -165,9 +300,94 @@
           "name": "VRace (Công ty Cổ phần Vũ Media)"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1653901/runners-set-new-records-at-tay-ho-half-marathon-2024.html",
+      "lastCheckedAt": "2026-12-25T07:09:55.444Z",
+      "lastChangedAt": "2026-12-25T07:09:55.444Z",
+      "extracted": {
+        "facts": {
+          "name": "Tay Ho Half Marathon 2024",
+          "date": "2024-04-14",
+          "distances": [
+            "5km",
+            "15km",
+            "21km"
+          ],
+          "edition": 4,
+          "participants": {
+            "count": 10000,
+            "quote": "The 2024 Tây Hồ Half Marathon featured a record of more than 10,000 runners in three distance categories."
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Kiptoo Edwin",
+              "time": "1:11:10",
+              "nationality": "Kenya",
+              "quote": "Kiptoo Edwin and Phạm Thị Hồng Lệ set new records at the fourth Tây Hồ Half Marathon 2024"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "1:18:49",
+              "quote": "Kiptoo Edwin and Phạm Thị Hồng Lệ set new records at the fourth Tây Hồ Half Marathon 2024"
+            },
+            {
+              "distance": "15km",
+              "division": "men",
+              "name": "Lê Văn Thao",
+              "time": "0:49:52",
+              "quote": "Lê Văn Thao topped the men's podium (49.52)"
+            },
+            {
+              "distance": "15km",
+              "division": "women",
+              "name": "Đoàn Thị Hằng",
+              "time": "0:56:52",
+              "quote": "Đoàn Thị Hằng won the women's title (56.52min)"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lương Đức Phước",
+              "quote": "winners of the men's and women's 5km, Lương Đức Phước and Lê Thị Thanh Nga"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Lê Thị Thanh Nga",
+              "quote": "winners of the men's and women's 5km, Lương Đức Phước and Lê Thị Thanh Nga"
+            }
+          ],
+          "courseRecords": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "time": "1:11:10",
+              "holder": "Kiptoo Edwin",
+              "year": 2024,
+              "quote": "Kiptoo Edwin and Phạm Thị Hồng Lệ set new records"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "time": "1:18:49",
+              "holder": "Phạm Thị Hồng Lệ",
+              "year": 2024,
+              "quote": "Kiptoo Edwin and Phạm Thị Hồng Lệ set new records"
+            }
+          ],
+          "note": "post-race recap"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T07:09:55.444Z"
 }
