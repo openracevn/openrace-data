@@ -1,6 +1,9 @@
 # 034: Fill the past-race archive, batch by batch
 
-Status: **draft 2026-12-25, not started.** Nothing is read, staged or committed until the owner says to start. To start, or to carry on after a stop, open a session and say **"run plan 034"**: it takes the next batch that isn't done and keeps going, for hours if it can, until every batch is done or a stop rule applies.
+Status: **approved 2026-12-25, not started.** Nothing is read, staged or committed until the owner says to start.
+
+- **"run plan 034"** the first time does batch 1 only, then stops for a review with the owner.
+- After the review, **"run plan 034"** runs batches 2 to 17 one after another, for hours if it can, until every batch is done or a stop rule applies. The same words carry on after a stop.
 
 ## Roadmap fit
 
@@ -90,6 +93,8 @@ The order in the `update-race` skill (section 3) stays the rule. For past editio
 4. Timing companies' public result pages: winners, times, and starter and finisher counts. Saved pages stay in `.agent-read/`, which git ignores; full result lists never enter the repo.
 5. A historical weather service, from the race's `geo` point, date and start time. Check first that its terms allow storing and republishing under CC BY 4.0. No point, or only province precision: no weather.
 
+**How pages are read:** plain requests first (`curl`, `WebFetch`), as in the `update-race` skill. Chrome is allowed when it's easier, mostly for result pages and price tables that only load with JavaScript. Save the page's text or a screenshot under `.agent-read/<unit>/` like any other page. Chrome is not a way around a login, a CAPTCHA or a site that refuses automated reading.
+
 Before reading a site for the first time, check its `robots.txt` and terms. If they forbid automated reading, skip it and log why.
 
 ## Rules
@@ -114,13 +119,25 @@ Before reading a site for the first time, check its `robots.txt` and terms. If t
 2. Work the units with `update-race`, Parts A and B together, at most 4 workers at once. One request at a time per site, with a pause between requests.
 3. `npm run flush -- --dry-run`, then one `flush`: one commit per batch.
 4. Check: `npm run validate`, Main is green, and 10 random filled values (20 in batch 1), some from Part B, compared with their saved pages. A misread is fixed and its cause noted before the next batch.
-5. Update `034-progress.md` with the numbers below, commit and push it, then start the next batch.
+5. Update `034-progress.md` with the numbers below, commit and push it. After batch 1, stop for the review; after any later batch, start the next one.
 
-**Recorded per batch:** gaps found, not found and not held, for each column and each Part B fact; the sources that worked; the time taken; misreads. After batch 1, the time it took gives the estimate for the other 16.
+**Recorded per batch:** gaps found, not found and not held, for each column and each Part B fact; the sources that worked; plain requests or Chrome; the time taken; misreads.
+
+## The review after batch 1
+
+Batch 1 tests the process, not only the data. The session writes a "Batch 1 review" section in `034-progress.md` and shows it to the owner:
+
+- **Found:** for each column and each Part B fact, the share of gaps filled, and what is worth chasing in the rest;
+- **Accuracy:** the 20 checked values, each misread and its cause;
+- **Speed:** time per series and per fact, the slowest steps, and an estimate for the other 16 batches;
+- **Sources:** which worked, which blocked reading, and where Chrome did better than plain requests;
+- **Changes proposed** to the plan, the `update-race` skill or the scripts.
+
+The agreed changes are made first, with a test where a misread was a code fault. Batches 2 to 17 start only when the owner says so.
 
 ## Stopping and carrying on
 
-The run doesn't wait for the owner between batches. It stops, and says why, when:
+From batch 2 the run doesn't wait for the owner between batches. It stops, and says why, when:
 
 - 2 or more of a batch's checked values are wrong (batch 1 included): the cause is fixed and the batch re-checked before going on;
 - `validate` or Main fails and the cause isn't fixed within the batch;
