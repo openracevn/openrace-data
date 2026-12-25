@@ -11,8 +11,20 @@
   "seriesId": "vnexpress-marathon-hue",
   "organizerId": "vnexpress",
   "organizer": "VnExpress",
-  "edition": null,
+  "edition": 6,
   "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
     {
       "label": "21km",
       "meters": 21097,
@@ -123,11 +135,132 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
-  "flags": [],
-  "overrides": {},
+  "participants": {
+    "count": 8000,
+    "sourceUrl": "https://baovanhoa.vn/the-thao/hon-8000-chan-chay-trai-nghiem-cac-cung-duong-dep-va-di-tich-noi-tieng-xu-hue-220559.html",
+    "quote": "Sáng 19.4, hơn 8.000 người đã trải nghiệm giải chạy VnExpress Marathon Huế 2026",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Lê Văn Hương",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/hon-8000-chan-chay-trai-nghiem-cac-cung-duong-dep-va-di-tich-noi-tieng-xu-hue-220559.html",
+      "quote": "Chân chạy Lê Văn Hương (24 tuổi, quê Nghệ An) đã vượt lên ở đoạn cuối để giành vị thứ Nhất ở cự ly 21km nam."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lê Thị Lam",
+      "time": "1:21:04",
+      "nationality": null,
+      "sourceUrl": "https://nld.com.vn/6-van-dong-vien-xuat-sac-vo-dich-vnexpress-marathon-hue-2026-196260419101801362.htm",
+      "quote": "Vô địch 21 km nữ gọi tên Lê Thị Lam với thành tích 1:21:04."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Hà Quang Thắng",
+      "time": "0:33:25",
+      "nationality": null,
+      "sourceUrl": "https://nld.com.vn/6-van-dong-vien-xuat-sac-vo-dich-vnexpress-marathon-hue-2026-196260419101801362.htm",
+      "quote": "VĐV Hà Quang Thắng vô địch 10 km nam với thời gian 33 phút 25 giây."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Phạm Huỳnh Yến Thư",
+      "time": "0:38:23",
+      "nationality": null,
+      "sourceUrl": "https://nld.com.vn/6-van-dong-vien-xuat-sac-vo-dich-vnexpress-marathon-hue-2026-196260419101801362.htm",
+      "quote": "Phạm Huỳnh Yến Thư vô địch cự ly 10 km nữ với 38 phút 23 giây."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Đoàn Bùi Thanh Trường",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://nld.com.vn/6-van-dong-vien-xuat-sac-vo-dich-vnexpress-marathon-hue-2026-196260419101801362.htm",
+      "quote": "VĐV Đoàn Bùi Thanh Trường vô địch ở cự ly này dành cho nam."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Trần Thị Như Ý",
+      "time": "0:22:39",
+      "nationality": null,
+      "sourceUrl": "https://nld.com.vn/6-van-dong-vien-xuat-sac-vo-dich-vnexpress-marathon-hue-2026-196260419101801362.htm",
+      "quote": "Nhà vô địch 5 km nữ Trần Thị Như Ý với thời gian 22 phút 39 giây."
+    }
+  ],
+  "weather": {
+    "date": "2026-04-19",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 24.9,
+    "temperatureMaxC": 29.9,
+    "humidityAvgPercent": 83,
+    "rainMm": 0,
+    "windMaxKmh": 3.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.4564881&longitude=107.5780488&start_date=2026-04-19&end_date=2026-04-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "baovanhoa-vn lists courses 5km, 10km, 21km; the official site 21km"
+  ],
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "baovanhoa.vn post-race report: the 2026 race ran 5km, 10km and 21km",
+      "at": "2026-12-25T08:21:47.038Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-04-19",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 24.9,
+        "temperatureMaxC": 29.9,
+        "humidityAvgPercent": 83,
+        "rainMm": 0,
+        "windMaxKmh": 3.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.4564881&longitude=107.5780488&start_date=2026-04-19&end_date=2026-04-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T08:21:47.038Z"
+    }
+  },
   "sources": [
     {
       "site": "vnexpress-marathon",
@@ -224,9 +357,122 @@
           "website": "https://vnexpress.net/"
         }
       }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/hon-8000-chan-chay-trai-nghiem-cac-cung-duong-dep-va-di-tich-noi-tieng-xu-hue-220559.html",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Hue 2026",
+          "date": "2026-04-19",
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "participants": {
+            "count": 8000,
+            "quote": "Sáng 19.4, hơn 8.000 người đã trải nghiệm giải chạy VnExpress Marathon Huế 2026"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Lê Văn Hương",
+              "quote": "Chân chạy Lê Văn Hương (24 tuổi, quê Nghệ An) đã vượt lên ở đoạn cuối để giành vị thứ Nhất ở cự ly 21km nam."
+            }
+          ],
+          "note": "post-race report: participants, courses, winners"
+        }
+      }
+    },
+    {
+      "site": "nld-com-vn",
+      "role": "reference",
+      "url": "https://nld.com.vn/6-van-dong-vien-xuat-sac-vo-dich-vnexpress-marathon-hue-2026-196260419101801362.htm",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Hue 2026",
+          "date": "2026-04-19",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lê Thị Lam",
+              "time": "1:21:04",
+              "quote": "Vô địch 21 km nữ gọi tên Lê Thị Lam với thành tích 1:21:04."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Hà Quang Thắng",
+              "time": "0:33:25",
+              "quote": "VĐV Hà Quang Thắng vô địch 10 km nam với thời gian 33 phút 25 giây."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phạm Huỳnh Yến Thư",
+              "time": "0:38:23",
+              "quote": "Phạm Huỳnh Yến Thư vô địch cự ly 10 km nữ với 38 phút 23 giây."
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Trần Thị Như Ý",
+              "time": "0:22:39",
+              "quote": "Nhà vô địch 5 km nữ Trần Thị Như Ý với thời gian 22 phút 39 giây."
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Đoàn Bùi Thanh Trường",
+              "quote": "VĐV Đoàn Bùi Thanh Trường vô địch ở cự ly này dành cho nam."
+            }
+          ],
+          "note": "Nguoi Lao Dong: winning times (men 21km time left out, the page spells that winner two ways)"
+        }
+      }
+    },
+    {
+      "site": "news-huengaynay-vn",
+      "role": "reference",
+      "url": "https://news.huengaynay.vn/life/vnexpress-marathon-hue-2026-running-to-experience-hue-more-deeply-146910.html",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Hue 2026",
+          "date": "2026-04-19",
+          "venue": "Đường Lê Duẩn",
+          "city": "Huế",
+          "startTime": "04:00",
+          "note": "Hue News: start street and start time"
+        }
+      }
+    },
+    {
+      "site": "e-vnexpress-net",
+      "role": "reference",
+      "url": "https://e.vnexpress.net/news/marathon/vm-hue-2026-opens-registration-focuses-on-21km-experience-5043349.html",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Hue 2026",
+          "date": "2026-04-19",
+          "edition": 6,
+          "note": "VnExpress International: 2026 is the sixth season"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-25T04:11:49.673Z",
-  "updatedAt": "2026-10-15T20:33:57.116Z"
+  "updatedAt": "2026-12-25T08:21:47.038Z"
 }

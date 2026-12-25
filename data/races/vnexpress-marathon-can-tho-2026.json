@@ -11,100 +11,129 @@
   "seriesId": "vnexpress-marathon-can-tho",
   "organizerId": "vnexpress",
   "organizer": "VnExpress",
-  "edition": 1,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": null,
+    "venue": "Công viên Sông Hậu, phường Cái Khế, thành phố Cần Thơ",
     "city": "Cần Thơ"
   },
   "geo": {
-    "lat": 10.0362046,
-    "lng": 105.7872656,
+    "lat": 10.0456493,
+    "lng": 105.7928778,
     "source": "nominatim",
-    "precision": "province",
+    "precision": "venue",
     "current": {
       "province": "92",
-      "ward": null
+      "ward": "31120"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "92",
+      "district": "916",
+      "ward": "31117"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 128.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 172.7,
+        "minutes": 139,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1222.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1607.7,
+        "minutes": 1256,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 720.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1022.4,
+        "minutes": 780,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 445.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 581.8,
+        "minutes": 431,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 358.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 465.4,
+        "minutes": 359,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 0.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1.8,
+        "minutes": 3,
+        "method": "road",
         "near": true
       },
       "hai-phong": {
-        "km": 1205.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1641.8,
+        "minutes": 1281,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 740.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1105.1,
+        "minutes": 854,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 146.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 254.6,
+        "minutes": 217,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 559.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 787.7,
+        "minutes": 594,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 381.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 518.4,
+        "minutes": 392,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1383.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1915.4,
+        "minutes": 1488,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1221.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1691.5,
+        "minutes": 1313,
+        "method": "road",
         "near": false
       }
     }
@@ -112,11 +141,137 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 10000,
+    "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-tham-du-vnexpress-marathon-can-tho-2026-a204197.html",
+    "quote": "thu hút 10.000 vận động viên (VĐV), trong đó có gần 200 VĐV quốc tế",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Đặng Anh Quyết",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-tham-du-vnexpress-marathon-can-tho-2026-a204197.html",
+      "quote": "cự ly 21km nữ VĐV Lê Thị Hà; cự ly 21km nam VĐV Phạm Ngọc Phan; cự ly 42km nữ VĐV Doãn Thị Oanh; cự ly 42km nam VĐV Đặng Anh Quyết."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Doãn Oanh",
+      "time": "2:59:46",
+      "nationality": null,
+      "sourceUrl": "https://nguoiduatin.vn/herbalife-viet-nam-tiep-tuc-lan-toa-loi-song-nang-dong-tai-vnexpress-marathon-can-tho-2026-204260511215259258.htm",
+      "quote": "Doãn Oanh ghi dấu ấn với chức vô địch full marathon thứ hai trong 10 ngày (sau chiến thắng ở VM Cần Giờ), về đích sau 2 tiếng 59 phút 46 giây."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Phạm Ngọc Phan",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-tham-du-vnexpress-marathon-can-tho-2026-a204197.html",
+      "quote": "cự ly 21km nữ VĐV Lê Thị Hà; cự ly 21km nam VĐV Phạm Ngọc Phan; cự ly 42km nữ VĐV Doãn Thị Oanh; cự ly 42km nam VĐV Đặng Anh Quyết."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lê Thị Hà",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-tham-du-vnexpress-marathon-can-tho-2026-a204197.html",
+      "quote": "cự ly 21km nữ VĐV Lê Thị Hà; cự ly 21km nam VĐV Phạm Ngọc Phan; cự ly 42km nữ VĐV Doãn Thị Oanh; cự ly 42km nam VĐV Đặng Anh Quyết."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Trương Trí Tâm",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-tham-du-vnexpress-marathon-can-tho-2026-a204197.html",
+      "quote": "Trong đó, giải Nhất cự ly 5km nữ thuộc về VĐV Nguyễn Đặng Yến Huỳnh; cự ly 5km nam VĐV Nguyễn Văn Khang; cự ly 10km nữ VĐV Lê Thị Kim Phượng; cự ly 10km nam VĐV Trương Trí Tâm;"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Lê Thị Kim Phượng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-tham-du-vnexpress-marathon-can-tho-2026-a204197.html",
+      "quote": "Trong đó, giải Nhất cự ly 5km nữ thuộc về VĐV Nguyễn Đặng Yến Huỳnh; cự ly 5km nam VĐV Nguyễn Văn Khang; cự ly 10km nữ VĐV Lê Thị Kim Phượng; cự ly 10km nam VĐV Trương Trí Tâm;"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Văn Khang",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-tham-du-vnexpress-marathon-can-tho-2026-a204197.html",
+      "quote": "Trong đó, giải Nhất cự ly 5km nữ thuộc về VĐV Nguyễn Đặng Yến Huỳnh; cự ly 5km nam VĐV Nguyễn Văn Khang; cự ly 10km nữ VĐV Lê Thị Kim Phượng; cự ly 10km nam VĐV Trương Trí Tâm;"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Đặng Yến Huỳnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baocantho.com.vn/10-000-van-dong-vien-tham-du-vnexpress-marathon-can-tho-2026-a204197.html",
+      "quote": "Trong đó, giải Nhất cự ly 5km nữ thuộc về VĐV Nguyễn Đặng Yến Huỳnh; cự ly 5km nam VĐV Nguyễn Văn Khang; cự ly 10km nữ VĐV Lê Thị Kim Phượng; cự ly 10km nam VĐV Trương Trí Tâm;"
+    }
+  ],
+  "weather": {
+    "date": "2026-05-10",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 27.4,
+    "temperatureMaxC": 29.8,
+    "humidityAvgPercent": 80,
+    "rainMm": 0.1,
+    "windMaxKmh": 15.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.0456493&longitude=105.7928778&start_date=2026-05-10&end_date=2026-05-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "edition": {
+      "value": 2,
+      "reason": "baocantho.com.vn post-race report: 2026 is the second season in Can Tho (the first was 14/9/2025)",
+      "at": "2026-12-25T08:21:47.038Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên Sông Hậu, phường Cái Khế, thành phố Cần Thơ",
+        "city": "Cần Thơ"
+      },
+      "reason": "baocantho.com.vn post-race report: all distances start and finish at Cong vien Song Hau",
+      "at": "2026-12-25T08:21:47.038Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-05-10",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 27.4,
+        "temperatureMaxC": 29.8,
+        "humidityAvgPercent": 80,
+        "rainMm": 0.1,
+        "windMaxKmh": 15.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.0456493&longitude=105.7928778&start_date=2026-05-10&end_date=2026-05-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T08:21:47.038Z"
+    }
+  },
   "sources": [
     {
       "site": "vnexpress-marathon",
@@ -171,9 +326,110 @@
           "website": "https://vnexpress.net/"
         }
       }
+    },
+    {
+      "site": "baocantho-com-vn",
+      "role": "reference",
+      "url": "https://baocantho.com.vn/10-000-van-dong-vien-tham-du-vnexpress-marathon-can-tho-2026-a204197.html",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Can Tho 2026",
+          "date": "2026-05-10",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "venue": "Công viên Sông Hậu, phường Cái Khế, thành phố Cần Thơ",
+          "city": "Cần Thơ",
+          "startTime": "03:00",
+          "edition": 2,
+          "participants": {
+            "count": 10000,
+            "quote": "thu hút 10.000 vận động viên (VĐV), trong đó có gần 200 VĐV quốc tế"
+          },
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Đặng Yến Huỳnh",
+              "quote": "Trong đó, giải Nhất cự ly 5km nữ thuộc về VĐV Nguyễn Đặng Yến Huỳnh; cự ly 5km nam VĐV Nguyễn Văn Khang; cự ly 10km nữ VĐV Lê Thị Kim Phượng; cự ly 10km nam VĐV Trương Trí Tâm;"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Văn Khang",
+              "quote": "Trong đó, giải Nhất cự ly 5km nữ thuộc về VĐV Nguyễn Đặng Yến Huỳnh; cự ly 5km nam VĐV Nguyễn Văn Khang; cự ly 10km nữ VĐV Lê Thị Kim Phượng; cự ly 10km nam VĐV Trương Trí Tâm;"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Lê Thị Kim Phượng",
+              "quote": "Trong đó, giải Nhất cự ly 5km nữ thuộc về VĐV Nguyễn Đặng Yến Huỳnh; cự ly 5km nam VĐV Nguyễn Văn Khang; cự ly 10km nữ VĐV Lê Thị Kim Phượng; cự ly 10km nam VĐV Trương Trí Tâm;"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Trương Trí Tâm",
+              "quote": "Trong đó, giải Nhất cự ly 5km nữ thuộc về VĐV Nguyễn Đặng Yến Huỳnh; cự ly 5km nam VĐV Nguyễn Văn Khang; cự ly 10km nữ VĐV Lê Thị Kim Phượng; cự ly 10km nam VĐV Trương Trí Tâm;"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lê Thị Hà",
+              "quote": "cự ly 21km nữ VĐV Lê Thị Hà; cự ly 21km nam VĐV Phạm Ngọc Phan; cự ly 42km nữ VĐV Doãn Thị Oanh; cự ly 42km nam VĐV Đặng Anh Quyết."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Phạm Ngọc Phan",
+              "quote": "cự ly 21km nữ VĐV Lê Thị Hà; cự ly 21km nam VĐV Phạm Ngọc Phan; cự ly 42km nữ VĐV Doãn Thị Oanh; cự ly 42km nam VĐV Đặng Anh Quyết."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Doãn Thị Oanh",
+              "quote": "cự ly 21km nữ VĐV Lê Thị Hà; cự ly 21km nam VĐV Phạm Ngọc Phan; cự ly 42km nữ VĐV Doãn Thị Oanh; cự ly 42km nam VĐV Đặng Anh Quyết."
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Đặng Anh Quyết",
+              "quote": "cự ly 21km nữ VĐV Lê Thị Hà; cự ly 21km nam VĐV Phạm Ngọc Phan; cự ly 42km nữ VĐV Doãn Thị Oanh; cự ly 42km nam VĐV Đặng Anh Quyết."
+            }
+          ],
+          "note": "post-race report: participants, start, winners, second edition"
+        }
+      }
+    },
+    {
+      "site": "nguoiduatin-vn",
+      "role": "reference",
+      "url": "https://nguoiduatin.vn/herbalife-viet-nam-tiep-tuc-lan-toa-loi-song-nang-dong-tai-vnexpress-marathon-can-tho-2026-204260511215259258.htm",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Can Tho 2026",
+          "date": "2026-05-10",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Doãn Oanh",
+              "time": "2:59:46",
+              "quote": "Doãn Oanh ghi dấu ấn với chức vô địch full marathon thứ hai trong 10 ngày (sau chiến thắng ở VM Cần Giờ), về đích sau 2 tiếng 59 phút 46 giây."
+            }
+          ],
+          "note": "Herbalife recap: women 42km time"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-25T04:11:49.673Z",
-  "updatedAt": "2026-10-15T20:33:57.116Z"
+  "updatedAt": "2026-12-25T08:21:47.038Z"
 }

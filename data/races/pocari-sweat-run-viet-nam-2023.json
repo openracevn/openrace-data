@@ -268,6 +268,11 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -276,7 +281,77 @@
     "quote": "Hơn 8.000 VĐV tham dự giải Pocari Sweat Run Việt Nam 2023",
     "confidence": "medium"
   },
-  "flags": [],
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "1:12:20",
+      "nationality": null,
+      "sourceUrl": "https://nld.com.vn/the-thao/8000-van-dong-vien-du-giai-chay-pocari-sweat-run-viet-nam-2023-20231119083750984.htm",
+      "quote": "\"Ông hoàng marathon\" Hoàng Nguyên Thanh về nhất 21 km nam sau 1 giờ 12 phút 20 giây"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": "1:22:26",
+      "nationality": null,
+      "sourceUrl": "https://thethao.sggp.org.vn/hon-8000-van-dong-vien-du-giai-chay-pocari-sweat-run-viet-nam-2023-post714813.html",
+      "quote": "Hoàng Thị Ngọc Hoa (BIB 210612) huy chương đồng SEA Games 31 về nhất, thời gian 1 giờ 22 phút 26 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Videau Alexandre",
+      "time": "0:36:51",
+      "nationality": null,
+      "sourceUrl": "https://thethao.sggp.org.vn/hon-8000-van-dong-vien-du-giai-chay-pocari-sweat-run-viet-nam-2023-post714813.html",
+      "quote": "Videau Alexandre (BIB 100957) cán mức đầu tiên với thời gian 36 phút 51 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Phạm Thị Thúy Hạnh",
+      "time": "0:43:02",
+      "nationality": null,
+      "sourceUrl": "https://thethao.sggp.org.vn/hon-8000-van-dong-vien-du-giai-chay-pocari-sweat-run-viet-nam-2023-post714813.html",
+      "quote": "Phạm Thị Thúy Hạnh (BIB 102037) về nhất với thời gian 43 phút 02 giây"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Đặng Quốc Tuyên",
+      "time": "0:18:06",
+      "nationality": null,
+      "sourceUrl": "https://thethao.sggp.org.vn/hon-8000-van-dong-vien-du-giai-chay-pocari-sweat-run-viet-nam-2023-post714813.html",
+      "quote": "Đặng Quốc Tuyên ( BIB 52373) về nhất với thời gian 18 phút 06 giây"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Đào Quỳnh Trang",
+      "time": "0:20:07",
+      "nationality": null,
+      "sourceUrl": "https://thethao.sggp.org.vn/hon-8000-van-dong-vien-du-giai-chay-pocari-sweat-run-viet-nam-2023-post714813.html",
+      "quote": "Đào Quỳnh Trang (BIB 51558) với thời gian 20 phút 07 giây"
+    }
+  ],
+  "weather": {
+    "date": "2023-11-19",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 21.5,
+    "temperatureMaxC": 26,
+    "humidityAvgPercent": 78,
+    "rainMm": 0,
+    "windMaxKmh": 10.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7718613&longitude=106.7247815&start_date=2023-11-19&end_date=2023-11-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 21km men: nld-com-vn Hoàng Nguyên Thanh 1:12:20; thethao-sggp-org-vn Hoàng Nguyên Thanh 1:12:40"
+  ],
   "overrides": {
     "edition": {
       "value": 4,
@@ -287,6 +362,22 @@
       "value": "pocari-sweat-run-vietnam",
       "reason": "organizerId for this year: race's own organizer text 'Pocari Sweat Run Vietnam' (same brand entity already used for 2024/2026); official site pocarisweatrun.com.vn lists 'Đơn vị tổ chức' under 'Về chúng tôi' (Wayback 2020-09-26/2022-09-29/2023-09-23, saved in .agent-read-archive/2026-09-28-pocari-wayback-prices); Tiền Phong: 'Năm 2019, Pocari Sweat Run chính thức được tổ chức tại Việt Nam bởi Công ty TNHH Otsuka Nutraceutical Việt Nam (ONV)'. Whether to split Otsuka out is left to the lead.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2023-11-19",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 21.5,
+        "temperatureMaxC": 26,
+        "humidityAvgPercent": 78,
+        "rainMm": 0,
+        "windMaxKmh": 10.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7718613&longitude=106.7247815&start_date=2023-11-19&end_date=2023-11-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T08:21:47.038Z"
     }
   },
   "sources": [
@@ -294,7 +385,7 @@
       "site": "nld-com-vn",
       "role": "reference",
       "url": "https://nld.com.vn/the-thao/8000-van-dong-vien-du-giai-chay-pocari-sweat-run-viet-nam-2023-20231119083750984.htm",
-      "lastCheckedAt": "2026-09-28T16:22:34.726Z",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
       "lastChangedAt": "2026-09-28T16:22:34.726Z",
       "extracted": {
         "facts": {
@@ -306,8 +397,16 @@
           ],
           "venue": "Khu đô thị Sala",
           "city": "TP. Hồ Chí Minh",
-          "prices": [],
-          "note": "NLĐ recap: race held 19-11-2023, fourth season (mùa giải thứ tư) at Sala"
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:12:20",
+              "quote": "\"Ông hoàng marathon\" Hoàng Nguyên Thanh về nhất 21 km nam sau 1 giờ 12 phút 20 giây"
+            }
+          ],
+          "note": "NLĐ recap gives another time for the 21km men's winner (disagrees with SGGP, Tuổi Trẻ)"
         }
       }
     },
@@ -440,9 +539,82 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "thethao-sggp-org-vn",
+      "role": "reference",
+      "url": "https://thethao.sggp.org.vn/hon-8000-van-dong-vien-du-giai-chay-pocari-sweat-run-viet-nam-2023-post714813.html",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "Pocari Sweat Run Việt Nam 2023",
+          "date": "2023-11-19",
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Đào Quỳnh Trang",
+              "time": "0:20:07",
+              "quote": "Đào Quỳnh Trang (BIB 51558) với thời gian 20 phút 07 giây"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Đặng Quốc Tuyên",
+              "time": "0:18:06",
+              "quote": "Đặng Quốc Tuyên ( BIB 52373) về nhất với thời gian 18 phút 06 giây"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "time": "0:43:02",
+              "quote": "Phạm Thị Thúy Hạnh (BIB 102037) về nhất với thời gian 43 phút 02 giây"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Videau Alexandre",
+              "time": "0:36:51",
+              "quote": "Videau Alexandre (BIB 100957) cán mức đầu tiên với thời gian 36 phút 51 giây"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "1:22:26",
+              "quote": "Hoàng Thị Ngọc Hoa (BIB 210612) huy chương đồng SEA Games 31 về nhất, thời gian 1 giờ 22 phút 26 giây"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:12:40",
+              "quote": "Hoàng Nguyên Thanh (huy chương vàng SEA Games 31, huy chương đồng SEA Games 32) cũng không kém cạnh khi làm chủ đường chạy cự ly 21km khi về nhất với thời gian 1 giờ 12 phút 40 giây."
+            }
+          ],
+          "note": "SGGP recap lists winners and times"
+        }
+      }
+    },
+    {
+      "site": "thethaovanhoa-vn",
+      "role": "reference",
+      "url": "https://thethaovanhoa.vn/nhin-lai-nhung-khoanh-khac-tai-giai-chay-pocari-sweat-run-viet-nam-2023-20231121163040866.htm",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "Pocari Sweat Run Việt Nam 2023",
+          "date": "2023-11-19",
+          "startTime": "04:45",
+          "note": "Thể thao & Văn hóa recap states the actual start"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-28T16:22:34.726Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T08:21:47.038Z"
 }

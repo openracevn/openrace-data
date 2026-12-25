@@ -7,7 +7,7 @@
   ],
   "date": "2024-11-01",
   "endDate": "2024-11-03",
-  "mainDate": null,
+  "mainDate": "2024-11-03",
   "seriesId": "pocari-sweat-run-viet-nam",
   "organizerId": "pocari-sweat-run-vietnam",
   "organizer": "POCARI SWEAT RUN VIETNAM",
@@ -533,6 +533,83 @@
     "quote": "Hơn 8.000 vận động viên tham gia Pocari Sweat Run Việt Nam 2024",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Lý Nhân Tín",
+      "time": "1:14:39",
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/hon-8000-van-dong-vien-tham-gia-pocari-sweat-run-viet-nam-2024-185241107150035642.htm",
+      "quote": "cán vạch đích cự ly 21Km nam đầu tiên với thành tích 01’14’’39"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Thúy Vân",
+      "time": "1:27:46",
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/hon-8000-van-dong-vien-tham-gia-pocari-sweat-run-viet-nam-2024-185241107150035642.htm",
+      "quote": "về đích đầu tiên cự ly 21km với thời gian 1’27’’46"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Trương Văn Tâm",
+      "time": "0:32:55",
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/hon-8000-van-dong-vien-tham-gia-pocari-sweat-run-viet-nam-2024-185241107150035642.htm",
+      "quote": "Trương Văn Tâm về nhất cự ly 10Km với thời gian 32’’55"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Phạm Thị Thúy Hạnh",
+      "time": "0:39:09",
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/hon-8000-van-dong-vien-tham-gia-pocari-sweat-run-viet-nam-2024-185241107150035642.htm",
+      "quote": "về nhất cự ly 10km là Phạm Thị Thúy Hạnh với tổng thời gian 39’’09"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Trương Hồng Hữu",
+      "time": "0:17:40",
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/hon-8000-van-dong-vien-tham-gia-pocari-sweat-run-viet-nam-2024-185241107150035642.htm",
+      "quote": "hạng nhất cự ly 5km gọi tên Trương Hồng Hữu với thành tích 17\"40"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Phạm Thị Thúy Hạnh",
+      "time": "0:19:17",
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/hon-8000-van-dong-vien-tham-gia-pocari-sweat-run-viet-nam-2024-185241107150035642.htm",
+      "quote": "về nhất cự ly 10km là Phạm Thị Thúy Hạnh với tổng thời gian 39’’09, và ở ngày thi đấu trước đó Thúy Hạnh cũng đã giành giải nhất cự ly 5km với thành tích 19’17"
+    },
+    {
+      "distance": "3km",
+      "division": "women",
+      "name": "Trần Ny",
+      "time": "0:13:11",
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/hon-8000-van-dong-vien-tham-gia-pocari-sweat-run-viet-nam-2024-185241107150035642.htm",
+      "quote": "vận động viên Trần Ny chiến thắng đường đua 3km trong 13\"11"
+    }
+  ],
+  "weather": {
+    "date": "2024-11-03",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.5,
+    "temperatureMaxC": 29.3,
+    "humidityAvgPercent": 87,
+    "rainMm": 0,
+    "windMaxKmh": 8.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7775&longitude=106.712432&start_date=2024-11-03&end_date=2024-11-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -546,6 +623,27 @@
       "value": "pocari-sweat-run-viet-nam",
       "reason": "same series",
       "at": "2026-09-28T16:26:27.422Z"
+    },
+    "mainDate": {
+      "value": "2024-11-03",
+      "reason": "thanhnien.vn race-day report https://thanhnien.vn/8000-vdv-tranh-tai-soi-noi-giai-chay-pocari-sweat-run-viet-nam-185241103104809949.htm: the 10km and 21km day was 3.11; 3km and 5km the day before",
+      "at": "2026-12-25T08:21:47.038Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-03",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.5,
+        "temperatureMaxC": 29.3,
+        "humidityAvgPercent": 87,
+        "rainMm": 0,
+        "windMaxKmh": 8.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7775&longitude=106.712432&start_date=2024-11-03&end_date=2024-11-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:21:47.038Z"
     }
   },
   "sources": [
@@ -868,23 +966,118 @@
       "site": "thanhnien-vn",
       "role": "reference",
       "url": "https://thanhnien.vn/hon-8000-van-dong-vien-tham-gia-pocari-sweat-run-viet-nam-2024-185241107150035642.htm",
-      "lastCheckedAt": "2026-09-28T16:42:14.971Z",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
       "lastChangedAt": "2026-09-28T16:42:14.971Z",
       "extracted": {
         "facts": {
           "name": "GIẢI CHẠY POCARI SWEAT RUN VIỆT NAM 2024",
           "date": "2024-11-01",
+          "endDate": "2024-11-03",
           "participants": {
             "count": 8000,
-            "sourceUrl": "https://thanhnien.vn/hon-8000-van-dong-vien-tham-gia-pocari-sweat-run-viet-nam-2024-185241107150035642.htm",
             "quote": "Hơn 8.000 vận động viên tham gia Pocari Sweat Run Việt Nam 2024"
           },
-          "note": "Participant count stated by the page (backfill, plan 017)"
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Lý Nhân Tín",
+              "time": "1:14:39",
+              "quote": "cán vạch đích cự ly 21Km nam đầu tiên với thành tích 01’14’’39"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Thúy Vân",
+              "time": "1:27:46",
+              "quote": "về đích đầu tiên cự ly 21km với thời gian 1’27’’46"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Trương Văn Tâm",
+              "time": "0:32:55",
+              "quote": "Trương Văn Tâm về nhất cự ly 10Km với thời gian 32’’55"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "time": "0:39:09",
+              "quote": "về nhất cự ly 10km là Phạm Thị Thúy Hạnh với tổng thời gian 39’’09"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Trương Hồng Hữu",
+              "time": "0:17:40",
+              "quote": "hạng nhất cự ly 5km gọi tên Trương Hồng Hữu với thành tích 17\"40"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "time": "0:19:17",
+              "quote": "về nhất cự ly 10km là Phạm Thị Thúy Hạnh với tổng thời gian 39’’09, và ở ngày thi đấu trước đó Thúy Hạnh cũng đã giành giải nhất cự ly 5km với thành tích 19’17"
+            },
+            {
+              "distance": "3km",
+              "division": "women",
+              "name": "Trần Ny",
+              "time": "0:13:11",
+              "quote": "vận động viên Trần Ny chiến thắng đường đua 3km trong 13\"11"
+            }
+          ],
+          "note": "Thanh Niên recap: winners of all four distances"
+        }
+      }
+    },
+    {
+      "site": "thanhnien-vn",
+      "role": "reference",
+      "url": "https://thanhnien.vn/8000-vdv-tranh-tai-soi-noi-giai-chay-pocari-sweat-run-viet-nam-185241103104809949.htm",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI CHẠY POCARI SWEAT RUN VIỆT NAM 2024",
+          "date": "2024-11-03",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Lý Nhân Tín",
+              "time": "1:14:32",
+              "quote": "Ở cự ly 21 km dành cho nam, VĐV Lý Nhân Tín cán đích đầu tiên, giành chiến thắng với thành tích 1 giờ 14 phút 32 giây"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Thúy Vân",
+              "time": "1:27:41",
+              "quote": "Ở cự ly 21 km nữ, Nguyễn Thị Thúy Vân giành chiến thắng sau 1 giờ 27 phút 41 giây tranh tài"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Trương Văn Tâm",
+              "time": "0:32:52",
+              "quote": "cự ly 10 km dành cho nam là VĐV Trương Văn Tâm với thành tích 32 phút 52 giây"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "time": "0:39:06",
+              "quote": "cự ly 10 km dành cho nữ là VĐV Phạm Thị Thúy Hạnh với thành tích 39 phút 06 giây"
+            }
+          ],
+          "note": "Thanh Niên race-day report: 10km and 21km winners, main day 3 November"
         }
       }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:21:09.169Z"
+  "updatedAt": "2026-12-25T08:21:47.038Z"
 }

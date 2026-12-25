@@ -39,97 +39,101 @@
     }
   ],
   "location": {
-    "venue": "Hà Nội, Việt Nam",
+    "venue": "Công viên Hòa Bình",
     "city": "Hà Nội"
   },
   "geo": {
-    "lat": 21.0283334,
-    "lng": 105.854041,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 21.0663226,
+    "lng": 105.7867101,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "01",
-      "ward": null
+      "ward": "00611"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "01",
+      "district": "021",
+      "ward": "00610"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1144,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1502,
+        "minutes": 1148,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 0.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 11.2,
+        "minutes": 15,
+        "method": "road",
         "near": true
       },
       "da-nang": {
-        "km": 606.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 780.8,
+        "minutes": 636,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1040.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1283.4,
+        "minutes": 1026,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1047.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1396.8,
+        "minutes": 1146,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1222.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1613.4,
+        "minutes": 1270,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 89,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 126.5,
+        "minutes": 99,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 539.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 678.6,
+        "minutes": 551,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1195.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1593,
+        "minutes": 1231,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 882,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1090.9,
+        "minutes": 863,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 958.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1289.4,
+        "minutes": 1060,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 253.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 303,
+        "minutes": 243,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 127.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 171.1,
+        "minutes": 129,
+        "method": "road",
         "near": false
       }
     }
@@ -314,6 +318,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -332,6 +341,51 @@
     "sourceUrl": "https://vtv.vn/5000-vdv-va-nhung-con-so-an-tuong-tai-giai-chay-pocari-sweat-run-2026-100260916103348653.htm",
     "quote": "5.000 VĐV và những con số ấn tượng tại Giải chạy Pocari Sweat Run 2026",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "1:09:16",
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/tin-nong-the-thao-sang-15-9-mu-dinh-doat-tuong-lai-carrick-zverev-duoc-du-doan-chiem-ngoi-so-1-atp-20260915080719703.htm",
+      "quote": "Hoàng Nguyên Thanh tiếp tục khẳng định vị thế của một trong những chân chạy đường dài hàng đầu Việt Nam khi giành chức vô địch cự ly 21km tại Pocari Sweat Run 2026 với thành tích 1 giờ 09 phút 16 giây"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://web.archive.org/web/20260612053140/https://pocarisweatrun.com.vn/en/race-information"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://web.archive.org/web/20260612053140/https://pocarisweatrun.com.vn/en/race-information"
+    },
+    {
+      "distance": "5km",
+      "minutes": 60,
+      "sourceUrl": "https://web.archive.org/web/20260612053140/https://pocarisweatrun.com.vn/en/race-information"
+    },
+    {
+      "distance": "3km",
+      "minutes": 45,
+      "sourceUrl": "https://web.archive.org/web/20260612053140/https://pocarisweatrun.com.vn/en/race-information"
+    }
+  ],
+  "weather": {
+    "date": "2026-09-13",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 25.6,
+    "temperatureMaxC": 26.7,
+    "humidityAvgPercent": 65,
+    "rainMm": 0,
+    "windMaxKmh": 14.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0663226&longitude=105.7867101&start_date=2026-09-13&end_date=2026-09-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -361,6 +415,30 @@
       "value": "pocari-sweat-run-viet-nam",
       "reason": "same series as the other Pocari Sweat Run Việt Nam editions",
       "at": "2026-09-28T16:26:19.570Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên Hòa Bình",
+        "city": "Hà Nội"
+      },
+      "reason": "city filled in: Tiền Phong's race-day report names Công viên Hòa Bình and Công viên Thống Nhất",
+      "at": "2026-12-25T08:21:47.038Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-09-13",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 25.6,
+        "temperatureMaxC": 26.7,
+        "humidityAvgPercent": 65,
+        "rainMm": 0,
+        "windMaxKmh": 14.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0663226&longitude=105.7867101&start_date=2026-09-13&end_date=2026-09-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T08:21:47.038Z"
     }
   },
   "sources": [
@@ -592,9 +670,81 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "pocarisweatrun-com-vn",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20260612053140/https://pocarisweatrun.com.vn/en/race-information",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "Pocari Sweat Run 2026",
+          "date": "2026-09-13",
+          "cutoffs": [
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            },
+            {
+              "distance": "5km",
+              "minutes": 60
+            },
+            {
+              "distance": "3km",
+              "minutes": 45
+            }
+          ],
+          "note": "organizer's race information: cut-off per distance"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/pocari-sweat-run-2026-hon-5000-van-dong-vien-but-pha-vach-xuat-phat-trong-binh-minh-ha-noi-post1875905.tpo",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "Pocari Sweat Run 2026",
+          "date": "2026-09-13",
+          "venue": "Công viên Hòa Bình",
+          "city": "Hà Nội",
+          "startTime": "03:30",
+          "note": "Tiền Phong race-day report: actual start and start parks"
+        }
+      }
+    },
+    {
+      "site": "thethaovanhoa-vn",
+      "role": "reference",
+      "url": "https://thethaovanhoa.vn/tin-nong-the-thao-sang-15-9-mu-dinh-doat-tuong-lai-carrick-zverev-duoc-du-doan-chiem-ngoi-so-1-atp-20260915080719703.htm",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "Pocari Sweat Run 2026",
+          "date": "2026-09-13",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:09:16",
+              "quote": "Hoàng Nguyên Thanh tiếp tục khẳng định vị thế của một trong những chân chạy đường dài hàng đầu Việt Nam khi giành chức vô địch cự ly 21km tại Pocari Sweat Run 2026 với thành tích 1 giờ 09 phút 16 giây"
+            }
+          ],
+          "note": "Thể thao & Văn hóa item on the 21km men's winner"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-29T04:27:28.239Z"
+  "updatedAt": "2026-12-25T08:21:47.038Z"
 }

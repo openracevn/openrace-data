@@ -123,9 +123,31 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://afamily.vn/ngay-hoi-gia-dinh-long-chau-tai-nha-trang-dan-sao-viet-dinh-dam-tiep-suc-ba-the-he-gia-dinh-cung-nang-cao-suc-khoe-236260112132923713.chn",
+    "quote": "gần 2.000 người từ các gia đình gồm ba thế hệ đã cùng nhau sải bước",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2026-01-11",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 21.1,
+    "temperatureMaxC": 25,
+    "humidityAvgPercent": 65,
+    "rainMm": 0,
+    "windMaxKmh": 22,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2379502&longitude=109.1969419&start_date=2026-01-11&end_date=2026-01-11&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -146,6 +168,22 @@
       ],
       "reason": "Khanh Hoa newspaper 15/12/2025: walking race, 1km along Tran Phu street, start/finish 2/4 Square, 10-11/01/2026, free of charge. Date 2026-01-11 confirmed by vm.vnexpress.net/long-chau-2026 (NGAY THI DAU 11/01/2026)",
       "at": "2026-12-07T03:46:50.367Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-01-11",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 21.1,
+        "temperatureMaxC": 25,
+        "humidityAvgPercent": 65,
+        "rainMm": 0,
+        "windMaxKmh": 22,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2379502&longitude=109.1969419&start_date=2026-01-11&end_date=2026-01-11&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:21:47.038Z"
     }
   },
   "sources": [
@@ -194,9 +232,27 @@
         },
         "readBy": "agent"
       }
+    },
+    {
+      "site": "afamily-vn",
+      "role": "reference",
+      "url": "https://afamily.vn/ngay-hoi-gia-dinh-long-chau-tai-nha-trang-dan-sao-viet-dinh-dam-tiep-suc-ba-the-he-gia-dinh-cung-nang-cao-suc-khoe-236260112132923713.chn",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Long Châu Family Day 2026",
+          "date": "2026-01-11",
+          "participants": {
+            "count": 2000,
+            "quote": "gần 2.000 người từ các gia đình gồm ba thế hệ đã cùng nhau sải bước"
+          },
+          "note": "post-event report: participants"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-25T05:01:22.419Z",
-  "updatedAt": "2026-12-07T03:46:50.367Z"
+  "updatedAt": "2026-12-25T08:21:47.038Z"
 }

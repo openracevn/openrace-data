@@ -268,6 +268,11 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -275,6 +280,38 @@
     "sourceUrl": "https://vnexpress.net/6-000-runner-chinh-phuc-duong-chay-pocari-sweat-run-4532967.html",
     "quote": "6.000 runner chinh phục đường chạy Pocari Sweat Run",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/6-000-runner-chinh-phuc-duong-chay-pocari-sweat-run-4532967.html",
+      "quote": "Hoàng Nguyên Thanh và Nông Thị Hường là hai chân chạy vô địch cự ly dài nhất của giải."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nông Thị Hường",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/6-000-runner-chinh-phuc-duong-chay-pocari-sweat-run-4532967.html",
+      "quote": "Hoàng Nguyên Thanh và Nông Thị Hường là hai chân chạy vô địch cự ly dài nhất của giải."
+    }
+  ],
+  "weather": {
+    "date": "2022-11-06",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23,
+    "temperatureMaxC": 28.6,
+    "humidityAvgPercent": 88,
+    "rainMm": 0,
+    "windMaxKmh": 10.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7718613&longitude=106.7247815&start_date=2022-11-06&end_date=2022-11-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -287,6 +324,22 @@
       "value": "pocari-sweat-run-vietnam",
       "reason": "organizerId for this year: race's own organizer text 'Pocari Sweat Run Vietnam' (same brand entity already used for 2024/2026); official site pocarisweatrun.com.vn lists 'Đơn vị tổ chức' under 'Về chúng tôi' (Wayback 2020-09-26/2022-09-29/2023-09-23, saved in .agent-read-archive/2026-09-28-pocari-wayback-prices); Tiền Phong: 'Năm 2019, Pocari Sweat Run chính thức được tổ chức tại Việt Nam bởi Công ty TNHH Otsuka Nutraceutical Việt Nam (ONV)'. Whether to split Otsuka out is left to the lead.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2022-11-06",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23,
+        "temperatureMaxC": 28.6,
+        "humidityAvgPercent": 88,
+        "rainMm": 0,
+        "windMaxKmh": 10.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7718613&longitude=106.7247815&start_date=2022-11-06&end_date=2022-11-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:21:47.038Z"
     }
   },
   "sources": [
@@ -294,7 +347,7 @@
       "site": "vnexpress-net",
       "role": "reference",
       "url": "https://vnexpress.net/6-000-runner-chinh-phuc-duong-chay-pocari-sweat-run-4532967.html",
-      "lastCheckedAt": "2026-09-29T04:26:59.423Z",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
       "lastChangedAt": "2026-09-28T16:22:03.604Z",
       "extracted": {
         "facts": {
@@ -302,10 +355,23 @@
           "date": "2022-11-06",
           "participants": {
             "count": 6000,
-            "sourceUrl": "https://vnexpress.net/6-000-runner-chinh-phuc-duong-chay-pocari-sweat-run-4532967.html",
             "quote": "6.000 runner chinh phục đường chạy Pocari Sweat Run"
           },
-          "note": "Participant count stated by the page (backfill, plan 017)"
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "Hoàng Nguyên Thanh và Nông Thị Hường là hai chân chạy vô địch cự ly dài nhất của giải."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nông Thị Hường",
+              "quote": "Hoàng Nguyên Thanh và Nông Thị Hường là hai chân chạy vô địch cự ly dài nhất của giải."
+            }
+          ],
+          "note": "VnExpress recap names both 21km winners"
         }
       }
     },
@@ -423,5 +489,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-28T16:22:03.604Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T08:21:47.038Z"
 }

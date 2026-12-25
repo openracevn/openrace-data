@@ -230,6 +230,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -288,7 +293,86 @@
       "foundOn": "ticket.irace.vn"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 7000,
+    "sourceUrl": "https://anninhthudo.vn/hang-nghin-van-dong-vien-lan-toa-loi-song-lanh-manh-qua-giai-chay-vnexpress-marathon-o-nghe-an-post670077.antd",
+    "quote": "vừa diễn ra từ ngày 25 đến 27-9, thu hút hơn 7.000 vận động viên trong nước và quốc tế tham gia",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Đặng Anh Quyết",
+      "time": "2:40:53",
+      "nationality": null,
+      "sourceUrl": "https://baonghean.vn/giai-marathon-grand-tour-nghe-an-va-cau-chuyen-ket-noi-the-thao-voi-diem-den-10352395.html",
+      "quote": "Ở nội dung nam, Đặng Anh Quyết (hay gọi là Đan Quyết) về nhất với thành tích 2 giờ 40 phút 53 giây."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Nguyễn Thị Mỹ Hiền",
+      "time": "3:06:01",
+      "nationality": null,
+      "sourceUrl": "https://baonghean.vn/giai-marathon-grand-tour-nghe-an-va-cau-chuyen-ket-noi-the-thao-voi-diem-den-10352395.html",
+      "quote": "Nguyễn Thị Mỹ Hiền của Nghệ An Runners. Chạy trên những cung đường quen thuộc, nữ runner Nghệ An hoàn thành 42 km sau 3 giờ 06 phút 01 giây"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Lê Văn Hương",
+      "time": "1:17:32",
+      "nationality": null,
+      "sourceUrl": "https://baonghean.vn/hon-7-000-van-dong-vien-chinh-phuc-duong-chay-vnexpress-marathon-tai-nghe-an-10352265.html",
+      "quote": "Lê Văn Hương (1 giờ 17 phút 32 giây)"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Băng Thạch Long Trinh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baonghean.vn/hon-7-000-van-dong-vien-chinh-phuc-duong-chay-vnexpress-marathon-tai-nghe-an-10352265.html",
+      "quote": "Băng Thạch Long Trinh (1 giờ 29 phút)"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lê Văn Thịnh",
+      "time": "0:37:55",
+      "nationality": null,
+      "sourceUrl": "https://baonghean.vn/hon-7-000-van-dong-vien-chinh-phuc-duong-chay-vnexpress-marathon-tai-nghe-an-10352265.html",
+      "quote": "Lê Văn Thịnh (37 phút 55 giây)"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Lương Thị Huệ",
+      "time": "0:44:10",
+      "nationality": null,
+      "sourceUrl": "https://baonghean.vn/hon-7-000-van-dong-vien-chinh-phuc-duong-chay-vnexpress-marathon-tai-nghe-an-10352265.html",
+      "quote": "Lương Thị Huệ (44 phút 10 giây)"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Đinh Quang Vĩnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baonghean.vn/hon-7-000-van-dong-vien-chinh-phuc-duong-chay-vnexpress-marathon-tai-nghe-an-10352265.html",
+      "quote": "Đinh Quang Vĩnh (17 phút)"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Hằng Nga",
+      "time": "0:18:09",
+      "nationality": null,
+      "sourceUrl": "https://baonghean.vn/hon-7-000-van-dong-vien-chinh-phuc-duong-chay-vnexpress-marathon-tai-nghe-an-10352265.html",
+      "quote": "Nguyễn Thị Hằng Nga (18 phút 09 giây)"
+    }
+  ],
   "flags": [],
   "overrides": {},
   "sources": [
@@ -585,9 +669,116 @@
         },
         "readBy": "agent"
       }
+    },
+    {
+      "site": "anninhthudo-vn",
+      "role": "reference",
+      "url": "https://anninhthudo.vn/hang-nghin-van-dong-vien-lan-toa-loi-song-lanh-manh-qua-giai-chay-vnexpress-marathon-o-nghe-an-post670077.antd",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Grand Tour Nghe An 2026",
+          "date": "2026-09-27",
+          "participants": {
+            "count": 7000,
+            "quote": "vừa diễn ra từ ngày 25 đến 27-9, thu hút hơn 7.000 vận động viên trong nước và quốc tế tham gia"
+          },
+          "note": "post-race report: participants"
+        }
+      }
+    },
+    {
+      "site": "baonghean-vn",
+      "role": "reference",
+      "url": "https://baonghean.vn/hon-7-000-van-dong-vien-chinh-phuc-duong-chay-vnexpress-marathon-tai-nghe-an-10352265.html",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Grand Tour Nghe An 2026",
+          "date": "2026-09-27",
+          "venue": "Quảng trường Hồ Chí Minh",
+          "city": "Nghệ An",
+          "startTime": "03:00",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Lê Văn Hương",
+              "time": "1:17:32",
+              "quote": "Lê Văn Hương (1 giờ 17 phút 32 giây)"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Băng Thạch Long Trinh",
+              "quote": "Băng Thạch Long Trinh (1 giờ 29 phút)"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lê Văn Thịnh",
+              "time": "0:37:55",
+              "quote": "Lê Văn Thịnh (37 phút 55 giây)"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Lương Thị Huệ",
+              "time": "0:44:10",
+              "quote": "Lương Thị Huệ (44 phút 10 giây)"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Đinh Quang Vĩnh",
+              "quote": "Đinh Quang Vĩnh (17 phút)"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Hằng Nga",
+              "time": "0:18:09",
+              "quote": "Nguyễn Thị Hằng Nga (18 phút 09 giây)"
+            }
+          ],
+          "note": "Bao Nghe An: start square, start time, winners table"
+        }
+      }
+    },
+    {
+      "site": "baonghean-vn",
+      "role": "reference",
+      "url": "https://baonghean.vn/giai-marathon-grand-tour-nghe-an-va-cau-chuyen-ket-noi-the-thao-voi-diem-den-10352395.html",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Grand Tour Nghe An 2026",
+          "date": "2026-09-27",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nguyễn Thị Mỹ Hiền",
+              "time": "3:06:01",
+              "quote": "Nguyễn Thị Mỹ Hiền của Nghệ An Runners. Chạy trên những cung đường quen thuộc, nữ runner Nghệ An hoàn thành 42 km sau 3 giờ 06 phút 01 giây"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Đặng Anh Quyết",
+              "time": "2:40:53",
+              "quote": "Ở nội dung nam, Đặng Anh Quyết (hay gọi là Đan Quyết) về nhất với thành tích 2 giờ 40 phút 53 giây."
+            }
+          ],
+          "note": "Bao Nghe An follow-up: 42km winners"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-25T05:01:22.419Z",
-  "updatedAt": "2026-10-15T20:33:57.116Z"
+  "updatedAt": "2026-12-25T08:21:47.038Z"
 }

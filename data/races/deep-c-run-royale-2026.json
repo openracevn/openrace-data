@@ -264,7 +264,38 @@
       "foundOn": "ticket.irace.vn"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://baoquocte.vn/deep-c-run-royale-2026-thu-hut-hon-2000-van-dong-vien-lan-toa-tinh-than-cung-chuyen-dong-cung-ket-noi-476233.html",
+    "quote": "chào đón hơn 2.000 vận động viên tham gia, gấp đôi quy mô mùa giải đầu tiên",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://deepc.vn/blog/deep-c-run-royale-2026-returns-this-november-2",
+      "quote": "10 km athletes start – Cut off time: 2 hours"
+    },
+    {
+      "distance": "5km",
+      "minutes": 120,
+      "sourceUrl": "https://deepc.vn/blog/deep-c-run-royale-2026-returns-this-november-2",
+      "quote": "05 km athletes start – Cut off time: 2 hours"
+    }
+  ],
+  "weather": {
+    "date": "2026-11-29",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 16.8,
+    "temperatureMaxC": 25,
+    "humidityAvgPercent": 60,
+    "rainMm": 0,
+    "windMaxKmh": 7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.87641&longitude=106.715896&start_date=2026-11-29&end_date=2026-11-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "edition": {
@@ -371,6 +402,22 @@
       "value": "deep-c-run-royale",
       "reason": "iRace page: 'giải chạy của Tổ hợp Khu Công nghiệp DEEP C, chính thức trở lại với mùa giải thứ 2' (owner: DEEP C); iRace lists the event under the organizer account 'VuMedia | Ban tổ chức sự kiện' (ticket.irace.vn/organizers/vumedia), kept as co-organizer/operator (inference from the account, no page states VuMedia's role)",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-11-29",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 16.8,
+        "temperatureMaxC": 25,
+        "humidityAvgPercent": 60,
+        "rainMm": 0,
+        "windMaxKmh": 7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.87641&longitude=106.715896&start_date=2026-11-29&end_date=2026-11-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:21:47.038Z"
     }
   },
   "sources": [
@@ -543,9 +590,53 @@
           "name": "VuMedia"
         }
       }
+    },
+    {
+      "site": "baoquocte-vn",
+      "role": "reference",
+      "url": "https://baoquocte.vn/deep-c-run-royale-2026-thu-hut-hon-2000-van-dong-vien-lan-toa-tinh-than-cung-chuyen-dong-cung-ket-noi-476233.html",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "DEEP C RUN ROYALE 2026",
+          "date": "2026-11-29",
+          "participants": {
+            "count": 2000,
+            "quote": "chào đón hơn 2.000 vận động viên tham gia, gấp đôi quy mô mùa giải đầu tiên"
+          },
+          "note": "post-race report, Bao Quoc te"
+        }
+      }
+    },
+    {
+      "site": "deepc-vn",
+      "role": "reference",
+      "url": "https://deepc.vn/blog/deep-c-run-royale-2026-returns-this-november-2",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "DEEP C Run Royale 2026",
+          "date": "2026-11-29",
+          "cutoffs": [
+            {
+              "distance": "10km",
+              "minutes": 120,
+              "quote": "10 km athletes start – Cut off time: 2 hours"
+            },
+            {
+              "distance": "5km",
+              "minutes": 120,
+              "quote": "05 km athletes start – Cut off time: 2 hours"
+            }
+          ],
+          "note": "organizer's event article: cut-off times"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-10-15T20:31:08.696Z",
-  "updatedAt": "2026-12-25T08:00:09.401Z"
+  "updatedAt": "2026-12-25T08:21:47.038Z"
 }

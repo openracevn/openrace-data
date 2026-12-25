@@ -241,6 +241,11 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -248,6 +253,35 @@
     "sourceUrl": "https://web.archive.org/web/2id_/https://webthethao.vn/chay/pocari-sweat-run-lan-toa-tinh-than-the-thao-dep-trong-cong-dong-AgWP3uTMg.htm",
     "quote": "năm 2019 lần đầu PSR ra mắt với hơn 3.200",
     "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "http://web.archive.org/web/20260121121555/https://app.irace.vn/pocari-sweat-run"
+    },
+    {
+      "distance": "10km",
+      "minutes": 135,
+      "sourceUrl": "http://web.archive.org/web/20260121121555/https://app.irace.vn/pocari-sweat-run"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "http://web.archive.org/web/20260121121555/https://app.irace.vn/pocari-sweat-run"
+    }
+  ],
+  "weather": {
+    "date": "2019-11-17",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.5,
+    "temperatureMaxC": 29,
+    "humidityAvgPercent": 87,
+    "rainMm": 0,
+    "windMaxKmh": 7.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7718613&longitude=106.7247815&start_date=2019-11-17&end_date=2019-11-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -260,6 +294,22 @@
       "value": "pocari-sweat-run-vietnam",
       "reason": "organizerId for this year: race's own organizer text 'Pocari Sweat Run Vietnam' (same brand entity already used for 2024/2026); official site pocarisweatrun.com.vn lists 'Đơn vị tổ chức' under 'Về chúng tôi' (Wayback 2020-09-26/2022-09-29/2023-09-23, saved in .agent-read-archive/2026-09-28-pocari-wayback-prices); Tiền Phong: 'Năm 2019, Pocari Sweat Run chính thức được tổ chức tại Việt Nam bởi Công ty TNHH Otsuka Nutraceutical Việt Nam (ONV)'. Whether to split Otsuka out is left to the lead.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2019-11-17",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.5,
+        "temperatureMaxC": 29,
+        "humidityAvgPercent": 87,
+        "rainMm": 0,
+        "windMaxKmh": 7.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7718613&longitude=106.7247815&start_date=2019-11-17&end_date=2019-11-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:21:47.038Z"
     }
   },
   "sources": [
@@ -267,7 +317,7 @@
       "site": "irace",
       "role": "reference",
       "url": "http://web.archive.org/web/20260121121555/https://app.irace.vn/pocari-sweat-run",
-      "lastCheckedAt": "2026-09-28T16:23:36.352Z",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
       "lastChangedAt": "2026-09-28T16:23:36.352Z",
       "extracted": {
         "facts": {
@@ -284,8 +334,22 @@
             "10km",
             "21km"
           ],
-          "prices": [],
-          "note": "Wayback snapshot of iRace page for the 2019 edition (live URL is a recipe site): race day 17/11/2019, registration closed 10/11/2019, 5/10/21km"
+          "startTime": "05:30",
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 90
+            },
+            {
+              "distance": "10km",
+              "minutes": 135
+            },
+            {
+              "distance": "21km",
+              "minutes": 210
+            }
+          ],
+          "note": "seller page for 2019: start and cut-off clock times per distance"
         }
       }
     },
@@ -389,5 +453,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-28T16:23:36.352Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T08:21:47.038Z"
 }

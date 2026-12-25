@@ -321,6 +321,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -334,7 +339,24 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 3300,
+    "sourceUrl": "https://vietnamnews.vn/sports/1803330/fv-run-2026-encourages-people-to-run-and-support-children-in-need.html",
+    "quote": "The FV Run 2026 featured more than 3,300 participants",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2026-11-01",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 25.2,
+    "temperatureMaxC": 27.5,
+    "humidityAvgPercent": 93,
+    "rainMm": 0.2,
+    "windMaxKmh": 5.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.739937&longitude=106.7034261&start_date=2026-11-01&end_date=2026-11-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
@@ -653,6 +675,22 @@
       ],
       "reason": "edition 1: ActiUp description 'FV RUN 2026 là mùa giải đầu tiên', FV Hospital announcement 'this first edition', Vietnam News 'inaugural edition' (vietnamnews.vn/sports/1796790). mainDate: FV Hospital announcement 'On 1 November, the races, the award ceremony, and the closing event will take place' (31 Oct is kit pickup/expo). city: ActiUp place and FV Hospital both state Ho Chi Minh City; geo kept at the point already stored for this venue. prices: ActiUp price image (Ticket---Price-(3).jpg) row 'HM' = 21km per the race description (Family Run 3x1km, 5km, 10km, 21km); 'Family Run (Tiếp sức 3x1000m)' tiers are per relay team of three, kept kind group with distance 1km (the leg; team of 3 incl. one child aged 6-14 per FV Hospital).",
       "at": "2026-10-13T02:12:57.272Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-11-01",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 25.2,
+        "temperatureMaxC": 27.5,
+        "humidityAvgPercent": 93,
+        "rainMm": 0.2,
+        "windMaxKmh": 5.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.739937&longitude=106.7034261&start_date=2026-11-01&end_date=2026-11-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T08:21:47.038Z"
     }
   },
   "sources": [
@@ -919,9 +957,42 @@
           "note": "organizer's own announcement (FV Hospital, 2026-07-31): 'first edition', races on 1 November, P2 Park, Phu My Hung Urban Area, Ho Chi Minh City"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1803330/fv-run-2026-encourages-people-to-run-and-support-children-in-need.html",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "FV Run 2026",
+          "date": "2026-10-31",
+          "participants": {
+            "count": 3300,
+            "quote": "The FV Run 2026 featured more than 3,300 participants"
+          },
+          "note": "post-race report, Viet Nam News"
+        }
+      }
+    },
+    {
+      "site": "znews-vn",
+      "role": "reference",
+      "url": "https://znews.vn/fv-run-3300-runner-chung-suc-gop-1-ty-dong-cho-tre-em-post1698018.html",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "FV RUN 2026",
+          "date": "2026-10-31",
+          "startTime": "03:30",
+          "note": "post-race report, Znews: 21km started at 3:30 on race day"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-10-26T21:01:55.904Z"
+  "updatedAt": "2026-12-25T08:21:47.038Z"
 }

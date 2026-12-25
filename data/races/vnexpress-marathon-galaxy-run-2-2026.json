@@ -11,7 +11,7 @@
   "seriesId": "vnexpress-marathon-galaxy-run-2",
   "organizerId": "vnexpress",
   "organizer": "VnExpress",
-  "edition": null,
+  "edition": 2,
   "courses": [
     {
       "label": "5km",
@@ -169,6 +169,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -227,13 +232,102 @@
       "foundOn": "ticket.irace.vn"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 8000,
+    "sourceUrl": "https://lifestyle.zingnews.vn/nguoi-tre-va-ty-ly-do-nhap-hoi-galaxy-tai-welcome-to-galaxy-festival-post1699491.html",
+    "quote": "Giải do Samsung phối hợp VnExpress Marathon tổ chức, quy tụ 8.000 runner",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Edwin Kiptoo",
+      "time": "1:11:46",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/8-000-runner-phu-xanh-duong-chay-galaxy-run-mua-hai-5147421.html",
+      "quote": "Kiptoo vượt qua hai đối thủ để cán đích đầu tiên sau 1 giờ 11 phút 46 giây; Edwin Kiptoo"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Thu Hà",
+      "time": "1:23:48",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/8-000-runner-phu-xanh-duong-chay-galaxy-run-mua-hai-5147421.html",
+      "quote": "Ở bảng nữ, Nguyễn Thị Thu Hà giành vị trí cao nhất với thành tích 1 giờ 23 phút 48 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Ngọc Quý",
+      "time": "0:35:33",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/8-000-runner-phu-xanh-duong-chay-galaxy-run-mua-hai-5147421.html",
+      "quote": "Nguyễn Ngọc Quý về nhất nam sau 35 phút 33 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Võ Minh Thư",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/8-000-runner-phu-xanh-duong-chay-galaxy-run-mua-hai-5147421.html",
+      "quote": "Chức vô địch nữ thuộc về Võ Minh Thư"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Văn Khánh",
+      "time": "0:16:54",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/8-000-runner-phu-xanh-duong-chay-galaxy-run-mua-hai-5147421.html",
+      "quote": "Nguyễn Văn Khánh giành chiến thắng với thời gian 16 phút 54 giây"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Khuất Phương Anh",
+      "time": "0:19:33",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/8-000-runner-phu-xanh-duong-chay-galaxy-run-mua-hai-5147421.html",
+      "quote": "Khuất Phương Anh dẫn đầu bảng nữ với thành tích 19 phút 33 giây"
+    }
+  ],
+  "weather": {
+    "date": "2026-11-22",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 25,
+    "temperatureMaxC": 27.7,
+    "humidityAvgPercent": 88,
+    "rainMm": 0,
+    "windMaxKmh": 7.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7291814&longitude=106.723775&start_date=2026-11-22&end_date=2026-11-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "seriesId": {
       "value": "vnexpress-marathon-galaxy-run-2",
       "reason": "check.ts nulled seriesId in c7f68b2, orphaning the series and failing Main since 2026-11-09",
       "at": "2026-11-10T09:54:32.600Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-11-22",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 25,
+        "temperatureMaxC": 27.7,
+        "humidityAvgPercent": 88,
+        "rainMm": 0,
+        "windMaxKmh": 7.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7291814&longitude=106.723775&start_date=2026-11-22&end_date=2026-11-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T08:21:47.038Z"
     }
   },
   "sources": [
@@ -526,9 +620,86 @@
           "name": "VnExpress Marathon"
         }
       }
+    },
+    {
+      "site": "lifestyle-zingnews-vn",
+      "role": "reference",
+      "url": "https://lifestyle.zingnews.vn/nguoi-tre-va-ty-ly-do-nhap-hoi-galaxy-tai-welcome-to-galaxy-festival-post1699491.html",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "Galaxy Run 2 2026",
+          "date": "2026-11-22",
+          "participants": {
+            "count": 8000,
+            "quote": "Giải do Samsung phối hợp VnExpress Marathon tổ chức, quy tụ 8.000 runner"
+          },
+          "note": "post-race feature: 8,000 runners"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/8-000-runner-phu-xanh-duong-chay-galaxy-run-mua-hai-5147421.html",
+      "lastCheckedAt": "2026-12-25T08:21:47.038Z",
+      "lastChangedAt": "2026-12-25T08:21:47.038Z",
+      "extracted": {
+        "facts": {
+          "name": "Galaxy Run 2 2026",
+          "date": "2026-11-22",
+          "edition": 2,
+          "startTime": "03:30",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Edwin Kiptoo",
+              "quote": "Kiptoo vượt qua hai đối thủ để cán đích đầu tiên sau 1 giờ 11 phút 46 giây; Edwin Kiptoo",
+              "time": "1:11:46"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Thu Hà",
+              "quote": "Ở bảng nữ, Nguyễn Thị Thu Hà giành vị trí cao nhất với thành tích 1 giờ 23 phút 48 giây",
+              "time": "1:23:48"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Ngọc Quý",
+              "quote": "Nguyễn Ngọc Quý về nhất nam sau 35 phút 33 giây",
+              "time": "0:35:33"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Võ Minh Thư",
+              "quote": "Chức vô địch nữ thuộc về Võ Minh Thư"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Văn Khánh",
+              "quote": "Nguyễn Văn Khánh giành chiến thắng với thời gian 16 phút 54 giây",
+              "time": "0:16:54"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Khuất Phương Anh",
+              "quote": "Khuất Phương Anh dẫn đầu bảng nữ với thành tích 19 phút 33 giây",
+              "time": "0:19:33"
+            }
+          ],
+          "note": "VnExpress race report: second season, winners"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-11-08T21:02:32.590Z",
-  "updatedAt": "2026-11-22T21:02:16.564Z"
+  "updatedAt": "2026-12-25T08:21:47.038Z"
 }
