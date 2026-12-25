@@ -7,11 +7,31 @@
   ],
   "date": "2026-03-29",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "vietnam-festrival",
   "organizerId": "cong-ty-tnhh-stop-and-sports",
   "organizer": "CÔNG TY TNHH STOP AND SPORTS",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "56.50",
+      "meters": 56500,
+      "type": "triathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "70.3",
+      "meters": 113000,
+      "type": "triathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "Sprint",
+      "meters": 25750,
+      "type": "triathlon",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Bàu Trắng, Lâm Đồng",
     "city": null
@@ -115,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,8 +153,43 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 820,
+    "sourceUrl": "https://baolamdong.vn/vietnam-festrival-lam-dong-2026-quy-tu-820-van-dong-vien-quoc-te-433100.html",
+    "quote": "Giải đã thu hút sự tham gia của hơn 820 vận động viên đến từ 27 quốc gia",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2026-03-29",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 22.5,
+    "temperatureMaxC": 30.2,
+    "humidityAvgPercent": 68,
+    "rainMm": 0,
+    "windMaxKmh": 19.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0679312&longitude=108.4163598&start_date=2026-03-29&end_date=2026-03-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "weather": {
+      "value": {
+        "date": "2026-03-29",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 22.5,
+        "temperatureMaxC": 30.2,
+        "humidityAvgPercent": 68,
+        "rainMm": 0,
+        "windMaxKmh": 19.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0679312&longitude=108.4163598&start_date=2026-03-29&end_date=2026-03-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -158,9 +218,32 @@
           "name": "CÔNG TY TNHH STOP AND SPORTS"
         }
       }
+    },
+    {
+      "site": "baolamdong-vn",
+      "role": "reference",
+      "url": "https://baolamdong.vn/vietnam-festrival-lam-dong-2026-quy-tu-820-van-dong-vien-quoc-te-433100.html",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam FesTRIval 2026",
+          "date": "2026-03-29",
+          "distances": [
+            "70.3",
+            "56.50",
+            "Sprint"
+          ],
+          "participants": {
+            "count": 820,
+            "quote": "Giải đã thu hút sự tham gia của hơn 820 vận động viên đến từ 27 quốc gia"
+          },
+          "note": "Báo Lâm Đồng race-day report 29/3/2026: over 820 athletes, three distances"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T06:49:38.787Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

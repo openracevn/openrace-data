@@ -7,11 +7,37 @@
   ],
   "date": "2026-03-08",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "bac-ninh-legacy-marathon",
   "organizerId": "cong-ty-zaha-vietnam",
   "organizer": "Công ty Zaha Vietnam",
-  "edition": null,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Bắc Ninh, Việt Nam",
     "city": null
@@ -115,7 +141,16 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
+    {
+      "site": "irace",
+      "url": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2026"
+    },
     {
       "site": "actiup",
       "url": "https://actiup.net/vi/event/bac-ninh-legacy-marathon-2026"
@@ -128,6 +163,120 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 6168,
+    "sourceUrl": "https://en.baobacninhtv.vn/bac-ninh-taps-sports-tourism-potential.bbg",
+    "quote": "The 2026 edition marked the second time the marathon has been held. The event drew 6,168 runners from Vietnam and abroad",
+    "confidence": "high"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Đặng Anh Quyết",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/danh-thuc-di-san-vung-kinh-bac-qua-giai-bac-ninh-legacy-marathon-209605.html",
+      "quote": "Tại cự ly 42km (tổng 34 giải thưởng), chức vô địch nam đã thuộc về VĐV Đặng Anh Quyết và vô địch nữ thuộc về VĐV Vũ Khánh Linh."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Vũ Khánh Linh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/danh-thuc-di-san-vung-kinh-bac-qua-giai-bac-ninh-legacy-marathon-209605.html",
+      "quote": "Tại cự ly 42km (tổng 34 giải thưởng), chức vô địch nam đã thuộc về VĐV Đặng Anh Quyết và vô địch nữ thuộc về VĐV Vũ Khánh Linh."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Viết Vĩ Ly",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/danh-thuc-di-san-vung-kinh-bac-qua-giai-bac-ninh-legacy-marathon-209605.html",
+      "quote": "Tại cự ly 21km (tổng 10 giải thưởng): Chức vô địch nam thuộc về VĐV Hoàng Viết Vĩ Ly, vô địch nữ gọi tên VĐV Doãn Thị Oanh"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Doãn Thị Oanh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/danh-thuc-di-san-vung-kinh-bac-qua-giai-bac-ninh-legacy-marathon-209605.html",
+      "quote": "Tại cự ly 21km (tổng 10 giải thưởng): Chức vô địch nam thuộc về VĐV Hoàng Viết Vĩ Ly, vô địch nữ gọi tên VĐV Doãn Thị Oanh"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Vũ Hải Toàn",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/danh-thuc-di-san-vung-kinh-bac-qua-giai-bac-ninh-legacy-marathon-209605.html",
+      "quote": "Tại cự ly 10km (tổng 10 giải thưởng): Chức vô địch nam gọi tên VĐV Vũ Hải Toàn, vô địch nữ gọi tên VĐV Băng Thạch Long Trinh"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Băng Thạch Long Trinh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/danh-thuc-di-san-vung-kinh-bac-qua-giai-bac-ninh-legacy-marathon-209605.html",
+      "quote": "Tại cự ly 10km (tổng 10 giải thưởng): Chức vô địch nam gọi tên VĐV Vũ Hải Toàn, vô địch nữ gọi tên VĐV Băng Thạch Long Trinh"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Doãn Hoàng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/danh-thuc-di-san-vung-kinh-bac-qua-giai-bac-ninh-legacy-marathon-209605.html",
+      "quote": "Tại cự ly 5km (tổng 10 giải thưởng): Chức vô địch nam thuộc về VĐV Nguyễn Doãn Hoàng và vô địch nữ thuộc về Lê Thị Thanh Quỳnh."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Lê Thị Thanh Quỳnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/danh-thuc-di-san-vung-kinh-bac-qua-giai-bac-ninh-legacy-marathon-209605.html",
+      "quote": "Tại cự ly 5km (tổng 10 giải thưởng): Chức vô địch nam thuộc về VĐV Nguyễn Doãn Hoàng và vô địch nữ thuộc về Lê Thị Thanh Quỳnh."
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 390,
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2026"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2026"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2026"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2026"
+    }
+  ],
+  "weather": {
+    "date": "2026-03-08",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 20.1,
+    "temperatureMaxC": 20.6,
+    "humidityAvgPercent": 88,
+    "rainMm": 0.6,
+    "windMaxKmh": 11.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.1784838&longitude=106.0562047&start_date=2026-03-08&end_date=2026-03-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +285,22 @@
       ],
       "reason": "inferred from race name/price-tier text (giải chạy); no source states an explicit type",
       "at": "2026-09-26T13:11:28.891Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-03-08",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 20.1,
+        "temperatureMaxC": 20.6,
+        "humidityAvgPercent": 88,
+        "rainMm": 0.6,
+        "windMaxKmh": 11.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.1784838&longitude=106.0562047&start_date=2026-03-08&end_date=2026-03-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
     }
   },
   "sources": [
@@ -166,9 +331,144 @@
           "name": "Công ty Zaha Vietnam"
         }
       }
+    },
+    {
+      "site": "en-baobacninhtv-vn",
+      "role": "reference",
+      "url": "https://en.baobacninhtv.vn/bac-ninh-taps-sports-tourism-potential.bbg",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Bắc Ninh Dấu chân Miền Quan họ 2026",
+          "date": "2026-03-08",
+          "edition": 2,
+          "participants": {
+            "count": 6168,
+            "quote": "The 2026 edition marked the second time the marathon has been held. The event drew 6,168 runners from Vietnam and abroad"
+          },
+          "note": "provincial broadcaster: second edition, 6,168 runners"
+        }
+      }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/danh-thuc-di-san-vung-kinh-bac-qua-giai-bac-ninh-legacy-marathon-209605.html",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Bắc Ninh Dấu chân Miền Quan họ 2026",
+          "date": "2026-03-08",
+          "participants": {
+            "count": 6168,
+            "quote": "Giải chạy quy tụ 6.168 VĐV tham dự"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Đặng Anh Quyết",
+              "quote": "Tại cự ly 42km (tổng 34 giải thưởng), chức vô địch nam đã thuộc về VĐV Đặng Anh Quyết và vô địch nữ thuộc về VĐV Vũ Khánh Linh."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Vũ Khánh Linh",
+              "quote": "Tại cự ly 42km (tổng 34 giải thưởng), chức vô địch nam đã thuộc về VĐV Đặng Anh Quyết và vô địch nữ thuộc về VĐV Vũ Khánh Linh."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Viết Vĩ Ly",
+              "quote": "Tại cự ly 21km (tổng 10 giải thưởng): Chức vô địch nam thuộc về VĐV Hoàng Viết Vĩ Ly, vô địch nữ gọi tên VĐV Doãn Thị Oanh"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Doãn Thị Oanh",
+              "quote": "Tại cự ly 21km (tổng 10 giải thưởng): Chức vô địch nam thuộc về VĐV Hoàng Viết Vĩ Ly, vô địch nữ gọi tên VĐV Doãn Thị Oanh"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Vũ Hải Toàn",
+              "quote": "Tại cự ly 10km (tổng 10 giải thưởng): Chức vô địch nam gọi tên VĐV Vũ Hải Toàn, vô địch nữ gọi tên VĐV Băng Thạch Long Trinh"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Băng Thạch Long Trinh",
+              "quote": "Tại cự ly 10km (tổng 10 giải thưởng): Chức vô địch nam gọi tên VĐV Vũ Hải Toàn, vô địch nữ gọi tên VĐV Băng Thạch Long Trinh"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Doãn Hoàng",
+              "quote": "Tại cự ly 5km (tổng 10 giải thưởng): Chức vô địch nam thuộc về VĐV Nguyễn Doãn Hoàng và vô địch nữ thuộc về Lê Thị Thanh Quỳnh."
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Lê Thị Thanh Quỳnh",
+              "quote": "Tại cự ly 5km (tổng 10 giải thưởng): Chức vô địch nam thuộc về VĐV Nguyễn Doãn Hoàng và vô địch nữ thuộc về Lê Thị Thanh Quỳnh."
+            }
+          ],
+          "startTime": "03:30",
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 390,
+              "quote": "cự ly dài nhất 42km, xuất phát lúc 3h30 sáng, thời gian giới hạn (COT) là 6 tiếng 30 phút"
+            }
+          ],
+          "note": "post-race report: winners, 6,168 runners, 42km start and cut-off"
+        }
+      }
+    },
+    {
+      "site": "irace",
+      "role": "seller",
+      "url": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2026",
+      "lastCheckedAt": "2026-12-25T07:07:09.000Z",
+      "lastChangedAt": "2026-12-25T07:07:09.000Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Bắc Ninh Dấu chân Miền Quan họ 2026",
+          "date": "2026-03-08",
+          "types": [
+            "road_run"
+          ],
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 390
+            },
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            },
+            {
+              "distance": "5km",
+              "minutes": 90
+            }
+          ]
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:11:28.891Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

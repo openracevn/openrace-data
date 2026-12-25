@@ -7,12 +7,25 @@
   ],
   "date": "2025-03-21",
   "endDate": "2025-03-23",
-  "mainDate": null,
+  "mainDate": "2025-03-23",
   "seriesId": "vietnam-festrival",
   "organizerId": "cong-ty-tnhh-stop-and-sports",
   "organizer": "CÔNG TY TNHH STOP AND SPORTS",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "56.50",
+      "meters": 56500,
+      "type": "triathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "70.3",
+      "meters": 113000,
+      "type": "triathlon",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Bàu Trắng - Bình Thuận",
     "city": null
@@ -134,9 +147,90 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 700,
+    "sourceUrl": "https://baovanhoa.vn/the-thao/giai-dau-3-mon-phoi-hop-vietnam-festrival-binh-thuan-2025-125207.html",
+    "quote": "thu hút hơn 700 vận động viên đến từ 27 quốc gia tham gia tranh tài",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "70.3",
+      "division": "men",
+      "name": "Lê Nhật Tài",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/giai-dau-3-mon-phoi-hop-vietnam-festrival-binh-thuan-2025-125207.html",
+      "quote": "Cự ly 70.3, vận động viên Lê Nhật Tài về nhất nộng dung nam, vận động viên Nguyễn Thị Thanh Tuyền về nhất nội dung nữ"
+    },
+    {
+      "distance": "70.3",
+      "division": "team",
+      "name": "Dreamers",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/giai-dau-3-mon-phoi-hop-vietnam-festrival-binh-thuan-2025-125207.html",
+      "quote": "Cự ly 70.3, nhóm vận động viên Dreamers đạt giải nhất"
+    },
+    {
+      "distance": "70.3",
+      "division": "women",
+      "name": "Nguyễn Thị Thanh Tuyền",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/giai-dau-3-mon-phoi-hop-vietnam-festrival-binh-thuan-2025-125207.html",
+      "quote": "Cự ly 70.3, vận động viên Lê Nhật Tài về nhất nộng dung nam, vận động viên Nguyễn Thị Thanh Tuyền về nhất nội dung nữ"
+    },
+    {
+      "distance": "56.50",
+      "division": "men",
+      "name": "Trịnh Vũ Anh Huy",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/giai-dau-3-mon-phoi-hop-vietnam-festrival-binh-thuan-2025-125207.html",
+      "quote": "cự ly 56.5, vận động viên Trịnh Vũ Anh Huy về nhất nội dung nam, vận động viên Grafora Aleksandra về nhất nội dung nữ"
+    },
+    {
+      "distance": "56.50",
+      "division": "women",
+      "name": "Grafora Aleksandra",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/giai-dau-3-mon-phoi-hop-vietnam-festrival-binh-thuan-2025-125207.html",
+      "quote": "cự ly 56.5, vận động viên Trịnh Vũ Anh Huy về nhất nội dung nam, vận động viên Grafora Aleksandra về nhất nội dung nữ"
+    }
+  ],
+  "weather": {
+    "date": "2025-03-23",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 23.3,
+    "temperatureMaxC": 30.9,
+    "humidityAvgPercent": 62,
+    "rainMm": 0,
+    "windMaxKmh": 38.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0679312&longitude=108.4163598&start_date=2025-03-23&end_date=2025-03-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "weather": {
+      "value": {
+        "date": "2025-03-23",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 23.3,
+        "temperatureMaxC": 30.9,
+        "humidityAvgPercent": 62,
+        "rainMm": 0,
+        "windMaxKmh": 38.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0679312&longitude=108.4163598&start_date=2025-03-23&end_date=2025-03-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -166,9 +260,65 @@
           "name": "CÔNG TY TNHH STOP AND SPORTS"
         }
       }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/giai-dau-3-mon-phoi-hop-vietnam-festrival-binh-thuan-2025-125207.html",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam FesTRIval",
+          "date": "2025-03-21",
+          "endDate": "2025-03-23",
+          "mainDate": "2025-03-23",
+          "distances": [
+            "70.3",
+            "56.50"
+          ],
+          "participants": {
+            "count": 700,
+            "quote": "thu hút hơn 700 vận động viên đến từ 27 quốc gia tham gia tranh tài"
+          },
+          "winners": [
+            {
+              "distance": "56.50",
+              "division": "men",
+              "name": "Trịnh Vũ Anh Huy",
+              "quote": "cự ly 56.5, vận động viên Trịnh Vũ Anh Huy về nhất nội dung nam, vận động viên Grafora Aleksandra về nhất nội dung nữ"
+            },
+            {
+              "distance": "56.50",
+              "division": "women",
+              "name": "Grafora Aleksandra",
+              "quote": "cự ly 56.5, vận động viên Trịnh Vũ Anh Huy về nhất nội dung nam, vận động viên Grafora Aleksandra về nhất nội dung nữ"
+            },
+            {
+              "distance": "70.3",
+              "division": "men",
+              "name": "Lê Nhật Tài",
+              "quote": "Cự ly 70.3, vận động viên Lê Nhật Tài về nhất nộng dung nam, vận động viên Nguyễn Thị Thanh Tuyền về nhất nội dung nữ"
+            },
+            {
+              "distance": "70.3",
+              "division": "women",
+              "name": "Nguyễn Thị Thanh Tuyền",
+              "quote": "Cự ly 70.3, vận động viên Lê Nhật Tài về nhất nộng dung nam, vận động viên Nguyễn Thị Thanh Tuyền về nhất nội dung nữ"
+            },
+            {
+              "distance": "70.3",
+              "division": "team",
+              "name": "Dreamers",
+              "quote": "Cự ly 70.3, nhóm vận động viên Dreamers đạt giải nhất"
+            }
+          ],
+          "note": "post-race report: main race 23/3/2025, over 700 athletes, winners"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:24:39.639Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

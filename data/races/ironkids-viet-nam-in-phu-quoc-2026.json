@@ -12,7 +12,7 @@
   "seriesId": "ironkids-viet-nam-in-phu-quoc",
   "organizerId": "sunrise-events-vietnam",
   "organizer": "Sunrise Events Vietnam",
-  "edition": 1,
+  "edition": null,
   "courses": [
     {
       "label": "1075m",
@@ -293,7 +293,24 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 300,
+    "sourceUrl": "https://vtv.vn/the-thao/ironman-703-phu-quoc-2026-xac-lap-ky-luc-ve-so-nguoi-tham-gia-100261116180841412.htm",
+    "quote": "IRONKIDS Phú Quốc có hơn 300 vận động viên nhí",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2026-11-14",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 26.5,
+    "temperatureMaxC": 30.3,
+    "humidityAvgPercent": 79,
+    "rainMm": 0,
+    "windMaxKmh": 17,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.1353582&longitude=104.0331886&start_date=2026-11-14&end_date=2026-11-14&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "location": {
@@ -481,6 +498,27 @@
       "value": null,
       "reason": "ActiUp API (api.actiup.net event) start_date 2026-11-14 00:00, end_date 2026-11-14 23:59; registration closes 2026-10-09 (so no registration-close endDate). ironman.com/races/im703-phu-quoc/ironkids gives no day, only 'held over the weekend' with the 70.3 and Sunrise Sprint (Sunrise Sprint page: Saturday 14 November 2026). The earlier 2026-11-22 end came from an AI page reading of the ActiUp description, not a stated date.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "edition": {
+      "value": null,
+      "reason": "stored as edition 1, but the race was also held in 2022-2025; no page states its number",
+      "at": "2026-12-25T07:25:08.140Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-11-14",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 26.5,
+        "temperatureMaxC": 30.3,
+        "humidityAvgPercent": 79,
+        "rainMm": 0,
+        "windMaxKmh": 17,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.1353582&longitude=104.0331886&start_date=2026-11-14&end_date=2026-11-14&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
     }
   },
   "sources": [
@@ -625,9 +663,27 @@
           "note": "IRONMAN 70.3 Phu Quoc's own IRONKIDS page lists both entries and their 3 tiers in text (same figures as irace.vn gia-ve.webp); tier dates not stated"
         }
       }
+    },
+    {
+      "site": "vtv-vn",
+      "role": "reference",
+      "url": "https://vtv.vn/the-thao/ironman-703-phu-quoc-2026-xac-lap-ky-luc-ve-so-nguoi-tham-gia-100261116180841412.htm",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "2026 IRONKIDS Viet Nam in Phu Quoc",
+          "date": "2026-11-14",
+          "participants": {
+            "count": 300,
+            "quote": "IRONKIDS Phú Quốc có hơn 300 vận động viên nhí"
+          },
+          "note": "post-race report: more than 300 children"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:24:39.639Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

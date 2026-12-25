@@ -11,8 +11,33 @@
   "seriesId": "minh-dam-discovery-marathon",
   "organizerId": "cong-ty-co-phan-secret-sport-events",
   "organizer": "CÔNG TY CỔ PHẦN SECRET SPORT EVENTS",
-  "edition": null,
-  "courses": [],
+  "edition": 4,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Long Hải - BRVT",
     "city": null
@@ -113,17 +138,264 @@
       }
     }
   },
-  "prices": [],
+  "prices": [
+    {
+      "distance": "5km",
+      "tier": "Flash Sale",
+      "kind": "other",
+      "audience": null,
+      "price": 360000,
+      "from": "2023-07-07",
+      "to": "2023-07-10",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "10km",
+      "tier": "Flash Sale",
+      "kind": "other",
+      "audience": null,
+      "price": 440000,
+      "from": "2023-07-07",
+      "to": "2023-07-10",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "21km",
+      "tier": "Flash Sale",
+      "kind": "other",
+      "audience": null,
+      "price": 600000,
+      "from": "2023-07-07",
+      "to": "2023-07-10",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "42km",
+      "tier": "Flash Sale",
+      "kind": "other",
+      "audience": null,
+      "price": 770000,
+      "from": "2023-07-07",
+      "to": "2023-07-10",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "5km",
+      "tier": "Super Early Bird",
+      "kind": "super_early",
+      "audience": null,
+      "price": 400000,
+      "from": "2023-07-11",
+      "to": "2023-07-31",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "10km",
+      "tier": "Super Early Bird",
+      "kind": "super_early",
+      "audience": null,
+      "price": 500000,
+      "from": "2023-07-11",
+      "to": "2023-07-31",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "21km",
+      "tier": "Super Early Bird",
+      "kind": "super_early",
+      "audience": null,
+      "price": 650000,
+      "from": "2023-07-11",
+      "to": "2023-07-31",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "42km",
+      "tier": "Super Early Bird",
+      "kind": "super_early",
+      "audience": null,
+      "price": 850000,
+      "from": "2023-07-11",
+      "to": "2023-07-31",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "5km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 450000,
+      "from": "2023-08-01",
+      "to": "2023-09-30",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "10km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 550000,
+      "from": "2023-08-01",
+      "to": "2023-09-30",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "21km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 750000,
+      "from": "2023-08-01",
+      "to": "2023-09-30",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "42km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 950000,
+      "from": "2023-08-01",
+      "to": "2023-09-30",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "5km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 550000,
+      "from": "2023-10-01",
+      "to": "2023-12-31",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "10km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 650000,
+      "from": "2023-10-01",
+      "to": "2023-12-31",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "21km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 950000,
+      "from": "2023-10-01",
+      "to": "2023-12-31",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "42km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 1250000,
+      "from": "2023-10-01",
+      "to": "2023-12-31",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "5km",
+      "tier": "Late Comer",
+      "kind": "late",
+      "audience": null,
+      "price": 650000,
+      "from": "2024-01-01",
+      "to": "2024-02-10",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "10km",
+      "tier": "Late Comer",
+      "kind": "late",
+      "audience": null,
+      "price": 850000,
+      "from": "2024-01-01",
+      "to": "2024-02-10",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "21km",
+      "tier": "Late Comer",
+      "kind": "late",
+      "audience": null,
+      "price": 1150000,
+      "from": "2024-01-01",
+      "to": "2024-02-10",
+      "inferred": [],
+      "site": "irace"
+    },
+    {
+      "distance": "42km",
+      "tier": "Late Comer",
+      "kind": "late",
+      "audience": null,
+      "price": 1550000,
+      "from": "2024-01-01",
+      "to": "2024-02-10",
+      "inferred": [],
+      "site": "irace"
+    }
+  ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
+    {
+      "site": "irace",
+      "url": "https://ticket.irace.vn/minh-dam-discovery-marathon-2024"
+    },
     {
       "site": "actiup",
       "url": "https://actiup.net/vi/event/minh-dam-discovery-marathon-2024"
     }
   ],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://petrotimes.vn/hon-2000-vdv-tham-gia-chinh-phuc-duong-chay-minh-dam-discovery-marathon-2024-706222.html",
+    "quote": "lần thứ 4 với sự tham gia của hơn 2.000 người chạy",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2024-02-25",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 25.7,
+    "temperatureMaxC": 28.8,
+    "humidityAvgPercent": 72,
+    "rainMm": 0,
+    "windMaxKmh": 24.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.3897149&longitude=107.2322672&start_date=2024-02-25&end_date=2024-02-25&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -132,6 +404,22 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-02-25",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 25.7,
+        "temperatureMaxC": 28.8,
+        "humidityAvgPercent": 72,
+        "rainMm": 0,
+        "windMaxKmh": 24.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.3897149&longitude=107.2322672&start_date=2024-02-25&end_date=2024-02-25&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
     }
   },
   "sources": [
@@ -156,9 +444,218 @@
           "name": "CÔNG TY CỔ PHẦN SECRET SPORT EVENTS"
         }
       }
+    },
+    {
+      "site": "petrotimes-vn",
+      "role": "reference",
+      "url": "https://petrotimes.vn/hon-2000-vdv-tham-gia-chinh-phuc-duong-chay-minh-dam-discovery-marathon-2024-706222.html",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Minh Đạm Discovery Marathon 2024",
+          "date": "2024-02-25",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "organizer": "Công ty TNHH TMDV S2C Entertainment",
+          "edition": 4,
+          "participants": {
+            "count": 2000,
+            "quote": "lần thứ 4 với sự tham gia của hơn 2.000 người chạy"
+          },
+          "note": "post-race recap"
+        }
+      }
+    },
+    {
+      "site": "irace",
+      "role": "seller",
+      "url": "https://ticket.irace.vn/minh-dam-discovery-marathon-2024",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Minh Đạm Discovery Marathon 2024",
+          "date": "2024-02-25",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "prices": [
+            {
+              "distance": "5km",
+              "tier": "Flash Sale",
+              "kind": "early",
+              "from": "7/7/2023",
+              "to": "10/7/2023",
+              "price": 360000
+            },
+            {
+              "distance": "10km",
+              "tier": "Flash Sale",
+              "kind": "early",
+              "from": "7/7/2023",
+              "to": "10/7/2023",
+              "price": 440000
+            },
+            {
+              "distance": "21km",
+              "tier": "Flash Sale",
+              "kind": "early",
+              "from": "7/7/2023",
+              "to": "10/7/2023",
+              "price": 600000
+            },
+            {
+              "distance": "42km",
+              "tier": "Flash Sale",
+              "kind": "early",
+              "from": "7/7/2023",
+              "to": "10/7/2023",
+              "price": 770000
+            },
+            {
+              "distance": "5km",
+              "tier": "Super Early Bird",
+              "kind": "early",
+              "from": "11/7/2023",
+              "to": "31/7/2023",
+              "price": 400000
+            },
+            {
+              "distance": "10km",
+              "tier": "Super Early Bird",
+              "kind": "early",
+              "from": "11/7/2023",
+              "to": "31/7/2023",
+              "price": 500000
+            },
+            {
+              "distance": "21km",
+              "tier": "Super Early Bird",
+              "kind": "early",
+              "from": "11/7/2023",
+              "to": "31/7/2023",
+              "price": 650000
+            },
+            {
+              "distance": "42km",
+              "tier": "Super Early Bird",
+              "kind": "early",
+              "from": "11/7/2023",
+              "to": "31/7/2023",
+              "price": 850000
+            },
+            {
+              "distance": "5km",
+              "tier": "Early Bird",
+              "kind": "early",
+              "from": "1/8/2023",
+              "to": "30/9/2023",
+              "price": 450000
+            },
+            {
+              "distance": "10km",
+              "tier": "Early Bird",
+              "kind": "early",
+              "from": "1/8/2023",
+              "to": "30/9/2023",
+              "price": 550000
+            },
+            {
+              "distance": "21km",
+              "tier": "Early Bird",
+              "kind": "early",
+              "from": "1/8/2023",
+              "to": "30/9/2023",
+              "price": 750000
+            },
+            {
+              "distance": "42km",
+              "tier": "Early Bird",
+              "kind": "early",
+              "from": "1/8/2023",
+              "to": "30/9/2023",
+              "price": 950000
+            },
+            {
+              "distance": "5km",
+              "tier": "Regular",
+              "kind": "regular",
+              "from": "1/10/2023",
+              "to": "31/12/2023",
+              "price": 550000
+            },
+            {
+              "distance": "10km",
+              "tier": "Regular",
+              "kind": "regular",
+              "from": "1/10/2023",
+              "to": "31/12/2023",
+              "price": 650000
+            },
+            {
+              "distance": "21km",
+              "tier": "Regular",
+              "kind": "regular",
+              "from": "1/10/2023",
+              "to": "31/12/2023",
+              "price": 950000
+            },
+            {
+              "distance": "42km",
+              "tier": "Regular",
+              "kind": "regular",
+              "from": "1/10/2023",
+              "to": "31/12/2023",
+              "price": 1250000
+            },
+            {
+              "distance": "5km",
+              "tier": "Late Comer",
+              "kind": "late",
+              "from": "1/1/2024",
+              "to": "10/2/2024",
+              "price": 650000
+            },
+            {
+              "distance": "10km",
+              "tier": "Late Comer",
+              "kind": "late",
+              "from": "1/1/2024",
+              "to": "10/2/2024",
+              "price": 850000
+            },
+            {
+              "distance": "21km",
+              "tier": "Late Comer",
+              "kind": "late",
+              "from": "1/1/2024",
+              "to": "10/2/2024",
+              "price": 1150000
+            },
+            {
+              "distance": "42km",
+              "tier": "Late Comer",
+              "kind": "late",
+              "from": "1/1/2024",
+              "to": "10/2/2024",
+              "price": 1550000
+            }
+          ],
+          "startTime": "04:00",
+          "note": "ticket page: price table and schedule"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:36:37.343Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

@@ -3,22 +3,30 @@
   "slug": "2025-sunrise-sprint-viet-nam-in-phu-quoc",
   "name": "2025 SUNRISE SPRINT Viet Nam in Phu Quoc",
   "types": [
-    "other"
+    "triathlon"
   ],
   "date": "2025-11-15",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "sunrise-sprint-viet-nam-in-phu-quoc",
   "organizerId": "sunrise-events-vietnam",
   "organizer": "Sunrise Events Vietnam",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "Sprint",
+      "meters": 25750,
+      "type": "triathlon",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Phú Quốc",
-    "city": null
+    "city": "Phú Quốc"
   },
   "geo": {
-    "lat": 10.2287856,
-    "lng": 104.0143592,
+    "lat": 10.1353582,
+    "lng": 104.0331886,
     "source": "nominatim",
     "precision": "venue",
     "current": {
@@ -28,84 +36,84 @@
     "legacy": {
       "province": "91",
       "district": "911",
-      "ward": "31078"
+      "ward": "31096"
     },
     "access": "flight_or_ferry",
     "fromPlaces": {
       "hcmc": {
-        "km": 299.6,
+        "km": 299.9,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "ha-noi": {
-        "km": 1216.8,
+        "km": 1226.8,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "da-nang": {
-        "km": 792.8,
+        "km": 800.2,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "nha-trang": {
-        "km": 607.8,
+        "km": 609.8,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "da-lat": {
-        "km": 519.2,
+        "km": 521.3,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "can-tho": {
-        "km": 195.3,
+        "km": 192.4,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "hai-phong": {
-        "km": 1214.6,
+        "km": 1224.2,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "hue": {
-        "km": 793.9,
+        "km": 802,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "vung-tau": {
-        "km": 336.1,
+        "km": 334.7,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "quy-nhon": {
-        "km": 690.3,
+        "km": 694.7,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 515.5,
+        "km": 519.4,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "sa-pa": {
-        "km": 1346.4,
+        "km": 1356.8,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "ha-long": {
-        "km": 1236.6,
+        "km": 1246.1,
         "minutes": null,
         "method": "straight_line",
         "near": false
@@ -115,6 +123,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,8 +141,65 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "weather": {
+    "date": "2025-11-15",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 25.8,
+    "temperatureMaxC": 29.3,
+    "humidityAvgPercent": 64,
+    "rainMm": 0,
+    "windMaxKmh": 23,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.1353582&longitude=104.0331886&start_date=2025-11-15&end_date=2025-11-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "types": {
+      "value": [
+        "triathlon"
+      ],
+      "reason": "vietnamnews 1728823: SUNRISE SPRINT 750m swim, 20km bike, 5km run (VnExpress 4964367 writes a 1km swim); SportStats past-results lists it at Phu Quoc on 15/11/2025",
+      "at": "2026-12-25T07:25:08.140Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "Sprint",
+          "meters": 25750,
+          "type": "triathlon",
+          "elevationGain": null
+        }
+      ],
+      "reason": "vietnamnews 1728823: SUNRISE SPRINT 750m swim, 20km bike, 5km run (VnExpress 4964367 writes a 1km swim); SportStats past-results lists it at Phu Quoc on 15/11/2025",
+      "at": "2026-12-25T07:25:08.140Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Phú Quốc",
+        "city": "Phú Quốc"
+      },
+      "reason": "vietnamnews 1728823: SUNRISE SPRINT 750m swim, 20km bike, 5km run (VnExpress 4964367 writes a 1km swim); SportStats past-results lists it at Phu Quoc on 15/11/2025",
+      "at": "2026-12-25T07:25:08.140Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-11-15",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 25.8,
+        "temperatureMaxC": 29.3,
+        "humidityAvgPercent": 64,
+        "rainMm": 0,
+        "windMaxKmh": 23,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.1353582&longitude=104.0331886&start_date=2025-11-15&end_date=2025-11-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -158,9 +228,34 @@
           "name": "Sunrise Events Vietnam"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1728823/ironman-phu-quoc-is-back-gathering-world-s-strongest-triathletes.html",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "2025 SUNRISE SPRINT Viet Nam in Phu Quoc",
+          "date": "2025-11-15",
+          "types": [
+            "triathlon"
+          ],
+          "courses": [
+            {
+              "label": "Sprint",
+              "meters": 25750,
+              "type": "triathlon",
+              "elevationGain": null
+            }
+          ],
+          "note": "2025 race preview states the course"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T06:49:38.787Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

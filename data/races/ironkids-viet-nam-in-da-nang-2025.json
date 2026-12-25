@@ -7,6 +7,7 @@
   ],
   "date": "2025-05-10",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "ironkids-viet-nam-in-da-nang",
   "organizerId": "sunrise-events-vietnam",
   "organizer": "Sunrise Events Vietnam",
@@ -14,96 +15,100 @@
   "courses": [],
   "location": {
     "venue": "Đà Nẵng",
-    "city": null
+    "city": "Đà Nẵng"
   },
   "geo": {
-    "lat": 16.068501,
-    "lng": 108.2240242,
+    "lat": 16.071571,
+    "lng": 108.2093029,
     "source": "nominatim",
-    "precision": "province",
+    "precision": "venue",
     "current": {
       "province": "48",
-      "ward": null
+      "ward": "20209"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "48",
+      "district": "491",
+      "ward": "20215"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 611.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 861,
+        "minutes": 651,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 605.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 766.6,
+        "minutes": 612,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 0.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 3.1,
+        "minutes": 4,
+        "method": "road",
         "near": true
       },
       "nha-trang": {
-        "km": 438.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 503.5,
+        "minutes": 398,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 459.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 630.9,
+        "minutes": 516,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 721,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1020.1,
+        "minutes": 778,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 555.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 800.7,
+        "minutes": 637,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 80.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 94.3,
+        "minutes": 84,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 648.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 902.3,
+        "minutes": 690,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 276.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 311.5,
+        "minutes": 238,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 378.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 522.4,
+        "minutes": 436,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 834.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1074.4,
+        "minutes": 844,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 556.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 850.4,
+        "minutes": 669,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +116,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,6 +134,19 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "weather": {
+    "date": "2025-05-10",
+    "fromHour": 8,
+    "toHour": 19,
+    "temperatureMinC": 28.3,
+    "temperatureMaxC": 34,
+    "humidityAvgPercent": 65,
+    "rainMm": 1.8,
+    "windMaxKmh": 11.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.071571&longitude=108.2093029&start_date=2025-05-10&end_date=2025-05-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -132,6 +155,30 @@
       ],
       "reason": "inferred from race name/price-tier text (ironkids); no source states an explicit type",
       "at": "2026-09-26T13:09:18.903Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đà Nẵng",
+        "city": "Đà Nẵng"
+      },
+      "reason": "city filled in: the venue text names Đà Nẵng",
+      "at": "2026-12-25T07:25:08.140Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-05-10",
+        "fromHour": 8,
+        "toHour": 19,
+        "temperatureMinC": 28.3,
+        "temperatureMaxC": 34,
+        "humidityAvgPercent": 65,
+        "rainMm": 1.8,
+        "windMaxKmh": 11.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.071571&longitude=108.2093029&start_date=2025-05-10&end_date=2025-05-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 8:00-19:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
     }
   },
   "sources": [
@@ -162,9 +209,24 @@
           "name": "Sunrise Events Vietnam"
         }
       }
+    },
+    {
+      "site": "thanhnien-vn",
+      "role": "reference",
+      "url": "https://thanhnien.vn/ironkids-da-nang-2025-nhung-nguoi-thep-nhi-toa-sang-tren-duong-dua-mua-he-185250510135437915.htm",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "2025 IRONKIDS Viet Nam in Da Nang",
+          "date": "2025-05-10",
+          "startTime": "08:45",
+          "note": "race-day report: start 08:45"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:09:18.903Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

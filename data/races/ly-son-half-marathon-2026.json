@@ -7,7 +7,7 @@
   ],
   "date": "2026-06-27",
   "endDate": "2026-06-28",
-  "mainDate": null,
+  "mainDate": "2026-06-28",
   "seriesId": "ly-son-half-marathon",
   "organizerId": "ubnd-dac-khu-ly-son",
   "organizer": "UBND Đặc Khu Lý Sơn",
@@ -131,9 +131,78 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 1800,
+    "sourceUrl": "https://vietnamplus.vn/gan-1800-van-dong-vien-tham-gia-giai-chay-ly-son-half-marathon-post1120931.vnp",
+    "quote": "Sự kiện thu hút gần 1.800 vận động viên tham gia ở các cự ly 21km, 10km và 5km",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "overall",
+      "name": "Huỳnh Tấn Tiến",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1800-van-dong-vien-tham-gia-giai-chay-ly-son-half-marathon-post1120931.vnp",
+      "quote": "Cự ly 21km, vận động viên Huỳnh Tấn Tiến xuất sắc cán đích đầu tiên."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Đinh Quốc Vĩnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1800-van-dong-vien-tham-gia-giai-chay-ly-son-half-marathon-post1120931.vnp",
+      "quote": "Cự ly 10km, vận động viên Đinh Quốc Vĩnh thể hiện màn trình diễn thuyết phục để lên ngôi vô địch nội dung Nam"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Lê Thị Phượng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1800-van-dong-vien-tham-gia-giai-chay-ly-son-half-marathon-post1120931.vnp",
+      "quote": "vận động viên Lê Thị Phượng giành ngôi vị quán quân nội dung Nữ"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lê Trọng Phú",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1800-van-dong-vien-tham-gia-giai-chay-ly-son-half-marathon-post1120931.vnp",
+      "quote": "Cự ly 5km, vận động viên Lê Trọng Phú bứt phá mạnh mẽ để dẫn đầu nội dung Nam"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Lê Vân Anh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamplus.vn/gan-1800-van-dong-vien-tham-gia-giai-chay-ly-son-half-marathon-post1120931.vnp",
+      "quote": "vận động viên Lê Vân Anh xuất sắc băng qua vạch đích để trở thành nhà vô địch nội dung Nữ"
+    }
+  ],
+  "weather": {
+    "date": "2026-06-28",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 28.7,
+    "temperatureMaxC": 29,
+    "humidityAvgPercent": 85,
+    "rainMm": 0,
+    "windMaxKmh": 8.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.3809098&longitude=109.1174595&start_date=2026-06-28&end_date=2026-06-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "seriesId": {
@@ -145,6 +214,22 @@
       "value": "ubnd-dac-khu-ly-son",
       "reason": "organizerId for this year: pace8.vn page 'Ban Tổ Chức UBND Đặc Khu Lý Sơn ... do UBND đặc khu Lý Sơn chỉ đạo thực hiện' (the race's only source). 2024/2025 name Đường Chạy Xanh; no 2026 page names an operating company. New id used, not ubnd-huyen-ly-son: no page confirms the huyện became the đặc khu entity.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-06-28",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 28.7,
+        "temperatureMaxC": 29,
+        "humidityAvgPercent": 85,
+        "rainMm": 0,
+        "windMaxKmh": 8.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.3809098&longitude=109.1174595&start_date=2026-06-28&end_date=2026-06-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
     }
   },
   "sources": [
@@ -172,9 +257,61 @@
           "note": "Pace8 event listing; no existing race file for this 2026 edition (only 2024/2025 tracked). Confirmed by news coverage (Thanh Nien, VietnamPlus) reporting ~1800 runners on 27-28/06/2026"
         }
       }
+    },
+    {
+      "site": "vietnamplus-vn",
+      "role": "reference",
+      "url": "https://vietnamplus.vn/gan-1800-van-dong-vien-tham-gia-giai-chay-ly-son-half-marathon-post1120931.vnp",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Lý Sơn Half Marathon 2026",
+          "date": "2026-06-27",
+          "participants": {
+            "count": 1800,
+            "quote": "Sự kiện thu hút gần 1.800 vận động viên tham gia ở các cự ly 21km, 10km và 5km"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "overall",
+              "name": "Huỳnh Tấn Tiến",
+              "quote": "Cự ly 21km, vận động viên Huỳnh Tấn Tiến xuất sắc cán đích đầu tiên."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Đinh Quốc Vĩnh",
+              "quote": "Cự ly 10km, vận động viên Đinh Quốc Vĩnh thể hiện màn trình diễn thuyết phục để lên ngôi vô địch nội dung Nam"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Lê Thị Phượng",
+              "quote": "vận động viên Lê Thị Phượng giành ngôi vị quán quân nội dung Nữ"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lê Trọng Phú",
+              "quote": "Cự ly 5km, vận động viên Lê Trọng Phú bứt phá mạnh mẽ để dẫn đầu nội dung Nam"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Lê Vân Anh",
+              "quote": "vận động viên Lê Vân Anh xuất sắc băng qua vạch đích để trở thành nhà vô địch nội dung Nữ"
+            }
+          ],
+          "endDate": "2026-06-28",
+          "mainDate": "2026-06-28",
+          "note": "post-race report 2026"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-25T08:17:52.523Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

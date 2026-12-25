@@ -7,11 +7,31 @@
   ],
   "date": "2024-05-31",
   "endDate": "2024-06-01",
+  "mainDate": "2024-06-01",
   "seriesId": "dalat-music-night-run",
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Đà Lạt, Lâm Đồng, Việt Nam",
     "city": null
@@ -115,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +153,211 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://web.archive.org/web/2id_/https://baolamdong.vn/du-lich/202406/soi-dong-giai-chay-bo-am-nhac-dalat-music-night-run-2024-22f1456",
+    "quote": "chính thức khởi tranh với sự tham dự của hơn 5.000 vận động viên",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 240,
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "10km",
+      "minutes": 150,
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "5km",
+      "minutes": 75,
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "21km",
+      "division": "team",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "21km",
+      "division": "team",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "21km",
+      "division": "team",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 1,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 2,
+      "amount": 2500000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 3,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 1,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 2,
+      "amount": 2500000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 3,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://dalat.musicrun.vn/quy-dinh-dieu-le"
+    }
+  ],
+  "weather": {
+    "date": "2024-06-01",
+    "fromHour": 16,
+    "toHour": 21,
+    "temperatureMinC": 20.1,
+    "temperatureMaxC": 23.6,
+    "humidityAvgPercent": 89,
+    "rainMm": 0.5,
+    "windMaxKmh": 5.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9082632&longitude=108.4572089&start_date=2024-06-01&end_date=2024-06-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +366,22 @@
       ],
       "reason": "inferred from race name/price-tier text (run); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-06-01",
+        "fromHour": 16,
+        "toHour": 21,
+        "temperatureMinC": 20.1,
+        "temperatureMaxC": 23.6,
+        "humidityAvgPercent": 89,
+        "rainMm": 0.5,
+        "windMaxKmh": 5.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9082632&longitude=108.4572089&start_date=2024-06-01&end_date=2024-06-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 16:00-21:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
     }
   },
   "sources": [
@@ -166,9 +412,241 @@
           "name": "Nexus Sport Events"
         }
       }
+    },
+    {
+      "site": "racetime-vn",
+      "role": "reference",
+      "url": "https://racetime.vn/da-lat-music-night-run-2024",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Đà Lạt Music Night Run 2024",
+          "date": "2024-05-31",
+          "edition": 3,
+          "note": "timing company's page states the 3rd edition"
+        }
+      }
+    },
+    {
+      "site": "dalat-musicrun-vn",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20240716132644/https://dalat.musicrun.vn",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Đà Lạt Music Night Run 2024",
+          "date": "2024-05-31",
+          "endDate": "2024-06-01",
+          "mainDate": "2024-06-01",
+          "startTime": "16:00",
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "note": "Wayback of the organizer's home page: race day, start times"
+        }
+      }
+    },
+    {
+      "site": "dalat-musicrun-vn",
+      "role": "reference",
+      "url": "https://dalat.musicrun.vn/quy-dinh-dieu-le",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Đà Lạt Music Night Run 2024",
+          "date": "2024-05-31",
+          "cutoffs": [
+            {
+              "distance": "21km",
+              "minutes": 240
+            },
+            {
+              "distance": "10km",
+              "minutes": 150
+            },
+            {
+              "distance": "5km",
+              "minutes": 75
+            }
+          ],
+          "prizes": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 1,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 1,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 1,
+              "amount": 4000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 2,
+              "amount": 2500000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 3,
+              "amount": 1500000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 1,
+              "amount": 4000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 2,
+              "amount": 2500000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 3,
+              "amount": 1500000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 1,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 2,
+              "amount": 1500000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 3,
+              "amount": 1000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 1,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 2,
+              "amount": 1500000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 3,
+              "amount": 1000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "team",
+              "place": 1,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "team",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "team",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND"
+            }
+          ],
+          "note": "organizer's 2024 rules: cut-offs and prizes"
+        }
+      }
+    },
+    {
+      "site": "baolamdong-vn",
+      "role": "reference",
+      "url": "https://web.archive.org/web/2id_/https://baolamdong.vn/du-lich/202406/soi-dong-giai-chay-bo-am-nhac-dalat-music-night-run-2024-22f1456",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Đà Lạt Music Night Run 2024",
+          "date": "2024-05-31",
+          "participants": {
+            "count": 5000,
+            "quote": "chính thức khởi tranh với sự tham dự của hơn 5.000 vận động viên"
+          },
+          "note": "race-day report"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

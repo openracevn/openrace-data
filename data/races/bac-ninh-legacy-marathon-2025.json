@@ -3,15 +3,41 @@
   "slug": "bac-ninh-legacy-marathon-2025",
   "name": "Giải Dấu chân Miền Quan họ Bắc Ninh 2025",
   "types": [
-    "other"
+    "road_run"
   ],
   "date": "2025-03-16",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "bac-ninh-legacy-marathon",
   "organizerId": "cong-ty-zaha-vietnam",
   "organizer": "Công ty Zaha Vietnam",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Bắc Ninh, Việt Nam",
     "city": null
@@ -115,7 +141,16 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
+    {
+      "site": "irace",
+      "url": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
     {
       "site": "actiup",
       "url": "https://actiup.net/vi/event/bac-ninh-legacy-marathon-2025"
@@ -128,8 +163,267 @@
       "foundOn": "actiup.net"
     }
   ],
-  "flags": [],
-  "overrides": {},
+  "participants": {
+    "count": 3200,
+    "sourceUrl": "https://nhandan.vn/hon-5000-nghin-nguoi-tham-gia-cac-giai-chay-kham-pha-mien-quan-ho-post865520.html",
+    "quote": "Lần đầu tiên được tổ chức, song giải đã thu hút hơn 3.200 vận động viên",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Phạm Đức Thọ",
+      "time": "2:36:03",
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/cap-cha-con-cung-vo-dich-bac-ninh-legacy-marathon-thanh-tich-cua-cau-be-10-tuoi-khien-dan-mang-ngo-ngang-20250317115649506.htm",
+      "quote": "giành chức vô địch cự ly Full Marathon (FM - 42,195km) tại Bắc Ninh Legacy Marathon 2025. Với thành tích 02:36:03"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 360,
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 1,
+      "amount": 15000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 2,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 3,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 1,
+      "amount": 15000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 2,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 3,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 3,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 3,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025"
+    }
+  ],
+  "weather": {
+    "date": "2025-03-16",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 17.1,
+    "temperatureMaxC": 18.4,
+    "humidityAvgPercent": 56,
+    "rainMm": 0.1,
+    "windMaxKmh": 15.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.1784838&longitude=106.0562047&start_date=2025-03-16&end_date=2025-03-16&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "participants-conflict: sources state 3200, 5000 participants"
+  ],
+  "overrides": {
+    "weather": {
+      "value": {
+        "date": "2025-03-16",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 17.1,
+        "temperatureMaxC": 18.4,
+        "humidityAvgPercent": 56,
+        "rainMm": 0.1,
+        "windMaxKmh": 15.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.1784838&longitude=106.0562047&start_date=2025-03-16&end_date=2025-03-16&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -158,9 +452,276 @@
           "name": "Công ty Zaha Vietnam"
         }
       }
+    },
+    {
+      "site": "nhandan-vn",
+      "role": "reference",
+      "url": "https://nhandan.vn/hon-5000-nghin-nguoi-tham-gia-cac-giai-chay-kham-pha-mien-quan-ho-post865520.html",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Dấu chân Miền Quan họ Bắc Ninh 2025",
+          "date": "2025-03-16",
+          "edition": 1,
+          "participants": {
+            "count": 3200,
+            "quote": "Lần đầu tiên được tổ chức, song giải đã thu hút hơn 3.200 vận động viên"
+          },
+          "note": "post-race report: first edition, more than 3,200 runners in this race"
+        }
+      }
+    },
+    {
+      "site": "thethaovanhoa-vn",
+      "role": "reference",
+      "url": "https://thethaovanhoa.vn/cap-cha-con-cung-vo-dich-bac-ninh-legacy-marathon-thanh-tich-cua-cau-be-10-tuoi-khien-dan-mang-ngo-ngang-20250317115649506.htm",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Dấu chân Miền Quan họ Bắc Ninh 2025",
+          "date": "2025-03-16",
+          "participants": {
+            "count": 5000,
+            "quote": "Với sự tham gia của khoảng 5.000 VĐV tranh tài ở 4 cự ly (5km, 10km, 21,097km và 42,195km)"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Phạm Đức Thọ",
+              "quote": "giành chức vô địch cự ly Full Marathon (FM - 42,195km) tại Bắc Ninh Legacy Marathon 2025. Với thành tích 02:36:03",
+              "time": "2:36:03"
+            }
+          ],
+          "note": "post-race article: men 42km winner and time, about 5,000 runners (disagrees with Nhan Dan)"
+        }
+      }
+    },
+    {
+      "site": "thanhnien-vn",
+      "role": "reference",
+      "url": "https://thanhnien.vn/giai-bac-ninh-legacy-marathon-dau-chan-mien-quan-ho-2025-hua-hen-hap-dan-185241231111836081.htm",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Dấu chân Miền Quan họ Bắc Ninh 2025",
+          "date": "2025-03-16",
+          "startTime": "04:00",
+          "note": "pre-race article: planned start times, 42km first at 4h00"
+        }
+      }
+    },
+    {
+      "site": "irace",
+      "role": "seller",
+      "url": "https://ticket.irace.vn/bac-ninh-legacy-marathon-2025",
+      "lastCheckedAt": "2026-12-25T07:07:09.000Z",
+      "lastChangedAt": "2026-12-25T07:07:09.000Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Dấu chân Miền Quan họ Bắc Ninh 2025",
+          "date": "2025-03-16",
+          "types": [
+            "road_run"
+          ],
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 360
+            },
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            }
+          ],
+          "prizes": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 1,
+              "amount": 15000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 2,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 3,
+              "amount": 7000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 1,
+              "amount": 15000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 2,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 3,
+              "amount": 7000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 1,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 2,
+              "amount": 7000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 3,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 1,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 2,
+              "amount": 7000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 3,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 1,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 3,
+              "amount": 1500000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 1,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 3,
+              "amount": 1500000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 1,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 2,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 3,
+              "amount": 1000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 1,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 2,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 3,
+              "amount": 1000000,
+              "currency": "VND"
+            }
+          ]
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T06:49:38.787Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

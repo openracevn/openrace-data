@@ -142,6 +142,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -150,6 +155,18 @@
   ],
   "links": [],
   "participants": null,
+  "weather": {
+    "date": "2024-11-15",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 27.1,
+    "temperatureMaxC": 30,
+    "humidityAvgPercent": 73,
+    "rainMm": 0.3,
+    "windMaxKmh": 10,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.1353582&longitude=104.0331886&start_date=2024-11-15&end_date=2024-11-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -202,6 +219,22 @@
       ],
       "reason": "Same event as the 2025 and 2026 IronKids Phú Quốc, so same series. City Phú Quốc (the ActiUp venue is Phú Quốc). https://irace.vn/su-kien/ironkids-viet-nam/ (iRace page for 'Giải IRONKIDS Việt Nam diễn ra vào ngày 16 tháng 11 năm 2024'): aquathlon and triathlon; ages 5-10 swim 75m + run 1km (+3km bike for triathlon), ages 11-15 double: 150m + 2km (+6km bike). Course meters are the sum of the legs; ages have no field and stay here (1075m/4075m are 5-10, 2150m/8150m are 11-15). That page dates the race 16/11/2024 while ActiUp says 15-16/11; the date is not changed.",
       "at": "2026-09-29T08:15:57.682Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-15",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 27.1,
+        "temperatureMaxC": 30,
+        "humidityAvgPercent": 73,
+        "rainMm": 0.3,
+        "windMaxKmh": 10,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.1353582&longitude=104.0331886&start_date=2024-11-15&end_date=2024-11-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
     }
   },
   "sources": [
@@ -231,5 +264,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-29T08:15:57.682Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

@@ -7,11 +7,37 @@
   ],
   "date": "2025-03-07",
   "endDate": "2025-03-09",
+  "mainDate": "2025-03-08",
   "seriesId": "brah-yang-trail-summit",
   "organizerId": "cong-ty-tnhh-dau-tu-thuong-mai-dich-vu-unique",
   "organizer": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "27km",
+      "meters": 27000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "35km",
+      "meters": 35000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "60km",
+      "meters": 60000,
+      "type": "trail_run",
+      "elevationGain": 3900
+    }
+  ],
   "location": {
     "venue": "Di Linh - Lâm Đồng - Việt Nam",
     "city": null
@@ -115,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +159,66 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 500,
+    "sourceUrl": "https://thethaovanhoa.vn/xac-dinh-2-nha-vo-dich-giai-chay-trail-khac-nghiet-20250311095618061.htm",
+    "quote": "Giải đấu chào đón hơn 500 VĐV",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "60km",
+      "division": "men",
+      "name": "Trần Văn Nghĩa",
+      "time": "8:56:32",
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/xac-dinh-2-nha-vo-dich-giai-chay-trail-khac-nghiet-20250311095618061.htm",
+      "quote": "Ở cự ly 60km nam, Trần Văn Nghĩa xuất sắc về nhất với thời gian 8 giờ 56 phút 32 giây"
+    },
+    {
+      "distance": "60km",
+      "division": "women",
+      "name": "Nguyễn Thị Bích Ngọc",
+      "time": "10:47:42",
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/xac-dinh-2-nha-vo-dich-giai-chay-trail-khac-nghiet-20250311095618061.htm",
+      "quote": "Nguyễn Thị Bích Ngọc với thành tích 10 giờ 47 phút 42 giây"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "60km",
+      "minutes": 1320,
+      "sourceUrl": "https://cellphones.com.vn/sforum/giai-chay-brah-yang-trail-summit-2025"
+    },
+    {
+      "distance": "35km",
+      "minutes": 750,
+      "sourceUrl": "https://cellphones.com.vn/sforum/giai-chay-brah-yang-trail-summit-2025"
+    },
+    {
+      "distance": "27km",
+      "minutes": 720,
+      "sourceUrl": "https://cellphones.com.vn/sforum/giai-chay-brah-yang-trail-summit-2025"
+    },
+    {
+      "distance": "10km",
+      "minutes": 450,
+      "sourceUrl": "https://cellphones.com.vn/sforum/giai-chay-brah-yang-trail-summit-2025"
+    }
+  ],
+  "weather": {
+    "date": "2025-03-08",
+    "fromHour": 21,
+    "toHour": 23,
+    "temperatureMinC": 19.1,
+    "temperatureMaxC": 20,
+    "humidityAvgPercent": 87,
+    "rainMm": 0,
+    "windMaxKmh": 8.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.5816524&longitude=108.076328&start_date=2025-03-08&end_date=2025-03-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +227,22 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:12:01.109Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-03-08",
+        "fromHour": 21,
+        "toHour": 23,
+        "temperatureMinC": 19.1,
+        "temperatureMaxC": 20,
+        "humidityAvgPercent": 87,
+        "rainMm": 0,
+        "windMaxKmh": 8.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.5816524&longitude=108.076328&start_date=2025-03-08&end_date=2025-03-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 21:00-23:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
     }
   },
   "sources": [
@@ -167,9 +274,120 @@
           "name": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE"
         }
       }
+    },
+    {
+      "site": "thethaovanhoa-vn",
+      "role": "reference",
+      "url": "https://thethaovanhoa.vn/xac-dinh-2-nha-vo-dich-giai-chay-trail-khac-nghiet-20250311095618061.htm",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "BRĂH YÀNG TRAIL SUMMIT 2025",
+          "date": "2025-03-07",
+          "endDate": "2025-03-09",
+          "edition": 1,
+          "participants": {
+            "count": 500,
+            "quote": "Giải đấu chào đón hơn 500 VĐV"
+          },
+          "winners": [
+            {
+              "distance": "60km",
+              "division": "men",
+              "name": "Trần Văn Nghĩa",
+              "time": "8:56:32",
+              "quote": "Ở cự ly 60km nam, Trần Văn Nghĩa xuất sắc về nhất với thời gian 8 giờ 56 phút 32 giây"
+            },
+            {
+              "distance": "60km",
+              "division": "women",
+              "name": "Nguyễn Thị Bích Ngọc",
+              "time": "10:47:42",
+              "quote": "Nguyễn Thị Bích Ngọc với thành tích 10 giờ 47 phút 42 giây"
+            }
+          ],
+          "note": "post-race report: first season, participants, 60km winners"
+        }
+      }
+    },
+    {
+      "site": "asiatrailmaster-com",
+      "role": "reference",
+      "url": "https://asiatrailmaster.com/news/2025/1/20/brah-yang-trail-summit-a-new-atm-candidate",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "BRĂH YÀNG TRAIL SUMMIT 2025",
+          "date": "2025-03-07",
+          "endDate": "2025-03-09",
+          "distances": [
+            "10km",
+            "27km",
+            "35km",
+            "60km"
+          ],
+          "courses": [
+            {
+              "distance": "10km",
+              "type": "trail_run"
+            },
+            {
+              "distance": "27km",
+              "type": "trail_run"
+            },
+            {
+              "distance": "35km",
+              "type": "trail_run"
+            },
+            {
+              "distance": "60km",
+              "type": "trail_run",
+              "elevationGain": 3900
+            }
+          ],
+          "note": "Asia Trail Master preview: courses, 60km elevation gain"
+        }
+      }
+    },
+    {
+      "site": "cellphones-com-vn",
+      "role": "reference",
+      "url": "https://cellphones.com.vn/sforum/giai-chay-brah-yang-trail-summit-2025",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "BRĂH YÀNG TRAIL SUMMIT 2025",
+          "date": "2025-03-07",
+          "endDate": "2025-03-09",
+          "mainDate": "2025-03-08",
+          "startTime": "21:00",
+          "cutoffs": [
+            {
+              "distance": "10km",
+              "minutes": 450
+            },
+            {
+              "distance": "27km",
+              "minutes": 720
+            },
+            {
+              "distance": "35km",
+              "minutes": 750
+            },
+            {
+              "distance": "60km",
+              "minutes": 1320
+            }
+          ],
+          "note": "pre-race schedule: start times and course closing times"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:12:01.109Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

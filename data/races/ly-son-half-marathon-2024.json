@@ -7,6 +7,7 @@
   ],
   "date": "2024-08-17",
   "endDate": "2024-08-18",
+  "mainDate": "2024-08-18",
   "seriesId": "ly-son-half-marathon",
   "organizerId": "cong-ty-co-phan-duong-chay-xanh",
   "organizer": "Ủy ban nhân dân Huyện Lý Sơn và Công Ty Cổ Phần Đường Chạy Xanh",
@@ -36,94 +37,94 @@
   ],
   "location": {
     "venue": "Huyện Đảo Lý Sơn, tỉnh Quảng Ngãi",
-    "city": null
+    "city": "Lý Sơn"
   },
   "geo": {
-    "lat": 14.9953739,
-    "lng": 108.691729,
+    "lat": 15.3809098,
+    "lng": 109.1174595,
     "source": "nominatim",
-    "precision": "province",
+    "precision": "venue",
     "current": {
       "province": "51",
-      "ward": null
+      "ward": "21548"
     },
     "legacy": null,
-    "access": "road",
+    "access": "flight_or_ferry",
     "fromPlaces": {
       "hcmc": {
-        "km": 516.9,
+        "km": 575.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "ha-noi": {
-        "km": 734.9,
+        "km": 716.4,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "da-nang": {
-        "km": 128.5,
+        "km": 121.7,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "nha-trang": {
-        "km": 311.3,
+        "km": 349.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "da-lat": {
-        "km": 340.8,
+        "km": 389.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "can-tho": {
-        "km": 635.3,
+        "km": 695.6,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "hai-phong": {
-        "km": 684.1,
+        "km": 659.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "hue": {
-        "km": 201.3,
+        "km": 202.8,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "vung-tau": {
-        "km": 545.6,
+        "km": 601.6,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "quy-nhon": {
-        "km": 147.1,
+        "km": 178.8,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 268.4,
+        "km": 323.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "sa-pa": {
-        "km": 962.6,
+        "km": 951.6,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "ha-long": {
-        "km": 683.9,
+        "km": 655.7,
         "minutes": null,
         "method": "straight_line",
         "near": false
@@ -266,10 +267,23 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
       "url": "https://ticket.irace.vn/ly-son-half-marathon-2024"
+    },
+    {
+      "site": "irace",
+      "url": "https://irace.vn/wp-content/uploads/2024/05/COT-ly-son-1.jpg"
+    },
+    {
+      "site": "irace",
+      "url": "https://irace.vn/wp-content/uploads/2024/05/lich-trinh-ly-son-marathon.jpg"
     },
     {
       "site": "actiup",
@@ -283,7 +297,97 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://quangngaitv.vn/giai-viet-da-ly-son-half-marathon-2024-1037552.html",
+    "quote": "Giải Việt dã Lý Sơn Half Marathon 2024 thu hút gần 2.000 vận động viên",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Lê Tấn Hi",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://quangngaitv.vn/giai-viet-da-ly-son-half-marathon-2024-1037552.html",
+      "quote": "Giải nhất Nam 21 km cho VĐV Lê Tấn Hi"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Huỳnh Thị Diễm",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://quangngaitv.vn/giai-viet-da-ly-son-half-marathon-2024-1037552.html",
+      "quote": "giải nhất nữ cự ly 21 km cho VĐV Huỳnh Thị Diễm"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Tống Nguyễn Gia Hưng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://quangngaitv.vn/giai-viet-da-ly-son-half-marathon-2024-1037552.html",
+      "quote": "Giải nhất Nam cự ly 10 km cho vận động viên Tống Nguyễn Gia Hưng"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Lê Thị Phượng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://quangngaitv.vn/giai-viet-da-ly-son-half-marathon-2024-1037552.html",
+      "quote": "Giải nhất Nữ cho vận động viên Lê Thị Phượng"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lê Đình Anh Tú",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://quangngaitv.vn/giai-viet-da-ly-son-half-marathon-2024-1037552.html",
+      "quote": "giải nhất Nam cự ly 05km cho vận động viên Lê Đình Anh Tú"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Nga",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://quangngaitv.vn/giai-viet-da-ly-son-half-marathon-2024-1037552.html",
+      "quote": "Giải nhất nữ cho vận động viên Nguyễn Thị Nga"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2024/05/COT-ly-son-1.jpg"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2024/05/COT-ly-son-1.jpg"
+    },
+    {
+      "distance": "5km",
+      "minutes": 60,
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2024/05/COT-ly-son-1.jpg"
+    }
+  ],
+  "weather": {
+    "date": "2024-08-18",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 28.8,
+    "temperatureMaxC": 29.1,
+    "humidityAvgPercent": 85,
+    "rainMm": 0,
+    "windMaxKmh": 26.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.3809098&longitude=109.1174595&start_date=2024-08-18&end_date=2024-08-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -328,6 +432,30 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Ủy ban nhân dân Huyện Lý Sơn và Công Ty Cổ Phần Đường Chạy Xanh\" packed several bodies into one entity; primary organizer cong-ty-co-phan-duong-chay-xanh, co-organizers ubnd-huyen-ly-son",
       "at": "2026-09-28T12:41:20.755Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Huyện Đảo Lý Sơn, tỉnh Quảng Ngãi",
+        "city": "Lý Sơn"
+      },
+      "reason": "city filled in: the venue text names Lý Sơn",
+      "at": "2026-12-25T07:25:08.140Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-08-18",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 28.8,
+        "temperatureMaxC": 29.1,
+        "humidityAvgPercent": 85,
+        "rainMm": 0,
+        "windMaxKmh": 26.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.3809098&longitude=109.1174595&start_date=2024-08-18&end_date=2024-08-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
     }
   },
   "sources": [
@@ -495,9 +623,110 @@
           "note": "iRace corroborates dates and confirms this is a road half-marathon event"
         }
       }
+    },
+    {
+      "site": "quangngaitv-vn",
+      "role": "reference",
+      "url": "https://quangngaitv.vn/giai-viet-da-ly-son-half-marathon-2024-1037552.html",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Lý Sơn Half Marathon 2024",
+          "date": "2024-08-17",
+          "participants": {
+            "count": 2000,
+            "quote": "Giải Việt dã Lý Sơn Half Marathon 2024 thu hút gần 2.000 vận động viên"
+          },
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lê Đình Anh Tú",
+              "quote": "giải nhất Nam cự ly 05km cho vận động viên Lê Đình Anh Tú"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Nga",
+              "quote": "Giải nhất nữ cho vận động viên Nguyễn Thị Nga"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Tống Nguyễn Gia Hưng",
+              "quote": "Giải nhất Nam cự ly 10 km cho vận động viên Tống Nguyễn Gia Hưng"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Lê Thị Phượng",
+              "quote": "Giải nhất Nữ cho vận động viên Lê Thị Phượng"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Lê Tấn Hi",
+              "quote": "Giải nhất Nam 21 km cho VĐV Lê Tấn Hi"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Huỳnh Thị Diễm",
+              "quote": "giải nhất nữ cự ly 21 km cho VĐV Huỳnh Thị Diễm"
+            }
+          ],
+          "note": "post-race report 2024"
+        }
+      }
+    },
+    {
+      "site": "irace",
+      "role": "seller",
+      "url": "https://irace.vn/wp-content/uploads/2024/05/COT-ly-son-1.jpg",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Lý Sơn Half Marathon 2024",
+          "date": "2024-08-17",
+          "cutoffs": [
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            },
+            {
+              "distance": "5km",
+              "minutes": 60
+            }
+          ],
+          "note": "cut-off image on the 2024 iRace ticket page"
+        }
+      }
+    },
+    {
+      "site": "irace",
+      "role": "seller",
+      "url": "https://irace.vn/wp-content/uploads/2024/05/lich-trinh-ly-son-marathon.jpg",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Lý Sơn Half Marathon 2024",
+          "date": "2024-08-17",
+          "startTime": "04:45",
+          "endDate": "2024-08-18",
+          "mainDate": "2024-08-18",
+          "note": "schedule image on the 2024 iRace ticket page"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.755Z"
+  "updatedAt": "2026-12-25T07:25:08.140Z"
 }

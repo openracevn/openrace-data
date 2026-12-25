@@ -1,0 +1,253 @@
+{
+  "id": "30279894-0323-4bd6-817d-1a6bdb5fa051",
+  "slug": "vietnam-festrival-2023",
+  "name": "Vietnam FesTRIval 2023",
+  "types": [
+    "triathlon"
+  ],
+  "date": "2023-03-10",
+  "endDate": "2023-03-12",
+  "mainDate": "2023-03-12",
+  "seriesId": "vietnam-festrival",
+  "organizerId": "cong-ty-tnhh-stop-and-sports",
+  "organizer": "CÔNG TY TNHH STOP AND SPORTS",
+  "edition": 1,
+  "courses": [
+    {
+      "label": "56.50",
+      "meters": 56500,
+      "type": "triathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "70.3",
+      "meters": 113000,
+      "type": "triathlon",
+      "elevationGain": null
+    }
+  ],
+  "location": {
+    "venue": "Bàu Trắng - Bình Thuận",
+    "city": null
+  },
+  "geo": {
+    "lat": 11.0679312,
+    "lng": 108.4163598,
+    "source": "nominatim",
+    "precision": "venue",
+    "current": {
+      "province": "68",
+      "ward": "23053"
+    },
+    "legacy": {
+      "province": "60",
+      "district": "596",
+      "ward": "23053"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 213.3,
+        "minutes": 163,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 1465.2,
+        "minutes": 1143,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 695.7,
+        "minutes": 541,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 202.1,
+        "minutes": 157,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 132.7,
+        "minutes": 117,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 378.8,
+        "minutes": 291,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 1499.4,
+        "minutes": 1170,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 793,
+        "minutes": 616,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 206.4,
+        "minutes": 171,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 408,
+        "minutes": 320,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 285.2,
+        "minutes": 258,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 1773.8,
+        "minutes": 1379,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 1549.1,
+        "minutes": 1203,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
+  "prices": [],
+  "currency": "VND",
+  "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
+  "registrations": [],
+  "links": [],
+  "participants": null,
+  "cutoffs": [
+    {
+      "distance": "70.3",
+      "minutes": 510,
+      "sourceUrl": "https://web.archive.org/web/2id_/https://stopandsports.com/viet-nam-festival-2023/thong-tin-giai"
+    },
+    {
+      "distance": "56.50",
+      "minutes": 255,
+      "sourceUrl": "https://web.archive.org/web/2id_/https://stopandsports.com/viet-nam-festival-2023/thong-tin-giai"
+    }
+  ],
+  "weather": {
+    "date": "2023-03-12",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 21.4,
+    "temperatureMaxC": 29.2,
+    "humidityAvgPercent": 63,
+    "rainMm": 0,
+    "windMaxKmh": 34.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0679312&longitude=108.4163598&start_date=2023-03-12&end_date=2023-03-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [],
+  "overrides": {
+    "seriesId": {
+      "value": "vietnam-festrival",
+      "reason": "organizer's 2023 race information page (Wayback): dates 10-12/3/2023, two distances, cut-off table",
+      "at": "2026-12-25T07:25:08.140Z"
+    },
+    "organizerId": {
+      "value": "cong-ty-tnhh-stop-and-sports",
+      "reason": "organizer's 2023 race information page (Wayback): dates 10-12/3/2023, two distances, cut-off table",
+      "at": "2026-12-25T07:25:08.140Z"
+    },
+    "edition": {
+      "value": 1,
+      "reason": "https://baotintuc.vn/the-thao/giai-dau-3-mon-phoi-hop-vietnam-festrival-binh-thuan-2024-20240324152707139.htm : 'Sau mùa giải lần đầu tiên vào năm 2023'; https://vietnamnews.vn/sports/1652411/vietnam-festrival-binh-thuan-to-take-place-on-march-22-24.html calls 2024 the second, after the inaugural season",
+      "at": "2026-12-25T07:25:08.140Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2023-03-12",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 21.4,
+        "temperatureMaxC": 29.2,
+        "humidityAvgPercent": 63,
+        "rainMm": 0,
+        "windMaxKmh": 34.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0679312&longitude=108.4163598&start_date=2023-03-12&end_date=2023-03-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T07:25:08.140Z"
+    }
+  },
+  "sources": [
+    {
+      "site": "stopandsports-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/2id_/https://stopandsports.com/viet-nam-festival-2023/thong-tin-giai",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "types": [
+            "triathlon"
+          ],
+          "venue": "Bàu Trắng - Bình Thuận",
+          "organizer": "CÔNG TY TNHH STOP AND SPORTS",
+          "name": "Vietnam FesTRIval 2023",
+          "date": "2023-03-10",
+          "endDate": "2023-03-12",
+          "distances": [
+            "70.3",
+            "56.50"
+          ],
+          "cutoffs": [
+            {
+              "distance": "70.3",
+              "minutes": 510
+            },
+            {
+              "distance": "56.50",
+              "minutes": 255
+            }
+          ],
+          "note": "organizer's 2023 race information page (Wayback): dates 10-12/3/2023, two distances, cut-off table"
+        }
+      }
+    },
+    {
+      "site": "onebike-vn",
+      "role": "reference",
+      "url": "https://onebike.vn/su-kien-vietnam-festrival-2023-duoc-to-chuc-tai-binh-thuan-tu-ngay-10-12-03-2023",
+      "lastCheckedAt": "2026-12-25T07:25:08.140Z",
+      "lastChangedAt": "2026-12-25T07:25:08.140Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam FesTRIval 2023",
+          "date": "2023-03-10",
+          "endDate": "2023-03-12",
+          "mainDate": "2023-03-12",
+          "note": "pre-race article states the race day, Sunday 12/03/2023"
+        }
+      }
+    }
+  ],
+  "confidence": "multi-sourced",
+  "createdAt": "2026-12-25T07:25:08.140Z",
+  "updatedAt": "2026-12-25T07:25:08.140Z"
+}
