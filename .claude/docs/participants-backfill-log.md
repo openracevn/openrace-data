@@ -261,3 +261,33 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 - ta-nang-ultra-trail-2025
 - tmg-hoi-an-heritage-half-marathon-2025
 - viet-nam-tri-factor-hcmc-triathlon-championship-2025
+
+## 2026-12-25: plan 034 batch 13
+
+8 of 20 past races that were held have a count. Not found:
+
+- aeon-ha-noi-ha-dong-aeon-ekiden-2025-june
+- aeon-hue-aeon-ekiden-2025-july
+- an-lao-trail-2025
+- aqua-warriors-quang-binh-2025
+- con-chim-half-marathon-2025
+- con-dao-run-challenge-2025
+- dak-lak-ultra-marathon-2025
+- mong-cai-half-marathon-2025
+- phu-dong-marathon-2025
+- revive-water-run-2025-danang
+- suunto-run
+- ta-nang-half-marathon-2025
+
+## 2026-12-25: plan 034 batch 14
+
+12 of 20 past races that were held have a count. Not found:
+
+- dogathon-vietnam
+- fleur-de-lys-bu-gia-map-jungle-path-2025
+- mau-son-mounts-paths-2025
+- sufferfest
+- tuong-ky-mountain-run-challenge
+- ultra-walk-ta-pao-da-mi-2024
+- vrun-2024
+- vung-tau-discovery-night-run-2024
