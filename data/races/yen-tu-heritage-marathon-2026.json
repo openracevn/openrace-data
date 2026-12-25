@@ -10,8 +10,8 @@
   "mainDate": "2026-11-29",
   "seriesId": "yen-tu-heritage-marathon",
   "organizerId": "great-race-solution",
-  "organizer": "Great Race Vietnam",
-  "edition": null,
+  "organizer": "Great Race Solution",
+  "edition": 3,
   "courses": [
     {
       "label": "5km",
@@ -30,16 +30,10 @@
       "meters": 21097,
       "type": "road_run",
       "elevationGain": 100
-    },
-    {
-      "label": "42km",
-      "meters": 42195,
-      "type": "road_run",
-      "elevationGain": 200
     }
   ],
   "location": {
-    "venue": "Di sản Văn hóa Thế giới Yên Tử, tỉnh Quảng Ninh",
+    "venue": "Yên Tử, Quảng Ninh",
     "city": "Quảng Ninh"
   },
   "geo": {
@@ -72,25 +66,25 @@
       },
       "da-nang": {
         "km": 816.8,
-        "minutes": 649,
+        "minutes": 647,
         "method": "road",
         "near": false
       },
       "nha-trang": {
         "km": 1320.6,
-        "minutes": 1036,
+        "minutes": 1034,
         "method": "road",
         "near": false
       },
       "da-lat": {
         "km": 1448,
-        "minutes": 1154,
+        "minutes": 1152,
         "method": "road",
         "near": false
       },
       "can-tho": {
         "km": 1650.2,
-        "minutes": 1281,
+        "minutes": 1280,
         "method": "road",
         "near": false
       },
@@ -102,31 +96,31 @@
       },
       "hue": {
         "km": 714.6,
-        "minutes": 566,
+        "minutes": 564,
         "method": "road",
         "near": false
       },
       "vung-tau": {
         "km": 1630.3,
-        "minutes": 1243,
+        "minutes": 1244,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
         "km": 1128.6,
-        "minutes": 876,
+        "minutes": 874,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
         "km": 1325.3,
-        "minutes": 1073,
+        "minutes": 1071,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 423.3,
-        "minutes": 332,
+        "km": 422.6,
+        "minutes": 333,
         "method": "road",
         "near": false
       },
@@ -935,9 +929,123 @@
       "foundOn": "ticket.irace.vn"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 3000,
+    "sourceUrl": "https://tienphong.vn/gan-3000-chan-chay-sai-buoc-giua-non-thieng-yen-tu-post1898548.tpo",
+    "quote": "Giải đấu thu hút gần 3.000 VĐV đến từ 12 quốc gia khác nhau.",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Vũ Trọng Long",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/quang-ninh-be-mac-giai-chay-yen-tu-heritage-marathon-2026-10445371.html",
+      "quote": "giải Nhất nam gọi tên vận động viên Vũ Trọng Long và giải Nhất nữ thuộc về vận động viên Vũ Thị Duyên."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Vũ Thị Duyên",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/quang-ninh-be-mac-giai-chay-yen-tu-heritage-marathon-2026-10445371.html",
+      "quote": "giải Nhất nam gọi tên vận động viên Vũ Trọng Long và giải Nhất nữ thuộc về vận động viên Vũ Thị Duyên."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Phạm Văn Ngọc",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/quang-ninh-be-mac-giai-chay-yen-tu-heritage-marathon-2026-10445371.html",
+      "quote": "Cự ly 10km ghi nhận chiến thắng của vận động viên Phạm Văn Ngọc (nam) và vận động viên Bùi Thị Nguyệt (nữ)."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Bùi Thị Nguyệt",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/quang-ninh-be-mac-giai-chay-yen-tu-heritage-marathon-2026-10445371.html",
+      "quote": "Cự ly 10km ghi nhận chiến thắng của vận động viên Phạm Văn Ngọc (nam) và vận động viên Bùi Thị Nguyệt (nữ)."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Hoàng Minh Vũ",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/quang-ninh-be-mac-giai-chay-yen-tu-heritage-marathon-2026-10445371.html",
+      "quote": "Ở cự ly 5km, giải Nhất thuộc về vận động viên Hoàng Minh Vũ (nam) và vận động viên Artemeva Mariia (nữ)."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Artemeva Mariia",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/quang-ninh-be-mac-giai-chay-yen-tu-heritage-marathon-2026-10445371.html",
+      "quote": "Ở cự ly 5km, giải Nhất thuộc về vận động viên Hoàng Minh Vũ (nam) và vận động viên Artemeva Mariia (nữ)."
+    }
+  ],
+  "weather": {
+    "date": "2026-11-29",
+    "fromHour": 6,
+    "toHour": 11,
+    "temperatureMinC": 17.5,
+    "temperatureMaxC": 25.6,
+    "humidityAvgPercent": 56,
+    "rainMm": 0,
+    "windMaxKmh": 11.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0420805&longitude=106.7178343&start_date=2026-11-29&end_date=2026-11-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": 20
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": 50
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": 100
+        }
+      ],
+      "reason": "42km was not run in 2026: race-day reports (tienphong.vn, baovanhoa.vn, daidoanket.vn, baophapluat.vn) state three distances 5km, 10km, 21km; elevation gains kept from the seller page. https://tienphong.vn/gan-3000-chan-chay-sai-buoc-giua-non-thieng-yen-tu-post1898548.tpo",
+      "at": "2026-12-25T08:01:37.537Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-11-29",
+        "fromHour": 6,
+        "toHour": 11,
+        "temperatureMinC": 17.5,
+        "temperatureMaxC": 25.6,
+        "humidityAvgPercent": 56,
+        "rainMm": 0,
+        "windMaxKmh": 11.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0420805&longitude=106.7178343&start_date=2026-11-29&end_date=2026-11-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 6:00-11:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -1777,9 +1885,81 @@
           "name": "Great Race Solution"
         }
       }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/gan-3000-chan-chay-sai-buoc-giua-non-thieng-yen-tu-post1898548.tpo",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Yên Tử Heritage Marathon 2026",
+          "date": "2026-11-29",
+          "edition": 3,
+          "startTime": "06:00",
+          "participants": {
+            "count": 3000,
+            "quote": "Giải đấu thu hút gần 3.000 VĐV đến từ 12 quốc gia khác nhau."
+          },
+          "note": "race-day report: third edition, turnout, start time"
+        }
+      }
+    },
+    {
+      "site": "daibieunhandan-vn",
+      "role": "reference",
+      "url": "https://daibieunhandan.vn/quang-ninh-be-mac-giai-chay-yen-tu-heritage-marathon-2026-10445371.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Yên Tử Heritage Marathon 2026",
+          "date": "2026-11-29",
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Hoàng Minh Vũ",
+              "quote": "Ở cự ly 5km, giải Nhất thuộc về vận động viên Hoàng Minh Vũ (nam) và vận động viên Artemeva Mariia (nữ)."
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Artemeva Mariia",
+              "quote": "Ở cự ly 5km, giải Nhất thuộc về vận động viên Hoàng Minh Vũ (nam) và vận động viên Artemeva Mariia (nữ)."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Phạm Văn Ngọc",
+              "quote": "Cự ly 10km ghi nhận chiến thắng của vận động viên Phạm Văn Ngọc (nam) và vận động viên Bùi Thị Nguyệt (nữ)."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Bùi Thị Nguyệt",
+              "quote": "Cự ly 10km ghi nhận chiến thắng của vận động viên Phạm Văn Ngọc (nam) và vận động viên Bùi Thị Nguyệt (nữ)."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Vũ Trọng Long",
+              "quote": "giải Nhất nam gọi tên vận động viên Vũ Trọng Long và giải Nhất nữ thuộc về vận động viên Vũ Thị Duyên."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Vũ Thị Duyên",
+              "quote": "giải Nhất nam gọi tên vận động viên Vũ Trọng Long và giải Nhất nữ thuộc về vận động viên Vũ Thị Duyên."
+            }
+          ],
+          "note": "closing ceremony report naming the winners"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

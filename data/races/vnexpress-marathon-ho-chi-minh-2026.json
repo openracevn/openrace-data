@@ -318,11 +318,96 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 13000,
+    "sourceUrl": "https://vnexpress.net/ket-qua-giai-chay-dem-tphcm-5053280.html",
+    "quote": "sự kiện thu hút 13.000 người tham gia",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Huỳnh Anh Khôi",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/ket-qua-giai-chay-dem-tphcm-5053280.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Nguyễn Thị Ngọc Lan",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/ket-qua-giai-chay-dem-tphcm-5053280.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Arthit Soda",
+      "time": "1:11:05",
+      "nationality": "Thailand",
+      "sourceUrl": "https://vnexpress.net/cuu-hc-vang-sea-games-nguoi-thai-vo-dich-21km-giai-chay-dem-5053481.html"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 1,
+      "amount": 15000000,
+      "currency": "VND",
+      "sourceUrl": "https://vietnamnews.vn/sports/1777835/vnexpress-midnight-marathon-draws-over-13-000-runners-in-hcm-city.html",
+      "quote": "the men’s and women’s 42km champions each receiving VNĐ15 million and additional gifts"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 1,
+      "amount": 15000000,
+      "currency": "VND",
+      "sourceUrl": "https://vietnamnews.vn/sports/1777835/vnexpress-midnight-marathon-draws-over-13-000-runners-in-hcm-city.html",
+      "quote": "the men’s and women’s 42km champions each receiving VNĐ15 million and additional gifts"
+    }
+  ],
+  "weather": {
+    "date": "2026-03-22",
+    "fromHour": 0,
+    "toHour": 5,
+    "temperatureMinC": 24.2,
+    "temperatureMaxC": 24.9,
+    "humidityAvgPercent": 85,
+    "rainMm": 0,
+    "windMaxKmh": 12.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8283337&longitude=106.761474&start_date=2026-03-22&end_date=2026-03-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "weather": {
+      "value": {
+        "date": "2026-03-22",
+        "fromHour": 0,
+        "toHour": 5,
+        "temperatureMinC": 24.2,
+        "temperatureMaxC": 24.9,
+        "humidityAvgPercent": 85,
+        "rainMm": 0,
+        "windMaxKmh": 12.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8283337&longitude=106.761474&start_date=2026-03-22&end_date=2026-03-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 0:00-5:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
+    }
+  },
   "sources": [
     {
       "site": "vnexpress-marathon",
@@ -543,9 +628,109 @@
           "note": "vnexpress.net news article states edition (mùa thứ tư), distances, and full super-early-bird/early-bird/regular/late price table for the 2026 race, none of which the official vm.vnexpress.net page carries yet"
         }
       }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/ket-qua-giai-chay-dem-tphcm-5053280.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Ho Chi Minh City Midnight 2026",
+          "date": "2026-03-22",
+          "participants": {
+            "count": 13000,
+            "quote": "sự kiện thu hút 13.000 người tham gia"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nguyễn Thị Ngọc Lan"
+            }
+          ],
+          "note": "race-day live report: 42km winners, 13,000 runners"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/cuu-hc-vang-sea-games-nguoi-thai-vo-dich-21km-giai-chay-dem-5053481.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Ho Chi Minh City Midnight 2026",
+          "date": "2026-03-22",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Arthit Soda",
+              "time": "1:11:05",
+              "nationality": "Thailand"
+            }
+          ],
+          "note": "winner feature, 21km men with time"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1777835/vnexpress-midnight-marathon-draws-over-13-000-runners-in-hcm-city.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Ho Chi Minh City Midnight 2026",
+          "date": "2026-03-22",
+          "prizes": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 1,
+              "amount": 15000000,
+              "currency": "VND",
+              "quote": "the men’s and women’s 42km champions each receiving VNĐ15 million and additional gifts"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 1,
+              "amount": 15000000,
+              "currency": "VND",
+              "quote": "the men’s and women’s 42km champions each receiving VNĐ15 million and additional gifts"
+            }
+          ],
+          "note": "race-eve article: 42km cash prize as announced"
+        }
+      }
+    },
+    {
+      "site": "htv-vn",
+      "role": "reference",
+      "url": "https://htv.vn/13000-runner-thap-sang-trung-tam-tp-ho-chi-minh-giua-dem-khuya-22226032211462418.htm",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Ho Chi Minh City Midnight 2026",
+          "date": "2026-03-22",
+          "startTime": "00:05",
+          "note": "post-race article: first start 0h05"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-25T04:11:49.673Z",
-  "updatedAt": "2026-10-15T20:33:57.116Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

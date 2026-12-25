@@ -7,6 +7,7 @@
   ],
   "date": "2024-03-03",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "vnexpress-marathon-ho-chi-minh",
   "organizerId": "vnexpress",
   "organizer": "VnExpress",
@@ -269,6 +270,11 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -325,6 +331,98 @@
       "url": "https://youtube.com/channel/UC6GLDKj2p99vl30YnNFVoDA",
       "kind": "other",
       "foundOn": "ticket.irace.vn"
+    }
+  ],
+  "participants": {
+    "count": 11000,
+    "sourceUrl": "https://vnexpress.net/runner-cosplay-co-phuc-chay-dem-tp-hcm-4717728.html",
+    "quote": "khởi tranh ngày 3/3, đón 11.000 runner",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Đặng Anh Quyết",
+      "time": "2:41:28",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1651288/quyet-keeps-his-promise-to-win-hcm-city-midnight-marathon.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "2:57:58",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1651288/quyet-keeps-his-promise-to-win-hcm-city-midnight-marathon.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Lê Hữu Lộc",
+      "time": "1:14:00",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1651288/quyet-keeps-his-promise-to-win-hcm-city-midnight-marathon.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Doãn Thị Oanh",
+      "time": "1:26:02",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1651288/quyet-keeps-his-promise-to-win-hcm-city-midnight-marathon.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyen Dang Khoa",
+      "time": "0:33:53",
+      "nationality": null,
+      "sourceUrl": "https://e.vnexpress.net/news/marathon/british-teacher-wins-5-km-distance-at-ho-chi-minh-city-midnight-race-4718245.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Tran Thi Hanh An",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://e.vnexpress.net/news/marathon/vpbank-vnexpress-marathon-hcmc-midnight-grants-40500-prizes-4718239.html"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Ly Toan Phat Di",
+      "time": "0:17:05",
+      "nationality": null,
+      "sourceUrl": "https://e.vnexpress.net/news/marathon/british-teacher-wins-5-km-distance-at-ho-chi-minh-city-midnight-race-4718245.html"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Fushia Emily Clayton",
+      "time": "0:20:41",
+      "nationality": "United Kingdom",
+      "sourceUrl": "https://e.vnexpress.net/news/marathon/british-teacher-wins-5-km-distance-at-ho-chi-minh-city-midnight-race-4718245.html"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 1,
+      "amount": 25000000,
+      "currency": "VND",
+      "sourceUrl": "https://e.vnexpress.net/news/marathon/vpbank-vnexpress-marathon-hcmc-midnight-grants-40500-prizes-4718239.html",
+      "quote": "each worth VND48.7 million ($1,971), including VND25 million in cash"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 1,
+      "amount": 25000000,
+      "currency": "VND",
+      "sourceUrl": "https://e.vnexpress.net/news/marathon/vpbank-vnexpress-marathon-hcmc-midnight-grants-40500-prizes-4718239.html",
+      "quote": "each worth VND48.7 million ($1,971), including VND25 million in cash"
     }
   ],
   "flags": [],
@@ -641,9 +739,142 @@
           "note": "Wayback snapshot (2024-01-21, during the Early Bird sale window) of the official race page, before the live page's price table was removed after the event; recovers full EB/Regular/Late tiers the live page no longer shows"
         }
       }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/runner-cosplay-co-phuc-chay-dem-tp-hcm-4717728.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank VnExpress Marathon Ho Chi Minh City Midnight 2024",
+          "date": "2024-03-03",
+          "participants": {
+            "count": 11000,
+            "quote": "khởi tranh ngày 3/3, đón 11.000 runner"
+          },
+          "note": "post-race article: 11,000 runners"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1651288/quyet-keeps-his-promise-to-win-hcm-city-midnight-marathon.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank VnExpress Marathon Ho Chi Minh City Midnight 2024",
+          "date": "2024-03-03",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Đặng Anh Quyết",
+              "time": "2:41:28"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "2:57:58"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Lê Hữu Lộc",
+              "time": "1:14:00"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Doãn Thị Oanh",
+              "time": "1:26:02"
+            }
+          ],
+          "note": "race recap: 42km and 21km winners with times"
+        }
+      }
+    },
+    {
+      "site": "e-vnexpress-net",
+      "role": "reference",
+      "url": "https://e.vnexpress.net/news/marathon/vpbank-vnexpress-marathon-hcmc-midnight-grants-40500-prizes-4718239.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank VnExpress Marathon Ho Chi Minh City Midnight 2024",
+          "date": "2024-03-03",
+          "startTime": "00:00",
+          "winners": [
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Tran Thi Hanh An"
+            }
+          ],
+          "prizes": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 1,
+              "amount": 25000000,
+              "currency": "VND",
+              "quote": "each worth VND48.7 million ($1,971), including VND25 million in cash"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 1,
+              "amount": 25000000,
+              "currency": "VND",
+              "quote": "each worth VND48.7 million ($1,971), including VND25 million in cash"
+            }
+          ],
+          "note": "prize ceremony: 10km women, 42km cash, start times"
+        }
+      }
+    },
+    {
+      "site": "e-vnexpress-net",
+      "role": "reference",
+      "url": "https://e.vnexpress.net/news/marathon/british-teacher-wins-5-km-distance-at-ho-chi-minh-city-midnight-race-4718245.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank VnExpress Marathon Ho Chi Minh City Midnight 2024",
+          "date": "2024-03-03",
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Fushia Emily Clayton",
+              "time": "0:20:41",
+              "nationality": "United Kingdom"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Ly Toan Phat Di",
+              "time": "0:17:05"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyen Dang Khoa",
+              "time": "0:33:53"
+            }
+          ],
+          "note": "short-distance winners with times"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-26T14:42:18.015Z",
-  "updatedAt": "2026-09-26T14:55:38.014Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

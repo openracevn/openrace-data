@@ -12,10 +12,35 @@
   "organizerId": "cong-ty-zaha-vietnam",
   "organizer": "Công ty Zaha Vietnam",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Quảng trường Vinhomes Royal Island, Vũ Yên, Hải Phòng",
-    "city": null
+    "city": "Hải Phòng"
   },
   "geo": {
     "lat": 20.87641,
@@ -134,7 +159,88 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 8200,
+    "sourceUrl": "https://vietnamnews.vn/sports/1781493/le-khoi-claim-titles-at-green-living-themed-marathon.html",
+    "quote": "more than 8,200 runners, including Deputy Prime Minister Lê Tiến Châu, filled the routes around Vũ Yên Island",
+    "confidence": "high"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Huỳnh Anh Khôi",
+      "time": "2:33:09",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1781493/le-khoi-claim-titles-at-green-living-themed-marathon.html",
+      "quote": "Phạm Thị Hồng Lệ and Huỳnh Anh Khôi dominated the Hải Phòng Legacy Marathon 2026"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "2:57:42",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1781493/le-khoi-claim-titles-at-green-living-themed-marathon.html",
+      "quote": "National champion Lệ crossed the finish line after 2:57.42."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Viết Vĩ Ly",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1781493/le-khoi-claim-titles-at-green-living-themed-marathon.html",
+      "quote": "In the 21km categories, Hoàng Viết Vĩ Ly and Đoàn Thu Hằng won the men's and women's top places."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Đoàn Thu Hằng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1781493/le-khoi-claim-titles-at-green-living-themed-marathon.html",
+      "quote": "In the 21km categories, Hoàng Viết Vĩ Ly and Đoàn Thu Hằng won the men's and women's top places."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Vũ Hải Toàn",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1781493/le-khoi-claim-titles-at-green-living-themed-marathon.html",
+      "quote": "Vũ Hải Toàn and Băng Thạch Long Trinh were winners of the men's and women's 10km races."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Băng Thạch Long Trinh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1781493/le-khoi-claim-titles-at-green-living-themed-marathon.html",
+      "quote": "Vũ Hải Toàn and Băng Thạch Long Trinh were winners of the men's and women's 10km races."
+    }
+  ],
+  "turnout": [
+    {
+      "distance": null,
+      "starters": null,
+      "finishers": 8000,
+      "sourceUrl": "https://tienphong.vn/hong-le-va-anh-khoi-vo-dich-giai-chay-hai-phong-legacy-marathon-2026-post1843986.tpo"
+    }
+  ],
+  "weather": {
+    "date": "2026-05-17",
+    "fromHour": 2,
+    "toHour": 7,
+    "temperatureMinC": 24.9,
+    "temperatureMaxC": 26.5,
+    "humidityAvgPercent": 97,
+    "rainMm": 9.1,
+    "windMaxKmh": 12.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.87641&longitude=106.715896&start_date=2026-05-17&end_date=2026-05-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -148,6 +254,30 @@
       "value": "hai-phong-legacy-marathon",
       "reason": "Same name and organizer (ZAHA Việt Nam) as the 2027 edition.",
       "at": "2026-12-07T04:37:00.263Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường Vinhomes Royal Island, Vũ Yên, Hải Phòng",
+        "city": "Hải Phòng"
+      },
+      "reason": "tienphong.vn and nhandan.vn place the race on Vũ Yên island, TP Hải Phòng; same point as before",
+      "at": "2026-12-25T08:01:37.537Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-05-17",
+        "fromHour": 2,
+        "toHour": 7,
+        "temperatureMinC": 24.9,
+        "temperatureMaxC": 26.5,
+        "humidityAvgPercent": 97,
+        "rainMm": 9.1,
+        "windMaxKmh": 12.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.87641&longitude=106.715896&start_date=2026-05-17&end_date=2026-05-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 2:00-7:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
     }
   },
   "sources": [
@@ -178,9 +308,126 @@
           "name": "Công ty Zaha Vietnam"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1781493/le-khoi-claim-titles-at-green-living-themed-marathon.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Hải Phòng - Dấu chân miền đất Cảng 2026",
+          "date": "2026-05-17",
+          "participants": {
+            "count": 8200,
+            "quote": "more than 8,200 runners, including Deputy Prime Minister Lê Tiến Châu, filled the routes around Vũ Yên Island"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi",
+              "time": "2:33:09",
+              "quote": "Phạm Thị Hồng Lệ and Huỳnh Anh Khôi dominated the Hải Phòng Legacy Marathon 2026"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "2:57:42",
+              "quote": "National champion Lệ crossed the finish line after 2:57.42."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Viết Vĩ Ly",
+              "quote": "In the 21km categories, Hoàng Viết Vĩ Ly and Đoàn Thu Hằng won the men's and women's top places."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "quote": "In the 21km categories, Hoàng Viết Vĩ Ly and Đoàn Thu Hằng won the men's and women's top places."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Vũ Hải Toàn",
+              "quote": "Vũ Hải Toàn and Băng Thạch Long Trinh were winners of the men's and women's 10km races."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Băng Thạch Long Trinh",
+              "quote": "Vũ Hải Toàn and Băng Thạch Long Trinh were winners of the men's and women's 10km races."
+            }
+          ],
+          "note": "Vietnam News post-race recap: winners, times, runners"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1781400/hai-phong-legacy-marathon-promotes-sport-activities-for-green-living.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Hải Phòng - Dấu chân miền đất Cảng 2026",
+          "date": "2026-05-17",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "note": "Vietnam News preview: the four race distances"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/nu-hoang-marathon-pham-thi-hong-le-tranh-tai-tai-hai-phong-legacy-marathon-2026-post1843391.tpo",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Hải Phòng - Dấu chân miền đất Cảng 2026",
+          "date": "2026-05-17",
+          "participants": {
+            "count": 8280,
+            "quote": "\"Hải Phòng Legacy Marathon 2026\" đã ghi nhận 8.280 VĐV đăng ký tham dự"
+          },
+          "startTime": "02:30",
+          "note": "Tiền Phong preview: registrations by the ticket system, start time"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/hong-le-va-anh-khoi-vo-dich-giai-chay-hai-phong-legacy-marathon-2026-post1843986.tpo",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Hải Phòng - Dấu chân miền đất Cảng 2026",
+          "date": "2026-05-17",
+          "turnout": [
+            {
+              "distance": null,
+              "finishers": 8000
+            }
+          ],
+          "note": "Tiền Phong recap: organizer says over 8,000 runners finished"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:00:09.401Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

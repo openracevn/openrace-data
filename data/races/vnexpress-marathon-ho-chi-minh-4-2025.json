@@ -7,6 +7,7 @@
   ],
   "date": "2025-02-23",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "vnexpress-marathon-ho-chi-minh",
   "organizerId": "vnexpress",
   "organizer": "VnExpress",
@@ -38,97 +39,101 @@
     }
   ],
   "location": {
-    "venue": null,
+    "venue": "Công viên Tao Đàn",
     "city": "Hồ Chí Minh"
   },
   "geo": {
-    "lat": 10.7737261,
-    "lng": 106.7166008,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 10.774521,
+    "lng": 106.692804,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "79",
-      "ward": null
+      "ward": "26743"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "79",
+      "district": "760",
+      "ward": "26743"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 0.7,
+        "minutes": 1,
+        "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1144,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1494.9,
+        "minutes": 1137,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 610.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 861.6,
+        "minutes": 654,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 315.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 409.8,
+        "minutes": 313,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 228.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 297.8,
+        "minutes": 228,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 130.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 171,
+        "minutes": 137,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1119.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1522.1,
+        "minutes": 1167,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 639.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 944.9,
+        "minutes": 730,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 62.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 97.2,
+        "minutes": 92,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 430.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 598.1,
+        "minutes": 481,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 254.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 357.6,
+        "minutes": 266,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1321.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1833,
+        "minutes": 1372,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1132.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1578.7,
+        "minutes": 1199,
+        "method": "road",
         "near": false
       }
     }
@@ -313,6 +318,11 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -376,8 +386,110 @@
       "foundOn": "ticket.irace.vn"
     }
   ],
+  "participants": {
+    "count": 12000,
+    "sourceUrl": "https://vnexpress.net/vdv-ethiopia-hong-le-vo-dich-giai-chay-dem-tp-hcm-mua-thu-3-4852805-tong-thuat.html",
+    "quote": "Giải cũng ghi nhận kỷ lục 12.000 VĐV tham gia",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Wendwesen Damte",
+      "time": "2:32:34",
+      "nationality": "Ethiopia",
+      "sourceUrl": "https://vnexpress.net/nong-dan-ethiopia-vo-dich-ngay-lan-dau-chay-marathon-o-viet-nam-4852870.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "2:58:16",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1692762/ethiopian-farmer-damte-wins-le-defends-title-at-hcm-city-midnight.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Lý Nhân Tín",
+      "time": "1:15:41",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/ly-nhan-tin-hoan-tat-hat-trick-vo-dich-21km-tai-vnexpress-marathon-4853210.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lê Thị Hà",
+      "time": "1:27:41",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/ly-nhan-tin-hoan-tat-hat-trick-vo-dich-21km-tai-vnexpress-marathon-4853210.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Văn Lợi",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/runner-ngoai-thong-tri-5-va-10km-giai-chay-dem-tp-hcm-4852863.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Premkamon Wongvichai",
+      "time": "0:39:40",
+      "nationality": "Thailand",
+      "sourceUrl": "https://vietnamnews.vn/sports/1692762/ethiopian-farmer-damte-wins-le-defends-title-at-hcm-city-midnight.html"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lý Toàn Phát Dĩ",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/runner-ngoai-thong-tri-5-va-10km-giai-chay-dem-tp-hcm-4852863.html",
+      "quote": "Lý Toàn Phát Dĩ, vận động viên đến từ CLB Đồng Nai về nhất"
+    }
+  ],
+  "weather": {
+    "date": "2025-02-23",
+    "fromHour": 0,
+    "toHour": 5,
+    "temperatureMinC": 24.7,
+    "temperatureMaxC": 26.2,
+    "humidityAvgPercent": 89,
+    "rainMm": 0,
+    "windMaxKmh": 4.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.774521&longitude=106.692804&start_date=2025-02-23&end_date=2025-02-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "location": {
+      "value": {
+        "venue": "Công viên Tao Đàn",
+        "city": "Hồ Chí Minh"
+      },
+      "reason": "start at Tao Dan Park: https://vnexpress.net/binh-duong-running-club-ap-dao-o-giai-chay-dem-tp-hcm-4852672.html (\"10km xuất phát đầu tiên, từ công viên Tao Đàn\")",
+      "at": "2026-12-25T08:01:37.537Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-02-23",
+        "fromHour": 0,
+        "toHour": 5,
+        "temperatureMinC": 24.7,
+        "temperatureMaxC": 26.2,
+        "humidityAvgPercent": 89,
+        "rainMm": 0,
+        "windMaxKmh": 4.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.774521&longitude=106.692804&start_date=2025-02-23&end_date=2025-02-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 0:00-5:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
+    }
+  },
   "sources": [
     {
       "site": "vnexpress-marathon",
@@ -722,9 +834,149 @@
           "note": "Wayback snapshot (2025-02-07, during the Late sale window) of the official race page, before the live page's price table was removed after the event; recovers full SEB/EB/Regular/Late tiers the live page no longer shows"
         }
       }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/vdv-ethiopia-hong-le-vo-dich-giai-chay-dem-tp-hcm-mua-thu-3-4852805-tong-thuat.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank VnExpress Marathon Ho Chi Minh City Midnight 2025",
+          "date": "2025-02-23",
+          "participants": {
+            "count": 12000,
+            "quote": "Giải cũng ghi nhận kỷ lục 12.000 VĐV tham gia"
+          },
+          "note": "race-day report: record 12,000 runners"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/nong-dan-ethiopia-vo-dich-ngay-lan-dau-chay-marathon-o-viet-nam-4852870.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank VnExpress Marathon Ho Chi Minh City Midnight 2025",
+          "date": "2025-02-23",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Wendwesen Damte",
+              "time": "2:32:34",
+              "nationality": "Ethiopia"
+            }
+          ],
+          "note": "winner feature, 42km men with time"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/ly-nhan-tin-hoan-tat-hat-trick-vo-dich-21km-tai-vnexpress-marathon-4853210.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank VnExpress Marathon Ho Chi Minh City Midnight 2025",
+          "date": "2025-02-23",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Lý Nhân Tín",
+              "time": "1:15:41"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lê Thị Hà",
+              "time": "1:27:41"
+            }
+          ],
+          "note": "winner feature, 21km men and women with times"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/runner-ngoai-thong-tri-5-va-10km-giai-chay-dem-tp-hcm-4852863.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank VnExpress Marathon Ho Chi Minh City Midnight 2025",
+          "date": "2025-02-23",
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lý Toàn Phát Dĩ",
+              "quote": "Lý Toàn Phát Dĩ, vận động viên đến từ CLB Đồng Nai về nhất"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Văn Lợi"
+            }
+          ],
+          "note": "winner feature, 5km and 10km; 5km women left out (age 16)"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1692762/ethiopian-farmer-damte-wins-le-defends-title-at-hcm-city-midnight.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank VnExpress Marathon Ho Chi Minh City Midnight 2025",
+          "date": "2025-02-23",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "2:58:16"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Premkamon Wongvichai",
+              "time": "0:39:40",
+              "nationality": "Thailand"
+            }
+          ],
+          "note": "recap: 42km and 10km women with times"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/binh-duong-running-club-ap-dao-o-giai-chay-dem-tp-hcm-4852672.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank VnExpress Marathon Ho Chi Minh City Midnight 2025",
+          "date": "2025-02-23",
+          "startTime": "00:05",
+          "note": "preview with the start schedule of race night"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-26T14:42:18.015Z",
-  "updatedAt": "2026-09-26T14:56:53.451Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

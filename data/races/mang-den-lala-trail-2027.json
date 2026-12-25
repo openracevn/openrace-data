@@ -11,7 +11,7 @@
   "seriesId": "mang-den-lala-trail",
   "organizerId": "blm",
   "organizer": "Be Love Mountain",
-  "edition": 1,
+  "edition": null,
   "courses": [
     {
       "label": "5km",
@@ -39,7 +39,7 @@
     }
   ],
   "location": {
-    "venue": "Măng Đen",
+    "venue": "Măng Đen, Quảng Ngãi",
     "city": "Quảng Ngãi"
   },
   "geo": {
@@ -606,7 +606,13 @@
   ],
   "participants": null,
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "edition": {
+      "value": null,
+      "reason": "the 2026 race was held (UTMB: its 1st), so 2027 is not the 1st as the ticket page says; no page states its number",
+      "at": "2026-12-25T08:01:37.537Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -1317,5 +1323,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-10-12T17:48:31.011Z",
-  "updatedAt": "2026-12-20T21:11:00.843Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

@@ -12,7 +12,32 @@
   "organizerId": "vnexpress",
   "organizer": "VnExpress",
   "edition": 1,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Quảng trường Nguyễn Tất Thành, thành phố Quy Nhơn, tỉnh Bình Định",
     "city": "Quy Nhơn"
@@ -116,9 +141,91 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://e.vnexpress.net/news/sports/vnexpress-marathon-ends-in-big-wins-and-grins-3935850.html",
+    "quote": "5,000 people joined the event in Quy Nhon",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Lê Quang Hòa",
+      "time": "2:41:57",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/runner-chia-se-ve-vnexpress-marathon-3936018.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "2:52:41",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/10-nha-vo-dich-cac-mua-vnexpress-marathon-quy-nhon-4757913.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Đỗ Quốc Luật",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/10-nha-vo-dich-cac-mua-vnexpress-marathon-quy-nhon-4757913.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Huệ",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/10-nha-vo-dich-cac-mua-vnexpress-marathon-quy-nhon-4757913.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lê Trung Đức",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/runner-chia-se-ve-vnexpress-marathon-3936018.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": "0:37:52",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/runner-chia-se-ve-vnexpress-marathon-3936018.html"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 1,
+      "amount": 75000000,
+      "currency": "VND",
+      "sourceUrl": "https://vnexpress.net/runner-chia-se-ve-vnexpress-marathon-3936018.html"
+    }
+  ],
+  "weather": {
+    "date": "2019-06-09",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 27.9,
+    "temperatureMaxC": 31.9,
+    "humidityAvgPercent": 73,
+    "rainMm": 0,
+    "windMaxKmh": 11.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=13.7701048&longitude=109.2324201&start_date=2019-06-09&end_date=2019-06-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "location": {
@@ -128,6 +235,22 @@
       },
       "reason": "Wayback snapshot 20191213022320 of vm.vnexpress.net/quy-nhon-2019: race-kit/expo venue named on the (JS-rendered, now empty) route info tab; course ran along Xuân Diệu coastal road over Thị Nại and Nhơn Hội bridges per the same snapshot",
       "at": "2026-09-26T14:16:29.004Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2019-06-09",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 27.9,
+        "temperatureMaxC": 31.9,
+        "humidityAvgPercent": 73,
+        "rainMm": 0,
+        "windMaxKmh": 11.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=13.7701048&longitude=109.2324201&start_date=2019-06-09&end_date=2019-06-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
     }
   },
   "sources": [
@@ -192,9 +315,122 @@
           "note": "Wayback snapshot of the live page while its route-info tab still had content; live page's JS-rendered tabs are now empty. States race-kit/expo venue and describes the course"
         }
       }
+    },
+    {
+      "site": "e-vnexpress-net",
+      "role": "reference",
+      "url": "https://e.vnexpress.net/news/sports/vnexpress-marathon-ends-in-big-wins-and-grins-3935850.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Luminous Quy Nhơn 2019",
+          "date": "2019-06-09",
+          "participants": {
+            "count": 5000,
+            "quote": "5,000 people joined the event in Quy Nhon"
+          },
+          "startTime": "04:00",
+          "note": "race-day recap: field size, 4 a.m. 42km start"
+        }
+      }
+    },
+    {
+      "site": "e-vnexpress-net",
+      "role": "reference",
+      "url": "https://e.vnexpress.net/news/sports/vnexpress-marathon-attracts-more-than-5-000-participants-3924593.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Luminous Quy Nhơn 2019",
+          "date": "2019-06-09",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "note": "distances offered (the recap confirms the race was held)"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/runner-chia-se-ve-vnexpress-marathon-3936018.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Luminous Quy Nhơn 2019",
+          "date": "2019-06-09",
+          "winners": [
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "time": "0:37:52"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lê Trung Đức"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Lê Quang Hòa",
+              "time": "2:41:57"
+            }
+          ],
+          "prizes": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 1,
+              "amount": 75000000,
+              "currency": "VND"
+            }
+          ],
+          "note": "post-race article with champions, times and the 42km prize"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/10-nha-vo-dich-cac-mua-vnexpress-marathon-quy-nhon-4757913.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Luminous Quy Nhơn 2019",
+          "date": "2019-06-09",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "2:52:41"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Đỗ Quốc Luật"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Huệ"
+            }
+          ],
+          "note": "VnExpress list of past Quy Nhon champions"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-26T13:55:17.963Z",
-  "updatedAt": "2026-09-28T13:58:50.138Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

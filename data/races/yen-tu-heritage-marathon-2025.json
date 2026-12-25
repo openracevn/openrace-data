@@ -7,6 +7,7 @@
   ],
   "date": "2025-11-15",
   "endDate": "2025-11-16",
+  "mainDate": "2025-11-16",
   "seriesId": "yen-tu-heritage-marathon",
   "organizerId": "great-race-vietnam",
   "organizer": "UBND PHƯỜNG YÊN TỬ - HỘI NHÀ BÁO TỈNH QUẢNG NINH - GREAT RACE VIETNAM",
@@ -14,8 +15,33 @@
     "ubnd-phuong-yen-tu",
     "hoi-nha-bao-tinh-quang-ninh"
   ],
-  "edition": null,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Yên Tử, Quảng Ninh",
     "city": null
@@ -119,6 +145,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -132,7 +163,53 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 3000,
+    "sourceUrl": "https://baoquangninh.vn/giai-chay-yen-tu-heritage-marathon-2025-thu-hut-hon-3-000-van-dong-vien-tham-gia-post3384714.html",
+    "quote": "thu hút hơn 3.000 vận động viên chuyên nghiệp và phong trào",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Nguyễn Văn Hồng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://songtre.com.vn/hang-nghin-van-dong-vien-hoa-minh-vao-duong-chay-di-san-tai-yen-tu-p32224.html",
+      "quote": "Anh Nguyễn Văn Hồng - Nhà vô địch cự ly 42km nam năm nay"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Lê Minh Tuân",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://songtre.com.vn/hang-nghin-van-dong-vien-hoa-minh-vao-duong-chay-di-san-tai-yen-tu-p32224.html",
+      "quote": "Chị Lê Minh Tuân - Nhà vô địch cự ly 42km nữ năm nay"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Phạm Thị Bạn",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baoquangninh.vn/giai-chay-yen-tu-heritage-marathon-2025-thu-hut-hon-3-000-van-dong-vien-tham-gia-post3384714.html",
+      "quote": "Phạm Thị Bạn, nhà vô địch cự ly 5km nữ về đích."
+    }
+  ],
+  "weather": {
+    "date": "2025-11-16",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 22.1,
+    "temperatureMaxC": 24.1,
+    "humidityAvgPercent": 74,
+    "rainMm": 0,
+    "windMaxKmh": 10.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0420805&longitude=106.7178343&start_date=2025-11-16&end_date=2025-11-16&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -154,6 +231,27 @@
       ],
       "reason": "organizer cleanup (plan 013): \"UBND PHƯỜNG YÊN TỬ - HỘI NHÀ BÁO TỈNH QUẢNG NINH - GREAT RACE VIETNAM\" packed several bodies into one entity; primary organizer great-race-vietnam, co-organizers ubnd-phuong-yen-tu, hoi-nha-bao-tinh-quang-ninh",
       "at": "2026-09-28T12:41:20.890Z"
+    },
+    "mainDate": {
+      "value": "2025-11-16",
+      "reason": "race-day report: opened and raced on 16/11 (event dates 15-16/11). https://baoquangninh.vn/giai-chay-yen-tu-heritage-marathon-2025-thu-hut-hon-3-000-van-dong-vien-tham-gia-post3384714.html",
+      "at": "2026-12-25T08:01:37.537Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-11-16",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 22.1,
+        "temperatureMaxC": 24.1,
+        "humidityAvgPercent": 74,
+        "rainMm": 0,
+        "windMaxKmh": 10.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0420805&longitude=106.7178343&start_date=2025-11-16&end_date=2025-11-16&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
     }
   },
   "sources": [
@@ -185,9 +283,88 @@
           "name": "UBND PHƯỜNG YÊN TỬ - HỘI NHÀ BÁO TỈNH QUẢNG NINH - GREAT RACE VIETNAM"
         }
       }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/hon-3000-van-dong-vien-cham-vung-di-san-post1796716.tpo",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Yên Tử Heritage Marathon 2025 - Giải chạy Yên Tử \"Chạm vào vùng di sản\" 2025",
+          "date": "2025-11-16",
+          "types": [
+            "road_run"
+          ],
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "edition": 2,
+          "note": "race-day report: second edition, four distances"
+        }
+      }
+    },
+    {
+      "site": "baoquangninh-vn",
+      "role": "reference",
+      "url": "https://baoquangninh.vn/giai-chay-yen-tu-heritage-marathon-2025-thu-hut-hon-3-000-van-dong-vien-tham-gia-post3384714.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Yên Tử Heritage Marathon 2025 - Giải chạy Yên Tử \"Chạm vào vùng di sản\" 2025",
+          "date": "2025-11-16",
+          "mainDate": "2025-11-16",
+          "participants": {
+            "count": 3000,
+            "quote": "thu hút hơn 3.000 vận động viên chuyên nghiệp và phong trào"
+          },
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Phạm Thị Bạn",
+              "quote": "Phạm Thị Bạn, nhà vô địch cự ly 5km nữ về đích."
+            }
+          ],
+          "note": "race-day report 16/11: turnout and 5km women winner"
+        }
+      }
+    },
+    {
+      "site": "songtre-com-vn",
+      "role": "reference",
+      "url": "https://songtre.com.vn/hang-nghin-van-dong-vien-hoa-minh-vao-duong-chay-di-san-tai-yen-tu-p32224.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Yên Tử Heritage Marathon 2025 - Giải chạy Yên Tử \"Chạm vào vùng di sản\" 2025",
+          "date": "2025-11-16",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Nguyễn Văn Hồng",
+              "quote": "Anh Nguyễn Văn Hồng - Nhà vô địch cự ly 42km nam năm nay"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lê Minh Tuân",
+              "quote": "Chị Lê Minh Tuân - Nhà vô địch cự ly 42km nữ năm nay"
+            }
+          ],
+          "note": "post-race report naming the 42km champions"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.890Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

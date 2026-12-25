@@ -10,7 +10,7 @@
   "mainDate": "2026-11-08",
   "seriesId": "standard-chartered-hanoi-marathon-heritage-race",
   "organizerId": "cong-ty-dha-viet-nam",
-  "organizer": "DHA Vietnam | Ban tổ chức sự kiện",
+  "organizer": "DHA Vietnam",
   "edition": 3,
   "courses": [
     {
@@ -39,97 +39,101 @@
     }
   ],
   "location": {
-    "venue": "Hà Nội, Việt Nam",
+    "venue": "Công viên Thống Nhất, Hà Nội",
     "city": "Hà Nội"
   },
   "geo": {
-    "lat": 21.0283334,
-    "lng": 105.854041,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 21.012328,
+    "lng": 105.843789,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "01",
-      "ward": null
+      "ward": "00256"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "01",
+      "district": "007",
+      "ward": "00256"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1144,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1492.8,
+        "minutes": 1139,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 0.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 2.1,
+        "minutes": 3,
+        "method": "road",
         "near": true
       },
       "da-nang": {
-        "km": 606.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 771.6,
+        "minutes": 627,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1040.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1274.1,
+        "minutes": 1017,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1047.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1387.5,
+        "minutes": 1137,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1222.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1604.1,
+        "minutes": 1261,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 89,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 116.7,
+        "minutes": 87,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 539.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 669.3,
+        "minutes": 542,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1195.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1583.7,
+        "minutes": 1222,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 882,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1081.7,
+        "minutes": 854,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 958.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1280.1,
+        "minutes": 1051,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 253.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 314.5,
+        "minutes": 259,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 127.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 161.3,
+        "minutes": 117,
+        "method": "road",
         "near": false
       }
     }
@@ -371,6 +375,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -444,6 +453,114 @@
     }
   ],
   "participants": null,
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "2:30:13",
+      "nationality": null,
+      "sourceUrl": "https://thitruongtaichinhtiente.vn/gan-2-500-van-dong-vien-quoc-te-den-tu-gan-70-quoc-gia-tham-gia-giai-standard-chartered-marathon-di-san-ha-noi-2026-86883.html",
+      "quote": "Cự ly 42 km: Giải Nhất nữ thuộc về VĐV Agnes Katunge Mutune với thời gian 02:48:20; Giải Nhất nam thuộc về VĐV Hoàng Nguyên Thanh với thời gian 02:30:13."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Agnes Katunge Mutune",
+      "time": "2:48:20",
+      "nationality": "Kenya",
+      "sourceUrl": "https://thitruongtaichinhtiente.vn/gan-2-500-van-dong-vien-quoc-te-den-tu-gan-70-quoc-gia-tham-gia-giai-standard-chartered-marathon-di-san-ha-noi-2026-86883.html",
+      "quote": "Cự ly 42 km: Giải Nhất nữ thuộc về VĐV Agnes Katunge Mutune với thời gian 02:48:20; Giải Nhất nam thuộc về VĐV Hoàng Nguyên Thanh với thời gian 02:30:13."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Trung Cường",
+      "time": "1:11:04",
+      "nationality": null,
+      "sourceUrl": "https://thitruongtaichinhtiente.vn/gan-2-500-van-dong-vien-quoc-te-den-tu-gan-70-quoc-gia-tham-gia-giai-standard-chartered-marathon-di-san-ha-noi-2026-86883.html",
+      "quote": "Cự ly 21 km: Giải Nhất nữ thuộc về VĐV Đoàn Thu Hằng với thời gian 01:24:26; Giải Nhất nam thuộc về VĐV Nguyễn Trung Cường với thời gian 01:11:04."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Đoàn Thu Hằng",
+      "time": "1:24:26",
+      "nationality": null,
+      "sourceUrl": "https://thitruongtaichinhtiente.vn/gan-2-500-van-dong-vien-quoc-te-den-tu-gan-70-quoc-gia-tham-gia-giai-standard-chartered-marathon-di-san-ha-noi-2026-86883.html",
+      "quote": "Cự ly 21 km: Giải Nhất nữ thuộc về VĐV Đoàn Thu Hằng với thời gian 01:24:26; Giải Nhất nam thuộc về VĐV Nguyễn Trung Cường với thời gian 01:11:04."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Hoàng Thịnh",
+      "time": "0:33:08",
+      "nationality": null,
+      "sourceUrl": "https://thitruongtaichinhtiente.vn/gan-2-500-van-dong-vien-quoc-te-den-tu-gan-70-quoc-gia-tham-gia-giai-standard-chartered-marathon-di-san-ha-noi-2026-86883.html",
+      "quote": "Cự ly 10 km: Giải Nhất nữ thuộc về VĐV Ly Ngọc Hà với thời gian 00:41:01; Giải Nhất nam thuộc về Nguyễn Hoàng Thịnh với thời gian 00:33:08."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Ly Ngọc Hà",
+      "time": "0:41:01",
+      "nationality": null,
+      "sourceUrl": "https://thitruongtaichinhtiente.vn/gan-2-500-van-dong-vien-quoc-te-den-tu-gan-70-quoc-gia-tham-gia-giai-standard-chartered-marathon-di-san-ha-noi-2026-86883.html",
+      "quote": "Cự ly 10 km: Giải Nhất nữ thuộc về VĐV Ly Ngọc Hà với thời gian 00:41:01; Giải Nhất nam thuộc về Nguyễn Hoàng Thịnh với thời gian 00:33:08."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Đồng Minh Hải",
+      "time": "0:17:22",
+      "nationality": null,
+      "sourceUrl": "https://thitruongtaichinhtiente.vn/gan-2-500-van-dong-vien-quoc-te-den-tu-gan-70-quoc-gia-tham-gia-giai-standard-chartered-marathon-di-san-ha-noi-2026-86883.html",
+      "quote": "Cự ly 5 km: Giải Nhất nữ thuộc về VĐV Giàng Thị Lan với thời gian 00:20:16; Giải Nhất nam thuộc về VĐV Đồng Minh Hải với thời gian 00:17:22."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Giàng Thị Lan",
+      "time": "0:20:16",
+      "nationality": null,
+      "sourceUrl": "https://thitruongtaichinhtiente.vn/gan-2-500-van-dong-vien-quoc-te-den-tu-gan-70-quoc-gia-tham-gia-giai-standard-chartered-marathon-di-san-ha-noi-2026-86883.html",
+      "quote": "Cự ly 5 km: Giải Nhất nữ thuộc về VĐV Giàng Thị Lan với thời gian 00:20:16; Giải Nhất nam thuộc về VĐV Đồng Minh Hải với thời gian 00:17:22."
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 360,
+      "sourceUrl": "https://hanoi-marathon.com/thong-tin-race-day-standard-chartered-marathon-di-san-ha-noi-2026-diem-xuat-phat-ve-dich-va-thoi-gian-cut-off"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://hanoi-marathon.com/thong-tin-race-day-standard-chartered-marathon-di-san-ha-noi-2026-diem-xuat-phat-ve-dich-va-thoi-gian-cut-off"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://hanoi-marathon.com/thong-tin-race-day-standard-chartered-marathon-di-san-ha-noi-2026-diem-xuat-phat-ve-dich-va-thoi-gian-cut-off"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://hanoi-marathon.com/thong-tin-race-day-standard-chartered-marathon-di-san-ha-noi-2026-diem-xuat-phat-ve-dich-va-thoi-gian-cut-off"
+    }
+  ],
+  "weather": {
+    "date": "2026-11-08",
+    "fromHour": 1,
+    "toHour": 6,
+    "temperatureMinC": 22.2,
+    "temperatureMaxC": 22.8,
+    "humidityAvgPercent": 97,
+    "rainMm": 6.3,
+    "windMaxKmh": 10.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.012328&longitude=105.843789&start_date=2026-11-08&end_date=2026-11-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
@@ -478,11 +595,27 @@
     },
     "location": {
       "value": {
-        "venue": "Hà Nội, Việt Nam",
+        "venue": "Công viên Thống Nhất, Hà Nội",
         "city": "Hà Nội"
       },
-      "reason": "Organizer site hanoi-marathon.com (Dân Trí reprint 'cong-bo-giai-chay-standard-chartered-marathon-di-san-ha-noi-2026') says 2026 is 'mùa giải lần thứ ba'; edition 10 was misread from 'thành viên thứ 10 trong chuỗi giải Standard Chartered Marathon'. The ActiUp participants quote 'hơn 10.000 người đăng ký thi đấu' describes the 2023 edition, not 2026 (2026's 18.000 is a target), so participants unknown. City Hà Nội: organizer site, event area at Công viên Thống Nhất, Hà Nội.",
-      "at": "2026-10-13T02:12:57.272Z"
+      "reason": "the organizer's page: start and finish at Công viên Thống Nhất",
+      "at": "2026-12-25T08:01:37.537Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-11-08",
+        "fromHour": 1,
+        "toHour": 6,
+        "temperatureMinC": 22.2,
+        "temperatureMaxC": 22.8,
+        "humidityAvgPercent": 97,
+        "rainMm": 6.3,
+        "windMaxKmh": 10.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.012328&longitude=105.843789&start_date=2026-11-08&end_date=2026-11-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 1:00-6:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
     }
   },
   "sources": [
@@ -1084,9 +1217,115 @@
           "note": "organizer's Kid Dash promo post (25/08/2026): 'BIB chỉ còn 150.000 VNĐ, so với giá gốc 300.000 VNĐ'; list price of Kid Dash 2.1km, ages 5-9 (organizer post 01/06), Kid Dash runs 07/11/2026"
         }
       }
+    },
+    {
+      "site": "thitruongtaichinhtiente-vn",
+      "role": "reference",
+      "url": "https://thitruongtaichinhtiente.vn/gan-2-500-van-dong-vien-quoc-te-den-tu-gan-70-quoc-gia-tham-gia-giai-standard-chartered-marathon-di-san-ha-noi-2026-86883.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Standard Chartered Marathon Di sản Hà Nội 2026",
+          "date": "2026-11-08",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Agnes Katunge Mutune",
+              "time": "2:48:20",
+              "nationality": "Kenya",
+              "quote": "Cự ly 42 km: Giải Nhất nữ thuộc về VĐV Agnes Katunge Mutune với thời gian 02:48:20; Giải Nhất nam thuộc về VĐV Hoàng Nguyên Thanh với thời gian 02:30:13."
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "2:30:13",
+              "quote": "Cự ly 42 km: Giải Nhất nữ thuộc về VĐV Agnes Katunge Mutune với thời gian 02:48:20; Giải Nhất nam thuộc về VĐV Hoàng Nguyên Thanh với thời gian 02:30:13."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "time": "1:24:26",
+              "quote": "Cự ly 21 km: Giải Nhất nữ thuộc về VĐV Đoàn Thu Hằng với thời gian 01:24:26; Giải Nhất nam thuộc về VĐV Nguyễn Trung Cường với thời gian 01:11:04."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "time": "1:11:04",
+              "quote": "Cự ly 21 km: Giải Nhất nữ thuộc về VĐV Đoàn Thu Hằng với thời gian 01:24:26; Giải Nhất nam thuộc về VĐV Nguyễn Trung Cường với thời gian 01:11:04."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Ly Ngọc Hà",
+              "time": "0:41:01",
+              "quote": "Cự ly 10 km: Giải Nhất nữ thuộc về VĐV Ly Ngọc Hà với thời gian 00:41:01; Giải Nhất nam thuộc về Nguyễn Hoàng Thịnh với thời gian 00:33:08."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Hoàng Thịnh",
+              "time": "0:33:08",
+              "quote": "Cự ly 10 km: Giải Nhất nữ thuộc về VĐV Ly Ngọc Hà với thời gian 00:41:01; Giải Nhất nam thuộc về Nguyễn Hoàng Thịnh với thời gian 00:33:08."
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Giàng Thị Lan",
+              "time": "0:20:16",
+              "quote": "Cự ly 5 km: Giải Nhất nữ thuộc về VĐV Giàng Thị Lan với thời gian 00:20:16; Giải Nhất nam thuộc về VĐV Đồng Minh Hải với thời gian 00:17:22."
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Đồng Minh Hải",
+              "time": "0:17:22",
+              "quote": "Cự ly 5 km: Giải Nhất nữ thuộc về VĐV Giàng Thị Lan với thời gian 00:20:16; Giải Nhất nam thuộc về VĐV Đồng Minh Hải với thời gian 00:17:22."
+            }
+          ],
+          "note": "post-race recap, 2026"
+        }
+      }
+    },
+    {
+      "site": "standard-chartered-hanoi-marathon",
+      "role": "reference",
+      "url": "https://hanoi-marathon.com/thong-tin-race-day-standard-chartered-marathon-di-san-ha-noi-2026-diem-xuat-phat-ve-dich-va-thoi-gian-cut-off",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Standard Chartered Marathon Di sản Hà Nội 2026",
+          "date": "2026-11-08",
+          "startTime": "01:15",
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 360
+            },
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            },
+            {
+              "distance": "5km",
+              "minutes": 90
+            }
+          ],
+          "note": "organizer's race-day page, start and cut-off table (image)"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-10-18T21:09:13.459Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

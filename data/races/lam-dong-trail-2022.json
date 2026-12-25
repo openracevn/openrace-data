@@ -41,7 +41,7 @@
       "label": "70km",
       "meters": 70000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 2850
     }
   ],
   "location": {
@@ -325,8 +325,71 @@
     }
   ],
   "links": [],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://baolaocai.vn/ha-thi-hau-quang-tran-vo-dich-cu-ly-70-km-giai-lam-dong-trail-2022-post362118.html",
+    "quote": "Giải chạy địa hình Lâm Đồng Trail 2022 thu hút gần 2.000 VĐV tham dự đến từ 25 quốc gia",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "70km",
+      "division": "men",
+      "name": "Tran Duy Quang",
+      "time": "7:44:13",
+      "nationality": null,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=136819"
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "name": "Ha Thi Hau",
+      "time": "8:15:18",
+      "nationality": null,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=136819"
+    },
+    {
+      "distance": "45km",
+      "division": "men",
+      "name": "Orange Valentin",
+      "time": "4:05:36",
+      "nationality": "France",
+      "sourceUrl": "https://baolaocai.vn/ha-thi-hau-quang-tran-vo-dich-cu-ly-70-km-giai-lam-dong-trail-2022-post362118.html",
+      "quote": "Giải Nhất hạng mục Nam 45 km thuộc về anh Orange Valentin – quốc tịch Pháp, sống và làm việc ở Hà Nội với thời gian hoàn thành đường chạy là 4 giờ 5 phút 36 giây"
+    },
+    {
+      "distance": "45km",
+      "division": "women",
+      "name": "Nemoto Akene",
+      "time": "6:09:04",
+      "nationality": "Japan",
+      "sourceUrl": "https://baolaocai.vn/ha-thi-hau-quang-tran-vo-dich-cu-ly-70-km-giai-lam-dong-trail-2022-post362118.html",
+      "quote": "giải Nhất hạng mục Nữ 45 km thuộc về chị Nemoto Akene người Nhật Bản với thời gian hoàn thành là 6 giờ 9 phút 04 giây"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "70km",
+      "starters": null,
+      "finishers": 89,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=136819"
+    }
+  ],
+  "weather": {
+    "date": "2022-11-11",
+    "fromHour": 4,
+    "toHour": 15,
+    "temperatureMinC": 17.5,
+    "temperatureMaxC": 24.6,
+    "humidityAvgPercent": 74,
+    "rainMm": 0,
+    "windMaxKmh": 18.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9082632&longitude=108.4572089&start_date=2022-11-11&end_date=2022-11-11&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 70km men: statistik-d-u-v-org Tran Duy Quang 7:44:13; baolaocai-vn Trần Duy Quang 8:15:18"
+  ],
   "overrides": {
     "seriesId": {
       "value": "lamdong-trail",
@@ -513,6 +576,22 @@
       "value": "vietnamjoy",
       "reason": "organizerId for this year: app.irace.vn/lam-dong-trail-2022: 'VietnamJoy là tập thể ... sự kiện Lâm Đồng Trail ra đời ... mở đầu cho chuỗi các giải chạy của cộng đồng VietnamJoy'; race organizer text 'VietnamJoy'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2022-11-11",
+        "fromHour": 4,
+        "toHour": 15,
+        "temperatureMinC": 17.5,
+        "temperatureMaxC": 24.6,
+        "humidityAvgPercent": 74,
+        "rainMm": 0,
+        "windMaxKmh": 18.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9082632&longitude=108.4572089&start_date=2022-11-11&end_date=2022-11-11&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-15:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
     }
   },
   "sources": [
@@ -545,9 +624,153 @@
           "note": "iRace results page: Lâm Đồng Trail 2022 held 11-13/11/2022, organized with Sở VHDL&TT Lâm Đồng; tuoitre.vn news article corroborates dates and ~2500 participants"
         }
       }
+    },
+    {
+      "site": "statistik-d-u-v-org",
+      "role": "reference",
+      "url": "https://statistik.d-u-v.org/getresultevent.php",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lam Dong Trail 2022",
+          "date": "2022-11-11",
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Tran Duy Quang",
+              "time": "7:44:13",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=136819"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Ha Thi Hau",
+              "time": "8:15:18",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=136819"
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "70km",
+              "finishers": 89,
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=136819"
+            }
+          ],
+          "note": "DUV result page, 1st Lam Dong Trail 70km, 12.11.2022"
+        }
+      }
+    },
+    {
+      "site": "baolaocai-vn",
+      "role": "reference",
+      "url": "https://baolaocai.vn/ha-thi-hau-quang-tran-vo-dich-cu-ly-70-km-giai-lam-dong-trail-2022-post362118.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lam Dong Trail 2022",
+          "date": "2022-11-11",
+          "participants": {
+            "count": 2000,
+            "quote": "Giải chạy địa hình Lâm Đồng Trail 2022 thu hút gần 2.000 VĐV tham dự đến từ 25 quốc gia"
+          },
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Trần Duy Quang",
+              "time": "8:15:18",
+              "quote": "Giải Nhất hạng mục Nam 70 km thuộc về anh Trần Duy Quang với thời gian hoàn thành đường đua là 8 giờ 15 phút 18 giây"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Hà Thị Hậu",
+              "time": "8:15:18",
+              "quote": "giải Nhất hạng mục Nữ 70 km thuộc về chị Hà Thị Hậu với thời gian hoàn thành đường đua là 8 giờ 15 phút 18 giây"
+            },
+            {
+              "distance": "45km",
+              "division": "men",
+              "name": "Orange Valentin",
+              "time": "4:05:36",
+              "nationality": "France",
+              "quote": "Giải Nhất hạng mục Nam 45 km thuộc về anh Orange Valentin – quốc tịch Pháp, sống và làm việc ở Hà Nội với thời gian hoàn thành đường chạy là 4 giờ 5 phút 36 giây"
+            },
+            {
+              "distance": "45km",
+              "division": "women",
+              "name": "Nemoto Akene",
+              "time": "6:09:04",
+              "nationality": "Japan",
+              "quote": "giải Nhất hạng mục Nữ 45 km thuộc về chị Nemoto Akene người Nhật Bản với thời gian hoàn thành là 6 giờ 9 phút 04 giây"
+            }
+          ],
+          "note": "post-race recap, Báo Lào Cai 13/11/2022"
+        }
+      }
+    },
+    {
+      "site": "asiatrailmaster-com",
+      "role": "reference",
+      "url": "https://asiatrailmaster.com/news/2022/10/5/lam-dong",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lam Dong Trail 2022",
+          "date": "2022-11-11",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "10km",
+            "21km",
+            "45km",
+            "70km"
+          ],
+          "courses": [
+            {
+              "distance": "10km",
+              "type": "trail_run"
+            },
+            {
+              "distance": "21km",
+              "type": "trail_run"
+            },
+            {
+              "distance": "45km",
+              "type": "trail_run"
+            },
+            {
+              "distance": "70km",
+              "type": "trail_run",
+              "elevationGain": 2850
+            }
+          ],
+          "note": "Asia Trail Master preview of the 2022 race: estimated elevation gain of the 70km"
+        }
+      }
+    },
+    {
+      "site": "asiatrailmaster-com",
+      "role": "reference",
+      "url": "https://asiatrailmaster.com/news/2022/11/13/quang-tran-and-hau-ha-show-their-class-in-lam-dong",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lam Dong Trail 2022",
+          "date": "2022-11-11",
+          "startTime": "04:00",
+          "note": "Asia Trail Master race report: start time"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-25T08:00:46.737Z",
-  "updatedAt": "2026-12-25T08:00:09.401Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

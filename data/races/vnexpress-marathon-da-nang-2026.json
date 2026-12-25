@@ -11,103 +11,128 @@
   "seriesId": "vnexpress-marathon-da-nang",
   "organizerId": "vnexpress",
   "organizer": "VnExpress",
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Đà Nẵng",
+    "venue": "Cung thể thao Tiên Sơn, Đà Nẵng",
     "city": "Đà Nẵng"
   },
   "geo": {
-    "lat": 16.071571,
-    "lng": 108.2093029,
-    "source": "nominatim",
+    "lat": 16.036777,
+    "lng": 108.22655,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "48",
-      "ward": "20209"
+      "ward": "20257"
     },
     "legacy": {
       "province": "48",
-      "district": "491",
-      "ward": "20215"
+      "district": "492",
+      "ward": "20258"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 861,
-        "minutes": 651,
+        "km": 857.7,
+        "minutes": 650,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 766.6,
-        "minutes": 612,
+        "km": 772.4,
+        "minutes": 621,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 3.1,
-        "minutes": 4,
+        "km": 3.5,
+        "minutes": 5,
         "method": "road",
         "near": true
       },
       "nha-trang": {
-        "km": 503.5,
+        "km": 500.2,
         "minutes": 398,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 630.9,
-        "minutes": 516,
+        "km": 613.6,
+        "minutes": 517,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1020.1,
-        "minutes": 778,
+        "km": 1017,
+        "minutes": 779,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 800.7,
-        "minutes": 637,
+        "km": 799.6,
+        "minutes": 651,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 94.3,
-        "minutes": 84,
+        "km": 98.8,
+        "minutes": 89,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 902.3,
-        "minutes": 690,
+        "km": 879.4,
+        "minutes": 707,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 311.5,
-        "minutes": 238,
+        "km": 307.8,
+        "minutes": 235,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 522.4,
-        "minutes": 436,
+        "km": 519.1,
+        "minutes": 432,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1074.4,
-        "minutes": 844,
+        "km": 1115.6,
+        "minutes": 856,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 850.4,
-        "minutes": 669,
+        "km": 856.2,
+        "minutes": 683,
         "method": "road",
         "near": false
       }
@@ -116,11 +141,118 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
-  "flags": [],
-  "overrides": {},
+  "participants": {
+    "count": 13000,
+    "sourceUrl": "https://vnexpress.net/truc-tiep-vnexpress-marathon-da-nang-2026-5098976-tong-thuat.html",
+    "quote": "VnExpress Da Nang International Marathon Herbalife Cup 2026 sáng 19/7 đón 13.000 runner",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Nano Guta Kebede",
+      "time": "2:29:27",
+      "nationality": "Ethiopia",
+      "sourceUrl": "https://vnexpress.net/truc-tiep-vnexpress-marathon-da-nang-2026-5098976-tong-thuat.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Lê Thị Lam",
+      "time": "2:49:34",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/hanh-trinh-dua-runner-ethiopia-vo-dich-vnexpress-marathon-da-nang-2026-5099387.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Thành Đạt",
+      "time": "1:12:10",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/truc-tiep-vnexpress-marathon-da-nang-2026-5098976-tong-thuat.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Hà Quang Thắng",
+      "time": "0:33:58",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/truc-tiep-vnexpress-marathon-da-nang-2026-5098976-tong-thuat.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Bùi Thị Ngân",
+      "time": "0:38:45",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/truc-tiep-vnexpress-marathon-da-nang-2026-5098976-tong-thuat.html"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Chí Kiên",
+      "time": "0:15:47",
+      "nationality": null,
+      "sourceUrl": "https://giaoduc.net.vn/hon-13000-van-dong-vien-tranh-tai-tai-vnexpress-da-nang-international-marathon-herbalife-cup-2026-post261549.gd"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Lý Mùi Sáu",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/truc-tiep-vnexpress-marathon-da-nang-2026-5098976-tong-thuat.html"
+    }
+  ],
+  "weather": {
+    "date": "2026-07-19",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 28.3,
+    "temperatureMaxC": 32.7,
+    "humidityAvgPercent": 63,
+    "rainMm": 0,
+    "windMaxKmh": 10.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.036777&longitude=108.22655&start_date=2026-07-19&end_date=2026-07-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 5km women: vnexpress-net Lý Mùi Sáu; giaoduc-net-vn Nguyễn Khánh Ly 0:17:40"
+  ],
+  "overrides": {
+    "location": {
+      "value": {
+        "venue": "Cung thể thao Tiên Sơn, Đà Nẵng",
+        "city": "Đà Nẵng"
+      },
+      "reason": "city filled in: race reports name the start at Cung thể thao Tiên Sơn",
+      "at": "2026-12-25T08:01:37.537Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-07-19",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 28.3,
+        "temperatureMaxC": 32.7,
+        "humidityAvgPercent": 63,
+        "rainMm": 0,
+        "windMaxKmh": 10.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.036777&longitude=108.22655&start_date=2026-07-19&end_date=2026-07-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
+    }
+  },
   "sources": [
     {
       "site": "vnexpress-marathon",
@@ -175,9 +307,173 @@
           "website": "https://vnexpress.net/"
         }
       }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/vnexpress-marathon-da-nang-2026-trao-thuong-hon-1-ty-dong-5096572.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Da Nang International Marathon Herbalife Cup 2026",
+          "date": "2026-07-19",
+          "edition": 3,
+          "note": "VnExpress states this is the third edition"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/truc-tiep-vnexpress-marathon-da-nang-2026-5098976-tong-thuat.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Da Nang International Marathon Herbalife Cup 2026",
+          "date": "2026-07-19",
+          "startTime": "03:00",
+          "participants": {
+            "count": 13000,
+            "quote": "VnExpress Da Nang International Marathon Herbalife Cup 2026 sáng 19/7 đón 13.000 runner"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Nano Guta Kebede",
+              "time": "2:29:27",
+              "nationality": "Ethiopia"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lê Thị Lam"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Thành Đạt",
+              "time": "1:12:10"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Hà Quang Thắng",
+              "time": "0:33:58"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Bùi Thị Ngân",
+              "time": "0:38:45"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Chí Kiên"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Lý Mùi Sáu"
+            }
+          ],
+          "note": "race-day live report: field size, 3 a.m. 42km start, champions (21km women left out: page shows an age under 18)"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/hanh-trinh-dua-runner-ethiopia-vo-dich-vnexpress-marathon-da-nang-2026-5099387.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Da Nang International Marathon Herbalife Cup 2026",
+          "date": "2026-07-19",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Nano Guta Kebede",
+              "time": "2:29:27"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lê Thị Lam",
+              "time": "2:49:34"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Thành Đạt",
+              "time": "1:12:09"
+            }
+          ],
+          "note": "post-race story with the winning times to the second"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/binh-minh-da-nang-qua-buoc-chay-13-000-runner-vnexpress-marathon-5099137.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Da Nang International Marathon Herbalife Cup 2026",
+          "date": "2026-07-19",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "note": "race-day photo story: four distances"
+        }
+      }
+    },
+    {
+      "site": "giaoduc-net-vn",
+      "role": "reference",
+      "url": "https://giaoduc.net.vn/hon-13000-van-dong-vien-tranh-tai-tai-vnexpress-da-nang-international-marathon-herbalife-cup-2026-post261549.gd",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Da Nang International Marathon Herbalife Cup 2026",
+          "date": "2026-07-19",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Nano Guta Kebede",
+              "time": "2:29:17"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Chí Kiên",
+              "time": "0:15:47"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Khánh Ly",
+              "time": "0:17:40"
+            }
+          ],
+          "note": "second report: other 42km men time and other 5km women winner, staged so the difference is flagged"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-25T04:11:49.673Z",
-  "updatedAt": "2026-10-15T20:33:57.116Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

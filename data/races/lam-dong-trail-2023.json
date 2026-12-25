@@ -481,6 +481,11 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -489,12 +494,97 @@
   ],
   "links": [],
   "participants": {
-    "count": 2000,
-    "sourceUrl": "https://app.irace.vn/lam-dong-trail-2023",
-    "quote": "2000 VĐV",
+    "count": 2528,
+    "sourceUrl": "https://ttcgroup.vn/en-US/business-sectors/hospitality/other-news-3/lam-dong-trail-2023-run-for-130-years-of-building-and-developing-da-lat",
+    "quote": "2,528 athletes from 27 countries and territories participated.",
     "confidence": "medium"
   },
-  "flags": [],
+  "winners": [
+    {
+      "distance": "75km",
+      "division": "men",
+      "name": "Do Trong Nhon",
+      "time": "8:21:57",
+      "nationality": null,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=136817"
+    },
+    {
+      "distance": "75km",
+      "division": "women",
+      "name": "Luong Thi Loi",
+      "time": "10:43:50",
+      "nationality": null,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=136817"
+    },
+    {
+      "distance": "45km",
+      "division": "men",
+      "name": "Le Van Tuan",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://ttcgroup.vn/en-US/business-sectors/hospitality/other-news-3/lam-dong-trail-2023-run-for-130-years-of-building-and-developing-da-lat",
+      "quote": "45 km south: 1. Le Van Tuan (4355)"
+    },
+    {
+      "distance": "45km",
+      "division": "women",
+      "name": "Tran Thi Hoang Uyen",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://ttcgroup.vn/en-US/business-sectors/hospitality/other-news-3/lam-dong-trail-2023-run-for-130-years-of-building-and-developing-da-lat",
+      "quote": "Women's 45km: 1. Tran Thi Hoang Uyen (4361)"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "name": "Liu Hongyun",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://ttcgroup.vn/en-US/business-sectors/hospitality/other-news-3/lam-dong-trail-2023-run-for-130-years-of-building-and-developing-da-lat",
+      "quote": "Women's 25km: 1. Liu Hongyun (2420)"
+    },
+    {
+      "distance": "15km",
+      "division": "men",
+      "name": "Nguyen Huu Bac",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://ttcgroup.vn/en-US/business-sectors/hospitality/other-news-3/lam-dong-trail-2023-run-for-130-years-of-building-and-developing-da-lat",
+      "quote": "15 km south: 1. Nguyen Huu Bac (1615)"
+    },
+    {
+      "distance": "15km",
+      "division": "women",
+      "name": "Nguyen Thi Thuy Duong",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://ttcgroup.vn/en-US/business-sectors/hospitality/other-news-3/lam-dong-trail-2023-run-for-130-years-of-building-and-developing-da-lat",
+      "quote": "Women's 15km: 1. Nguyen Thi Thuy Duong (1081)"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "75km",
+      "starters": null,
+      "finishers": 179,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=136817"
+    }
+  ],
+  "weather": {
+    "date": "2023-11-10",
+    "fromHour": 3,
+    "toHour": 14,
+    "temperatureMinC": 16.1,
+    "temperatureMaxC": 22.3,
+    "humidityAvgPercent": 85,
+    "rainMm": 0.4,
+    "windMaxKmh": 15.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9781853&longitude=108.4499229&start_date=2023-11-10&end_date=2023-11-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "participants-conflict: sources state 2000, 2528 participants"
+  ],
   "overrides": {
     "seriesId": {
       "value": "lamdong-trail",
@@ -889,6 +979,22 @@
       ],
       "reason": "organizerId for this year: asiatrailmaster.com 2023-03-08: 'Lam Dong Trail is organised by Vietnam Joy and Green Hat'; app.irace.vn/lam-dong-trail-2023 racekit text 'Vietnam Joy - Lâm Đồng Trail'. VietnamJoy primary (brand on the race page), GreenHat co.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2023-11-10",
+        "fromHour": 3,
+        "toHour": 14,
+        "temperatureMinC": 16.1,
+        "temperatureMaxC": 22.3,
+        "humidityAvgPercent": 85,
+        "rainMm": 0.4,
+        "windMaxKmh": 15.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9781853&longitude=108.4499229&start_date=2023-11-10&end_date=2023-11-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-14:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
     }
   },
   "sources": [
@@ -918,9 +1024,126 @@
           }
         }
       }
+    },
+    {
+      "site": "statistik-d-u-v-org",
+      "role": "reference",
+      "url": "https://statistik.d-u-v.org/getresultevent.php",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lam Dong Trail 2023",
+          "date": "2023-11-10",
+          "winners": [
+            {
+              "distance": "75km",
+              "division": "men",
+              "name": "Do Trong Nhon",
+              "time": "8:21:57",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=136817"
+            },
+            {
+              "distance": "75km",
+              "division": "women",
+              "name": "Luong Thi Loi",
+              "time": "10:43:50",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=136817"
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "75km",
+              "finishers": 179,
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=136817"
+            }
+          ],
+          "note": "DUV result page, 2nd Lam Dong Trail 75km, 11.11.2023"
+        }
+      }
+    },
+    {
+      "site": "ttcgroup-vn",
+      "role": "reference",
+      "url": "https://ttcgroup.vn/en-US/business-sectors/hospitality/other-news-3/lam-dong-trail-2023-run-for-130-years-of-building-and-developing-da-lat",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lam Dong Trail 2023",
+          "date": "2023-11-10",
+          "participants": {
+            "count": 2528,
+            "quote": "2,528 athletes from 27 countries and territories participated."
+          },
+          "winners": [
+            {
+              "distance": "15km",
+              "division": "men",
+              "name": "Nguyen Huu Bac",
+              "quote": "15 km south: 1. Nguyen Huu Bac (1615)"
+            },
+            {
+              "distance": "15km",
+              "division": "women",
+              "name": "Nguyen Thi Thuy Duong",
+              "quote": "Women's 15km: 1. Nguyen Thi Thuy Duong (1081)"
+            },
+            {
+              "distance": "25km",
+              "division": "women",
+              "name": "Liu Hongyun",
+              "quote": "Women's 25km: 1. Liu Hongyun (2420)"
+            },
+            {
+              "distance": "45km",
+              "division": "men",
+              "name": "Le Van Tuan",
+              "quote": "45 km south: 1. Le Van Tuan (4355)"
+            },
+            {
+              "distance": "45km",
+              "division": "women",
+              "name": "Tran Thi Hoang Uyen",
+              "quote": "Women's 45km: 1. Tran Thi Hoang Uyen (4361)"
+            }
+          ],
+          "note": "TTC Group (venue owner) republishing the NLĐ post-race article with podiums"
+        }
+      }
+    },
+    {
+      "site": "asiatrailmaster-com",
+      "role": "reference",
+      "url": "https://asiatrailmaster.com/news/2023/3/8/back-to-dalat-for-lam-dong-trail-on-11-november",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lam Dong Trail 2023",
+          "date": "2023-11-10",
+          "startTime": "04:00",
+          "note": "Asia Trail Master preview (March 2023): 75km start and cut-off"
+        }
+      }
+    },
+    {
+      "site": "asiatrailmaster-com",
+      "role": "reference",
+      "url": "https://asiatrailmaster.com/news/2023/8/28/lam-dong-trail",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lam Dong Trail 2023",
+          "date": "2023-11-10",
+          "startTime": "03:00",
+          "note": "Asia Trail Master preview (August 2023): start time differs from the March one"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-25T08:03:04.937Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

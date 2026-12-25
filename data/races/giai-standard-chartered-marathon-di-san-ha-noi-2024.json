@@ -7,103 +7,133 @@
   ],
   "date": "2024-11-03",
   "endDate": null,
-  "seriesId": null,
+  "mainDate": null,
+  "seriesId": "standard-chartered-hanoi-marathon-heritage-race",
   "organizerId": "cong-ty-dha-viet-nam",
   "organizer": "Công ty DHA Việt Nam",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Hà Nội",
-    "city": null
+    "venue": "Công viên Thống Nhất, Hà Nội",
+    "city": "Hà Nội"
   },
   "geo": {
-    "lat": 21.0283334,
-    "lng": 105.854041,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 21.012328,
+    "lng": 105.843789,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "01",
-      "ward": null
+      "ward": "00256"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "01",
+      "district": "007",
+      "ward": "00256"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1144,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1492.8,
+        "minutes": 1139,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 0.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 2.1,
+        "minutes": 3,
+        "method": "road",
         "near": true
       },
       "da-nang": {
-        "km": 606.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 771.6,
+        "minutes": 627,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1040.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1274.1,
+        "minutes": 1017,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1047.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1387.5,
+        "minutes": 1137,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1222.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1604.1,
+        "minutes": 1261,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 89,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 116.7,
+        "minutes": 87,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 539.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 669.3,
+        "minutes": 542,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1195.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1583.7,
+        "minutes": 1222,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 882,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1081.7,
+        "minutes": 854,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 958.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1280.1,
+        "minutes": 1051,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 253.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 314.5,
+        "minutes": 259,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 127.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 161.3,
+        "minutes": 117,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,7 +159,105 @@
       "foundOn": "actiup.net"
     }
   ],
-  "flags": [],
+  "participants": {
+    "count": 14027,
+    "sourceUrl": "https://theleader.vn/hon-14-nghin-nguoi-tham-gia-giai-chay-standard-chartered-marathon-di-san-ha-noi-d37771.html",
+    "quote": "14.027 trên tổng số hơn 18.000 vận động viên đăng ký đã chính thức tham gia Giải chạy Standard Chartered Marathon Di sản Hà Nội 2024.",
+    "confidence": "high"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "2:25:33",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1666271/hoa-and-thanh-win-standard-chartered-hanoi-marathon-heritage-race.html",
+      "quote": "Thanh triumphed in the men’s 42km division, finishing with a time of 2:25:33."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": "2:52:23",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1666271/hoa-and-thanh-win-standard-chartered-hanoi-marathon-heritage-race.html",
+      "quote": "Hoa clinched the title in the women’s 42km category with a time of 2:52:23"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Trịnh Quốc Lượng",
+      "time": "1:12:43",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1666271/hoa-and-thanh-win-standard-chartered-hanoi-marathon-heritage-race.html",
+      "quote": "In the 21km category, Trịnh Quốc Lượng took first place with a time of 01:12:43"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Ly Ngọc Hà",
+      "time": "1:23:23",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1666271/hoa-and-thanh-win-standard-chartered-hanoi-marathon-heritage-race.html",
+      "quote": "Ly Ngọc Hà finished first among women with a time of 01:23:23."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lê Quang Vũ",
+      "time": "0:33:32",
+      "nationality": null,
+      "sourceUrl": "https://thethaovietnamplus.vn/giai-chay-standard-chartered-marathon-di-san-ha-noi-2024-kiptoo-va-ngoc-hoa-vo-dich-cu-ly-42195km-a39358.html",
+      "quote": "Ở nội dung 10km nam, chân chạy Lê Quang Vũ"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Băng Thạch Long Trinh",
+      "time": "0:40:38",
+      "nationality": null,
+      "sourceUrl": "https://thethaovietnamplus.vn/giai-chay-standard-chartered-marathon-di-san-ha-noi-2024-kiptoo-va-ngoc-hoa-vo-dich-cu-ly-42195km-a39358.html",
+      "quote": "Băng Thạch Long Trinh giành huy chương vàng cự lý 10km nữ với thời gian 00 giờ 40 phút 38 giây."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Mạnh Cường",
+      "time": "0:17:10",
+      "nationality": null,
+      "sourceUrl": "https://thethaovietnamplus.vn/giai-chay-standard-chartered-marathon-di-san-ha-noi-2024-kiptoo-va-ngoc-hoa-vo-dich-cu-ly-42195km-a39358.html",
+      "quote": "Cự ly 5km nam, Nguyễn Mạnh Cường về nhất với thời gian 17 phút 10 giây"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nghiêm Phương Linh",
+      "time": "0:19:39",
+      "nationality": null,
+      "sourceUrl": "https://thethaovietnamplus.vn/giai-chay-standard-chartered-marathon-di-san-ha-noi-2024-kiptoo-va-ngoc-hoa-vo-dich-cu-ly-42195km-a39358.html",
+      "quote": "Nghiêm Phương Linh vô địch cự ly 5km nữ với thông số 19 phút 39 giây."
+    }
+  ],
+  "weather": {
+    "date": "2024-11-03",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 19.5,
+    "temperatureMaxC": 23.3,
+    "humidityAvgPercent": 71,
+    "rainMm": 0,
+    "windMaxKmh": 11.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.012328&longitude=105.843789&start_date=2024-11-03&end_date=2024-11-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 42km men: vietnamnews-vn Hoàng Nguyên Thanh 2:25:33; thethaovietnamplus-vn Dwin Yebei Kiptoo 2:25:15; baovanhoa-vn Hoàng Nguyên Thanh",
+    "winners-conflict: 10km men: thethaovietnamplus-vn Lê Quang Vũ 0:33:32; baovanhoa-vn Tòng Văn Hoàng",
+    "winners-conflict: 5km men: thethaovietnamplus-vn Nguyễn Mạnh Cường 0:17:10; baovanhoa-vn Vũ Mạnh Cường",
+    "winners-conflict: 5km women: thethaovietnamplus-vn Nghiêm Phương Linh 0:19:39; baovanhoa-vn Đỗ Thị Thuần",
+    "participants-conflict: sources state 14027, 18000 participants"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -132,6 +265,40 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "seriesId": {
+      "value": "standard-chartered-hanoi-marathon-heritage-race",
+      "reason": "Same event (name, DHA, date). Organizer's season 2 announcement (hanoi-marathon.com/khoi-dong-giai-standard-chartered-marathon-di-san-ha-noi-mua-2/) calls Nov 2024 'mùa thứ nhất'; theleader.vn recap places it in Hà Nội; the organizer's page names the start at Công viên Thống Nhất",
+      "at": "2026-12-25T08:01:37.537Z"
+    },
+    "edition": {
+      "value": 1,
+      "reason": "Same event (name, DHA, date). Organizer's season 2 announcement (hanoi-marathon.com/khoi-dong-giai-standard-chartered-marathon-di-san-ha-noi-mua-2/) calls Nov 2024 'mùa thứ nhất'; theleader.vn recap places it in Hà Nội; the organizer's page names the start at Công viên Thống Nhất",
+      "at": "2026-12-25T08:01:37.537Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên Thống Nhất, Hà Nội",
+        "city": "Hà Nội"
+      },
+      "reason": "Same event (name, DHA, date). Organizer's season 2 announcement (hanoi-marathon.com/khoi-dong-giai-standard-chartered-marathon-di-san-ha-noi-mua-2/) calls Nov 2024 'mùa thứ nhất'; theleader.vn recap places it in Hà Nội; the organizer's page names the start at Công viên Thống Nhất",
+      "at": "2026-12-25T08:01:37.537Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-03",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 19.5,
+        "temperatureMaxC": 23.3,
+        "humidityAvgPercent": 71,
+        "rainMm": 0,
+        "windMaxKmh": 11.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.012328&longitude=105.843789&start_date=2024-11-03&end_date=2024-11-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
     }
   },
   "sources": [
@@ -161,9 +328,199 @@
           "name": "Công ty DHA Việt Nam"
         }
       }
+    },
+    {
+      "site": "theleader-vn",
+      "role": "reference",
+      "url": "https://theleader.vn/hon-14-nghin-nguoi-tham-gia-giai-chay-standard-chartered-marathon-di-san-ha-noi-d37771.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Standard Chartered Marathon Di sản Hà Nội",
+          "date": "2024-11-03",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "startTime": "03:00",
+          "participants": {
+            "count": 14027,
+            "quote": "14.027 trên tổng số hơn 18.000 vận động viên đăng ký đã chính thức tham gia Giải chạy Standard Chartered Marathon Di sản Hà Nội 2024."
+          },
+          "note": "post-race recap, 2024"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1666271/hoa-and-thanh-win-standard-chartered-hanoi-marathon-heritage-race.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Standard Chartered Marathon Di sản Hà Nội",
+          "date": "2024-11-03",
+          "participants": {
+            "count": 18000,
+            "quote": "the race concluded successfully, attracting a record 18,000 domestic and international runners."
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "2:52:23",
+              "quote": "Hoa clinched the title in the women’s 42km category with a time of 2:52:23"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "2:25:33",
+              "quote": "Thanh triumphed in the men’s 42km division, finishing with a time of 2:25:33."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Trịnh Quốc Lượng",
+              "time": "1:12:43",
+              "quote": "In the 21km category, Trịnh Quốc Lượng took first place with a time of 01:12:43"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Ly Ngọc Hà",
+              "time": "1:23:23",
+              "quote": "Ly Ngọc Hà finished first among women with a time of 01:23:23."
+            }
+          ],
+          "note": "Vietnam News recap, 2024"
+        }
+      }
+    },
+    {
+      "site": "thethaovietnamplus-vn",
+      "role": "reference",
+      "url": "https://thethaovietnamplus.vn/giai-chay-standard-chartered-marathon-di-san-ha-noi-2024-kiptoo-va-ngoc-hoa-vo-dich-cu-ly-42195km-a39358.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Standard Chartered Marathon Di sản Hà Nội",
+          "date": "2024-11-03",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Dwin Yebei Kiptoo",
+              "time": "2:25:15",
+              "nationality": "Kenya",
+              "quote": "Chung cuộc Dwin Yebei Kiptoo đã giành huy chương vàng với thành tích 2 giờ 25 phút 15 giây."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "2:52:24",
+              "quote": "với thành tích 2 giờ 52 phút 24 giây Hoàng Thị Ngọc Hoa"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Trịnh Quốc Lượng",
+              "time": "1:12:43",
+              "quote": "Trịnh Quốc Lượng đã xuất sắc giành huy chương vàng với thành tích 1 giờ 12 phút 43 giây"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Ly Ngọc Hà",
+              "time": "1:23:23",
+              "quote": "Ly Ngọc Hà vô địch nội dung bán marathon 21km nữ với thời gian 1 giờ 23 phút 23 giây."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lê Quang Vũ",
+              "time": "0:33:32",
+              "quote": "Ở nội dung 10km nam, chân chạy Lê Quang Vũ"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Băng Thạch Long Trinh",
+              "time": "0:40:38",
+              "quote": "Băng Thạch Long Trinh giành huy chương vàng cự lý 10km nữ với thời gian 00 giờ 40 phút 38 giây."
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Mạnh Cường",
+              "time": "0:17:10",
+              "quote": "Cự ly 5km nam, Nguyễn Mạnh Cường về nhất với thời gian 17 phút 10 giây"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nghiêm Phương Linh",
+              "time": "0:19:39",
+              "quote": "Nghiêm Phương Linh vô địch cự ly 5km nữ với thông số 19 phút 39 giây."
+            }
+          ],
+          "note": "VietnamPlus sport recap, 2024"
+        }
+      }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/giai-marathon-di-san-ha-noi-2024-khoi-day-tinh-than-the-thao-110404.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Standard Chartered Marathon Di sản Hà Nội",
+          "date": "2024-11-03",
+          "participants": {
+            "count": 14027,
+            "quote": "thu hút 14.027 vận động viên tham gia từ tổng số hơn 18.000 người đăng ký"
+          },
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Đỗ Thị Thuần",
+              "quote": "với cự ly 5 km, Đỗ Thị Thuần và Vũ Mạnh Cường xuất sắc giành giải Nhất"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Vũ Mạnh Cường",
+              "quote": "với cự ly 5 km, Đỗ Thị Thuần và Vũ Mạnh Cường xuất sắc giành giải Nhất"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Tòng Văn Hoàng",
+              "quote": "cự ly 10 km vinh danh Băng Thạch Long Chinh và Tòng Văn Hoàng ở vị trí dẫn đầu"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "cự ly marathon 42 km thuộc về Hoàng Thị Ngọc Hoa và Hoàng Nguyên Thanh"
+            }
+          ],
+          "note": "Báo Văn Hóa recap, 2024"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

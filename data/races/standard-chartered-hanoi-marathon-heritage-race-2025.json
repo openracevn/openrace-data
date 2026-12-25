@@ -7,103 +7,133 @@
   ],
   "date": "2025-11-09",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "standard-chartered-hanoi-marathon-heritage-race",
   "organizerId": "cong-ty-dha-viet-nam",
   "organizer": "Công ty DHA Việt Nam",
-  "edition": null,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Hà Nội",
-    "city": null
+    "city": "Hà Nội"
   },
   "geo": {
-    "lat": 21.0283334,
-    "lng": 105.854041,
+    "lat": 21.0242336,
+    "lng": 105.8410067,
     "source": "nominatim",
-    "precision": "province",
+    "precision": "venue",
     "current": {
       "province": "01",
-      "ward": null
+      "ward": "00226"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "01",
+      "district": "002",
+      "ward": "00073"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1144,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1494,
+        "minutes": 1139,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 0.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1.8,
+        "minutes": 3,
+        "method": "road",
         "near": true
       },
       "da-nang": {
-        "km": 606.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 771.5,
+        "minutes": 625,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1040.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1275.3,
+        "minutes": 1011,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1047.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1402.7,
+        "minutes": 1130,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1222.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1604.8,
+        "minutes": 1258,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 89,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 116.2,
+        "minutes": 86,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 539.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 669.2,
+        "minutes": 542,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1195.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1584.9,
+        "minutes": 1221,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 882,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1083.3,
+        "minutes": 851,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 958.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1280,
+        "minutes": 1048,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 253.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 312.6,
+        "minutes": 253,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 127.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 160.8,
+        "minutes": 116,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,6 +159,98 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 15000,
+    "sourceUrl": "https://theinvestor.vn/impressive-standard-chartered-hanoi-marathon-heritage-race-2025-d17578.html",
+    "quote": "with the participation of over 15,000 runners, out of a record number of nearly 20,000 registrations.",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Duber Abdisa Teshome",
+      "time": "2:21:56",
+      "nationality": null,
+      "sourceUrl": "https://theinvestor.vn/impressive-standard-chartered-hanoi-marathon-heritage-race-2025-d17578.html",
+      "quote": "42 km distance: Women's First Place belongs to Lema Alemitu Ajema (02:40:26), Men's First Place is Duber Abdisa Teshome (02:21:56)."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Lema Alemitu Ajema",
+      "time": "2:40:26",
+      "nationality": null,
+      "sourceUrl": "https://theinvestor.vn/impressive-standard-chartered-hanoi-marathon-heritage-race-2025-d17578.html",
+      "quote": "42 km distance: Women's First Place belongs to Lema Alemitu Ajema (02:40:26), Men's First Place is Duber Abdisa Teshome (02:21:56)."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Dương Minh Hùng",
+      "time": "1:09:19",
+      "nationality": null,
+      "sourceUrl": "https://theinvestor.vn/impressive-standard-chartered-hanoi-marathon-heritage-race-2025-d17578.html",
+      "quote": "21 km distance: Women's First Place belongs to Nguyen Khanh Ly (01:27:25), Men's First Place is Duong Minh Hung (01:09:19)."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Khánh Ly",
+      "time": "1:27:25",
+      "nationality": null,
+      "sourceUrl": "https://theinvestor.vn/impressive-standard-chartered-hanoi-marathon-heritage-race-2025-d17578.html",
+      "quote": "21 km distance: Women's First Place belongs to Nguyen Khanh Ly (01:27:25), Men's First Place is Duong Minh Hung (01:09:19)."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Hoàng Thịnh",
+      "time": "0:32:59",
+      "nationality": null,
+      "sourceUrl": "https://theinvestor.vn/impressive-standard-chartered-hanoi-marathon-heritage-race-2025-d17578.html",
+      "quote": "10 km distance: Women's First Place belongs to Ly Ngoc Ha (00:38:14), Men's First Place belongs to Nguyen Hoang Thinh (00:32:59)."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Ly Ngọc Hà",
+      "time": "0:38:14",
+      "nationality": null,
+      "sourceUrl": "https://theinvestor.vn/impressive-standard-chartered-hanoi-marathon-heritage-race-2025-d17578.html",
+      "quote": "10 km distance: Women's First Place belongs to Ly Ngoc Ha (00:38:14), Men's First Place belongs to Nguyen Hoang Thinh (00:32:59)."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lý Hoàng Thái",
+      "time": "0:16:34",
+      "nationality": null,
+      "sourceUrl": "https://theinvestor.vn/impressive-standard-chartered-hanoi-marathon-heritage-race-2025-d17578.html",
+      "quote": "5 km distance: Women's First Place belongs to Bang Thach Long Trinh (0:20:19), Men's First Place is Ly Hoang Thai (0:16:34)."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Băng Thạch Long Trinh",
+      "time": "0:20:19",
+      "nationality": null,
+      "sourceUrl": "https://theinvestor.vn/impressive-standard-chartered-hanoi-marathon-heritage-race-2025-d17578.html",
+      "quote": "5 km distance: Women's First Place belongs to Bang Thach Long Trinh (0:20:19), Men's First Place is Ly Hoang Thai (0:16:34)."
+    }
+  ],
+  "weather": {
+    "date": "2025-11-09",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 22.6,
+    "temperatureMaxC": 25.1,
+    "humidityAvgPercent": 97,
+    "rainMm": 41.9,
+    "windMaxKmh": 6.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0242336&longitude=105.8410067&start_date=2025-11-09&end_date=2025-11-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -132,6 +259,30 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Hà Nội",
+        "city": "Hà Nội"
+      },
+      "reason": "theinvestor.vn and vov.gov.vn: Standard Chartered Hanoi Marathon 2025, held in Hà Nội",
+      "at": "2026-12-25T08:01:37.537Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-11-09",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 22.6,
+        "temperatureMaxC": 25.1,
+        "humidityAvgPercent": 97,
+        "rainMm": 41.9,
+        "windMaxKmh": 6.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0242336&longitude=105.8410067&start_date=2025-11-09&end_date=2025-11-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
     }
   },
   "sources": [
@@ -162,9 +313,145 @@
           "name": "Công ty DHA Việt Nam"
         }
       }
+    },
+    {
+      "site": "standard-chartered-hanoi-marathon",
+      "role": "reference",
+      "url": "https://hanoi-marathon.com/khoi-dong-giai-standard-chartered-marathon-di-san-ha-noi-mua-2",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "STANDARD CHARTERED MARATHON DI SẢN HÀ NỘI 2025",
+          "date": "2025-11-09",
+          "edition": 2,
+          "note": "organizer's reprint of the season 2 announcement"
+        }
+      }
+    },
+    {
+      "site": "theinvestor-vn",
+      "role": "reference",
+      "url": "https://theinvestor.vn/impressive-standard-chartered-hanoi-marathon-heritage-race-2025-d17578.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "STANDARD CHARTERED MARATHON DI SẢN HÀ NỘI 2025",
+          "date": "2025-11-09",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "participants": {
+            "count": 15000,
+            "quote": "with the participation of over 15,000 runners, out of a record number of nearly 20,000 registrations."
+          },
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Băng Thạch Long Trinh",
+              "time": "0:20:19",
+              "quote": "5 km distance: Women's First Place belongs to Bang Thach Long Trinh (0:20:19), Men's First Place is Ly Hoang Thai (0:16:34)."
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lý Hoàng Thái",
+              "time": "0:16:34",
+              "quote": "5 km distance: Women's First Place belongs to Bang Thach Long Trinh (0:20:19), Men's First Place is Ly Hoang Thai (0:16:34)."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Ly Ngọc Hà",
+              "time": "0:38:14",
+              "quote": "10 km distance: Women's First Place belongs to Ly Ngoc Ha (00:38:14), Men's First Place belongs to Nguyen Hoang Thinh (00:32:59)."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Hoàng Thịnh",
+              "time": "0:32:59",
+              "quote": "10 km distance: Women's First Place belongs to Ly Ngoc Ha (00:38:14), Men's First Place belongs to Nguyen Hoang Thinh (00:32:59)."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Khánh Ly",
+              "time": "1:27:25",
+              "quote": "21 km distance: Women's First Place belongs to Nguyen Khanh Ly (01:27:25), Men's First Place is Duong Minh Hung (01:09:19)."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Dương Minh Hùng",
+              "time": "1:09:19",
+              "quote": "21 km distance: Women's First Place belongs to Nguyen Khanh Ly (01:27:25), Men's First Place is Duong Minh Hung (01:09:19)."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lema Alemitu Ajema",
+              "time": "2:40:26",
+              "quote": "42 km distance: Women's First Place belongs to Lema Alemitu Ajema (02:40:26), Men's First Place is Duber Abdisa Teshome (02:21:56)."
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Duber Abdisa Teshome",
+              "time": "2:21:56",
+              "quote": "42 km distance: Women's First Place belongs to Lema Alemitu Ajema (02:40:26), Men's First Place is Duber Abdisa Teshome (02:21:56)."
+            }
+          ],
+          "note": "The Investor recap, 2025"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1729268/ethiopian-runners-triumph-at-standard-chartered-ha-noi-marathon-heritage-race-2025.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "STANDARD CHARTERED MARATHON DI SẢN HÀ NỘI 2025",
+          "date": "2025-11-09",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Duber Abdisa Teshome",
+              "time": "2:21:57",
+              "nationality": "Ethiopia",
+              "quote": "Teshome won the men's 42km category with a time of 2:21. 57."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lema Alemitu Ajema",
+              "time": "2:40:27",
+              "nationality": "Ethiopia",
+              "quote": "Ajema won the women's 42km division with a time of 2:40.27."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Khánh Ly",
+              "time": "1:27:24",
+              "quote": "Nguyễn Khánh Ly from Đà Nẵng finished first in the women's category with a time of 1:27.24."
+            }
+          ],
+          "note": "Vietnam News recap, 2025"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

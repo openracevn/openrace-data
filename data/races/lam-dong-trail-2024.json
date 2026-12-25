@@ -35,13 +35,13 @@
       "label": "45km",
       "meters": 45000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 1950
     },
     {
       "label": "75km",
       "meters": 75000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 3450
     }
   ],
   "location": {
@@ -412,6 +412,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -425,8 +430,109 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://lamdongtrail.vn/be-mac-giai-chay-dia-hinh-lamdong-trail",
+    "quote": "Giải chạy địa hình Lâm Đồng Trail năm 2024 thu hút sự tham dự của hơn 2.000 vận động viên đến từ 25 quốc gia trên thế giới",
+    "confidence": "high"
+  },
+  "winners": [
+    {
+      "distance": "75km",
+      "division": "men",
+      "name": "Humberto Baeza",
+      "time": "8:43:30",
+      "nationality": null,
+      "sourceUrl": "https://lamdongtrail.vn/co-gai-ha-noi-chinh-phuc-giai-dau-sieu-khac-nghiet-lamdong-trail-2024",
+      "quote": "VĐV Humberto Baeza đã về nhất cự ly 75Km nam với thành tích 8 giờ 43 phút 30 giây"
+    },
+    {
+      "distance": "75km",
+      "division": "women",
+      "name": "Nguyễn Thị Đường",
+      "time": "10:24:43",
+      "nationality": null,
+      "sourceUrl": "https://lamdongtrail.vn/co-gai-ha-noi-chinh-phuc-giai-dau-sieu-khac-nghiet-lamdong-trail-2024",
+      "quote": "Nguyễn Thị Đường, VĐV từng là người Việt Nam đầu tiên trong lịch sử dẫn đầu bảng xếp hạng Asia Trail Master danh giá đã về nhất cự ly 75km giải Lamdong Trail 2024 với thời gian 10 giờ 24 phút 43 giây"
+    },
+    {
+      "distance": "45km",
+      "division": "men",
+      "name": "Lo Mu Ha Met",
+      "time": "4:56:53",
+      "nationality": null,
+      "sourceUrl": "https://lamdongtrail.vn/co-gai-ha-noi-chinh-phuc-giai-dau-sieu-khac-nghiet-lamdong-trail-2024",
+      "quote": "VĐV Lo Mu Ha Met về nhất cự ly 45Km với thời gian 4 giờ 56 phút 53 giây"
+    },
+    {
+      "distance": "45km",
+      "division": "women",
+      "name": "Daphne Linderme",
+      "time": "6:08:50",
+      "nationality": null,
+      "sourceUrl": "https://lamdongtrail.vn/co-gai-ha-noi-chinh-phuc-giai-dau-sieu-khac-nghiet-lamdong-trail-2024",
+      "quote": "VĐV về nhất cự ly 45Km là Daphne Linderme với tổng thời gian 6 giờ 8 phút 50 giây"
+    },
+    {
+      "distance": "25km",
+      "division": "men",
+      "name": "Bzhekshiev Rustam",
+      "time": "2:01:48",
+      "nationality": null,
+      "sourceUrl": "https://lamdongtrail.vn/co-gai-ha-noi-chinh-phuc-giai-dau-sieu-khac-nghiet-lamdong-trail-2024",
+      "quote": "Hạng nhất cự ly 25Km gọi tên Bzhekshiev Rustam với thành tích 2 giờ 1 phút 48 giây"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "name": "Lý Hồng Giao",
+      "time": "3:01:21",
+      "nationality": null,
+      "sourceUrl": "https://lamdongtrail.vn/co-gai-ha-noi-chinh-phuc-giai-dau-sieu-khac-nghiet-lamdong-trail-2024",
+      "quote": "Lý Hồng Giao đã giành giải nhất cự ly 25km với thành tích 3 giờ 1 phút 21 giây"
+    },
+    {
+      "distance": "15km",
+      "division": "men",
+      "name": "Jơ Ngoh Ya Diệp",
+      "time": "1:24:13",
+      "nationality": null,
+      "sourceUrl": "https://lamdongtrail.vn/co-gai-ha-noi-chinh-phuc-giai-dau-sieu-khac-nghiet-lamdong-trail-2024",
+      "quote": "VĐV Jơ Ngoh Ya Diệp về nhất cự ly 15km sau 1 giờ 24 phút 13 giây"
+    },
+    {
+      "distance": "15km",
+      "division": "women",
+      "name": "Berthiaud Julie",
+      "time": "1:36:34",
+      "nationality": null,
+      "sourceUrl": "https://lamdongtrail.vn/co-gai-ha-noi-chinh-phuc-giai-dau-sieu-khac-nghiet-lamdong-trail-2024",
+      "quote": "VĐV Berthiaud Julie chiến thắng đường đua 15Km trong 1 giờ 36 phút 34 giây"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "75km",
+      "starters": null,
+      "finishers": 165,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120272"
+    }
+  ],
+  "weather": {
+    "date": "2024-11-08",
+    "fromHour": 3,
+    "toHour": 14,
+    "temperatureMinC": 18.3,
+    "temperatureMaxC": 22.7,
+    "humidityAvgPercent": 77,
+    "rainMm": 0.1,
+    "windMaxKmh": 24.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9082632&longitude=108.4572089&start_date=2024-11-08&end_date=2024-11-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 75km men: lamdong-trail Humberto Baeza 8:43:30; statistik-d-u-v-org Humberto Baeza 8:58:30"
+  ],
   "overrides": {
     "seriesId": {
       "value": "lamdong-trail",
@@ -457,17 +563,17 @@
           "label": "45km",
           "meters": 45000,
           "type": "trail_run",
-          "elevationGain": null
+          "elevationGain": 1950
         },
         {
           "label": "75km",
           "meters": 75000,
           "type": "trail_run",
-          "elevationGain": null
+          "elevationGain": 3450
         }
       ],
-      "reason": "lamdongtrail.vn's own recap article (archive.org/web/20260519193022/.../ket-thuc-thanh-cong-giai-chay-lamdong-trail-2024/, live page now overwritten for 2026): 8-10/11/2024, ~2000 participants, distances 5/15/25/45/75km + kid trail. lamdongtrail.vn is a recipe site so this archived page can't be added as a formal edit -- add source",
-      "at": "2026-09-25T08:02:28.959Z"
+      "reason": "elevation gain stated by the organizer: https://lamdongtrail.vn/hon-2-000-van-dong-vien-tham-gia-giai-chay-dia-hinh-lamdong-trail-2024/ ('cự ly 45Km' tổng tăng/giảm độ cao 1.950m, 'Cung đường 75Km' 3.450m); other courses unchanged",
+      "at": "2026-12-25T08:01:37.537Z"
     },
     "types": {
       "value": [
@@ -750,6 +856,22 @@
       "value": 3,
       "reason": "Asia Trail Master 2024-11-06 (https://asiatrailmaster.com/news/2024/11/6/lam-dong-trail): 'continues this weekend with the 3rd edition of Lam Dong Trail in Dalat, Vietnam'.",
       "at": "2026-10-17T13:14:46.772Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-08",
+        "fromHour": 3,
+        "toHour": 14,
+        "temperatureMinC": 18.3,
+        "temperatureMaxC": 22.7,
+        "humidityAvgPercent": 77,
+        "rainMm": 0.1,
+        "windMaxKmh": 24.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9082632&longitude=108.4572089&start_date=2024-11-08&end_date=2024-11-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-14:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
     }
   },
   "sources": [
@@ -780,9 +902,201 @@
           "name": "GreenHat"
         }
       }
+    },
+    {
+      "site": "statistik-d-u-v-org",
+      "role": "reference",
+      "url": "https://statistik.d-u-v.org/getresultevent.php",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lâm Đồng Trail 2024",
+          "date": "2024-11-08",
+          "winners": [
+            {
+              "distance": "75km",
+              "division": "men",
+              "name": "Humberto Baeza",
+              "time": "8:58:30",
+              "nationality": "USA",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120272"
+            },
+            {
+              "distance": "75km",
+              "division": "women",
+              "name": "Nguyen Thi Duong",
+              "time": "10:24:43",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120272"
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "75km",
+              "finishers": 165,
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120272"
+            }
+          ],
+          "note": "DUV result page, 3rd Lam Dong Trail 75km, 09.11.2024"
+        }
+      }
+    },
+    {
+      "site": "lamdong-trail",
+      "role": "official",
+      "url": "https://lamdongtrail.vn/be-mac-giai-chay-dia-hinh-lamdong-trail",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lâm Đồng Trail 2024",
+          "date": "2024-11-08",
+          "endDate": "2024-11-10",
+          "participants": {
+            "count": 2000,
+            "quote": "Giải chạy địa hình Lâm Đồng Trail năm 2024 thu hút sự tham dự của hơn 2.000 vận động viên đến từ 25 quốc gia trên thế giới"
+          },
+          "note": "organizer site (Lâm Đồng TV closing report): dates 8-10/11 and turnout"
+        }
+      }
+    },
+    {
+      "site": "lamdong-trail",
+      "role": "official",
+      "url": "https://lamdongtrail.vn/hon-2-000-van-dong-vien-tham-gia-giai-chay-dia-hinh-lamdong-trail-2024",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lâm Đồng Trail 2024",
+          "date": "2024-11-08",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "5km",
+            "15km",
+            "25km",
+            "45km",
+            "75km"
+          ],
+          "courses": [
+            {
+              "distance": "5km",
+              "type": "trail_run"
+            },
+            {
+              "distance": "15km",
+              "type": "trail_run"
+            },
+            {
+              "distance": "25km",
+              "type": "trail_run"
+            },
+            {
+              "distance": "45km",
+              "type": "trail_run",
+              "elevationGain": 1950
+            },
+            {
+              "distance": "75km",
+              "type": "trail_run",
+              "elevationGain": 3450
+            }
+          ],
+          "note": "organizer article: elevation gain of 45km and 75km"
+        }
+      }
+    },
+    {
+      "site": "lamdong-trail",
+      "role": "official",
+      "url": "https://lamdongtrail.vn/co-gai-ha-noi-chinh-phuc-giai-dau-sieu-khac-nghiet-lamdong-trail-2024",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lâm Đồng Trail 2024",
+          "date": "2024-11-08",
+          "winners": [
+            {
+              "distance": "75km",
+              "division": "men",
+              "name": "Humberto Baeza",
+              "time": "8:43:30",
+              "quote": "VĐV Humberto Baeza đã về nhất cự ly 75Km nam với thành tích 8 giờ 43 phút 30 giây"
+            },
+            {
+              "distance": "75km",
+              "division": "women",
+              "name": "Nguyễn Thị Đường",
+              "time": "10:24:43",
+              "quote": "Nguyễn Thị Đường, VĐV từng là người Việt Nam đầu tiên trong lịch sử dẫn đầu bảng xếp hạng Asia Trail Master danh giá đã về nhất cự ly 75km giải Lamdong Trail 2024 với thời gian 10 giờ 24 phút 43 giây"
+            },
+            {
+              "distance": "45km",
+              "division": "men",
+              "name": "Lo Mu Ha Met",
+              "time": "4:56:53",
+              "quote": "VĐV Lo Mu Ha Met về nhất cự ly 45Km với thời gian 4 giờ 56 phút 53 giây"
+            },
+            {
+              "distance": "45km",
+              "division": "women",
+              "name": "Daphne Linderme",
+              "time": "6:08:50",
+              "quote": "VĐV về nhất cự ly 45Km là Daphne Linderme với tổng thời gian 6 giờ 8 phút 50 giây"
+            },
+            {
+              "distance": "25km",
+              "division": "men",
+              "name": "Bzhekshiev Rustam",
+              "time": "2:01:48",
+              "quote": "Hạng nhất cự ly 25Km gọi tên Bzhekshiev Rustam với thành tích 2 giờ 1 phút 48 giây"
+            },
+            {
+              "distance": "25km",
+              "division": "women",
+              "name": "Lý Hồng Giao",
+              "time": "3:01:21",
+              "quote": "Lý Hồng Giao đã giành giải nhất cự ly 25km với thành tích 3 giờ 1 phút 21 giây"
+            },
+            {
+              "distance": "15km",
+              "division": "men",
+              "name": "Jơ Ngoh Ya Diệp",
+              "time": "1:24:13",
+              "quote": "VĐV Jơ Ngoh Ya Diệp về nhất cự ly 15km sau 1 giờ 24 phút 13 giây"
+            },
+            {
+              "distance": "15km",
+              "division": "women",
+              "name": "Berthiaud Julie",
+              "time": "1:36:34",
+              "quote": "VĐV Berthiaud Julie chiến thắng đường đua 15Km trong 1 giờ 36 phút 34 giây"
+            }
+          ],
+          "note": "organizer site recap with all winners"
+        }
+      }
+    },
+    {
+      "site": "asiatrailmaster-com",
+      "role": "reference",
+      "url": "https://asiatrailmaster.com/news/2024/11/11/lam-dong",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "Lâm Đồng Trail 2024",
+          "date": "2024-11-08",
+          "startTime": "03:00",
+          "note": "Asia Trail Master race report: start time of the 75km"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-10-17T13:14:46.772Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }

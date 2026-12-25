@@ -11,11 +11,42 @@
   "seriesId": "cuc-phuong-jungle-paths",
   "organizerId": "race-jungle",
   "organizer": "Race Jungle",
-  "edition": null,
-  "courses": [],
+  "edition": 4,
+  "courses": [
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "25km",
+      "meters": 25000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "100km",
+      "meters": 100000,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Khu Hồ Mạc - Vườn Quốc gia Cúc Phương, Ninh Bình",
-    "city": null
+    "city": "Ninh Bình"
   },
   "geo": {
     "lat": 20.257704,
@@ -134,7 +165,99 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 2500,
+    "sourceUrl": "https://nongnghiepmoitruong.vn/vuon-quoc-gia-cuc-phuong-to-chuc-giai-chay-cuc-phuong-jungle-paths-d746492.html",
+    "quote": "Mùa giải thứ 4 năm nay có sự tham gia ghi danh của hơn 2.500 vận động viên",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "100km",
+      "division": "men",
+      "name": "Nguyen Si Hieu",
+      "time": "13:28:39",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120346"
+    },
+    {
+      "distance": "100km",
+      "division": "women",
+      "name": "Phung Thi Trang",
+      "time": "17:41:37",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120346"
+    },
+    {
+      "distance": "70km",
+      "division": "men",
+      "name": "Nguyen Xuan Tu",
+      "time": "8:57:42",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120347"
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "name": "Lo Thi Yen",
+      "time": "10:09:11",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120347"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "100km",
+      "starters": null,
+      "finishers": 96,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120346"
+    },
+    {
+      "distance": "70km",
+      "starters": null,
+      "finishers": 255,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120347"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "100km",
+      "minutes": 1560,
+      "sourceUrl": "https://racejungle.com/products/cuc-phuong-jungle-paths-2025"
+    },
+    {
+      "distance": "70km",
+      "minutes": 1080,
+      "sourceUrl": "https://racejungle.com/products/cuc-phuong-jungle-paths-2025"
+    },
+    {
+      "distance": "42km",
+      "minutes": 780,
+      "sourceUrl": "https://racejungle.com/products/cuc-phuong-jungle-paths-2025"
+    },
+    {
+      "distance": "25km",
+      "minutes": 660,
+      "sourceUrl": "https://racejungle.com/products/cuc-phuong-jungle-paths-2025"
+    },
+    {
+      "distance": "10km",
+      "minutes": 600,
+      "sourceUrl": "https://racejungle.com/products/cuc-phuong-jungle-paths-2025"
+    }
+  ],
+  "weather": {
+    "date": "2025-04-05",
+    "fromHour": 18,
+    "toHour": 23,
+    "temperatureMinC": 20.2,
+    "temperatureMaxC": 21.3,
+    "humidityAvgPercent": 92,
+    "rainMm": 0,
+    "windMaxKmh": 3.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.257704&longitude=105.707825&start_date=2025-04-05&end_date=2025-04-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +266,30 @@
       ],
       "reason": "inferred from race name/price-tier text (jungle path); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Khu Hồ Mạc - Vườn Quốc gia Cúc Phương, Ninh Bình",
+        "city": "Ninh Bình"
+      },
+      "reason": "city filled in: the venue text names Ninh Bình",
+      "at": "2026-12-25T08:01:37.537Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-04-05",
+        "fromHour": 18,
+        "toHour": 23,
+        "temperatureMinC": 20.2,
+        "temperatureMaxC": 21.3,
+        "humidityAvgPercent": 92,
+        "rainMm": 0,
+        "windMaxKmh": 3.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.257704&longitude=105.707825&start_date=2025-04-05&end_date=2025-04-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 18:00-23:59 Vietnam time",
+      "at": "2026-12-25T08:01:37.537Z"
     }
   },
   "sources": [
@@ -174,9 +321,136 @@
           "name": "Race Jungle"
         }
       }
+    },
+    {
+      "site": "racejungle-com",
+      "role": "reference",
+      "url": "https://racejungle.com/products/cuc-phuong-jungle-paths-2025",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "CUC PHUONG JUNGLE PATHS 2025",
+          "date": "2025-04-05",
+          "endDate": "2025-04-06",
+          "distances": [
+            "10km",
+            "25km",
+            "42km",
+            "70km",
+            "100km"
+          ],
+          "startTime": "18:00",
+          "cutoffs": [
+            {
+              "distance": "100km",
+              "minutes": 1560
+            },
+            {
+              "distance": "70km",
+              "minutes": 1080
+            },
+            {
+              "distance": "42km",
+              "minutes": 780
+            },
+            {
+              "distance": "25km",
+              "minutes": 660
+            },
+            {
+              "distance": "10km",
+              "minutes": 600
+            }
+          ],
+          "note": "organizer's event page: distances, start, time limits"
+        }
+      }
+    },
+    {
+      "site": "nongnghiepmoitruong-vn",
+      "role": "reference",
+      "url": "https://nongnghiepmoitruong.vn/vuon-quoc-gia-cuc-phuong-to-chuc-giai-chay-cuc-phuong-jungle-paths-d746492.html",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "CUC PHUONG JUNGLE PATHS 2025",
+          "date": "2025-04-05",
+          "endDate": "2025-04-06",
+          "edition": 4,
+          "participants": {
+            "count": 2500,
+            "quote": "Mùa giải thứ 4 năm nay có sự tham gia ghi danh của hơn 2.500 vận động viên"
+          },
+          "note": "Nong Nghiep Moi Truong: 4th season, registered runners"
+        }
+      }
+    },
+    {
+      "site": "statistik-d-u-v-org",
+      "role": "reference",
+      "url": "https://statistik.d-u-v.org/getresultevent.php",
+      "lastCheckedAt": "2026-12-25T08:01:37.537Z",
+      "lastChangedAt": "2026-12-25T08:01:37.537Z",
+      "extracted": {
+        "facts": {
+          "name": "CUC PHUONG JUNGLE PATHS 2025",
+          "date": "2025-04-05",
+          "endDate": "2025-04-06",
+          "edition": 4,
+          "winners": [
+            {
+              "distance": "100km",
+              "division": "men",
+              "name": "Nguyen Si Hieu",
+              "time": "13:28:39",
+              "nationality": "Vietnam",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120346"
+            },
+            {
+              "distance": "100km",
+              "division": "women",
+              "name": "Phung Thi Trang",
+              "time": "17:41:37",
+              "nationality": "Vietnam",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120346"
+            },
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Nguyen Xuan Tu",
+              "time": "8:57:42",
+              "nationality": "Vietnam",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120347"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Lo Thi Yen",
+              "time": "10:09:11",
+              "nationality": "Vietnam",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120347"
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "100km",
+              "finishers": 96,
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120346"
+            },
+            {
+              "distance": "70km",
+              "finishers": 255,
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=120347"
+            }
+          ],
+          "note": "DUV results 100km: edition, finishers, winners"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:00:09.401Z"
+  "updatedAt": "2026-12-25T08:01:37.537Z"
 }
