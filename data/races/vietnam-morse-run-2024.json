@@ -12,10 +12,17 @@
   "organizerId": "artlive-a-virtual-art-campus",
   "organizer": "artLIVE – a virtual art campus",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Dinh Độc Lập - TP HCM",
-    "city": null
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.7770348,
@@ -150,6 +157,18 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2024-11-17",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.5,
+    "temperatureMaxC": 29.9,
+    "humidityAvgPercent": 84,
+    "rainMm": 0.2,
+    "windMaxKmh": 6.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7770348&longitude=106.695488&start_date=2024-11-17&end_date=2024-11-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -158,6 +177,42 @@
       ],
       "reason": "inferred from race name/price-tier text (run); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses: https://actiup.net/vi/event/vietnam-morse-run-2024 (Giải chạy Vietnam Morse Run 2024 chỉ có một cự ly duy nhất 10km)",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Dinh Độc Lập - TP HCM",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-17",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.5,
+        "temperatureMaxC": 29.9,
+        "humidityAvgPercent": 84,
+        "rainMm": 0.2,
+        "windMaxKmh": 6.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7770348&longitude=106.695488&start_date=2024-11-17&end_date=2024-11-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:07:29.799Z"
     }
   },
   "sources": [
@@ -203,5 +258,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:06:47.146Z"
+  "updatedAt": "2026-12-25T09:07:29.799Z"
 }

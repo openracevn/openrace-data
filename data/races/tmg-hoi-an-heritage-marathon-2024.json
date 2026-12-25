@@ -7,106 +7,132 @@
   ],
   "date": "2024-09-15",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "hoi-an-runners-community",
   "organizer": "Hoi An Runners Community",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "30km",
+      "meters": 30000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Bãi Biển Cửa Đại, Thành Phố Hội An, Quảng Nam",
-    "city": null
+    "venue": "Bãi biển Cửa Đại, Phường Cửa Đại",
+    "city": "Hội An"
   },
   "geo": {
-    "lat": 15.8791656,
-    "lng": 108.323789,
-    "source": "nominatim",
+    "lat": 15.8980583,
+    "lng": 108.3662256,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "48",
-      "ward": "20410"
+      "ward": "20413"
     },
     "legacy": {
       "province": "49",
       "district": "503",
-      "ward": "20404"
+      "ward": "20416"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 849.6,
-        "minutes": 658,
+        "km": 848.3,
+        "minutes": 663,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 792.4,
-        "minutes": 632,
+        "km": 799.5,
+        "minutes": 642,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 30.2,
-        "minutes": 28,
+        "km": 27.5,
+        "minutes": 31,
         "method": "road",
         "near": true
       },
       "nha-trang": {
-        "km": 484.9,
-        "minutes": 384,
+        "km": 483.8,
+        "minutes": 391,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 612.3,
-        "minutes": 502,
+        "km": 597.2,
+        "minutes": 510,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1008.8,
-        "minutes": 785,
+        "km": 1007.5,
+        "minutes": 793,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 826.5,
-        "minutes": 659,
+        "km": 826.7,
+        "minutes": 672,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 120.1,
-        "minutes": 104,
+        "km": 125.9,
+        "minutes": 110,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 883.7,
-        "minutes": 676,
+        "km": 863,
+        "minutes": 699,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 292.9,
-        "minutes": 223,
+        "km": 291.4,
+        "minutes": 227,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 535.2,
-        "minutes": 427,
+        "km": 534.2,
+        "minutes": 430,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1100.9,
-        "minutes": 867,
+        "km": 1142.7,
+        "minutes": 877,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 876.2,
-        "minutes": 691,
+        "km": 883.3,
+        "minutes": 704,
         "method": "road",
         "near": false
       }
@@ -115,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +159,24 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 1500,
+    "sourceUrl": "https://en.baodanang.vn/print/3141313.html",
+    "quote": "More than 1,500 professional athletes from various provinces, along with youth, locals, and international tourists, competed in distances of 5km, 10km, 21km, and 30km",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2024-09-15",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.1,
+    "temperatureMaxC": 30.2,
+    "humidityAvgPercent": 86,
+    "rainMm": 0.1,
+    "windMaxKmh": 5.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.8980583&longitude=108.3662256&start_date=2024-09-15&end_date=2024-09-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +185,65 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "30km",
+          "meters": 30000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Ticket page https://actiup.net/vi/event/tmg-hoi-an-heritage-marathon: first time held in Hội An, 5/10/21/30km, venue in the event schedule",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "edition": {
+      "value": 1,
+      "reason": "Ticket page https://actiup.net/vi/event/tmg-hoi-an-heritage-marathon: first time held in Hội An, 5/10/21/30km, venue in the event schedule",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Bãi biển Cửa Đại, Phường Cửa Đại",
+        "city": "Hội An"
+      },
+      "reason": "Ticket page https://actiup.net/vi/event/tmg-hoi-an-heritage-marathon: first time held in Hội An, 5/10/21/30km, venue in the event schedule",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-09-15",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.1,
+        "temperatureMaxC": 30.2,
+        "humidityAvgPercent": 86,
+        "rainMm": 0.1,
+        "windMaxKmh": 5.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.8980583&longitude=108.3662256&start_date=2024-09-15&end_date=2024-09-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:07:29.799Z"
     }
   },
   "sources": [
@@ -166,9 +274,27 @@
           "name": "Hoi An Runners Community"
         }
       }
+    },
+    {
+      "site": "en-baodanang-vn",
+      "role": "reference",
+      "url": "https://en.baodanang.vn/print/3141313.html",
+      "lastCheckedAt": "2026-12-25T09:07:29.799Z",
+      "lastChangedAt": "2026-12-25T09:07:29.799Z",
+      "extracted": {
+        "facts": {
+          "name": "TMG Hoi An Heritage Marathon",
+          "date": "2024-09-15",
+          "participants": {
+            "count": 1500,
+            "quote": "More than 1,500 professional athletes from various provinces, along with youth, locals, and international tourists, competed in distances of 5km, 10km, 21km, and 30km"
+          },
+          "note": "post-race report dated 18/9/2024, race day 15/9"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:07:29.799Z"
 }

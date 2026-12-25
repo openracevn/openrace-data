@@ -7,19 +7,151 @@
   ],
   "date": "2024-09-22",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "coffeerary-events",
   "organizer": "Coffeerary Events",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "2km",
+      "meters": 2000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Quảng trường Trần Quang Khải - Rạch Giá - Kiên Giang",
-    "city": null
+    "venue": "Quảng trường Trần Quang Khải",
+    "city": "Rạch Giá"
   },
-  "geo": null,
+  "geo": {
+    "lat": 9.9789416,
+    "lng": 105.0925985,
+    "source": "manual",
+    "precision": "venue",
+    "current": {
+      "province": "91",
+      "ward": "30742"
+    },
+    "legacy": {
+      "province": "91",
+      "district": "899",
+      "ward": "30748"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 229.5,
+        "minutes": 181,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 1646.9,
+        "minutes": 1274,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 1064.2,
+        "minutes": 809,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 638.6,
+        "minutes": 491,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 520.7,
+        "minutes": 401,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 106.8,
+        "minutes": 88,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 1674.1,
+        "minutes": 1304,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 1109.8,
+        "minutes": 876,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 315.7,
+        "minutes": 262,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 826.8,
+        "minutes": 658,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 560.2,
+        "minutes": 420,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 1985,
+        "minutes": 1509,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 1730.8,
+        "minutes": 1336,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -33,6 +165,19 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "weather": {
+    "date": "2024-09-22",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.2,
+    "temperatureMaxC": 27.3,
+    "humidityAvgPercent": 91,
+    "rainMm": 2.4,
+    "windMaxKmh": 16.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=9.9789416&longitude=105.0925985&start_date=2024-09-22&end_date=2024-09-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -41,6 +186,66 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "2km",
+          "meters": 2000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Ticket page https://actiup.net/vi/event/kien-giang-wanderlust-marathon-2024; cut-off times printed in the seller's schedule image https://pix.raceez.com/2024/05/13/content_actiup_2description_vi_20240513142106. (schedule marked planned)",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường Trần Quang Khải",
+        "city": "Rạch Giá"
+      },
+      "reason": "Ticket page https://actiup.net/vi/event/kien-giang-wanderlust-marathon-2024; cut-off times printed in the seller's schedule image https://pix.raceez.com/2024/05/13/content_actiup_2description_vi_20240513142106. (schedule marked planned)",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-09-22",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.2,
+        "temperatureMaxC": 27.3,
+        "humidityAvgPercent": 91,
+        "rainMm": 2.4,
+        "windMaxKmh": 16.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=9.9789416&longitude=105.0925985&start_date=2024-09-22&end_date=2024-09-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:07:29.799Z"
     }
   },
   "sources": [
@@ -74,5 +279,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:07:29.799Z"
 }

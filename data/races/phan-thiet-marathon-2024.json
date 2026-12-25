@@ -7,15 +7,46 @@
   ],
   "date": "2024-11-16",
   "endDate": "2024-11-17",
-  "mainDate": null,
+  "mainDate": "2024-11-17",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-stop-and-sports",
   "organizer": "CÔNG TY TNHH STOP AND SPORTS",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "30km",
+      "meters": 30000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Novaworld Phan Thiết, Thành Phố Phan Thiết",
-    "city": null
+    "city": "Phan Thiết"
   },
   "geo": {
     "lat": 10.8211417,
@@ -134,7 +165,24 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 3000,
+    "sourceUrl": "https://en.qdnd.vn/culture-sports/sports/6-000-compete-in-strong-vietnam-int-l-marathon-2024-in-vung-tau-572175",
+    "quote": "more than 3,000 athletes participated in the Phan Thiet Marathon 2024 – Green Journey in the Central province of Binh Thuan.",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2024-11-17",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.6,
+    "temperatureMaxC": 29.9,
+    "humidityAvgPercent": 76,
+    "rainMm": 0,
+    "windMaxKmh": 21,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8211417&longitude=108.0288826&start_date=2024-11-17&end_date=2024-11-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +191,71 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "30km",
+          "meters": 30000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses: https://actiup.net/vi/event/phan-thiet-marathon-2024 (5 cự ly thi đấu 5KM – 10KM – 21KM – 30KM – 42KM); mainDate: https://actiup.net/vi/event/phan-thiet-marathon-2024 (được chính thức diễn ra vào ngày 17/11/2024)",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "mainDate": {
+      "value": "2024-11-17",
+      "reason": "courses: https://actiup.net/vi/event/phan-thiet-marathon-2024 (5 cự ly thi đấu 5KM – 10KM – 21KM – 30KM – 42KM); mainDate: https://actiup.net/vi/event/phan-thiet-marathon-2024 (được chính thức diễn ra vào ngày 17/11/2024)",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Novaworld Phan Thiết, Thành Phố Phan Thiết",
+        "city": "Phan Thiết"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-17",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.6,
+        "temperatureMaxC": 29.9,
+        "humidityAvgPercent": 76,
+        "rainMm": 0,
+        "windMaxKmh": 21,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8211417&longitude=108.0288826&start_date=2024-11-17&end_date=2024-11-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:07:29.799Z"
     }
   },
   "sources": [
@@ -174,9 +287,27 @@
           "name": "CÔNG TY TNHH STOP AND SPORTS"
         }
       }
+    },
+    {
+      "site": "en-qdnd-vn",
+      "role": "reference",
+      "url": "https://en.qdnd.vn/culture-sports/sports/6-000-compete-in-strong-vietnam-int-l-marathon-2024-in-vung-tau-572175",
+      "lastCheckedAt": "2026-12-25T09:07:29.799Z",
+      "lastChangedAt": "2026-12-25T09:07:29.799Z",
+      "extracted": {
+        "facts": {
+          "name": "Phan Thiet Marathon 2024",
+          "date": "2024-11-17",
+          "participants": {
+            "count": 3000,
+            "quote": "more than 3,000 athletes participated in the Phan Thiet Marathon 2024 – Green Journey in the Central province of Binh Thuan."
+          },
+          "note": "QĐND (VNA) report of 18/11/2024"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:06:47.146Z"
+  "updatedAt": "2026-12-25T09:07:29.799Z"
 }

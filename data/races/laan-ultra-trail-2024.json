@@ -7,15 +7,58 @@
   ],
   "date": "2024-11-20",
   "endDate": "2024-11-24",
-  "mainDate": null,
+  "mainDate": "2024-11-22",
   "seriesId": null,
   "organizerId": "laan-ultra-trail",
   "organizer": "LAAN Ultra Trail",
-  "edition": null,
-  "courses": [],
+  "edition": 6,
+  "courses": [
+    {
+      "label": "3km",
+      "meters": 3000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "20km",
+      "meters": 20000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "35km",
+      "meters": 35000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "55km",
+      "meters": 55000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "100km",
+      "meters": 100000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "160km",
+      "meters": 160000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "LAAN Retreat - Thôn Suối Cạn, Xã Lát, Huyện Lạc Dương, TP Đà Lạt",
-    "city": null
+    "city": "Đà Lạt"
   },
   "geo": {
     "lat": 12.0093975,
@@ -134,7 +177,56 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 2600,
+    "sourceUrl": "https://nhandan.vn/lan-dau-giai-chay-dia-hinh-laan-ulltra-trail-co-cu-ly-sieu-marathon-160km-post846345.html",
+    "quote": "LAAN Ultra Trail 2024 thu hút hơn 2.600 vận động viên đến từ nhiều địa phương trong cả nước",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "160km",
+      "minutes": 2640,
+      "sourceUrl": "https://pix.raceez.com/2024/09/24/content_actiup_2description_vi"
+    },
+    {
+      "distance": "100km",
+      "minutes": 1680,
+      "sourceUrl": "https://pix.raceez.com/2024/09/24/content_actiup_2description_vi"
+    },
+    {
+      "distance": "55km",
+      "minutes": 1020,
+      "sourceUrl": "https://pix.raceez.com/2024/09/24/content_actiup_2description_vi"
+    },
+    {
+      "distance": "20km",
+      "minutes": 480,
+      "sourceUrl": "https://pix.raceez.com/2024/09/24/content_actiup_2description_vi"
+    },
+    {
+      "distance": "10km",
+      "minutes": 300,
+      "sourceUrl": "https://pix.raceez.com/2024/09/24/content_actiup_2description_vi"
+    },
+    {
+      "distance": "3km",
+      "minutes": 120,
+      "sourceUrl": "https://pix.raceez.com/2024/09/24/content_actiup_2description_vi"
+    }
+  ],
+  "weather": {
+    "date": "2024-11-22",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 16.9,
+    "temperatureMaxC": 24.2,
+    "humidityAvgPercent": 71,
+    "rainMm": 0.4,
+    "windMaxKmh": 25.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.0093975&longitude=108.4260842&start_date=2024-11-22&end_date=2024-11-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +235,119 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "3km",
+          "meters": 3000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "20km",
+          "meters": 20000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "35km",
+          "meters": 35000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "55km",
+          "meters": 55000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "100km",
+          "meters": 100000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "160km",
+          "meters": 160000,
+          "type": "trail_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses: https://actiup.net/vi/event/laan-ultra-trail-2024 (Bản đồ đường chạy: 3km 10km 20km 35km 55km 100km 160km); mainDate: https://pix.raceez.com/2024/09/24/content_actiup_2description_vi (22/11/2024 - RACE DAY 160KM & 100KM); cutoffs: https://pix.raceez.com/2024/09/24/content_actiup_2description_vi (COT 44h (160), 28h (100), 17h (55), 8h (20), 5h (10), 2h (3); 35km left out: COT 10h from 05:00 against closing 19h00)",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "mainDate": {
+      "value": "2024-11-22",
+      "reason": "courses: https://actiup.net/vi/event/laan-ultra-trail-2024 (Bản đồ đường chạy: 3km 10km 20km 35km 55km 100km 160km); mainDate: https://pix.raceez.com/2024/09/24/content_actiup_2description_vi (22/11/2024 - RACE DAY 160KM & 100KM); cutoffs: https://pix.raceez.com/2024/09/24/content_actiup_2description_vi (COT 44h (160), 28h (100), 17h (55), 8h (20), 5h (10), 2h (3); 35km left out: COT 10h from 05:00 against closing 19h00)",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "160km",
+          "minutes": 2640,
+          "sourceUrl": "https://pix.raceez.com/2024/09/24/content_actiup_2description_vi"
+        },
+        {
+          "distance": "100km",
+          "minutes": 1680,
+          "sourceUrl": "https://pix.raceez.com/2024/09/24/content_actiup_2description_vi"
+        },
+        {
+          "distance": "55km",
+          "minutes": 1020,
+          "sourceUrl": "https://pix.raceez.com/2024/09/24/content_actiup_2description_vi"
+        },
+        {
+          "distance": "20km",
+          "minutes": 480,
+          "sourceUrl": "https://pix.raceez.com/2024/09/24/content_actiup_2description_vi"
+        },
+        {
+          "distance": "10km",
+          "minutes": 300,
+          "sourceUrl": "https://pix.raceez.com/2024/09/24/content_actiup_2description_vi"
+        },
+        {
+          "distance": "3km",
+          "minutes": 120,
+          "sourceUrl": "https://pix.raceez.com/2024/09/24/content_actiup_2description_vi"
+        }
+      ],
+      "reason": "courses: https://actiup.net/vi/event/laan-ultra-trail-2024 (Bản đồ đường chạy: 3km 10km 20km 35km 55km 100km 160km); mainDate: https://pix.raceez.com/2024/09/24/content_actiup_2description_vi (22/11/2024 - RACE DAY 160KM & 100KM); cutoffs: https://pix.raceez.com/2024/09/24/content_actiup_2description_vi (COT 44h (160), 28h (100), 17h (55), 8h (20), 5h (10), 2h (3); 35km left out: COT 10h from 05:00 against closing 19h00)",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "location": {
+      "value": {
+        "venue": "LAAN Retreat - Thôn Suối Cạn, Xã Lát, Huyện Lạc Dương, TP Đà Lạt",
+        "city": "Đà Lạt"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-22",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 16.9,
+        "temperatureMaxC": 24.2,
+        "humidityAvgPercent": 71,
+        "rainMm": 0.4,
+        "windMaxKmh": 25.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.0093975&longitude=108.4260842&start_date=2024-11-22&end_date=2024-11-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T09:07:29.799Z"
     }
   },
   "sources": [
@@ -173,9 +378,35 @@
           "name": "LAAN Ultra Trail"
         }
       }
+    },
+    {
+      "site": "nhandan-vn",
+      "role": "reference",
+      "url": "https://nhandan.vn/lan-dau-giai-chay-dia-hinh-laan-ulltra-trail-co-cu-ly-sieu-marathon-160km-post846345.html",
+      "lastCheckedAt": "2026-12-25T09:07:29.799Z",
+      "lastChangedAt": "2026-12-25T09:07:29.799Z",
+      "extracted": {
+        "facts": {
+          "name": "LAAN Ultra Trail 2024",
+          "date": "2024-11-22",
+          "edition": 6,
+          "participants": {
+            "count": 2600,
+            "quote": "LAAN Ultra Trail 2024 thu hút hơn 2.600 vận động viên đến từ nhiều địa phương trong cả nước"
+          },
+          "cutoffs": [
+            {
+              "distance": "160km",
+              "minutes": 2700,
+              "quote": "Thời gian cho cự ly này là 45 giờ."
+            }
+          ],
+          "note": "Nhân Dân report of 22/11/2024, the 160km start day"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:06:47.146Z"
+  "updatedAt": "2026-12-25T09:07:29.799Z"
 }

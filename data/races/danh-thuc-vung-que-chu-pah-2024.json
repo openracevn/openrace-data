@@ -7,6 +7,7 @@
   ],
   "date": "2024-11-09",
   "endDate": "2024-11-10",
+  "mainDate": "2024-11-10",
   "seriesId": null,
   "organizerId": "cong-dong-5h30-vui-khoe-moi-ngay",
   "organizer": "Cộng đồng 5h30 - Vui khỏe mỗi ngày, Ủy ban nhân dân huyện Chư Păh, Câu lạc bộ Gia Lai Marathon",
@@ -14,103 +15,128 @@
     "ubnd-huyen-chu-pah",
     "cau-lac-bo-gia-lai-marathon"
   ],
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "2km",
+      "meters": 2000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Huyện Chư Păh - Tỉnh Gia Lai",
-    "city": null
+    "venue": "Tuyến đường Hàng thông trăm tuổi, xã Nghĩa Hưng, huyện Chư Păh",
+    "city": "Gia Lai"
   },
   "geo": {
-    "lat": 14.2219279,
-    "lng": 107.9708911,
-    "source": "nominatim",
-    "precision": "venue",
+    "lat": 14.0892083,
+    "lng": 108.0376129,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "52",
-      "ward": "23728"
+      "ward": "23590"
     },
     "legacy": {
       "province": "64",
       "district": "627",
-      "ward": "23728"
+      "ward": "23746"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 546.7,
-        "minutes": 431,
+        "km": 540.6,
+        "minutes": 433,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1065.1,
-        "minutes": 848,
+        "km": 1091.4,
+        "minutes": 878,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 310.1,
-        "minutes": 245,
+        "km": 334.6,
+        "minutes": 270,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 327.6,
-        "minutes": 303,
+        "km": 317.9,
+        "minutes": 300,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 375.1,
-        "minutes": 358,
+        "km": 362.3,
+        "minutes": 347,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 705.8,
-        "minutes": 559,
+        "km": 699.8,
+        "minutes": 562,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1099.2,
-        "minutes": 875,
+        "km": 1118.6,
+        "minutes": 907,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 392.8,
-        "minutes": 320,
+        "km": 417.9,
+        "minutes": 346,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 595.6,
-        "minutes": 495,
+        "km": 589.6,
+        "minutes": 498,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 182.2,
-        "minutes": 175,
+        "km": 170.3,
+        "minutes": 163,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 207.1,
-        "minutes": 191,
+        "km": 194.3,
+        "minutes": 181,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1373.7,
-        "minutes": 1083,
+        "km": 1434.6,
+        "minutes": 1113,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1148.9,
-        "minutes": 907,
+        "km": 1175.3,
+        "minutes": 940,
         "method": "road",
         "near": false
       }
@@ -119,6 +145,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -126,7 +157,24 @@
     }
   ],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 1000,
+    "sourceUrl": "https://baogialai.com.vn/hon-1000-chan-chay-danh-thuc-cung-duong-cua-vung-que-chu-pah-post300414.html",
+    "quote": "Sáng 10-11, hơn 1.000 vận động viên (VĐV) trong cả nước đã cùng nhau chinh phục cung đường",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2024-11-10",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 16.5,
+    "temperatureMaxC": 25.1,
+    "humidityAvgPercent": 82,
+    "rainMm": 0,
+    "windMaxKmh": 7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=14.0892083&longitude=108.0376129&start_date=2024-11-10&end_date=2024-11-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -148,6 +196,65 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Cộng đồng 5h30 - Vui khỏe mỗi ngày, Ủy ban nhân dân huyện Chư Păh, Câu lạc bộ Gia Lai Marathon\" packed several bodies into one entity; primary organizer cong-dong-5h30-vui-khoe-moi-ngay, co-organizers ubnd-huyen-chu-pah, cau-lac-bo-gia-lai-marathon",
       "at": "2026-09-28T12:41:20.708Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "2km",
+          "meters": 2000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses: https://pix.raceez.com/2024/07/29/content_actiup_3description_vi (XUẤT PHÁT CỰ LY 21KM / 10 KM / 5 KM; Kids Run 2km in the seller rules); mainDate: https://pix.raceez.com/2024/07/29/content_actiup_3description_vi (RACE DAY 10/11/2024); location: https://pix.raceez.com/2024/07/29/content_actiup_3description_vi (tại tuyến đường Hàng thông trăm tuổi, xã Nghĩa Hưng, huyện Chư Păh, tỉnh Gia Lai)",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "mainDate": {
+      "value": "2024-11-10",
+      "reason": "courses: https://pix.raceez.com/2024/07/29/content_actiup_3description_vi (XUẤT PHÁT CỰ LY 21KM / 10 KM / 5 KM; Kids Run 2km in the seller rules); mainDate: https://pix.raceez.com/2024/07/29/content_actiup_3description_vi (RACE DAY 10/11/2024); location: https://pix.raceez.com/2024/07/29/content_actiup_3description_vi (tại tuyến đường Hàng thông trăm tuổi, xã Nghĩa Hưng, huyện Chư Păh, tỉnh Gia Lai)",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Tuyến đường Hàng thông trăm tuổi, xã Nghĩa Hưng, huyện Chư Păh",
+        "city": "Gia Lai"
+      },
+      "reason": "courses: https://pix.raceez.com/2024/07/29/content_actiup_3description_vi (XUẤT PHÁT CỰ LY 21KM / 10 KM / 5 KM; Kids Run 2km in the seller rules); mainDate: https://pix.raceez.com/2024/07/29/content_actiup_3description_vi (RACE DAY 10/11/2024); location: https://pix.raceez.com/2024/07/29/content_actiup_3description_vi (tại tuyến đường Hàng thông trăm tuổi, xã Nghĩa Hưng, huyện Chư Păh, tỉnh Gia Lai)",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-10",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 16.5,
+        "temperatureMaxC": 25.1,
+        "humidityAvgPercent": 82,
+        "rainMm": 0,
+        "windMaxKmh": 7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=14.0892083&longitude=108.0376129&start_date=2024-11-10&end_date=2024-11-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:07:29.799Z"
     }
   },
   "sources": [
@@ -174,9 +281,28 @@
           "name": "Cộng đồng 5h30 - Vui khỏe mỗi ngày, Ủy ban nhân dân huyện Chư Păh, Câu lạc bộ Gia Lai Marathon"
         }
       }
+    },
+    {
+      "site": "baogialai-com-vn",
+      "role": "reference",
+      "url": "https://baogialai.com.vn/hon-1000-chan-chay-danh-thuc-cung-duong-cua-vung-que-chu-pah-post300414.html",
+      "lastCheckedAt": "2026-12-25T09:07:29.799Z",
+      "lastChangedAt": "2026-12-25T09:07:29.799Z",
+      "extracted": {
+        "facts": {
+          "name": "Half Marathon Đánh thức vùng quê Chư Păh 2024",
+          "date": "2024-11-10",
+          "edition": 1,
+          "participants": {
+            "count": 1000,
+            "quote": "Sáng 10-11, hơn 1.000 vận động viên (VĐV) trong cả nước đã cùng nhau chinh phục cung đường"
+          },
+          "note": "Báo Gia Lai report of race day 10/11/2024"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.708Z"
+  "updatedAt": "2026-12-25T09:07:29.799Z"
 }

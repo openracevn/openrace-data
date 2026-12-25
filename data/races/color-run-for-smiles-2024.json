@@ -16,10 +16,17 @@
     "operation-smile"
   ],
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Khu đô thị Phú Mỹ Hưng - Quận 7, TP. HCM",
-    "city": null
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.7291854,
@@ -139,6 +146,18 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2024-11-17",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.7,
+    "temperatureMaxC": 29.7,
+    "humidityAvgPercent": 85,
+    "rainMm": 0.4,
+    "windMaxKmh": 8.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7291854&longitude=106.7195474&start_date=2024-11-17&end_date=2024-11-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
@@ -153,6 +172,42 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Trung Tâm Văn Hóa - Thể Thao Quận 7 - Mạng Lưới Quan Hệ Công Chúng Việt Nam (VNPR) - Đơn vị triển khai thiện nguyện: Operation Smile\" packed several bodies into one entity; primary organizer vnpr, co-organizers trung-tam-van-hoa-the-thao-quan-7, operation-smile",
       "at": "2026-09-28T12:41:20.691Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses: https://actiup.net/vi/event/color-run-for-smiles-2024 (Chạy hóa trang (Mascot) 5km (6:15 - 7:45))",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Khu đô thị Phú Mỹ Hưng - Quận 7, TP. HCM",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:07:29.799Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-17",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.7,
+        "temperatureMaxC": 29.7,
+        "humidityAvgPercent": 85,
+        "rainMm": 0.4,
+        "windMaxKmh": 8.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7291854&longitude=106.7195474&start_date=2024-11-17&end_date=2024-11-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:07:29.799Z"
     }
   },
   "sources": [
@@ -187,5 +242,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:06:47.146Z"
+  "updatedAt": "2026-12-25T09:07:29.799Z"
 }
