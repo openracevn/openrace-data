@@ -291,3 +291,17 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 - ultra-walk-ta-pao-da-mi-2024
 - vrun-2024
 - vung-tau-discovery-night-run-2024
+
+## 2026-12-25: plan 034 batch 15
+
+11 of 20 past races that were held have a count. Not found:
+
+- color-run-for-smiles-2024
+- district1-midnight-run-2024
+- kien-giang-wanderlust-marathon-2024
+- la-vuong-ultra-trail-2024
+- plaskidz-2024
+- run-to-a-land-2024-marathon
+- viet-nam-tri-factor-kids-2024-vo-dich-tphcm
+- viet-nam-women-run-2024
+- vietnam-morse-run-2024
