@@ -1,6 +1,6 @@
 # 034: Fill the past-race archive, batch by batch
 
-Status: **in progress, started 2026-12-25.** Where it stands: [034-progress.md](034-progress.md).
+Status: **done 2026-12-25.** Where it stands: [034-progress.md](034-progress.md).
 
 - **"run plan 034"** the first time does batch 1 only, then stops for a review with the owner.
 - After the review, **"run plan 034"** runs batches 2 to 17 one after another, for hours if it can, until every batch is done or a stop rule applies. The same words carry on after a stop.

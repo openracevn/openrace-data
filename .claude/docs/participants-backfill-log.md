@@ -305,3 +305,36 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 - viet-nam-tri-factor-kids-2024-vo-dich-tphcm
 - viet-nam-women-run-2024
 - vietnam-morse-run-2024
+
+## 2026-12-25: plan 034 batch 16
+
+11 of 20 past races that were held have a count. Not found:
+
+- backyard-ultra-vietnam
+- bikini-run-phan-thiet-2024
+- kiddie-race-2024
+- me-and-pet-run-2024
+- run-for-em-2024-season-2-charity-marathon
+- run-to-heart-2024
+- ta-nang-mini-trail
+- unique-nha-trang-h-marathon-2024
+- yok-don-national-park-trail
+
+## 2026-12-25: plan 034 batch 17
+
+4 of 18 past races that were held have a count. Not found:
+
+- brah-yang-trail-2024
+- chay-vi-giao-duc
+- chay-vi-trai-tim-2024
+- da-lat-fresh-night
+- giai-half-marathon-tu-hao-to-quoc-toi-2024
+- hoa-binh-marathon-2024
+- ky-son-win-vietnam-mountain
+- spring-fun-run-2024
+- sunrise-sprint-da-nang-viet-nam-2024
+- sunrise-walk-in-tram-chim
+- ta-nang-trail-challenge-2024
+- tay-loc-discovery-run
+- ultra-walk-nha-trang-da-lat-2024-vuot-deo-khanh-le
+- umc-run-vuon-tam-khat-vong

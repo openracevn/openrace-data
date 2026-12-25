@@ -541,121 +541,254 @@ Still open:
 
 | Race | Date | No participants | No courses | Status |
 | --- | --- | --- | --- | --- |
-| `revive-water-run-2025-danang` | 2025-08-09 | ✗ | ✗ | to do |
-| `aqua-warriors-quang-binh-2025` | 2025-08-02 | ✗ | ✗ | to do |
-| `ba-den-mountain-international-marathon-2025` | 2025-08-02 | ✗ | ✗ | to do |
-| `con-chim-half-marathon-2025` | 2025-08-02 | ✗ | ✗ | to do |
-| `aeon-hue-aeon-ekiden-2025-july` | 2025-07-20 | ✗ | ✗ | to do |
-| `mekong-delta-marathon-hau-giang-2025` | 2025-07-05 | ✗ | ✗ | to do |
-| `suunto-run` | 2025-06-28 | ✗ |  | to do |
-| `giai-boi-seastar-nha-trang-bay-lan-ii-2025` | 2025-06-20 | ✗ | ✗ | to do |
-| `aeon-ha-noi-ha-dong-aeon-ekiden-2025-june` | 2025-06-15 | ✗ | ✗ | to do |
-| `the-proud-of-my-beloved-city-walk-and-run-agribank-cup-2025` | 2025-06-14 | ✗ | ✗ | to do |
-| `con-dao-run-challenge-2025` | 2025-06-06 | ✗ | ✗ | to do |
-| `kun-fun-run-da-lat-music-night-run-2025` | 2025-06-06 | ✗ | ✗ | to do |
-| `ta-nang-half-marathon-2025` | 2025-06-01 | ✗ | ✗ | to do |
-| `dak-nong-marathon-2025` | 2025-05-31 | ✗ | ✗ | to do |
-| `dak-lak-ultra-marathon-2025` | 2025-05-24 | ✗ | ✗ | to do |
-| `mong-cai-half-marathon-2025` | 2025-05-18 | ✗ | ✗ | to do |
-| `ho-chi-minh-city-night-run-2025` | 2025-05-17 | ✗ | ✗ | to do |
-| `an-lao-trail-2025` | 2025-05-02 | ✗ | ✗ | to do |
-| `binh-duong-new-city-half-marathon-2025` | 2025-04-26 | ✗ | ✗ | to do |
-| `phu-dong-marathon-2025` | 2025-04-26 | ✗ | ✗ | to do |
+| `revive-water-run-2025-danang` | 2025-08-09 | ✗ | ✗ | done |
+| `aqua-warriors-quang-binh-2025` | 2025-08-02 | ✗ | ✗ | done |
+| `ba-den-mountain-international-marathon-2025` | 2025-08-02 | ✗ | ✗ | done |
+| `con-chim-half-marathon-2025` | 2025-08-02 | ✗ | ✗ | done |
+| `aeon-hue-aeon-ekiden-2025-july` | 2025-07-20 | ✗ | ✗ | done |
+| `mekong-delta-marathon-hau-giang-2025` | 2025-07-05 | ✗ | ✗ | done |
+| `suunto-run` | 2025-06-28 | ✗ |  | done |
+| `giai-boi-seastar-nha-trang-bay-lan-ii-2025` | 2025-06-20 | ✗ | ✗ | done |
+| `aeon-ha-noi-ha-dong-aeon-ekiden-2025-june` | 2025-06-15 | ✗ | ✗ | done |
+| `the-proud-of-my-beloved-city-walk-and-run-agribank-cup-2025` | 2025-06-14 | ✗ | ✗ | done |
+| `con-dao-run-challenge-2025` | 2025-06-06 | ✗ | ✗ | done |
+| `kun-fun-run-da-lat-music-night-run-2025` | 2025-06-06 | ✗ | ✗ | done |
+| `ta-nang-half-marathon-2025` | 2025-06-01 | ✗ | ✗ | done |
+| `dak-nong-marathon-2025` | 2025-05-31 | ✗ | ✗ | done |
+| `dak-lak-ultra-marathon-2025` | 2025-05-24 | ✗ | ✗ | done |
+| `mong-cai-half-marathon-2025` | 2025-05-18 | ✗ | ✗ | done |
+| `ho-chi-minh-city-night-run-2025` | 2025-05-17 | ✗ | ✗ | done |
+| `an-lao-trail-2025` | 2025-05-02 | ✗ | ✗ | done |
+| `binh-duong-new-city-half-marathon-2025` | 2025-04-26 | ✗ | ✗ | done |
+| `phu-dong-marathon-2025` | 2025-04-26 | ✗ | ✗ | done |
+
+### Batch 13 review (2026-12-25)
+
+Data commit `f182b75`. 20 single races, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Courses | 1 | 17 |
+| Edition number | 0 | 7 |
+| Participants | 0 | 8 |
+| Winners | 0 | 6 |
+| Cut-offs | 0 | 8 |
+| Prizes | 0 | 1 |
+| Weather | 0 | 19 |
+
+20 values from batches 13 and 14 checked against their pages: 20 right.
+
+Still open:
+- Aqua Warriors 2025: a count of 1,000 is not stored, because the page gives no race day.
+- KUN Đà Lạt: courses left out (800m on one page, 400m on another).
+- Bình Dương 2025: the count comes from an opening-day report.
 
 ## Batch 14
 
 | Race | Date | No participants | No courses | Status |
 | --- | --- | --- | --- | --- |
-| `aikya-tra-vinh-cross-country-marathon-2025` | 2025-04-12 | ✗ | ✗ | to do |
-| `giai-half-marathon-tu-hao-to-quoc-toi-2025-lan2` | 2025-04-12 | ✗ | ✗ | to do |
-| `phu-quoc-marathon-2025` | 2025-04-06 | ✗ | ✗ | to do |
-| `vrun-2024` | 2025-03-29 | ✗ | ✗ | to do |
-| `tam-ky-marathon-2025` | 2025-03-16 | ✗ | ✗ | to do |
-| `thien-cam-half-marathon-2025` | 2025-03-16 | ✗ | ✗ | to do |
-| `quang-binh-discovery-marathon-2025` | 2025-03-08 | ✗ | ✗ | to do |
-| `fleur-de-lys-bu-gia-map-jungle-path-2025` | 2025-03-01 | ✗ | ✗ | to do |
-| `sufferfest` | 2025-03-01 | ✗ | ✗ | to do |
-| `vlu-run-2025` | 2025-03-01 | ✗ | ✗ | to do |
-| `mitsubishi-motors-tam-dao-city-trail-2025` | 2025-02-23 | ✗ | ✗ | to do |
-| `dogathon-vietnam` | 2025-02-22 | ✗ | ✗ | to do |
-| `mau-son-mounts-paths-2025` | 2025-02-15 | ✗ | ✗ | to do |
-| `tri-ton-marathon-2025` | 2025-01-04 | ✗ | ✗ | to do |
-| `tuong-ky-mountain-run-challenge` | 2024-12-29 | ✗ | ✗ | to do |
-| `my-tho-sunset-run-2024` | 2024-12-27 | ✗ | ✗ | to do |
-| `vung-tau-discovery-night-run-2024` | 2024-12-15 | ✗ | ✗ | to do |
-| `cathay-run-2024` | 2024-12-07 | ✗ | ✗ | to do |
-| `ultra-walk-ta-pao-da-mi-2024` | 2024-11-30 | ✗ | ✗ | to do |
-| `buoc-chan-hoa-nhap-2024` | 2024-11-24 | ✗ | ✗ | to do |
+| `aikya-tra-vinh-cross-country-marathon-2025` | 2025-04-12 | ✗ | ✗ | done |
+| `giai-half-marathon-tu-hao-to-quoc-toi-2025-lan2` | 2025-04-12 | ✗ | ✗ | done |
+| `phu-quoc-marathon-2025` | 2025-04-06 | ✗ | ✗ | done |
+| `vrun-2024` | 2025-03-29 | ✗ | ✗ | done |
+| `tam-ky-marathon-2025` | 2025-03-16 | ✗ | ✗ | done |
+| `thien-cam-half-marathon-2025` | 2025-03-16 | ✗ | ✗ | done |
+| `quang-binh-discovery-marathon-2025` | 2025-03-08 | ✗ | ✗ | done |
+| `fleur-de-lys-bu-gia-map-jungle-path-2025` | 2025-03-01 | ✗ | ✗ | done |
+| `sufferfest` | 2025-03-01 | ✗ | ✗ | done |
+| `vlu-run-2025` | 2025-03-01 | ✗ | ✗ | done |
+| `mitsubishi-motors-tam-dao-city-trail-2025` | 2025-02-23 | ✗ | ✗ | done |
+| `dogathon-vietnam` | 2025-02-22 | ✗ | ✗ | done |
+| `mau-son-mounts-paths-2025` | 2025-02-15 | ✗ | ✗ | done |
+| `tri-ton-marathon-2025` | 2025-01-04 | ✗ | ✗ | done |
+| `tuong-ky-mountain-run-challenge` | 2024-12-29 | ✗ | ✗ | done |
+| `my-tho-sunset-run-2024` | 2024-12-27 | ✗ | ✗ | done |
+| `vung-tau-discovery-night-run-2024` | 2024-12-15 | ✗ | ✗ | done |
+| `cathay-run-2024` | 2024-12-07 | ✗ | ✗ | done |
+| `ultra-walk-ta-pao-da-mi-2024` | 2024-11-30 | ✗ | ✗ | done |
+| `buoc-chan-hoa-nhap-2024` | 2024-11-24 | ✗ | ✗ | done |
+
+### Batch 14 review (2026-12-25)
+
+Data commit `8119e28`. 20 single races, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Courses | 0 | 20 |
+| Edition number | 0 | 8 |
+| Participants | 0 | 12 |
+| Winners | 0 | 6 |
+| Cut-offs | 0 | 7 |
+| Prizes | 0 | 8 |
+| Weather | 0 | 19 |
+
+Still open:
+- No page confirms these were held: Mẫu Sơn, Dogathon, VRUN 2024.
+- Tam Đảo participants: 1,400 against 2,500 (flagged).
+- Tương Kỳ prizes are the cash part only. VLU: the 5km man is left out.
 
 ## Batch 15
 
 | Race | Date | No participants | No courses | Status |
 | --- | --- | --- | --- | --- |
-| `laan-ultra-trail-2024` | 2024-11-20 | ✗ | ✗ | to do |
-| `color-run-for-smiles-2024` | 2024-11-17 | ✗ | ✗ | to do |
-| `giai-chay-marathon-quoc-te-strong-viet-nam-vung-tau-2024` | 2024-11-17 | ✗ | ✗ | to do |
-| `run-to-a-land-2024-marathon` | 2024-11-17 | ✗ | ✗ | to do |
-| `vietnam-morse-run-2024` | 2024-11-17 | ✗ | ✗ | to do |
-| `phan-thiet-marathon-2024` | 2024-11-16 | ✗ | ✗ | to do |
-| `danh-thuc-vung-que-chu-pah` | 2024-11-09 | ✗ | ✗ | to do |
-| `giai-standard-chartered-marathon-di-san-ha-noi` | 2024-11-03 | ✗ | ✗ | to do |
-| `bidv-run-2025` | 2024-11-02 | ✗ | ✗ | to do |
-| `together-we-step-step-for-kindness` | 2024-10-20 | ✗ | ✗ | to do |
-| `viet-nam-tri-factor-kids-2024-vo-dich-tphcm` | 2024-10-19 | ✗ | ✗ | to do |
-| `viet-nam-women-run-2024` | 2024-10-19 | ✗ | ✗ | to do |
-| `vtv-lpbank-international-marathon-cat-ba-sunset-2024` | 2024-10-19 | ✗ | ✗ | to do |
-| `district1-midnight-run-2024` | 2024-10-11 | ✗ | ✗ | to do |
-| `kien-giang-wanderlust-marathon-2024` | 2024-09-22 | ✗ | ✗ | to do |
-| `tmg-hoi-an-heritage-marathon` | 2024-09-15 | ✗ | ✗ | to do |
-| `giai-ha-noi-marathon-techcombank-mua-thu-3` | 2024-09-14 | ✗ | ✗ | to do |
-| `green-can-gio-marathon-2024` | 2024-09-07 | ✗ | ✗ | to do |
-| `plaskidz-2024` | 2024-09-07 | ✗ | ✗ | to do |
-| `la-vuong-ultra-trail-2024` | 2024-09-01 | ✗ | ✗ | to do |
+| `laan-ultra-trail-2024` | 2024-11-20 | ✗ | ✗ | done |
+| `color-run-for-smiles-2024` | 2024-11-17 | ✗ | ✗ | done |
+| `giai-chay-marathon-quoc-te-strong-viet-nam-vung-tau-2024` | 2024-11-17 | ✗ | ✗ | done |
+| `run-to-a-land-2024-marathon` | 2024-11-17 | ✗ | ✗ | done |
+| `vietnam-morse-run-2024` | 2024-11-17 | ✗ | ✗ | done |
+| `phan-thiet-marathon-2024` | 2024-11-16 | ✗ | ✗ | done |
+| `danh-thuc-vung-que-chu-pah` | 2024-11-09 | ✗ | ✗ | done |
+| `giai-standard-chartered-marathon-di-san-ha-noi` | 2024-11-03 | ✗ | ✗ | done |
+| `bidv-run-2025` | 2024-11-02 | ✗ | ✗ | done |
+| `together-we-step-step-for-kindness` | 2024-10-20 | ✗ | ✗ | done |
+| `viet-nam-tri-factor-kids-2024-vo-dich-tphcm` | 2024-10-19 | ✗ | ✗ | done |
+| `viet-nam-women-run-2024` | 2024-10-19 | ✗ | ✗ | done |
+| `vtv-lpbank-international-marathon-cat-ba-sunset-2024` | 2024-10-19 | ✗ | ✗ | done |
+| `district1-midnight-run-2024` | 2024-10-11 | ✗ | ✗ | done |
+| `kien-giang-wanderlust-marathon-2024` | 2024-09-22 | ✗ | ✗ | done |
+| `tmg-hoi-an-heritage-marathon` | 2024-09-15 | ✗ | ✗ | done |
+| `giai-ha-noi-marathon-techcombank-mua-thu-3` | 2024-09-14 | ✗ | ✗ | done |
+| `green-can-gio-marathon-2024` | 2024-09-07 | ✗ | ✗ | done |
+| `plaskidz-2024` | 2024-09-07 | ✗ | ✗ | done |
+| `la-vuong-ultra-trail-2024` | 2024-09-01 | ✗ | ✗ | done |
+
+### Batch 15 review (2026-12-25)
+
+Data commit `aaf347a`. 20 single races, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Courses | 2 | 20 |
+| Edition number | 2 | 10 |
+| Participants | 2 | 11 |
+| Winners | 2 | 5 |
+| Cut-offs | 0 | 4 |
+| Prizes | 0 | 2 |
+| Weather | 1 | 17 |
+
+10 values checked against their pages: 10 right. Dates corrected: Techcombank Hà Nội 2024 ran on 22/9/2024 (moved after Typhoon Yagi); `bidv-run-2025` ran on 2/11/2024, with an online run to 24/11 (flagged span).
+
+Still open:
+- No page confirms these were held: Women Run, Kiên Giang, La Vuông, and Plaskidz (8/9/2024, right after Yagi; no weather stored).
+- LAAN 160km cut-off: 44h stored, another page says 45h. Its 2,600 may be registrations.
+- Chư Păh: the 21km man is left out (young, age not stated). Green Cần Giờ: only the women's 42km winner is known.
+- La Vuông's point is ward level at the coast, so its weather may be a few degrees warm.
 
 ## Batch 16
 
 | Race | Date | No participants | No courses | Status |
 | --- | --- | --- | --- | --- |
-| `yok-don-national-park-trail` | 2024-09-01 | ✗ | ✗ | to do |
-| `giai-chay-quoc-te-komono-than-uyen-2024` | 2024-08-31 | ✗ | ✗ | to do |
-| `hai-duong-half-marathon-2024` | 2024-08-25 | ✗ | ✗ | to do |
-| `coteccons-greenup-long-an-half-marathon-2024` | 2024-08-24 | ✗ | ✗ | to do |
-| `giai-boi-seastar-nha-trang-bay-lan-i-2024` | 2024-08-24 | ✗ | ✗ | to do |
-| `me-and-pet-run-2024` | 2024-08-24 | ✗ | ✗ | to do |
-| `kiddie-race-2024` | 2024-08-11 | ✗ | ✗ | to do |
-| `run-for-em-2024-season-2-charity-marathon` | 2024-08-11 | ✗ | ✗ | to do |
-| `bikini-run-phan-thiet-2024` | 2024-08-03 | ✗ | ✗ | to do |
-| `run-to-heart-2024` | 2024-07-28 | ✗ | ✗ | to do |
-| `ta-nang-mini-trail` | 2024-07-27 | ✗ | ✗ | to do |
-| `ttc-agris-power-racing-2024` | 2024-07-20 | ✗ | ✗ | to do |
-| `mekong-delta-marathon-2024` | 2024-07-06 | ✗ | ✗ | to do |
-| `quang-tri-marathon-2024` | 2024-06-16 | ✗ | ✗ | to do |
-| `unique-nha-trang-h-marathon-2024` | 2024-06-16 | ✗ | ✗ | to do |
-| `hanh-trinh-ve-lang-sen-marathon-2024` | 2024-06-09 | ✗ | ✗ | to do |
-| `quang-nam-marathon-2024` | 2024-06-02 | ✗ | ✗ | to do |
-| `backyard-ultra-vietnam` | 2024-06-01 | ✗ | ✗ | to do |
-| `ho-chi-minh-city-night-run-exim-bank-2024` | 2024-05-18 | ✗ | ✗ | to do |
-| `stop-and-run-marathon-binh-thuan-2024` | 2024-05-18 | ✗ | ✗ | to do |
+| `yok-don-national-park-trail` | 2024-09-01 | ✗ | ✗ | done |
+| `giai-chay-quoc-te-komono-than-uyen-2024` | 2024-08-31 | ✗ | ✗ | done |
+| `hai-duong-half-marathon-2024` | 2024-08-25 | ✗ | ✗ | done |
+| `coteccons-greenup-long-an-half-marathon-2024` | 2024-08-24 | ✗ | ✗ | done |
+| `giai-boi-seastar-nha-trang-bay-lan-i-2024` | 2024-08-24 | ✗ | ✗ | done |
+| `me-and-pet-run-2024` | 2024-08-24 | ✗ | ✗ | done |
+| `kiddie-race-2024` | 2024-08-11 | ✗ | ✗ | done |
+| `run-for-em-2024-season-2-charity-marathon` | 2024-08-11 | ✗ | ✗ | done |
+| `bikini-run-phan-thiet-2024` | 2024-08-03 | ✗ | ✗ | done |
+| `run-to-heart-2024` | 2024-07-28 | ✗ | ✗ | done |
+| `ta-nang-mini-trail` | 2024-07-27 | ✗ | ✗ | done |
+| `ttc-agris-power-racing-2024` | 2024-07-20 | ✗ | ✗ | done |
+| `mekong-delta-marathon-2024` | 2024-07-06 | ✗ | ✗ | done |
+| `quang-tri-marathon-2024` | 2024-06-16 | ✗ | ✗ | done |
+| `unique-nha-trang-h-marathon-2024` | 2024-06-16 | ✗ | ✗ | done |
+| `hanh-trinh-ve-lang-sen-marathon-2024` | 2024-06-09 | ✗ | ✗ | done |
+| `quang-nam-marathon-2024` | 2024-06-02 | ✗ | ✗ | done |
+| `backyard-ultra-vietnam` | 2024-06-01 | ✗ | ✗ | done |
+| `ho-chi-minh-city-night-run-exim-bank-2024` | 2024-05-18 | ✗ | ✗ | done |
+| `stop-and-run-marathon-binh-thuan-2024` | 2024-05-18 | ✗ | ✗ | done |
+
+### Batch 16 review (2026-12-25)
+
+Data commit `f89bcc3`. 20 single races, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Courses | 0 | 18 |
+| Edition number | 0 | 8 |
+| Participants | 0 | 11 |
+| Winners | 0 | 8 |
+| Cut-offs | 0 | 9 |
+| Prizes | 0 | 4 |
+| Weather | 0 | 18 |
+
+10 values checked against their pages: 10 right. Dates corrected: TTC AgriS Power Racing 2024 ran on 3-4/8/2024, Tà Năng Mini Trail on 28/7/2024.
+
+Still open:
+- `run-for-em-2024-season-2-charity-marathon`: stored on 11/8/2024, but the seller's page also says 6/10/2024. Left as is, no weather.
+- Quảng Trị 5km women: two winners named (flagged). Long An: 3,650 against "nearly 4,000".
+- Bikini Run's 2,300 includes tourists. Me & Pet's count mixes pets with people (left out).
+- Kiddie Race 2024: its rules file gives no distances.
+- The web search limit ran out, so winners and counts for Unique Nha Trang, Quảng Nam, Backyard Ultra and Run To Heart were not fully searched.
 
 ## Batch 17
 
 | Race | Date | No participants | No courses | Status |
 | --- | --- | --- | --- | --- |
-| `sunrise-walk-in-tram-chim` | 2024-05-18 | ✗ | ✗ | to do |
-| `sunrise-sprint-da-nang-viet-nam-2024` | 2024-05-11 | ✗ | ✗ | to do |
-| `umc-run-vuon-tam-khat-vong` | 2024-04-21 | ✗ | ✗ | to do |
-| `giai-half-marathon-tu-hao-to-quoc-toi-2024` | 2024-04-20 | ✗ | ✗ | to do |
-| `da-lat-fresh-night` | 2024-04-19 | ✗ | ✗ | to do |
-| `giai-chay-ban-marathon-thanh-pho-moi-binh-duong-2024` | 2024-04-14 | ✗ | ✗ | to do |
-| `kids-run-the-earth-2024` | 2024-04-13 | ✗ | ✗ | to do |
-| `vpbank-can-tho-music-night-run` | 2024-04-12 | ✗ | ✗ | to do |
-| `den-hung-spirituality-marathon-2024-ve-nguon` | 2024-04-07 | ✗ | ✗ | to do |
-| `ultra-walk-nha-trang-da-lat-2024-vuot-deo-khanh-le` | 2024-03-30 | ✗ | ✗ | to do |
-| `spring-fun-run-2024` | 2024-03-24 | ✗ | ✗ | to do |
-| `brah-yang-trail-2024` | 2024-03-23 | ✗ | ✗ | to do |
-| `chay-vi-trai-tim-2024` | 2024-03-23 | ✗ | ✗ | to do |
-| `hoa-binh-marathon-2024` | 2024-03-03 | ✗ | ✗ | to do |
-| `ta-nang-trail-challenge-2024` | 2024-03-01 | ✗ | ✗ | to do |
-| `ky-son-win-vietnam-mountain` | 2024-02-17 | ✗ | ✗ | to do |
-| `tay-loc-discovery-run` | 2024-01-21 | ✗ | ✗ | to do |
-| `chay-vi-giao-duc` | 2024-01-06 | ✗ | ✗ | to do |
+| `sunrise-walk-in-tram-chim` | 2024-05-18 | ✗ | ✗ | done |
+| `sunrise-sprint-da-nang-viet-nam-2024` | 2024-05-11 | ✗ | ✗ | done |
+| `umc-run-vuon-tam-khat-vong` | 2024-04-21 | ✗ | ✗ | done |
+| `giai-half-marathon-tu-hao-to-quoc-toi-2024` | 2024-04-20 | ✗ | ✗ | done |
+| `da-lat-fresh-night` | 2024-04-19 | ✗ | ✗ | done |
+| `giai-chay-ban-marathon-thanh-pho-moi-binh-duong-2024` | 2024-04-14 | ✗ | ✗ | done |
+| `kids-run-the-earth-2024` | 2024-04-13 | ✗ | ✗ | done |
+| `vpbank-can-tho-music-night-run` | 2024-04-12 | ✗ | ✗ | done |
+| `den-hung-spirituality-marathon-2024-ve-nguon` | 2024-04-07 | ✗ | ✗ | done |
+| `ultra-walk-nha-trang-da-lat-2024-vuot-deo-khanh-le` | 2024-03-30 | ✗ | ✗ | done |
+| `spring-fun-run-2024` | 2024-03-24 | ✗ | ✗ | done |
+| `brah-yang-trail-2024` | 2024-03-23 | ✗ | ✗ | done |
+| `chay-vi-trai-tim-2024` | 2024-03-23 | ✗ | ✗ | done |
+| `hoa-binh-marathon-2024` | 2024-03-03 | ✗ | ✗ | done |
+| `ta-nang-trail-challenge-2024` | 2024-03-01 | ✗ | ✗ | done |
+| `ky-son-win-vietnam-mountain` | 2024-02-17 | ✗ | ✗ | done |
+| `tay-loc-discovery-run` | 2024-01-21 | ✗ | ✗ | done |
+| `chay-vi-giao-duc` | 2024-01-06 | ✗ | ✗ | done |
+
+### Batch 17 review (2026-12-25)
+
+Data commit `5a778c6`. 18 single races, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Courses | 1 | 18 |
+| Edition number | 0 | 6 |
+| Participants | 0 | 4 |
+| Winners | 1 | 2 |
+| Cut-offs | 0 | 10 |
+| Prizes | 0 | 3 |
+| Weather | 1 | 17 |
+
+10 values checked against their pages: 10 right.
+
+Still open:
+- The web search limit ran out: post-race reports were not fully searched for Bình Dương 2024, Tự Hào Tổ Quốc Tôi 2024 and the eight races of the second half.
+- Kỳ Sơn 2024: Báo Nghệ An's two reports answered 502 twice (start report: over 800 runners in its title). Nothing stored.
+- No page confirms these were held: Đà Lạt Fresh Night, Brăh Yàng Trail.
+- VPBank Cần Thơ: 5,000 against 7,000 (flagged). UMC: count left out ("over" and "nearly" 5,000).
+- Ultra Walk Nha Trang - Đà Lạt: exact start not stated, so its point is the city and it has no weather.
+
+## Pages read in Chrome (2026-12-25)
+
+Data commit `0f158f7`. Cut-offs from the organizers' rules files: Hải Phòng Legacy 2026, Phú Thuận 2026, Save Turtles 2025, Standard Chartered Hà Nội 2024 and 2025. Winners from the timing site: Ultra Trail Cao Bằng 2022, 12 winners on six distances (110km shows no total time).
+
+- Nothing there: tikpik.vn has not published Cần Thơ 2026; Tiền Phong 2026 and Kiddie Race 2024 rules give no cut-offs; Phong Nha 2026 and Hà Giang 2026 are not on truerace.org.
+- Not opened: news.laodong.vn, baoninhbinh.org.vn and nbtv.vn put a script check in front of every page, robots.txt included. Treated as a site that refuses automated reading.
+- Not read: the Sedona Skyrun rules files, tienphongmarathon.vn's result lists (winners already stored from articles).
+
+## Totals for the plan (2026-12-25)
+
+Races dated before 2026-12-25, before the plan and after it:
+
+| | Before | After |
+| --- | --- | --- |
+| Past races | 400 | 496 |
+| Courses | 152 | 469 |
+| Edition number | 116 | 313 |
+| Participants | 88 | 343 |
+| Winners | 0 | 273 |
+| Finishers per distance | 0 | 39 |
+| Course records | 0 | 15 |
+| Cut-offs | 0 | 134 |
+| Prizes | 0 | 69 |
+| Weather | 0 | 438 |
