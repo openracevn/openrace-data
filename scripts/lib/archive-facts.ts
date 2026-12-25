@@ -168,12 +168,15 @@ export function samePerson(a: string, b: string): boolean {
 
 const far = (a: number | null, b: number | null) => a !== null && b !== null && Math.max(a, b) > Math.min(a, b) * 1.1;
 
+/** Winning times this close are one result, chip against gun time (owner, 2026-12-25). */
+const SAME_TIME_SECONDS = 10;
+
 /** What one entry is about, how to say it in a flag, and when two sources disagree on it. */
 const RULES: { [K in ArchiveList]: { key: (e: ArchiveFacts[K][number]) => string; say: (e: ArchiveFacts[K][number]) => string; differ: (a: ArchiveFacts[K][number], b: ArchiveFacts[K][number]) => boolean; full: (e: ArchiveFacts[K][number]) => number } } = {
   winners: {
     key: (e) => `${e.distance} ${e.division}`,
     say: (e) => `${e.name}${e.time ? ` ${e.time}` : ""}`,
-    differ: (a, b) => !samePerson(a.name, b.name) || (a.time !== null && b.time !== null && a.time !== b.time),
+    differ: (a, b) => !samePerson(a.name, b.name) || (a.time !== null && b.time !== null && Math.abs(timeSeconds(a.time) - timeSeconds(b.time)) > SAME_TIME_SECONDS),
     full: (e) => Number(e.time !== null),
   },
   turnout: {

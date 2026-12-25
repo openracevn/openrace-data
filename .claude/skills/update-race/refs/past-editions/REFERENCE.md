@@ -29,7 +29,7 @@ They go in an `add` op's `fields`, on the page that states them (`attachTo` for 
 - `prizes`: money only, as printed. No vouchers, medals or products.
 - `startTime`: the earliest stated start, `HH:MM` Vietnam time. It isn't a race field; the weather script uses it.
 - One page that contradicts itself (two time limits for the same distance): leave the value out and log it.
-- Two pages that disagree (a time one second apart, two spellings that aren't the same person): stage **both**, each on its own `add`. The merge then raises a flag. Never keep one and drop the other.
+- Two pages that disagree (another time, two spellings that aren't the same person): stage **both**, each on its own `add`. The merge then raises a flag, except for winning times up to 10 seconds apart (chip against gun time), where the higher-ranked source's time stays. Never keep one and drop the other.
 - Weather is **not** a worker's job: `npm run weather` stages it for the whole batch.
 
 `flush --dry-run` refuses an entry it can't store and says why. An `add` whose `url` is already a source of the race replaces what that page said, so it is refused when it would drop a fact: repeat the earlier ones (read the race file).

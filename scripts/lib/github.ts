@@ -26,9 +26,11 @@ export class GitHubRepo {
   storeAt(commitSha: string): RaceStore {
     const load = async (path: string): Promise<string | null> => {
       try {
-        const { data } = await this.octokit.repos.getContent({ ...this.repoRef, path, ref: commitSha });
-        if (Array.isArray(data) || data.type !== "file") throw new Error(`${path} is not a file`);
-        return decodeBase64Utf8(data.content);
+        // Raw: the default form leaves the content out of files over 1 MB (state/geo.json is close).
+        const { data } = await this.octokit.repos.getContent({ ...this.repoRef, path, ref: commitSha, mediaType: { format: "raw" } });
+        const content: unknown = data;
+        if (typeof content !== "string") throw new Error(`${path} is not a file`);
+        return content;
       } catch (err) {
         if (statusOf(err) === 404) return null;
         throw err;
@@ -70,13 +72,6 @@ function statusOf(err: unknown): number | undefined {
 /** GitHub answers 422 "Update is not a fast forward" when the branch moved since we read it. */
 export function isNotFastForward(err: unknown): boolean {
   return statusOf(err) === 422;
-}
-
-// Decodes UTF-8 correctly for Vietnamese text (plain atob would mangle it).
-function decodeBase64Utf8(b64: string): string {
-  const bin = atob(b64.replace(/\s/g, ""));
-  const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
-  return new TextDecoder().decode(bytes);
 }
 
 /**

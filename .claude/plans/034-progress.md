@@ -6,6 +6,14 @@ What comes next is the first unit not marked done or dead end. Plan: [034-2026-1
 - Counts are from 2026-12-25, before batch 1. "Missing" is the highest edition number known, less the races on record.
 - A series with only upcoming races still gets a look for past editions.
 
+## Owner decisions after batch 1 (2026-12-25)
+
+- Run batches 2-17 without stopping for a review. The plan's stop rule stays: 2 or more checked values of a batch wrong means fix the cause and check again first.
+- Winning times up to 10 seconds apart are not flagged; the higher-ranked source's time stays.
+- Saved pages stay on this Mac only, no B2 backup.
+- Finishers, course records and prizes: only when a page already being read states them.
+- The two series left from batch 1 run first, with batch 2.
+
 ## Batch 1
 
 | Series | On record | Missing | No edition number | No participants | No courses | Status |
@@ -49,7 +57,7 @@ Still open:
 - Đà Nẵng calls 2022 the 8th and 2023 the 10th edition.
 - 5BIB's Cao Bằng 2024 100km page shows a "fastest time" of 08:01:54, but its winner ran 13:08:47. The winner's time is stored.
 - Dalat stopped early: winners of 2019, 2023 and 2024, and courses for 2023 and 2025 not looked for.
-- Before batch 2: `state/geo.json` is 948 KB and the GitHub read used by `flush` stops at 1 MB. Read it another way first.
+- `state/geo.json` is 948 KB; the GitHub read used by `flush` stopped at 1 MB. Fixed before batch 2.
 
 ## Batch 2
 

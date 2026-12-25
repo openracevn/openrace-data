@@ -62,6 +62,11 @@ describe("past-edition facts (plan 034)", () => {
     const split = mergeArchive([b, c]);
     assert.equal(split.fields.winners!.length, 1);
     assert.match(split.flags[0]!, /winners-conflict: 42km men: b .*2:29:34; c .*2:30:00/);
+    // Up to 10 seconds is chip against gun time: no flag, and the first (higher-ranked) time stays.
+    const near = (time: string) => mergeArchive([b, { ...c, facts: factsOf({ winners: [win({ time })] }) }]);
+    assert.deepEqual(near("2:29:44").flags, []);
+    assert.equal(near("2:29:44").fields.winners![0]!.time, "2:29:34");
+    assert.equal(near("2:29:45").flags.length, 1);
     // The first source gives no time: the two that disagree are still flagged (Đà Nẵng 2016).
     assert.match(mergeArchive([a, b, c]).flags[0]!, /winners-conflict/);
     assert.deepEqual(mergeArchive([{ ...a, facts: factsOf({}) }]), { fields: {}, flags: [] });

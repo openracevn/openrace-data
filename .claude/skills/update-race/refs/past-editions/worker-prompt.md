@@ -6,7 +6,7 @@ Known gaps: {{GAPS}}
 
 Do:
 1. `npm run claim -- {{UNIT}} {{TARGET}}`, then `npm run -s gaps -- --series {{TARGET}}` (or `--race`), and read the race files (`data/races/`).
-2. Missing editions first, then each past edition: edition number, courses (with elevation gain), participants, winners and times, starters and finishers, course records, cut-offs, prize money, start time. Prices only when a page you already opened shows them. Skip an upcoming race.
+2. Missing editions first, then each past edition: edition number, courses (with elevation gain), participants, winners and times, cut-offs, start time. Starters and finishers, course records and prize money: take them when a page you already read states them, never search for them (owner, 2026-12-25). Prices only when a page you already opened shows them. Skip an upcoming race.
 3. WebSearch in Vietnamese and English, several queries in parallel, then fetch and read the pages with `curl` (`--max-time 30`), Wayback included. Every stored value comes from a page you saved and read, never from a search summary.
 4. Before you stage a value, look at it again in the saved page: right edition (year), right distance, right division, digits exact.
 5. Write `.staging/{{UNIT}}.json` and run `npm run -s flush -- --dry-run --unit {{UNIT}}` until it is accepted. Read the ✓ line: it must name only your races.
