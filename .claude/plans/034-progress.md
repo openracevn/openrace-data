@@ -26,8 +26,8 @@ What comes next is the first unit not marked done or dead end. Plan: [034-2026-1
 | `giai-marathon-ca-mau-cup-petrovietnam` | 2 | 4 | 1 | 2 | 1 | done |
 | `dalat-ultra-trail` | 4 | 0 | 4 | 3 | 3 | done |
 | `vietnam-trail-marathon` | 8 | 1 | 4 | 1 | 5 | done |
-| `can-tho-heritage-marathon` | 3 | 0 | 3 | 3 | 2 | to do |
-| `vietnam-international-half-marathon` | 3 | 0 | 2 | 3 | 3 | to do |
+| `can-tho-heritage-marathon` | 3 | 0 | 3 | 3 | 2 | done |
+| `vietnam-international-half-marathon` | 3 | 0 | 2 | 3 | 3 | done |
 
 ### Batch 1 review (2026-12-25)
 
@@ -63,16 +63,47 @@ Still open:
 
 | Series | On record | Missing | No edition number | No participants | No courses | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hcmc-marathon` | 13 | 14 | 3 | 3 | 0 | to do |
-| `halong-bay-heritage-marathon` | 11 | 0 | 10 | 4 | 0 | to do |
-| `aqua-warriors-halong-bay` | 4 | 0 | 3 | 3 | 3 | to do |
-| `aqua-warriors-van-don` | 3 | 0 | 3 | 3 | 3 | to do |
-| `cat-tien-jungle-paths` | 3 | 0 | 3 | 3 | 3 | to do |
-| `gemadept-run` | 3 | 2 | 2 | 3 | 2 | to do |
-| `tay-ho-half-marathon` | 3 | 0 | 3 | 3 | 3 | to do |
-| `ultra-trail-angkor` | 3 | 0 | 3 | 3 | 3 | to do |
-| `andros-the-lakes-race` | 8 | 0 | 1 | 5 | 2 | to do |
-| `prenn-trail-summit` | 3 | 0 | 3 | 3 | 2 | to do |
+| `hcmc-marathon` | 13 | 14 | 3 | 3 | 0 | done |
+| `halong-bay-heritage-marathon` | 11 | 0 | 10 | 4 | 0 | done |
+| `aqua-warriors-halong-bay` | 4 | 0 | 3 | 3 | 3 | done |
+| `aqua-warriors-van-don` | 3 | 0 | 3 | 3 | 3 | done |
+| `cat-tien-jungle-paths` | 3 | 0 | 3 | 3 | 3 | done |
+| `gemadept-run` | 3 | 2 | 2 | 3 | 2 | done |
+| `tay-ho-half-marathon` | 3 | 0 | 3 | 3 | 3 | done |
+| `ultra-trail-angkor` | 3 | 0 | 3 | 3 | 3 | dead end (abroad) |
+| `andros-the-lakes-race` | 8 | 0 | 1 | 5 | 2 | done |
+| `prenn-trail-summit` | 3 | 0 | 3 | 3 | 2 | done |
+
+### Batch 2 review (2026-12-25)
+
+Data commit `89cb45a`. 11 series, with the two left from batch 1. Past races, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Past races on record | 55 | 67 |
+| Edition number | 19 | 60 |
+| Participants | 19 | 61 |
+| Winners | 0 | 50 |
+| Finishers per distance | 0 | 5 |
+| Course records | 0 | 6 |
+| Cut-offs | 0 | 23 |
+| Prizes | 0 | 6 |
+| Weather | 0 | 61 |
+| Flags | - | 12 (6 on winners) |
+
+Checks: every winner entry found on its saved page; 20 random values read against their pages, none wrong.
+
+- **Ultra Trail Angkor (owner, 2026-12-25): leave as is, add nothing.** It is held in Cambodia by a French organizer, a roadmap non-goal. The collected data stays unsaved in `.agent-read/p034-02-angkor/`. Its map point (in Hà Nội) was removed, as for the Viettel Marathon races in Cambodia and Laos.
+
+Still open:
+- No race on record: Gemadept Run Hải Phòng, 19/10/2025. `gemadept-run-hai-phong-city-2026` has no series.
+- Tây Hồ: the organizer lists edition 7 on 11/4/2027, not on record.
+- Hạ Long 2024: its page says 10th edition, which contradicts 2026 = 11th; left blank. The 2018 source from vov.gov.vn was about 2023 and was dropped.
+- Cát Tiên 2025: DUV's 50km winning time (10:41) is far slower than 2026's (4:25); stored as stated.
+- Cát Tiên, Prenn: the results site prints some Vietnamese names given name first.
+- Andros: no winners found; the timing company's lists load from a closed address.
+- Series counts stated by organizers, not yet in `data/series.json`: Cần Thơ 6, Vietnam International Half Marathon 4, Tây Hồ 6, Gemadept 5, Prenn 4.
+- Weather missing: Tây Hồ 2022 and 2023, Vietnam International Half Marathon 2024, HCMC 2024 and others with only a province-level point.
 
 ## Batch 3
 

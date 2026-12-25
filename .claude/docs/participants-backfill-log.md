@@ -118,3 +118,14 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 - ultra-trail-cao-bang-2025
 - ultra-trail-cao-bang-2026
 - vietnam-trail-marathon-2022
+
+## 2026-12-25: plan 034 batch 2 (past editions of 11 series)
+
+61 of 67 past races have a count. Not found:
+
+- andros-lakes-race-2026
+- cat-tien-jungle-paths-2026
+- gemadept-run-2022
+- halong-bay-half-marathon-2015
+- halong-bay-heritage-marathon-2017
+- the-lakes-race-2022
