@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
 import { archiveFlags, archiveProblems, impossibleTimes, mergeArchive, raceTime, samePerson } from "../scripts/lib/archive-facts.ts";
 import { normalizeDistance, normalizeExtraction } from "../scripts/lib/extraction.ts";
+import { readOnce } from "../scripts/lib/github.ts";
 import { planBatch } from "../scripts/lib/flush.ts";
 import { loadSites } from "../scripts/lib/sites.ts";
 import { parseBundle } from "../scripts/lib/staging.ts";
@@ -120,5 +121,22 @@ describe("past-edition facts (plan 034)", () => {
     assert.equal(noWeather(at("venue"), "2026-12-25"), null);
     assert.match(noWeather(at("province"), "2026-12-25")!, /province/);
     assert.match(noWeather({ ...(at("venue") as object), date: "2026-12-22" } as never, "2026-12-25")!, /recent/);
+  });
+});
+
+describe("files read from GitHub", () => {
+  it("are loaded once per commit, and a failed load is tried again", async () => {
+    const calls: string[] = [];
+    let fail = true;
+    const store = readOnce(async (path) => {
+      calls.push(path);
+      if (path === "b" && fail) throw new Error("network");
+      return path;
+    });
+    assert.deepEqual(await Promise.all([store.read("a"), store.read("a")]), ["a", "a"]);
+    await assert.rejects(store.read("b"), /network/);
+    fail = false;
+    assert.equal(await store.read("b"), "b");
+    assert.deepEqual(calls, ["a", "b", "b"]);
   });
 });

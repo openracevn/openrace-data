@@ -24,18 +24,17 @@ export class GitHubRepo {
   }
 
   storeAt(commitSha: string): RaceStore {
-    return {
-      read: async (path) => {
-        try {
-          const { data } = await this.octokit.repos.getContent({ ...this.repoRef, path, ref: commitSha });
-          if (Array.isArray(data) || data.type !== "file") throw new Error(`${path} is not a file`);
-          return decodeBase64Utf8(data.content);
-        } catch (err) {
-          if (statusOf(err) === 404) return null;
-          throw err;
-        }
-      },
+    const load = async (path: string): Promise<string | null> => {
+      try {
+        const { data } = await this.octokit.repos.getContent({ ...this.repoRef, path, ref: commitSha });
+        if (Array.isArray(data) || data.type !== "file") throw new Error(`${path} is not a file`);
+        return decodeBase64Utf8(data.content);
+      } catch (err) {
+        if (statusOf(err) === 404) return null;
+        throw err;
+      }
     };
+    return readOnce(load);
   }
 
   /** Creates one commit on top of `parentSha` writing all `files` (null deletes); fails if the branch moved. */
@@ -78,4 +77,23 @@ function decodeBase64Utf8(b64: string): string {
   const bin = atob(b64.replace(/\s/g, ""));
   const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
   return new TextDecoder().decode(bytes);
+}
+
+/**
+ * Files at one commit never change, so each path is loaded once. A plan reads the index and
+ * its races again for every op: a 10-unit flush asked GitHub 14,647 times for 107 files.
+ * A failed load is not kept, so the next read tries again.
+ */
+export function readOnce(load: (path: string) => Promise<string | null>): RaceStore {
+  const cache = new Map<string, Promise<string | null>>();
+  return {
+    read: (path) => {
+      const known = cache.get(path);
+      if (known) return known;
+      const loading = load(path);
+      cache.set(path, loading);
+      loading.catch(() => cache.delete(path));
+      return loading;
+    },
+  };
 }
