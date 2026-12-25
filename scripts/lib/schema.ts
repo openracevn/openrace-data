@@ -28,11 +28,12 @@ export const MIN_PRICE = 10_000; // VND
 export const MIN_RACE_YEAR = 2005;
 export const MAX_YEARS_AHEAD = 3;
 
-/** "10km", "750m", "100mi", a bare number ("56.5"), or a named multisport format ("Sprint", "70.3"). */
+/** "10km", "750m", "100mi", a bare number ("56.5"), a stair race's "42 floors", or a named multisport format ("Sprint", "70.3"). */
 export function isDistance(s: string): boolean {
   return (
     /^\d+(\.\d+)?(km|mi|m)$/.test(s) ||
     /^\d{1,3}(\.\d+)?$/.test(s) ||
+    /^\d{1,3} floors$/.test(s) ||
     /^(super sprint|sprint|olympic|standard|half|full|70\.3|140\.6|5150|kids)$/i.test(s)
   );
 }
@@ -78,7 +79,8 @@ export const RACE_STATUSES = ["scheduled", "postponed", "cancelled"] as const;
 export const RACE_TYPES = [
   "road_run", //     road running: fun runs, 10K, half, marathon
   "trail_run", //    trail / mountain running, including ultra trail
-  "city_trail", //   urban trail: stairs, parks, alleys through a city
+  "city_trail", //   urban trail: parks, alleys and steps through a city
+  "stair_run", //    up the stairs of a building; its course is a number of floors
   "obstacle_run", // obstacle course race (OCR)
   "triathlon", //    swim + bike + run
   "duathlon", //     run + bike + run

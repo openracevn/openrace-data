@@ -144,6 +144,14 @@ describe("normalizeExtraction", () => {
     assert.deepEqual(result.facts.types, ["road_run"]);
   });
 
+  it("counts a stair race's course in floors, with no metres", () => {
+    assert.deepEqual(["42 floors", "42-floor", "51 tầng"].map(normalizeDistance), ["42 floors", "42 floors", "51 floors"]);
+    const result = normalizeExtraction({ pages: [{ url: "x", json: { pageKind: "sport", name: "Tower Climb 2026", date: "2026-08-09", types: ["stair_run"], distances: ["42 floors"] } }] });
+    assert.ok(result.ok);
+    assert.deepEqual(result.facts.types, ["stair_run"]);
+    assert.deepEqual(result.facts.courses.map((c) => [c.label, c.meters, c.type]), [["42 floors", null, "stair_run"]]);
+  });
+
   it("rejects a page the model calls non-sport, even with site facts", () => {
     const result = normalizeExtraction({ facts: { name: "Concert", date: "2026-11-01" }, pages: [{ url: "x", json: { pageKind: "non_sport" } }] });
     assert.deepEqual(result, { ok: false, reason: "not a sports event" });

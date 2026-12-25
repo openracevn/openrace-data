@@ -118,4 +118,4 @@ Drop `--dry-run` and prefix `GITHUB_TOKEN=$(gh auth token)` to commit. If the ra
 
 ## Types
 
-road_run, trail_run, city_trail, obstacle_run, triathlon, duathlon, aquathlon, aquabike, swimrun, open_water_swim, pool_swim, swim, road_cycle, mtb, other.
+road_run, trail_run, city_trail, stair_run, obstacle_run, triathlon, duathlon, aquathlon, aquabike, swimrun, open_water_swim, pool_swim, swim, road_cycle, mtb, other.

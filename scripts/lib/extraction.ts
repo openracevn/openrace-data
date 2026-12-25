@@ -62,7 +62,7 @@ export const PAGE_EXTRACTION = {
         items: { type: "string", enum: [...RACE_TYPES] },
         description:
           "Every format this event offers. road_run = road running (fun run, 10K, half, marathon); trail_run = trail or mountain running; " +
-          "city_trail = urban trail race through a city; obstacle_run = obstacle course race; triathlon = swim+bike+run; " +
+          "city_trail = urban trail race through a city; stair_run = race up the stairs of a building; obstacle_run = obstacle course race; triathlon = swim+bike+run; " +
           "duathlon = run+bike+run; aquathlon = swim+run; aquabike = swim+bike; swimrun = alternating swim and run legs; " +
           "open_water_swim = swimming in a lake, river or sea; pool_swim = swimming in a pool; swim = swimming and the page doesn't say open-water or pool; " +
           "road_cycle = road cycling; mtb = mountain biking; other = any other sport event.",
@@ -74,7 +74,7 @@ export const PAGE_EXTRACTION = {
         type: "string",
         description: "The main (headline) race day as YYYY-MM-DD, only for a multi-day event and only when the page states which day is the main race. Omit it otherwise; never guess.",
       },
-      distances: { type: "array", items: { type: "string" }, description: "Race distances offered, as written (\"5km\", \"21KM\", \"Half Marathon\")." },
+      distances: { type: "array", items: { type: "string" }, description: "Race distances offered, as written (\"5km\", \"21KM\", \"Half Marathon\"). For a race up a building's stairs, the number of floors (\"42 floors\"), never the tower's height." },
       courses: {
         type: "array",
         description:
@@ -670,6 +670,8 @@ export function normalizeDistance(raw: string): string {
   const s = raw.trim().toLowerCase();
   if (/\bhalf\b|bán marathon|ban marathon/.test(s)) return "21km";
   if (/\b(full )?marathon\b/.test(s) && !/ultra/.test(s)) return "42km";
+  const floors = s.match(/^(\d{1,3})[\s-]*(?:floors?|tầng)$/);
+  if (floors) return `${floors[1]} floors`;
   const mi = s.match(/(\d+(?:[.,]\d+)?)\s*(miles?|mi)\b/);
   if (mi) return `${Number(mi[1]!.replace(",", "."))}mi`;
   const m = s.match(/(\d+(?:[.,]\d+)?)\s*(km|k)\b/);

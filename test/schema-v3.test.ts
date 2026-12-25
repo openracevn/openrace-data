@@ -44,6 +44,7 @@ describe("schema v3", () => {
       ["140.6", 226000],
       ["Full", 226000],
       ["Kids", null],
+      ["42 floors", null],
     ];
     for (const [label, meters] of cases) assert.equal(courseMeters(label), meters, label);
   });
