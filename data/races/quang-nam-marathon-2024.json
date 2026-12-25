@@ -7,19 +7,45 @@
   ],
   "date": "2024-06-02",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "cong-ty-co-phan-kham-pha-khong-gioi-han-viet-nam-vud",
   "organizer": "Công ty Cổ phần Khám phá Không giới hạn Việt Nam (VUD)",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Thành phố Tam Kỳ, tỉnh Quảng Nam",
-    "city": null
+    "venue": "Quảng trường 24/3",
+    "city": "Tam Kỳ"
   },
   "geo": {
-    "lat": 15.5794918,
-    "lng": 108.4758132,
-    "source": "nominatim",
+    "lat": 15.5740177,
+    "lng": 108.4719064,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "48",
@@ -33,80 +59,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 827.3,
-        "minutes": 631,
+        "km": 828.7,
+        "minutes": 634,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 826.7,
-        "minutes": 654,
+        "km": 829.1,
+        "minutes": 660,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 64.5,
+        "km": 65,
         "minutes": 50,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 437.5,
-        "minutes": 348,
+        "km": 438.8,
+        "minutes": 352,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 564.9,
-        "minutes": 466,
+        "km": 552.2,
+        "minutes": 471,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 986.5,
-        "minutes": 759,
+        "km": 987.9,
+        "minutes": 764,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 860.8,
-        "minutes": 681,
+        "km": 856.3,
+        "minutes": 689,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 154.4,
-        "minutes": 126,
+        "km": 155.5,
+        "minutes": 127,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 836.3,
-        "minutes": 640,
+        "km": 818,
+        "minutes": 661,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 245.5,
-        "minutes": 188,
+        "km": 246.4,
+        "minutes": 189,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 487.8,
+        "km": 489.2,
         "minutes": 391,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1135.2,
-        "minutes": 889,
+        "km": 1172.3,
+        "minutes": 895,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 910.5,
-        "minutes": 713,
+        "km": 912.9,
+        "minutes": 722,
         "method": "road",
         "near": false
       }
@@ -115,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -122,6 +153,46 @@
     }
   ],
   "links": [],
+  "participants": {
+    "count": 3000,
+    "sourceUrl": "https://en.baodanang.vn/print/3135867.html",
+    "quote": "Quang Nam Marathon 2024 attracts more than 3,000 runners",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 420,
+      "sourceUrl": "https://pix.raceez.com/2024/02/21/content_actiup_2description_vi"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://pix.raceez.com/2024/02/21/content_actiup_2description_vi"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://pix.raceez.com/2024/02/21/content_actiup_2description_vi"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://pix.raceez.com/2024/02/21/content_actiup_2description_vi"
+    }
+  ],
+  "weather": {
+    "date": "2024-06-02",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.7,
+    "temperatureMaxC": 33.4,
+    "humidityAvgPercent": 81,
+    "rainMm": 0,
+    "windMaxKmh": 5.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.5740177&longitude=108.4719064&start_date=2024-06-02&end_date=2024-06-02&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -130,6 +201,96 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller schedule (starts and course closing times; start and finish at Quảng trường 24/3) https://pix.raceez.com/2024/02/21/content_actiup_2description_vi; runner count from Báo Đà Nẵng English https://en.baodanang.vn/print/3135867.html",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "42km",
+          "minutes": 420,
+          "sourceUrl": "https://pix.raceez.com/2024/02/21/content_actiup_2description_vi"
+        },
+        {
+          "distance": "21km",
+          "minutes": 210,
+          "sourceUrl": "https://pix.raceez.com/2024/02/21/content_actiup_2description_vi"
+        },
+        {
+          "distance": "10km",
+          "minutes": 120,
+          "sourceUrl": "https://pix.raceez.com/2024/02/21/content_actiup_2description_vi"
+        },
+        {
+          "distance": "5km",
+          "minutes": 90,
+          "sourceUrl": "https://pix.raceez.com/2024/02/21/content_actiup_2description_vi"
+        }
+      ],
+      "reason": "seller schedule (starts and course closing times; start and finish at Quảng trường 24/3) https://pix.raceez.com/2024/02/21/content_actiup_2description_vi; runner count from Báo Đà Nẵng English https://en.baodanang.vn/print/3135867.html",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường 24/3",
+        "city": "Tam Kỳ"
+      },
+      "reason": "seller schedule (starts and course closing times; start and finish at Quảng trường 24/3) https://pix.raceez.com/2024/02/21/content_actiup_2description_vi; runner count from Báo Đà Nẵng English https://en.baodanang.vn/print/3135867.html",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "participants": {
+      "value": {
+        "count": 3000,
+        "confidence": "medium",
+        "quote": "Quang Nam Marathon 2024 attracts more than 3,000 runners",
+        "sourceUrl": "https://en.baodanang.vn/print/3135867.html"
+      },
+      "reason": "seller schedule (starts and course closing times; start and finish at Quảng trường 24/3) https://pix.raceez.com/2024/02/21/content_actiup_2description_vi; runner count from Báo Đà Nẵng English https://en.baodanang.vn/print/3135867.html",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-06-02",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.7,
+        "temperatureMaxC": 33.4,
+        "humidityAvgPercent": 81,
+        "rainMm": 0,
+        "windMaxKmh": 5.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.5740177&longitude=108.4719064&start_date=2024-06-02&end_date=2024-06-02&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:10:31.513Z"
     }
   },
   "sources": [
@@ -158,5 +319,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:10:31.513Z"
 }

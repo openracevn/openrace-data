@@ -15,7 +15,7 @@
   "courses": [],
   "location": {
     "venue": "Metropole Thủ Thiêm, Thành Phố Thủ Đức",
-    "city": null
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.7775,
@@ -148,6 +148,14 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Metropole Thủ Thiêm, Thành Phố Thủ Đức",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:10:31.513Z"
     }
   },
   "sources": [
@@ -185,5 +193,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:09:54.897Z"
+  "updatedAt": "2026-12-25T09:10:31.513Z"
 }

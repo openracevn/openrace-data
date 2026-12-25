@@ -11,11 +11,36 @@
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-the-thao-win-viet-nam",
   "organizer": "CÔNG TY TNHH THỂ THAO WIN VIỆT NAM",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Cửa Lò - Nam Đàn, tỉnh Nghệ An",
-    "city": null
+    "city": "Nghệ An"
   },
   "geo": {
     "lat": 18.6756324,
@@ -134,7 +159,90 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 3000,
+    "sourceUrl": "https://baodautu.vn/hoang-van-hon-pham-thi-hong-le-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-d217319.html",
+    "quote": "Vượt qua hơn 3.000 vận động viên, Hoàng Văn Hơn, Phạm Thị Hồng Lệ là hai cái tên chính thức lên ngôi vô địch",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Văn Hơn",
+      "time": "2:45:06",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/hoang-van-hon-nguyen-thi-oanh-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-96218.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "3:04:42",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/hoang-van-hon-nguyen-thi-oanh-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-96218.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Trung Cường",
+      "time": "1:13:03",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/hoang-van-hon-nguyen-thi-oanh-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-96218.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": "1:25:31",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/hoang-van-hon-nguyen-thi-oanh-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-96218.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lê Văn Thao",
+      "time": "0:35:10",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/hoang-van-hon-nguyen-thi-oanh-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-96218.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Trần Thị Duyên",
+      "time": "0:40:53",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/hoang-van-hon-nguyen-thi-oanh-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-96218.html"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Mạnh Cường",
+      "time": "0:17:45",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/hoang-van-hon-nguyen-thi-oanh-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-96218.html"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Hồ Thị Thu Hà",
+      "time": "0:20:10",
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/hoang-van-hon-nguyen-thi-oanh-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-96218.html"
+    }
+  ],
+  "weather": {
+    "date": "2024-06-09",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 27.3,
+    "temperatureMaxC": 31.5,
+    "humidityAvgPercent": 75,
+    "rainMm": 0,
+    "windMaxKmh": 11.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=18.6756324&longitude=105.5634578&start_date=2024-06-09&end_date=2024-06-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +251,75 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "edition": {
+      "value": 1,
+      "reason": "distances from the seller price table https://pix.raceez.com/2024/04/01/content_actiup_1description_vi_20240401165839.; first edition: the race director in https://baodautu.vn/gan-3000-van-dong-vien-tranh-tai-tai-giai-marathon-hanh-trinh-ve-lang-sen-2024-d215363.html says \"Trong năm đầu tổ chức\"; runner count from Báo Đầu tư https://baodautu.vn/hoang-van-hon-pham-thi-hong-le-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-d217319.html",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "distances from the seller price table https://pix.raceez.com/2024/04/01/content_actiup_1description_vi_20240401165839.; first edition: the race director in https://baodautu.vn/gan-3000-van-dong-vien-tranh-tai-tai-giai-marathon-hanh-trinh-ve-lang-sen-2024-d215363.html says \"Trong năm đầu tổ chức\"; runner count from Báo Đầu tư https://baodautu.vn/hoang-van-hon-pham-thi-hong-le-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-d217319.html",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "participants": {
+      "value": {
+        "count": 3000,
+        "confidence": "medium",
+        "quote": "Vượt qua hơn 3.000 vận động viên, Hoàng Văn Hơn, Phạm Thị Hồng Lệ là hai cái tên chính thức lên ngôi vô địch",
+        "sourceUrl": "https://baodautu.vn/hoang-van-hon-pham-thi-hong-le-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-d217319.html"
+      },
+      "reason": "distances from the seller price table https://pix.raceez.com/2024/04/01/content_actiup_1description_vi_20240401165839.; first edition: the race director in https://baodautu.vn/gan-3000-van-dong-vien-tranh-tai-tai-giai-marathon-hanh-trinh-ve-lang-sen-2024-d215363.html says \"Trong năm đầu tổ chức\"; runner count from Báo Đầu tư https://baodautu.vn/hoang-van-hon-pham-thi-hong-le-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-d217319.html",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Cửa Lò - Nam Đàn, tỉnh Nghệ An",
+        "city": "Nghệ An"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-06-09",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 27.3,
+        "temperatureMaxC": 31.5,
+        "humidityAvgPercent": 75,
+        "rainMm": 0,
+        "windMaxKmh": 11.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=18.6756324&longitude=105.5634578&start_date=2024-06-09&end_date=2024-06-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:10:31.513Z"
     }
   },
   "sources": [
@@ -172,9 +349,73 @@
           "name": "CÔNG TY TNHH THỂ THAO WIN VIỆT NAM"
         }
       }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/hoang-van-hon-nguyen-thi-oanh-vo-dich-giai-marathon-hanh-trinh-ve-lang-sen-2024-96218.html",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "Hành trình về Làng Sen Marathon 2024",
+          "date": "2024-06-09",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Văn Hơn",
+              "time": "2:45:06"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "3:04:42"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "time": "1:13:03"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "time": "1:25:31"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lê Văn Thao",
+              "time": "0:35:10"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Trần Thị Duyên",
+              "time": "0:40:53"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Mạnh Cường",
+              "time": "0:17:45"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Hồ Thị Thu Hà",
+              "time": "0:20:10"
+            }
+          ],
+          "note": "Báo Văn Hóa post-race results, 10/6"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:09:54.897Z"
+  "updatedAt": "2026-12-25T09:10:31.513Z"
 }

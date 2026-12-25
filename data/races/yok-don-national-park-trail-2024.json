@@ -12,10 +12,35 @@
   "organizerId": "yok-don-national-park-and-rbg-service-company-limited",
   "organizer": "Yok Don National Park and RBG Service Company Limited",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "7km",
+      "meters": 7000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "14km",
+      "meters": 14000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "24km",
+      "meters": 24000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "51km",
+      "meters": 51000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Khu hành chính Vườn quốc gia Yok Đôn, xã Krông Na, huyện Buôn Đôn, tỉnh Đắk Lắk",
-    "city": null
+    "city": "Buôn Đôn"
   },
   "geo": {
     "lat": 12.8785691,
@@ -135,6 +160,18 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2024-09-01",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 22.1,
+    "temperatureMaxC": 31.9,
+    "humidityAvgPercent": 78,
+    "rainMm": 0.8,
+    "windMaxKmh": 11.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.8785691&longitude=107.7120405&start_date=2024-09-01&end_date=2024-09-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +180,60 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "7km",
+          "meters": 7000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "14km",
+          "meters": 14000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "24km",
+          "meters": 24000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "51km",
+          "meters": 51000,
+          "type": "trail_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "iRace event page: distances and place. https://irace.vn/su-kien/yok-don-national-park-trail/",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Khu hành chính Vườn quốc gia Yok Đôn, xã Krông Na, huyện Buôn Đôn, tỉnh Đắk Lắk",
+        "city": "Buôn Đôn"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-09-01",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 22.1,
+        "temperatureMaxC": 31.9,
+        "humidityAvgPercent": 78,
+        "rainMm": 0.8,
+        "windMaxKmh": 11.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.8785691&longitude=107.7120405&start_date=2024-09-01&end_date=2024-09-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T09:10:31.513Z"
     }
   },
   "sources": [
@@ -176,5 +267,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:09:54.897Z"
+  "updatedAt": "2026-12-25T09:10:31.513Z"
 }

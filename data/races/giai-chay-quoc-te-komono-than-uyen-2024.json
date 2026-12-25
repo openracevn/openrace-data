@@ -7,19 +7,145 @@
   ],
   "date": "2024-08-31",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "great-race-vietnam",
   "organizer": "Great Race Vietnam",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "15km",
+      "meters": 15000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "25km",
+      "meters": 25000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "35km",
+      "meters": 35000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Sân Vận Động Huyện Than Uyên",
-    "city": null
+    "city": "Than Uyên"
   },
-  "geo": null,
+  "geo": {
+    "lat": 21.9586367,
+    "lng": 103.8810322,
+    "source": "manual",
+    "precision": "ward",
+    "current": {
+      "province": "12",
+      "ward": "03595"
+    },
+    "legacy": {
+      "province": "12",
+      "district": "110",
+      "ward": "03595"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 1795,
+        "minutes": 1340,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 310.9,
+        "minutes": 242,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 1073.8,
+        "minutes": 828,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 1576.3,
+        "minutes": 1219,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 1689.7,
+        "minutes": 1338,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 1906.3,
+        "minutes": 1462,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 420.3,
+        "minutes": 318,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 971.6,
+        "minutes": 743,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 1885.9,
+        "minutes": 1423,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 1383.9,
+        "minutes": 1055,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 1582.3,
+        "minutes": 1252,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 96.9,
+        "minutes": 71,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 464.9,
+        "minutes": 347,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -33,6 +159,24 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 600,
+    "sourceUrl": "https://nhandan.vn/ocop/gan-600-nguoi-tham-gia-giai-chay-chao-mung-quoc-khanh-post827951.html",
+    "quote": "Tham gia giải chạy có gần 600 vận động viên chuyên nghiệp và phong trào",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2024-08-31",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 22.8,
+    "temperatureMaxC": 29.5,
+    "humidityAvgPercent": 81,
+    "rainMm": 3.5,
+    "windMaxKmh": 7.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.9586367&longitude=103.8810322&start_date=2024-08-31&end_date=2024-08-31&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -41,6 +185,65 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "15km",
+          "meters": 15000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "25km",
+          "meters": 25000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "35km",
+          "meters": 35000,
+          "type": "trail_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Nhân Dân race-day report: distances, district. https://nhandan.vn/ocop/gan-600-nguoi-tham-gia-giai-chay-chao-mung-quoc-khanh-post827951.html",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Sân Vận Động Huyện Than Uyên",
+        "city": "Than Uyên"
+      },
+      "reason": "Nhân Dân race-day report: distances, district. https://nhandan.vn/ocop/gan-600-nguoi-tham-gia-giai-chay-chao-mung-quoc-khanh-post827951.html",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "edition": {
+      "value": 1,
+      "reason": "Báo Văn Hóa report: held for the first time. https://baovanhoa.vn/the-thao/giai-chay-quoc-te-komomo-than-uyen-2024-103529.html",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-08-31",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 22.8,
+        "temperatureMaxC": 29.5,
+        "humidityAvgPercent": 81,
+        "rainMm": 3.5,
+        "windMaxKmh": 7.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.9586367&longitude=103.8810322&start_date=2024-08-31&end_date=2024-08-31&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T09:10:31.513Z"
     }
   },
   "sources": [
@@ -71,9 +274,27 @@
           "name": "Great Race Vietnam"
         }
       }
+    },
+    {
+      "site": "nhandan-vn",
+      "role": "reference",
+      "url": "https://nhandan.vn/ocop/gan-600-nguoi-tham-gia-giai-chay-chao-mung-quoc-khanh-post827951.html",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy quốc tế Komomo Than Uyên 2024",
+          "date": "2024-08-31",
+          "participants": {
+            "count": 600,
+            "quote": "Tham gia giải chạy có gần 600 vận động viên chuyên nghiệp và phong trào"
+          },
+          "note": "Nhân Dân report published 31/8/2024, the race day"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:10:31.513Z"
 }

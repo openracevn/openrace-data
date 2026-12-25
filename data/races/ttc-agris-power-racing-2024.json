@@ -5,17 +5,36 @@
   "types": [
     "other"
   ],
-  "date": "2024-07-20",
-  "endDate": "2024-07-21",
-  "mainDate": null,
+  "date": "2024-08-03",
+  "endDate": "2024-08-04",
+  "mainDate": "2024-08-04",
   "seriesId": null,
   "organizerId": "ttc-agris",
   "organizer": "TTC AgriS",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "other",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Trụ sở chính công ty CP Thành Thành Công - Biên Hoà, xã Tân Hưng, huyện Tân Châu, tỉnh Tây Ninh",
-    "city": null
+    "city": "Tây Ninh"
   },
   "geo": {
     "lat": 11.5781941,
@@ -134,9 +153,442 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
-  "flags": [],
-  "overrides": {},
+  "participants": {
+    "count": 3000,
+    "sourceUrl": "https://baoquocte.vn/ttc-agris-power-racing-giai-chay-lan-toa-loi-song-xanh-285278.html",
+    "quote": "với sự tham gia của hơn 3.000 vận động viên (VĐV) chuyên nghiệp và phong trào đến từ khắp mọi miền Tổ quốc",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baoquocte.vn/ttc-agris-power-racing-giai-chay-lan-toa-loi-song-xanh-285278.html",
+      "quote": "Anh Hoàng Nguyên Thanh – Đội tuyển điền kinh Việt Nam – Giải nhất nam cự ly 21km tại giải chạy"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 240,
+      "sourceUrl": "https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422."
+    },
+    {
+      "distance": "10km",
+      "minutes": 150,
+      "sourceUrl": "https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422."
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422."
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 1,
+      "amount": 15000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 2,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 1,
+      "amount": 15000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 2,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 3,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 3,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+    }
+  ],
+  "weather": {
+    "date": "2024-08-04",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.4,
+    "temperatureMaxC": 27.8,
+    "humidityAvgPercent": 91,
+    "rainMm": 0.3,
+    "windMaxKmh": 5.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.5781941&longitude=106.3004097&start_date=2024-08-04&end_date=2024-08-04&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "sources disagree on race day: actiup 2024-07-20..2024-07-21, baoquocte-vn 2024-08-04"
+  ],
+  "overrides": {
+    "date": {
+      "value": "2024-08-03",
+      "reason": "moved: the seller's schedule updated 10/7/2024 says 3-4/8/2024, racing on 4/8: https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422. ; confirmed by https://baoquocte.vn/ttc-agris-power-racing-giai-chay-lan-toa-loi-song-xanh-285278.html ; prizes: https://pix.raceez.com/2024/05/07/content_actiup_6description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "endDate": {
+      "value": "2024-08-04",
+      "reason": "moved: the seller's schedule updated 10/7/2024 says 3-4/8/2024, racing on 4/8: https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422. ; confirmed by https://baoquocte.vn/ttc-agris-power-racing-giai-chay-lan-toa-loi-song-xanh-285278.html ; prizes: https://pix.raceez.com/2024/05/07/content_actiup_6description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "mainDate": {
+      "value": "2024-08-04",
+      "reason": "moved: the seller's schedule updated 10/7/2024 says 3-4/8/2024, racing on 4/8: https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422. ; confirmed by https://baoquocte.vn/ttc-agris-power-racing-giai-chay-lan-toa-loi-song-xanh-285278.html ; prizes: https://pix.raceez.com/2024/05/07/content_actiup_6description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "edition": {
+      "value": 1,
+      "reason": "moved: the seller's schedule updated 10/7/2024 says 3-4/8/2024, racing on 4/8: https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422. ; confirmed by https://baoquocte.vn/ttc-agris-power-racing-giai-chay-lan-toa-loi-song-xanh-285278.html ; prizes: https://pix.raceez.com/2024/05/07/content_actiup_6description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "other",
+          "elevationGain": null
+        }
+      ],
+      "reason": "moved: the seller's schedule updated 10/7/2024 says 3-4/8/2024, racing on 4/8: https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422. ; confirmed by https://baoquocte.vn/ttc-agris-power-racing-giai-chay-lan-toa-loi-song-xanh-285278.html ; prizes: https://pix.raceez.com/2024/05/07/content_actiup_6description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "21km",
+          "minutes": 240,
+          "sourceUrl": "https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422."
+        },
+        {
+          "distance": "10km",
+          "minutes": 150,
+          "sourceUrl": "https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422."
+        },
+        {
+          "distance": "5km",
+          "minutes": 90,
+          "sourceUrl": "https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422."
+        }
+      ],
+      "reason": "moved: the seller's schedule updated 10/7/2024 says 3-4/8/2024, racing on 4/8: https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422. ; confirmed by https://baoquocte.vn/ttc-agris-power-racing-giai-chay-lan-toa-loi-song-xanh-285278.html ; prizes: https://pix.raceez.com/2024/05/07/content_actiup_6description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "prizes": {
+      "value": [
+        {
+          "distance": "21km",
+          "division": "men",
+          "place": 1,
+          "amount": 15000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "21km",
+          "division": "men",
+          "place": 2,
+          "amount": 10000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "21km",
+          "division": "men",
+          "place": 3,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "21km",
+          "division": "women",
+          "place": 1,
+          "amount": 15000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "21km",
+          "division": "women",
+          "place": 2,
+          "amount": 10000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "21km",
+          "division": "women",
+          "place": 3,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 1,
+          "amount": 10000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 2,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 3,
+          "amount": 4000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 1,
+          "amount": 10000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 2,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 3,
+          "amount": 4000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 1,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 2,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 3,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 1,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 2,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 3,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/05/07/content_actiup_6description_vi"
+        }
+      ],
+      "reason": "moved: the seller's schedule updated 10/7/2024 says 3-4/8/2024, racing on 4/8: https://pix.raceez.com/2024/07/25/content_actiup_3description_vi_20240725174422. ; confirmed by https://baoquocte.vn/ttc-agris-power-racing-giai-chay-lan-toa-loi-song-xanh-285278.html ; prizes: https://pix.raceez.com/2024/05/07/content_actiup_6description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Trụ sở chính công ty CP Thành Thành Công - Biên Hoà, xã Tân Hưng, huyện Tân Châu, tỉnh Tây Ninh",
+        "city": "Tây Ninh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-08-04",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.4,
+        "temperatureMaxC": 27.8,
+        "humidityAvgPercent": 91,
+        "rainMm": 0.3,
+        "windMaxKmh": 5.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.5781941&longitude=106.3004097&start_date=2024-08-04&end_date=2024-08-04&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:10:31.513Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -165,9 +617,35 @@
           "name": "TTC AgriS"
         }
       }
+    },
+    {
+      "site": "baoquocte-vn",
+      "role": "reference",
+      "url": "https://baoquocte.vn/ttc-agris-power-racing-giai-chay-lan-toa-loi-song-xanh-285278.html",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "TTC AgriS - Power Racing 2024",
+          "date": "2024-08-04",
+          "participants": {
+            "count": 3000,
+            "quote": "với sự tham gia của hơn 3.000 vận động viên (VĐV) chuyên nghiệp và phong trào đến từ khắp mọi miền Tổ quốc"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "Anh Hoàng Nguyên Thanh – Đội tuyển điền kinh Việt Nam – Giải nhất nam cự ly 21km tại giải chạy"
+            }
+          ],
+          "note": "Báo Quốc tế post-race article, race day 4/8/2024"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "conflicting",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:09:54.897Z"
+  "updatedAt": "2026-12-25T09:10:31.513Z"
 }

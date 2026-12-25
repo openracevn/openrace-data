@@ -7,6 +7,7 @@
   ],
   "date": "2024-08-24",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "coteccons",
   "organizer": "Coteccons - Báo Tuổi Trẻ - Sở Văn Hoá, Thể Thao và Du lịch tỉnh Long An",
@@ -14,103 +15,122 @@
     "bao-tuoi-tre",
     "so-van-hoa-the-thao-va-du-lich-tinh-long-an"
   ],
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Huyện Cần Giuộc, tỉnh Long An",
-    "city": null
+    "venue": "Cảng Quốc tế Long An",
+    "city": "Cần Giuộc"
   },
   "geo": {
-    "lat": 10.6031298,
-    "lng": 106.6654328,
-    "source": "nominatim",
+    "lat": 10.5421888,
+    "lng": 106.7351981,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "80",
-      "ward": "28159"
+      "ward": "28207"
     },
     "legacy": {
       "province": "80",
       "district": "807",
-      "ward": "28159"
+      "ward": "28195"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 25.4,
-        "minutes": 27,
+        "km": 44.6,
+        "minutes": 44,
         "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1518.7,
-        "minutes": 1157,
+        "km": 1538,
+        "minutes": 1179,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 885.4,
-        "minutes": 675,
+        "km": 904.7,
+        "minutes": 695,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 434.5,
-        "minutes": 319,
+        "km": 449.3,
+        "minutes": 350,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 318.1,
-        "minutes": 247,
+        "km": 337.3,
+        "minutes": 265,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 164.7,
-        "minutes": 130,
+        "km": 171.8,
+        "minutes": 140,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1552.8,
-        "minutes": 1184,
+        "km": 1565.2,
+        "minutes": 1208,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 968.1,
-        "minutes": 749,
+        "km": 988,
+        "minutes": 771,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 117.5,
-        "minutes": 110,
+        "km": 122.9,
+        "minutes": 117,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 640.3,
-        "minutes": 481,
+        "km": 637.6,
+        "minutes": 518,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 381.4,
-        "minutes": 287,
+        "km": 400.7,
+        "minutes": 307,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1827.2,
-        "minutes": 1393,
+        "km": 1876.1,
+        "minutes": 1413,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1602.5,
-        "minutes": 1217,
+        "km": 1621.8,
+        "minutes": 1241,
         "method": "road",
         "near": false
       }
@@ -119,6 +139,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -132,7 +157,62 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 3650,
+    "sourceUrl": "https://longanport.com/vi/dongtam-group-dong-hanh-greenup-marathon-long-an-half-marathon-2024-quy-tu-3-650-van-dong-vien-11-000-cay-xanh-duoc-gieo-trong",
+    "quote": "quy tụ hơn 3.650 vận động viên tham gia",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Phạm Ngọc Phan",
+      "time": "1:16:02",
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/greenup-marathon-long-an-half-marathon-2024-giai-chay-nhieu-y-nghia-20240825075223381.htm",
+      "quote": "runner Phạm Ngọc Phan với thành tích 1 giờ 16 phút 02 giây"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": "1:27:07",
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/greenup-marathon-long-an-half-marathon-2024-giai-chay-nhieu-y-nghia-20240825075223381.htm",
+      "quote": "người về nhất cự ly 21km nữ là Hoàng Thị Ngọc Hoa với 1 giờ 27 phút 07 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Phạm Tiến Sản",
+      "time": "0:34:41",
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/greenup-marathon-long-an-half-marathon-2024-giai-chay-nhieu-y-nghia-20240825075223381.htm",
+      "quote": "Phạm Tiến Sản về đích sau 34 phút 41 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Phạm Thị Thúy Hạnh",
+      "time": "0:42:31",
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/nha-vo-dich-sea-games-pham-tien-san-thang-sit-sao-tai-greenup-marathon-2024-20240824182419077.htm",
+      "quote": "Ở cự ly 10km nữ, người về nhất là Phạm Thị Thúy Hạnh (42 phút 31 giây)"
+    }
+  ],
+  "weather": {
+    "date": "2024-08-24",
+    "fromHour": 15,
+    "toHour": 20,
+    "temperatureMinC": 24.7,
+    "temperatureMaxC": 29.6,
+    "humidityAvgPercent": 85,
+    "rainMm": 9.6,
+    "windMaxKmh": 11.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.5421888&longitude=106.7351981&start_date=2024-08-24&end_date=2024-08-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -154,6 +234,54 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Coteccons - Báo Tuổi Trẻ - Sở Văn Hoá, Thể Thao và Du lịch tỉnh Long An\" packed several bodies into one entity; primary organizer coteccons, co-organizers bao-tuoi-tre, so-van-hoa-the-thao-va-du-lich-tinh-long-an",
       "at": "2026-09-28T12:41:20.697Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Tuổi Trẻ: start at Long An International Port; three distances 5/10/21km (also on the organizer's launch page). https://tuoitre.vn/runner-can-giuoc-xuc-dong-khi-duoc-thi-dau-tren-que-huong-20240824115857287.htm",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Cảng Quốc tế Long An",
+        "city": "Cần Giuộc"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-08-24",
+        "fromHour": 15,
+        "toHour": 20,
+        "temperatureMinC": 24.7,
+        "temperatureMaxC": 29.6,
+        "humidityAvgPercent": 85,
+        "rainMm": 9.6,
+        "windMaxKmh": 11.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.5421888&longitude=106.7351981&start_date=2024-08-24&end_date=2024-08-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 15:00-20:59 Vietnam time",
+      "at": "2026-12-25T09:10:31.513Z"
     }
   },
   "sources": [
@@ -183,9 +311,89 @@
           "name": "Coteccons - Báo Tuổi Trẻ - Sở Văn Hoá, Thể Thao và Du lịch tỉnh Long An"
         }
       }
+    },
+    {
+      "site": "longanport-com",
+      "role": "reference",
+      "url": "https://longanport.com/vi/dongtam-group-dong-hanh-greenup-marathon-long-an-half-marathon-2024-quy-tu-3-650-van-dong-vien-11-000-cay-xanh-duoc-gieo-trong",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "GreenUP Marathon - Long An Half Marathon 2024",
+          "date": "2024-08-24",
+          "participants": {
+            "count": 3650,
+            "quote": "quy tụ hơn 3.650 vận động viên tham gia"
+          },
+          "edition": 3,
+          "note": "Long An International Port (Đồng Tâm, co-organizer) post-race report, 26/8/2024"
+        }
+      }
+    },
+    {
+      "site": "tuoitre-vn",
+      "role": "reference",
+      "url": "https://tuoitre.vn/greenup-marathon-long-an-half-marathon-2024-giai-chay-nhieu-y-nghia-20240825075223381.htm",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "GreenUP Marathon - Long An Half Marathon 2024",
+          "date": "2024-08-24",
+          "startTime": "15:00",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Phạm Ngọc Phan",
+              "time": "1:16:02",
+              "quote": "runner Phạm Ngọc Phan với thành tích 1 giờ 16 phút 02 giây"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "1:27:07",
+              "quote": "người về nhất cự ly 21km nữ là Hoàng Thị Ngọc Hoa với 1 giờ 27 phút 07 giây"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Phạm Tiến Sản",
+              "time": "0:34:41",
+              "quote": "Phạm Tiến Sản về đích sau 34 phút 41 giây"
+            }
+          ],
+          "note": "Tuổi Trẻ (co-organizer) post-race report, 25/8/2024"
+        }
+      }
+    },
+    {
+      "site": "tuoitre-vn",
+      "role": "reference",
+      "url": "https://tuoitre.vn/nha-vo-dich-sea-games-pham-tien-san-thang-sit-sao-tai-greenup-marathon-2024-20240824182419077.htm",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "GreenUP Marathon - Long An Half Marathon 2024",
+          "date": "2024-08-24",
+          "winners": [
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "time": "0:42:31",
+              "quote": "Ở cự ly 10km nữ, người về nhất là Phạm Thị Thúy Hạnh (42 phút 31 giây)"
+            }
+          ],
+          "note": "Tuổi Trẻ report of 24/8/2024, the race evening"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.697Z"
+  "updatedAt": "2026-12-25T09:10:31.513Z"
 }

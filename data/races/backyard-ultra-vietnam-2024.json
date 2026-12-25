@@ -7,6 +7,7 @@
   ],
   "date": "2024-06-01",
   "endDate": "2024-06-02",
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "vietnam-mtb-series",
   "organizer": "Vietnam MTB Series & Tailwind Adventure Community",
@@ -14,16 +15,23 @@
     "tailwind-adventure-community"
   ],
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "6.706km",
+      "meters": 6706,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Mã Đà, Vĩnh Cửu, Đồng Nai",
-    "city": null
+    "venue": "Doc Mo Farm, Mã Đà",
+    "city": "Vĩnh Cửu"
   },
   "geo": {
     "lat": 11.2427506,
     "lng": 107.0531443,
-    "source": "nominatim",
-    "precision": "venue",
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "75",
       "ward": "26170"
@@ -36,81 +44,81 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 65.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 89.8,
+        "minutes": 93,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1095.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1522,
+        "minutes": 1188,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 550.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 859.4,
+        "minutes": 687,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 258.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 410.5,
+        "minutes": 345,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 170,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 263.4,
+        "minutes": 230,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 192.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 258.3,
+        "minutes": 225,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1068.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1549.1,
+        "minutes": 1218,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 583.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 942.6,
+        "minutes": 763,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 99.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 139.9,
+        "minutes": 146,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 367.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 598.8,
+        "minutes": 513,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 191.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 356.4,
+        "minutes": 299,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1279.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1860,
+        "minutes": 1423,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1079.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1605.8,
+        "minutes": 1250,
+        "method": "road",
         "near": false
       }
     }
@@ -118,6 +126,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -126,6 +139,18 @@
   ],
   "links": [],
   "participants": null,
+  "weather": {
+    "date": "2024-06-01",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.9,
+    "temperatureMaxC": 30.3,
+    "humidityAvgPercent": 83,
+    "rainMm": 0,
+    "windMaxKmh": 3.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.2427506&longitude=107.0531443&start_date=2024-06-01&end_date=2024-06-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
@@ -139,6 +164,42 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Vietnam MTB Series & Tailwind Adventure Community\" packed several bodies into one entity; primary organizer vietnam-mtb-series, co-organizers tailwind-adventure-community",
       "at": "2026-09-28T12:41:20.677Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "6.706km",
+          "meters": 6706,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller race page (backyard loop of 6706m) and schedule image (race start at Doc Mo Farm) https://pix.raceez.com/2024/05/15/content_actiup_2description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Doc Mo Farm, Mã Đà",
+        "city": "Vĩnh Cửu"
+      },
+      "reason": "seller race page (backyard loop of 6706m) and schedule image (race start at Doc Mo Farm) https://pix.raceez.com/2024/05/15/content_actiup_2description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-06-01",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.9,
+        "temperatureMaxC": 30.3,
+        "humidityAvgPercent": 83,
+        "rainMm": 0,
+        "windMaxKmh": 3.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.2427506&longitude=107.0531443&start_date=2024-06-01&end_date=2024-06-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:10:31.513Z"
     }
   },
   "sources": [
@@ -168,5 +229,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.677Z"
+  "updatedAt": "2026-12-25T09:10:31.513Z"
 }

@@ -7,15 +7,40 @@
   ],
   "date": "2024-05-18",
   "endDate": "2024-05-19",
-  "mainDate": null,
+  "mainDate": "2024-05-19",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-stop-and-sports",
   "organizer": "CÔNG TY TNHH STOP AND SPORTS",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "KDL Bàu Trắng (Hòa Thắng, Bắc Bình, Bình Thuận)",
-    "city": null
+    "city": "Bình Thuận"
   },
   "geo": {
     "lat": 11.0679312,
@@ -128,7 +153,98 @@
     }
   ],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 4500,
+    "sourceUrl": "https://en.vietnamplus.vn/over-4500-athletes-join-marathon-in-binh-thuan-post286222.vnp",
+    "quote": "drawing over 4,500 athletes at home and abroad",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Nguyen Van Chinh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://en.vietnamplus.vn/over-4500-athletes-join-marathon-in-binh-thuan-post286222.vnp",
+      "quote": "Truong Van Hieu, Nguyen Van Loi, Trinh Minh Tam and Nguyen Van Chinh finished first in the men’s 5km, 10km, 21km and 42km events"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Nguyen Thi Minh Hien",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://en.vietnamplus.vn/over-4500-athletes-join-marathon-in-binh-thuan-post286222.vnp",
+      "quote": "Nguyen Thi Lien, Nguyen Thi Thuy Duong, Nguyen Thi Thanh Tuyen and Nguyen Thi Minh Hien won the women’s 5km, 10km, 21km and 42km races."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Trinh Minh Tam",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://en.vietnamplus.vn/over-4500-athletes-join-marathon-in-binh-thuan-post286222.vnp",
+      "quote": "Truong Van Hieu, Nguyen Van Loi, Trinh Minh Tam and Nguyen Van Chinh finished first in the men’s 5km, 10km, 21km and 42km events"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyen Thi Thanh Tuyen",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://en.vietnamplus.vn/over-4500-athletes-join-marathon-in-binh-thuan-post286222.vnp",
+      "quote": "Nguyen Thi Lien, Nguyen Thi Thuy Duong, Nguyen Thi Thanh Tuyen and Nguyen Thi Minh Hien won the women’s 5km, 10km, 21km and 42km races."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyen Van Loi",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://en.vietnamplus.vn/over-4500-athletes-join-marathon-in-binh-thuan-post286222.vnp",
+      "quote": "Truong Van Hieu, Nguyen Van Loi, Trinh Minh Tam and Nguyen Van Chinh finished first in the men’s 5km, 10km, 21km and 42km events"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyen Thi Thuy Duong",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://en.vietnamplus.vn/over-4500-athletes-join-marathon-in-binh-thuan-post286222.vnp",
+      "quote": "Nguyen Thi Lien, Nguyen Thi Thuy Duong, Nguyen Thi Thanh Tuyen and Nguyen Thi Minh Hien won the women’s 5km, 10km, 21km and 42km races."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Truong Van Hieu",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://en.vietnamplus.vn/over-4500-athletes-join-marathon-in-binh-thuan-post286222.vnp",
+      "quote": "Truong Van Hieu, Nguyen Van Loi, Trinh Minh Tam and Nguyen Van Chinh finished first in the men’s 5km, 10km, 21km and 42km events"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyen Thi Lien",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://en.vietnamplus.vn/over-4500-athletes-join-marathon-in-binh-thuan-post286222.vnp",
+      "quote": "Nguyen Thi Lien, Nguyen Thi Thuy Duong, Nguyen Thi Thanh Tuyen and Nguyen Thi Minh Hien won the women’s 5km, 10km, 21km and 42km races."
+    }
+  ],
+  "weather": {
+    "date": "2024-05-19",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26.2,
+    "temperatureMaxC": 33.2,
+    "humidityAvgPercent": 73,
+    "rainMm": 0,
+    "windMaxKmh": 9.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0679312&longitude=108.4163598&start_date=2024-05-19&end_date=2024-05-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -137,6 +253,65 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "mainDate": {
+      "value": "2024-05-19",
+      "reason": "distances from the seller price table https://pix.raceez.com/2023/11/21/content_actiup_1description_vi_20231121110910.; raced on 19 May: https://en.vietnamplus.vn/over-4500-athletes-join-marathon-in-binh-thuan-post286222.vnp",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "distances from the seller price table https://pix.raceez.com/2023/11/21/content_actiup_1description_vi_20231121110910.; raced on 19 May: https://en.vietnamplus.vn/over-4500-athletes-join-marathon-in-binh-thuan-post286222.vnp",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "location": {
+      "value": {
+        "venue": "KDL Bàu Trắng (Hòa Thắng, Bắc Bình, Bình Thuận)",
+        "city": "Bình Thuận"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-05-19",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26.2,
+        "temperatureMaxC": 33.2,
+        "humidityAvgPercent": 73,
+        "rainMm": 0,
+        "windMaxKmh": 9.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0679312&longitude=108.4163598&start_date=2024-05-19&end_date=2024-05-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:10:31.513Z"
     }
   },
   "sources": [
@@ -162,9 +337,77 @@
           "name": "CÔNG TY TNHH STOP AND SPORTS"
         }
       }
+    },
+    {
+      "site": "en-vietnamplus-vn",
+      "role": "reference",
+      "url": "https://en.vietnamplus.vn/over-4500-athletes-join-marathon-in-binh-thuan-post286222.vnp",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "Stop And Run Marathon Bình Thuận 2024",
+          "date": "2024-05-19",
+          "participants": {
+            "count": 4500,
+            "quote": "drawing over 4,500 athletes at home and abroad"
+          },
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Truong Van Hieu",
+              "quote": "Truong Van Hieu, Nguyen Van Loi, Trinh Minh Tam and Nguyen Van Chinh finished first in the men’s 5km, 10km, 21km and 42km events"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyen Van Loi",
+              "quote": "Truong Van Hieu, Nguyen Van Loi, Trinh Minh Tam and Nguyen Van Chinh finished first in the men’s 5km, 10km, 21km and 42km events"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Trinh Minh Tam",
+              "quote": "Truong Van Hieu, Nguyen Van Loi, Trinh Minh Tam and Nguyen Van Chinh finished first in the men’s 5km, 10km, 21km and 42km events"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Nguyen Van Chinh",
+              "quote": "Truong Van Hieu, Nguyen Van Loi, Trinh Minh Tam and Nguyen Van Chinh finished first in the men’s 5km, 10km, 21km and 42km events"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyen Thi Lien",
+              "quote": "Nguyen Thi Lien, Nguyen Thi Thuy Duong, Nguyen Thi Thanh Tuyen and Nguyen Thi Minh Hien won the women’s 5km, 10km, 21km and 42km races."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyen Thi Thuy Duong",
+              "quote": "Nguyen Thi Lien, Nguyen Thi Thuy Duong, Nguyen Thi Thanh Tuyen and Nguyen Thi Minh Hien won the women’s 5km, 10km, 21km and 42km races."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyen Thi Thanh Tuyen",
+              "quote": "Nguyen Thi Lien, Nguyen Thi Thuy Duong, Nguyen Thi Thanh Tuyen and Nguyen Thi Minh Hien won the women’s 5km, 10km, 21km and 42km races."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nguyen Thi Minh Hien",
+              "quote": "Nguyen Thi Lien, Nguyen Thi Thuy Duong, Nguyen Thi Thanh Tuyen and Nguyen Thi Minh Hien won the women’s 5km, 10km, 21km and 42km races."
+            }
+          ],
+          "note": "VietnamPlus post-race report, 19/5"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:09:54.897Z"
+  "updatedAt": "2026-12-25T09:10:31.513Z"
 }

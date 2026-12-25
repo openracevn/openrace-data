@@ -7,19 +7,45 @@
   ],
   "date": "2024-07-06",
   "endDate": "2024-07-07",
+  "mainDate": "2024-07-07",
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
-  "edition": null,
-  "courses": [],
+  "edition": 5,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Quảng trường Hoà Bình – TP. Vị Thanh, Hậu Giang",
-    "city": null
+    "venue": "Quảng trường Hoà Bình",
+    "city": "Vị Thanh"
   },
   "geo": {
     "lat": 9.7941582,
     "lng": 105.4840164,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "92",
@@ -33,32 +59,32 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 212,
+        "km": 211.7,
         "minutes": 167,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1646.9,
-        "minutes": 1282,
+        "km": 1647.9,
+        "minutes": 1288,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 1061.7,
-        "minutes": 808,
+        "km": 1061.4,
+        "minutes": 812,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 621.1,
-        "minutes": 459,
+        "km": 616.4,
+        "minutes": 474,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 504.7,
-        "minutes": 387,
+        "km": 504.4,
+        "minutes": 389,
         "method": "road",
         "near": false
       },
@@ -69,44 +95,44 @@
         "near": false
       },
       "hai-phong": {
-        "km": 1681,
-        "minutes": 1309,
+        "km": 1675.1,
+        "minutes": 1318,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 1144.3,
-        "minutes": 882,
+        "km": 1144.7,
+        "minutes": 888,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 304.2,
-        "minutes": 250,
+        "km": 293.5,
+        "minutes": 246,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 827,
-        "minutes": 622,
+        "km": 804.6,
+        "minutes": 642,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 557.7,
-        "minutes": 420,
+        "km": 557.4,
+        "minutes": 423,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1955.5,
-        "minutes": 1518,
+        "km": 1986,
+        "minutes": 1523,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1730.7,
-        "minutes": 1341,
+        "km": 1731.8,
+        "minutes": 1350,
         "method": "road",
         "near": false
       }
@@ -115,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +159,314 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 11000,
+    "sourceUrl": "https://vietnamnews.vn/sports/1658848/new-records-set-at-international-vietcombank-mekong-delta-marathon.html",
+    "quote": "attracted nearly 11,000 international and local runners taking part in the 5km, 10km, half marathon and full marathon categories",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Edwin Yebei Kiptoo",
+      "time": "2:29:23",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1658848/new-records-set-at-international-vietcombank-mekong-delta-marathon.html",
+      "quote": "Kenyan Edwin Yebei Kiptoo won the marathon, finishing the men's 42km in a time of 2:29.23"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Lê Thị Tuyết",
+      "time": "2:54:13",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1658848/new-records-set-at-international-vietcombank-mekong-delta-marathon.html",
+      "quote": "Lê Thị Tuyết not only defended her crown but also set new record of 2:54.13."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Đăng Khoa",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1658848/new-records-set-at-international-vietcombank-mekong-delta-marathon.html",
+      "quote": "winners of the 21km Nguyễn Đăng Khoa (men) and Phạm Thị Thúy Hạnh (women)"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Thúy Hạnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1658848/new-records-set-at-international-vietcombank-mekong-delta-marathon.html",
+      "quote": "winners of the 21km Nguyễn Đăng Khoa (men) and Phạm Thị Thúy Hạnh (women)"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lý Nhân Tín",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1658848/new-records-set-at-international-vietcombank-mekong-delta-marathon.html",
+      "quote": "champions of the 10km Lý Nhân Tín (men) and Nguyễn Thị Phương Trinh (women)"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Thị Phương Trinh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1658848/new-records-set-at-international-vietcombank-mekong-delta-marathon.html",
+      "quote": "champions of the 10km Lý Nhân Tín (men) and Nguyễn Thị Phương Trinh (women)"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Mao Quốc Tiến",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1658848/new-records-set-at-international-vietcombank-mekong-delta-marathon.html",
+      "quote": "5km Mao Quốc Tiến (men) and Hà Thị Cẩm Anh (women)"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Hà Thị Cẩm Anh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1658848/new-records-set-at-international-vietcombank-mekong-delta-marathon.html",
+      "quote": "5km Mao Quốc Tiến (men) and Hà Thị Cẩm Anh (women)"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 405,
+      "sourceUrl": "https://pix.raceez.com/2024/07/03/content_actiup_4description_vi"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://pix.raceez.com/2024/07/03/content_actiup_4description_vi"
+    },
+    {
+      "distance": "10km",
+      "minutes": 135,
+      "sourceUrl": "https://pix.raceez.com/2024/07/03/content_actiup_4description_vi"
+    },
+    {
+      "distance": "5km",
+      "minutes": 75,
+      "sourceUrl": "https://pix.raceez.com/2024/07/03/content_actiup_4description_vi"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 1,
+      "amount": 17000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 2,
+      "amount": 12000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 3,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 1,
+      "amount": 17000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 2,
+      "amount": 12000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 3,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 1,
+      "amount": 9000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 1,
+      "amount": 9000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 1,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 2,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 1,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 2,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 2500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 2500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+    }
+  ],
+  "weather": {
+    "date": "2024-07-07",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.6,
+    "temperatureMaxC": 29.1,
+    "humidityAvgPercent": 90,
+    "rainMm": 0.4,
+    "windMaxKmh": 6.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=9.7941582&longitude=105.4840164&start_date=2024-07-07&end_date=2024-07-07&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +475,294 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "mainDate": {
+      "value": "2024-07-07",
+      "reason": "seller schedule (starts and closing times, 'LẦN THỨ V' on the race page) https://pix.raceez.com/2024/07/03/content_actiup_4description_vi and prize table https://pix.raceez.com/2024/03/13/content_actiup_7description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "edition": {
+      "value": 5,
+      "reason": "seller schedule (starts and closing times, 'LẦN THỨ V' on the race page) https://pix.raceez.com/2024/07/03/content_actiup_4description_vi and prize table https://pix.raceez.com/2024/03/13/content_actiup_7description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller schedule (starts and closing times, 'LẦN THỨ V' on the race page) https://pix.raceez.com/2024/07/03/content_actiup_4description_vi and prize table https://pix.raceez.com/2024/03/13/content_actiup_7description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "42km",
+          "minutes": 405,
+          "sourceUrl": "https://pix.raceez.com/2024/07/03/content_actiup_4description_vi"
+        },
+        {
+          "distance": "21km",
+          "minutes": 210,
+          "sourceUrl": "https://pix.raceez.com/2024/07/03/content_actiup_4description_vi"
+        },
+        {
+          "distance": "10km",
+          "minutes": 135,
+          "sourceUrl": "https://pix.raceez.com/2024/07/03/content_actiup_4description_vi"
+        },
+        {
+          "distance": "5km",
+          "minutes": 75,
+          "sourceUrl": "https://pix.raceez.com/2024/07/03/content_actiup_4description_vi"
+        }
+      ],
+      "reason": "seller schedule (starts and closing times, 'LẦN THỨ V' on the race page) https://pix.raceez.com/2024/07/03/content_actiup_4description_vi and prize table https://pix.raceez.com/2024/03/13/content_actiup_7description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "prizes": {
+      "value": [
+        {
+          "distance": "42km",
+          "division": "men",
+          "place": 1,
+          "amount": 17000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "42km",
+          "division": "men",
+          "place": 2,
+          "amount": 12000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "42km",
+          "division": "men",
+          "place": 3,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "42km",
+          "division": "women",
+          "place": 1,
+          "amount": 17000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "42km",
+          "division": "women",
+          "place": 2,
+          "amount": 12000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "42km",
+          "division": "women",
+          "place": 3,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "21km",
+          "division": "men",
+          "place": 1,
+          "amount": 9000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "21km",
+          "division": "men",
+          "place": 2,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "21km",
+          "division": "men",
+          "place": 3,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "21km",
+          "division": "women",
+          "place": 1,
+          "amount": 9000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "21km",
+          "division": "women",
+          "place": 2,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "21km",
+          "division": "women",
+          "place": 3,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 1,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 2,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 3,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 1,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 2,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 3,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 1,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 2,
+          "amount": 2500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 3,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 1,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 2,
+          "amount": 2500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 3,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/03/13/content_actiup_7description_vi"
+        }
+      ],
+      "reason": "seller schedule (starts and closing times, 'LẦN THỨ V' on the race page) https://pix.raceez.com/2024/07/03/content_actiup_4description_vi and prize table https://pix.raceez.com/2024/03/13/content_actiup_7description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường Hoà Bình",
+        "city": "Vị Thanh"
+      },
+      "reason": "seller schedule (starts and closing times, 'LẦN THỨ V' on the race page) https://pix.raceez.com/2024/07/03/content_actiup_4description_vi and prize table https://pix.raceez.com/2024/03/13/content_actiup_7description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-07-07",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.6,
+        "temperatureMaxC": 29.1,
+        "humidityAvgPercent": 90,
+        "rainMm": 0.4,
+        "windMaxKmh": 6.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=9.7941582&longitude=105.4840164&start_date=2024-07-07&end_date=2024-07-07&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:10:31.513Z"
     }
   },
   "sources": [
@@ -166,9 +793,79 @@
           "name": "Nexus Sport Events"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1658848/new-records-set-at-international-vietcombank-mekong-delta-marathon.html",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietcombank Mekong Delta Marathon Hậu Giang 2024",
+          "date": "2024-07-07",
+          "participants": {
+            "count": 11000,
+            "quote": "attracted nearly 11,000 international and local runners taking part in the 5km, 10km, half marathon and full marathon categories"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Edwin Yebei Kiptoo",
+              "time": "2:29:23",
+              "quote": "Kenyan Edwin Yebei Kiptoo won the marathon, finishing the men's 42km in a time of 2:29.23"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lê Thị Tuyết",
+              "time": "2:54:13",
+              "quote": "Lê Thị Tuyết not only defended her crown but also set new record of 2:54.13."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Đăng Khoa",
+              "quote": "winners of the 21km Nguyễn Đăng Khoa (men) and Phạm Thị Thúy Hạnh (women)"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "quote": "winners of the 21km Nguyễn Đăng Khoa (men) and Phạm Thị Thúy Hạnh (women)"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lý Nhân Tín",
+              "quote": "champions of the 10km Lý Nhân Tín (men) and Nguyễn Thị Phương Trinh (women)"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Thị Phương Trinh",
+              "quote": "champions of the 10km Lý Nhân Tín (men) and Nguyễn Thị Phương Trinh (women)"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Mao Quốc Tiến",
+              "quote": "5km Mao Quốc Tiến (men) and Hà Thị Cẩm Anh (women)"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Hà Thị Cẩm Anh",
+              "quote": "5km Mao Quốc Tiến (men) and Hà Thị Cẩm Anh (women)"
+            }
+          ],
+          "note": "Việt Nam News post-race report"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:10:31.513Z"
 }

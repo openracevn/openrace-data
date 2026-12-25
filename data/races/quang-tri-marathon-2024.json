@@ -15,10 +15,29 @@
     "so-van-hoa-the-thao-va-du-lich-tinh-quang-tri"
   ],
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Trung tâm Văn hóa - Điện ảnh tỉnh Quảng Trị, 1A Hùng Vương, Phường 5, Đông Hà, Quảng Trị",
-    "city": null
+    "city": "Đông Hà"
   },
   "geo": {
     "lat": 16.8134835,
@@ -137,8 +156,85 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 3000,
+    "sourceUrl": "https://nongnghiepmoitruong.vn/nhung-nu-cuoi-rang-ro-tren-duong-chay-quang-tri-marathon-2024-i389962.html",
+    "quote": "Gần 3.000 vận động viên tham gia giải chạy Quảng Trị Marathon 2024",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Trung Cường",
+      "time": "1:14:16",
+      "nationality": null,
+      "sourceUrl": "https://nongnghiepmoitruong.vn/vinh-danh-nhung-chan-chay-xuat-sac-nhat-quang-tri-marathon-2024-i389852.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": "1:22:43",
+      "nationality": null,
+      "sourceUrl": "https://nongnghiepmoitruong.vn/vinh-danh-nhung-chan-chay-xuat-sac-nhat-quang-tri-marathon-2024-i389852.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lương Đức Phước",
+      "time": "0:35:03",
+      "nationality": null,
+      "sourceUrl": "https://nongnghiepmoitruong.vn/vinh-danh-nhung-chan-chay-xuat-sac-nhat-quang-tri-marathon-2024-i389852.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Khánh Ly",
+      "time": "0:40:05",
+      "nationality": null,
+      "sourceUrl": "https://nongnghiepmoitruong.vn/vinh-danh-nhung-chan-chay-xuat-sac-nhat-quang-tri-marathon-2024-i389852.html"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lê Văn Thao",
+      "time": "0:17:07",
+      "nationality": null,
+      "sourceUrl": "https://nongnghiepmoitruong.vn/vinh-danh-nhung-chan-chay-xuat-sac-nhat-quang-tri-marathon-2024-i389852.html"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Đậu Thị Nga",
+      "time": "0:22:09",
+      "nationality": null,
+      "sourceUrl": "https://nongnghiepmoitruong.vn/vinh-danh-nhung-chan-chay-xuat-sac-nhat-quang-tri-marathon-2024-i389852.html",
+      "quote": "Ở nội dung 5km dành cho nữ, VĐV Đậu Thị Nga về nhất với thành tích 22 phút 9 giây."
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://nhandan.vn/ocop/3000-van-dong-vien-tham-gia-giai-chay-quang-tri-marathon-2024-hanh-trinh-ve-dat-lua-post814507.html"
+    }
+  ],
+  "weather": {
+    "date": "2024-06-16",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 30.1,
+    "temperatureMaxC": 37.4,
+    "humidityAvgPercent": 54,
+    "rainMm": 0,
+    "windMaxKmh": 19.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.8134835&longitude=107.1033758&start_date=2024-06-16&end_date=2024-06-16&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 5km women: nongnghiepmoitruong-vn Đậu Thị Nga 0:22:09; nongnghiepmoitruong-vn Băng Long Trinh 0:21:06"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -158,6 +254,54 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Sở VH&TT tỉnh Quảng Trị & Báo Nông Nghiệp Việt Nam\" packed several bodies into one entity; primary organizer bao-nong-nghiep-viet-nam, co-organizers so-van-hoa-the-thao-va-du-lich-tinh-quang-tri",
       "at": "2026-09-28T12:41:20.783Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller schedule (21km starts at this centre; 10km and 5km start at the Quảng Trị town square) https://pix.raceez.com/2024/05/31/content_actiup_2description_vi",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Trung tâm Văn hóa - Điện ảnh tỉnh Quảng Trị, 1A Hùng Vương, Phường 5, Đông Hà, Quảng Trị",
+        "city": "Đông Hà"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:10:31.513Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-06-16",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 30.1,
+        "temperatureMaxC": 37.4,
+        "humidityAvgPercent": 54,
+        "rainMm": 0,
+        "windMaxKmh": 19.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.8134835&longitude=107.1033758&start_date=2024-06-16&end_date=2024-06-16&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:10:31.513Z"
     }
   },
   "sources": [
@@ -187,9 +331,157 @@
           "name": "Sở VH&TT tỉnh Quảng Trị & Báo Nông Nghiệp Việt Nam"
         }
       }
+    },
+    {
+      "site": "nhandan-vn",
+      "role": "reference",
+      "url": "https://nhandan.vn/ocop/3000-van-dong-vien-tham-gia-giai-chay-quang-tri-marathon-2024-hanh-trinh-ve-dat-lua-post814507.html",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "Quảng Trị Marathon 2024",
+          "date": "2024-06-16",
+          "cutoffs": [
+            {
+              "distance": "21km",
+              "minutes": 210
+            }
+          ],
+          "note": "Nhân Dân, opening night: 21km limit"
+        }
+      }
+    },
+    {
+      "site": "nongnghiepmoitruong-vn",
+      "role": "reference",
+      "url": "https://nongnghiepmoitruong.vn/vinh-danh-nhung-chan-chay-xuat-sac-nhat-quang-tri-marathon-2024-i389852.html",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "Quảng Trị Marathon 2024",
+          "date": "2024-06-16",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "time": "1:14:16"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "time": "1:22:43"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lương Đức Phước",
+              "time": "0:35:03"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Khánh Ly",
+              "time": "0:40:05"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lê Văn Thao",
+              "time": "0:17:07"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Đậu Thị Nga",
+              "time": "0:22:09",
+              "quote": "Ở nội dung 5km dành cho nữ, VĐV Đậu Thị Nga về nhất với thành tích 22 phút 9 giây."
+            }
+          ],
+          "note": "Nông nghiệp Việt Nam (co-organizer), closing ceremony 16/6"
+        }
+      }
+    },
+    {
+      "site": "nongnghiepmoitruong-vn",
+      "role": "reference",
+      "url": "https://nongnghiepmoitruong.vn/nhung-nu-cuoi-rang-ro-tren-duong-chay-quang-tri-marathon-2024-i389962.html",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "Quảng Trị Marathon 2024",
+          "date": "2024-06-16",
+          "participants": {
+            "count": 3000,
+            "quote": "Gần 3.000 vận động viên tham gia giải chạy Quảng Trị Marathon 2024"
+          },
+          "note": "Nông nghiệp Việt Nam post-race report 17/6"
+        }
+      }
+    },
+    {
+      "site": "nongnghiepmoitruong-vn",
+      "role": "reference",
+      "url": "https://nongnghiepmoitruong.vn/14-chan-chay-xuat-sac-nhat-cu-ly-10km-tai-quang-tri-marathon-2024-d390095.html",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "Quảng Trị Marathon 2024",
+          "date": "2024-06-16",
+          "winners": [
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lương Đức Phước",
+              "time": "0:35:02"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Khánh Ly",
+              "time": "0:40:05"
+            }
+          ],
+          "note": "Nông nghiệp Việt Nam, 10km results"
+        }
+      }
+    },
+    {
+      "site": "nongnghiepmoitruong-vn",
+      "role": "reference",
+      "url": "https://nongnghiepmoitruong.vn/nhat-cu-ly-5km-tai-quang-tri-marathon-co-thanh-tich-17-phut-07-giay-d390098.html",
+      "lastCheckedAt": "2026-12-25T09:10:31.513Z",
+      "lastChangedAt": "2026-12-25T09:10:31.513Z",
+      "extracted": {
+        "facts": {
+          "name": "Quảng Trị Marathon 2024",
+          "date": "2024-06-16",
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lê Văn Thao",
+              "time": "0:17:07"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Băng Long Trinh",
+              "time": "0:21:06",
+              "quote": "Quán quân thuộc về chân chạy Băng Long Trinh (phải) với thành tích 21 phút 06 giây."
+            }
+          ],
+          "note": "Nông nghiệp Việt Nam, 5km results"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:09:54.897Z"
+  "updatedAt": "2026-12-25T09:10:31.513Z"
 }
