@@ -174,3 +174,17 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 
 - mang-den-lala-trail-2026
 - standard-chartered-hanoi-marathon-heritage-race-2026
+
+## 2026-12-25: plan 034 batch 6
+
+22 of 31 past races that were held have a count. Not found:
+
+- giai-viet-da-toan-quoc-bao-tien-phong-lan-thu-47-nam-2006
+- giai-viet-da-toan-quoc-bao-tien-phong-lan-thu-49-nam-2008
+- giai-viet-da-toan-quoc-bao-tien-phong-lan-thu-56-nam-2015
+- giai-viet-da-toan-quoc-bao-tien-phong-lan-thu-57-nam-2016
+- giai-viet-da-toan-quoc-bao-tien-phong-lan-thu-59-nam-2018
+- nghe-an-legacy-marathon-ve-mien-non-xanh-nuoc-biec
+- tien-phong-marathon-2007
+- tien-phong-marathon-2011
+- tien-phong-marathon-2014

@@ -232,16 +232,42 @@ Still open:
 
 | Series | On record | Missing | No edition number | No participants | No courses | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| `vnexpress-marathon-galaxy-run` | 1 | 0 | 1 | 1 | 1 | to do |
-| `vnexpress-marathon-hai-phong` | 1 | 3 | 0 | 0 | 0 | to do |
-| `vnexpress-marathon-long-chau-can-tho` | 1 | 0 | 1 | 1 | 1 | to do |
-| `vnexpress-marathon-long-chau-thanh-hoa` | 1 | 3 | 0 | 0 | 0 | to do |
-| `mang-den-ultra-trail` | 3 | 0 | 0 | 2 | 0 | to do |
-| `nghe-an-legacy-marathon` | 1 | 0 | 1 | 1 | 0 | to do |
-| `run-to-live` | 3 | 0 | 0 | 2 | 0 | to do |
-| `tien-phong-marathon` | 9 | 58 | 1 | 0 | 1 | to do |
-| `vietnam-highlands-trail` | 2 | 0 | 1 | 1 | 0 | to do |
-| `vnexpress-marathon-can-gio` | 1 | 0 | 0 | 1 | 1 | to do |
+| `vnexpress-marathon-galaxy-run` | 1 | 0 | 1 | 1 | 1 | done |
+| `vnexpress-marathon-hai-phong` | 1 | 3 | 0 | 0 | 0 | done |
+| `vnexpress-marathon-long-chau-can-tho` | 1 | 0 | 1 | 1 | 1 | done |
+| `vnexpress-marathon-long-chau-thanh-hoa` | 1 | 3 | 0 | 0 | 0 | done |
+| `mang-den-ultra-trail` | 3 | 0 | 0 | 2 | 0 | done |
+| `nghe-an-legacy-marathon` | 1 | 0 | 1 | 1 | 0 | done |
+| `run-to-live` | 3 | 0 | 0 | 2 | 0 | done |
+| `tien-phong-marathon` | 9 | 58 | 1 | 0 | 1 | done |
+| `vietnam-highlands-trail` | 2 | 0 | 1 | 1 | 0 | done |
+| `vnexpress-marathon-can-gio` | 1 | 0 | 0 | 1 | 1 | done |
+
+### Batch 6 review (2026-12-25)
+
+Data commit `3aad3a9`. Past races of the 10 series, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Past races on record | 17 | 31 |
+| Edition number | 14 | 27 |
+| Participants | 8 | 22 |
+| Winners | 0 | 26 |
+| Finishers per distance | 0 | 3 |
+| Cut-offs | 0 | 2 |
+| Prizes | 0 | 1 |
+| Weather | 0 | 30 |
+
+Checks: every winner entry found on its saved page; 20 random values read against their pages, none wrong. One page came from vtcnews.vn, whose `www.` robots.txt refuses Claude: dropped before saving, same fact taken from cadn.com.vn. Points fixed: Metropole Thủ Thiêm (about 12 km off); Pleiku, Lai Châu, Tuy Hòa, Đông Hà and Nha Trang now town-level.
+
+Still open:
+- Tiền Phong Marathon: 2006-2008 and 2011-2018 added. 2005, 2009 and 2010 have no page that gives a full date and confirms them. 2007 and 2011 state no edition number. Winners are the professional champions; 2018 men's 10km differs by a minute between two pages (flagged). Needs a browser: tienphongmarathon.vn/ket-qua-tpm-2025/ and the 2024 page. The series description still says editions 55-59 are not tracked.
+- VnExpress Hải Phòng 2023, women's 21km: Việt Nam News and VnExpress name different winners (flagged).
+- Galaxy Run: `vnexpress-marathon-galaxy-run-2` is season 2 of the same event; the two series should probably be one.
+- Long Châu walk: "mùa 4" for Thanh Hóa counts the walks in other cities (Đà Nẵng 8/2025, Nha Trang 1/2026, Cần Thơ 6/2026); Đà Nẵng has no race on record.
+- Măng Đen Ultra Trail 2025, women's 50km: two pages name different winners (flagged).
+- Run To Live 2024: 6,000 stored, a later article says nearly 7,000.
+- Vietnam Highlands Trail: UTMB calls January 2026 the 2nd edition because it counts a November 2025 date that was moved; 1 stays. UTMB's climb figures differ from the stored ones.
 
 ## Batch 7
 
