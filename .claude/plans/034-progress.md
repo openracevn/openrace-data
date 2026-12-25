@@ -795,11 +795,18 @@ Races dated before 2026-12-25, before the plan and after it:
 
 ## Left for the owner (2026-12-25)
 
+Decided by the owner (2026-12-25):
+- **Stair races** (Sedona Skyrun, HCMC Skyrun 2025): add a stair type, see [plan 035](035-2026-12-25-stair-run-type.md).
+- **Global Gate Hạ Long 2026:** the 42km stays on record.
+- **Galaxy Run and Galaxy Run 2** are one series now, `vnexpress-marathon-galaxy-run` (commit `5e07cb8`).
+- **Cited sites that refuse automated reading:** the owner asked for these 12 pages to be read in Chrome, each opened once. This covers those pages only; the rule for new sites is unchanged. All 12 support what is stored:
+  - webthethao.vn: Minh Đạm 2021 (3 pages) and Pocari Sweat Run 2019 and 2020. The two Pocari pages are 404 on the live site, so the archived copies stay as the link.
+  - plo.vn: Techcombank HCMC 2022, HCMC Marathon 2020, VnExpress Quy Nhơn 2025. The links now lead to tuoitre.vn/plo. The 2022 count is from the opening day, two days before the race.
+  - marathonhcmc.com: 2026 fees, and the 8th edition's date. That page expected 18,000 runners; the stored 23,000 comes from a report after the race.
+  - thuonghieucongluan.com.vn: Techcombank HCMC 2021. The 13,117 are registrations. Added from it: the women's 42km winner and the 04:00 start.
+  - vtcnews.vn: VTV LPBank 2026 is the third edition.
+
 Needs a decision:
-- **Stair races** (Sedona Skyrun, HCMC Skyrun 2025) have no course type. HCMC Skyrun shows as `trail_run`, which is wrong, and Sedona's winners are held back. A new type also touches openrace-api.
-- **Global Gate Hạ Long 2026, 42km:** the rules and the ticket page list it, three post-race reports don't.
-- **Series `vnexpress-marathon-galaxy-run` and `-galaxy-run-2`** look like one series.
-- **Sites that refuse automated reading but are cited from before the plan:** webthethao.vn (3 race files), vtcnews.vn (a BIDV note), marathonhcmc.com, plo.vn, thuonghieucongluan.com.vn (Techcombank HCMC).
 - **Series file:** `data/series.json` has no edit command. Stated edition counts found: Cần Thơ 6, Vietnam International Half 4, Tây Hồ 6, Gemadept 5, Prenn 4, VnExpress Nha Trang 5, VTV LPBank 3, Sedona 3, Save Turtles 5, Mù Cang Chải 5, VnExpress Quy Nhơn 7, Yên Tử Heritage 3, Hanoi Heritage 3, VnExpress Đà Nẵng 3, VnExpress Hải Phòng 4, VnExpress Huế 6. Two descriptions are outdated: Andros (cites a page closed by robots.txt) and Tiền Phong (says editions 55-59 are not tracked).
 - **Duplicate organizers:** `skechers-vietnam` and `skechers-viet-nam`.
 
