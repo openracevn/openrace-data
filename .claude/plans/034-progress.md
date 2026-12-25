@@ -192,16 +192,41 @@ Still open:
 
 | Series | On record | Missing | No edition number | No participants | No courses | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| `lamdong-trail` | 5 | 0 | 1 | 4 | 0 | to do |
-| `standard-chartered-hanoi-marathon-heritage-race` | 2 | 1 | 1 | 2 | 1 | to do |
-| `yen-tu-heritage-marathon` | 2 | 0 | 2 | 2 | 1 | to do |
-| `cuc-phuong-jungle-paths` | 2 | 0 | 2 | 1 | 1 | to do |
-| `vnexpress-marathon-ho-chi-minh` | 4 | 0 | 0 | 4 | 0 | to do |
-| `vnexpress-marathon-quy-nhon` | 7 | 0 | 0 | 3 | 1 | to do |
-| `hai-phong-legacy-marathon` | 2 | 0 | 1 | 1 | 1 | to do |
-| `mang-den-lala-trail` | 2 | 0 | 1 | 1 | 1 | to do |
-| `vnexpress-marathon-all-star` | 1 | 0 | 1 | 1 | 1 | to do |
-| `vnexpress-marathon-da-nang` | 1 | 0 | 1 | 1 | 1 | to do |
+| `lamdong-trail` | 5 | 0 | 1 | 4 | 0 | done |
+| `standard-chartered-hanoi-marathon-heritage-race` | 2 | 1 | 1 | 2 | 1 | done |
+| `yen-tu-heritage-marathon` | 2 | 0 | 2 | 2 | 1 | done |
+| `cuc-phuong-jungle-paths` | 2 | 0 | 2 | 1 | 1 | done |
+| `vnexpress-marathon-ho-chi-minh` | 4 | 0 | 0 | 4 | 0 | done |
+| `vnexpress-marathon-quy-nhon` | 7 | 0 | 0 | 3 | 1 | done |
+| `hai-phong-legacy-marathon` | 2 | 0 | 1 | 1 | 1 | done |
+| `mang-den-lala-trail` | 2 | 0 | 1 | 1 | 1 | done |
+| `vnexpress-marathon-all-star` | 1 | 0 | 1 | 1 | 1 | done |
+| `vnexpress-marathon-da-nang` | 1 | 0 | 1 | 1 | 1 | done |
+
+### Batch 5 review (2026-12-25)
+
+Data commit `65a6a6c`. Past races of the 10 series, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Past races on record | 25 | 33 |
+| Edition number | 16 | 31 |
+| Participants | 5 | 30 |
+| Winners | 0 | 31 |
+| Finishers per distance | 0 | 9 |
+| Cut-offs | 0 | 6 |
+| Prizes | 0 | 10 |
+| Weather | 0 | 31 |
+
+Checks: every winner entry found on its saved page; 20 random values read against their pages and images, none wrong. Two runners who share a win are now both kept (Lala Trail 2026 100km, Cúc Phương 2023 70km). Wrong map points fixed: Hải Phòng (Vũ Yên), Măng Đen.
+
+Still open:
+- Hanoi Heritage 2024: the newspapers name different winners for the men's 42, 10 and 5km and the women's 5km (flagged). Báo Văn Hóa calls its list the final result and agrees with Việt Nam News on the 42km.
+- Lâm Đồng Trail 2025 is marked cancelled (typhoon). 2026: Báo Lâm Đồng says 5th season, Asia Trail Master 4th; 4 stays.
+- Yên Tử Heritage 2024: 6,000 stored; a later article says nearly 4,000.
+- Hải Phòng Legacy 2027 and Lala Trail 2027 were stored as the 1st edition though 2026 was held: cleared, no page states the number.
+- Cúc Phương 2025: the 10, 25 and 42km winners are probably on a page that needs a browser (baoninhbinh.org.vn, "to-chuc-thi-dau-va-trao-thuong-giai-chay-cuc-phuong-jungle-145178").
+- VnExpress Quy Nhơn 2023 and Hồ Chí Minh 2024: no start venue found, so no weather.
 
 ## Batch 6
 

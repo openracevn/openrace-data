@@ -167,3 +167,10 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 - song-hong-half-marathon-2014
 - song-hong-half-marathon-2025
 - sunrise-sprint-da-nang-viet-nam-2024
+
+## 2026-12-25: plan 034 batch 5
+
+30 of 32 past races that were held have a count. Not found:
+
+- mang-den-lala-trail-2026
+- standard-chartered-hanoi-marathon-heritage-race-2026
