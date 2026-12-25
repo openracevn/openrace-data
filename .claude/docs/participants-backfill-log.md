@@ -229,3 +229,35 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 - mekong-delta-cross-country-marathon-2026
 - phu-thuan-open-trail-running-race-2026
 - viet-nam-toi-do-my-vietnam-2026
+
+## 2026-12-25: plan 034 batch 11
+
+8 of 19 past races that were held have a count. Not found:
+
+- 2030-entrepreneurs-sports-festival-olympic-2030-9th-edition-2025-entrepreneurs-archery-event-seazen
+- cu-chi-tunnel-historic-trail-2025
+- giai-chay-viet-da-dak-lak-2026
+- ha-giang-discovery-marathon-2026
+- kapy-wings-dash-splash-2026
+- kon-ka-kinh-jungle-paths-2026
+- ma-da-ride-run-the-legacy-trail
+- pho-hien-marathon-2026
+- rang-ham-mat-smile-run-2026
+- via-life-run-marathon-sam-son-bien-xanh-2026
+- vietnam-ultra-run-beyond-limits-2025
+
+## 2026-12-25: plan 034 batch 12
+
+9 of 20 past races that were held have a count. Not found:
+
+- aeon-binh-tan-ho-chi-minh-aeon-ekiden-2025-september
+- amata-happy-run-2025
+- color-run-ecolakes-2025
+- hanh-trinh-80-nam-vi-an-ninh-to-quoc
+- hcmc-skyrun-2025
+- meandpet-run-2025
+- ninh-binh-heritage-half-marathon-2025
+- social-run-buoc-chan-gan-ket
+- ta-nang-ultra-trail-2025
+- tmg-hoi-an-heritage-half-marathon-2025
+- viet-nam-tri-factor-hcmc-triathlon-championship-2025

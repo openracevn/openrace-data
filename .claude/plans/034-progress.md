@@ -445,51 +445,97 @@ Still open:
 
 | Race | Date | No participants | No courses | Status |
 | --- | --- | --- | --- | --- |
-| `buon-ma-thuot-robusta-half-marathon-2026-chay-giua-thu-phu-ca-phe` | 2026-06-21 | ✗ | ✗ | to do |
-| `da-lat-music-night-run-2026` | 2026-06-05 | ✗ | ✗ | to do |
-| `phong-nha-wild-trail-2026` | 2026-05-28 | ✗ | ✗ | to do |
-| `rang-ham-mat-smile-run-2026` | 2026-05-23 | ✗ | ✗ | to do |
-| `hanh-trinh-theo-chan-bac-vi-an-ninh-to-quoc-2026` | 2026-05-02 | ✗ | ✗ | to do |
-| `air-asia-redrun-da-nang-champion21` | 2026-04-26 | ✗ | ✗ | to do |
-| `hanoi-mountain-trail-2026` | 2026-04-18 | ✗ | ✗ | to do |
-| `via-life-run-marathon-sam-son-bien-xanh-2026` | 2026-04-04 | ✗ | ✗ | to do |
-| `ha-giang-discovery-marathon-2026` | 2026-04-03 | ✗ | ✗ | to do |
-| `kon-ka-kinh-jungle-paths-2026` | 2026-03-22 | ✗ | ✗ | to do |
-| `kapy-wings-dash-splash-2026` | 2026-03-21 | ✗ | ✗ | to do |
-| `pho-hien-marathon-2026` | 2026-03-21 | ✗ | ✗ | to do |
-| `giai-chay-viet-da-dak-lak-2026` | 2026-03-20 | ✗ | ✗ | to do |
-| `vietnam-ultra-marathon-2026` | 2026-03-14 | ✗ | ✗ | to do |
-| `con-son-kiep-bac-half-marathon-2026` | 2026-03-07 | ✗ | ✗ | to do |
-| `ma-da-ride-run-the-legacy-trail` | 2026-01-24 | ✗ | ✗ | to do |
-| `2030-entrepreneurs-sports-festival-olympic-2030-9th-edition-2025-entrepreneurs-archery-event-seazen` | 2026-01-04 | ✗ | ✗ | to do |
-| `lang-son-geopark-ultra-trail-2025` | 2025-12-27 | ✗ | ✗ | to do |
-| `cu-chi-tunnel-historic-trail-2025` | 2025-12-20 | ✗ | ✗ | to do |
-| `vietnam-ultra-run-beyond-limits-2025` | 2025-12-19 | ✗ | ✗ | to do |
+| `buon-ma-thuot-robusta-half-marathon-2026-chay-giua-thu-phu-ca-phe` | 2026-06-21 | ✗ | ✗ | done |
+| `da-lat-music-night-run-2026` | 2026-06-05 | ✗ | ✗ | done |
+| `phong-nha-wild-trail-2026` | 2026-05-28 | ✗ | ✗ | done |
+| `rang-ham-mat-smile-run-2026` | 2026-05-23 | ✗ | ✗ | done |
+| `hanh-trinh-theo-chan-bac-vi-an-ninh-to-quoc-2026` | 2026-05-02 | ✗ | ✗ | done |
+| `air-asia-redrun-da-nang-champion21` | 2026-04-26 | ✗ | ✗ | done |
+| `hanoi-mountain-trail-2026` | 2026-04-18 | ✗ | ✗ | done |
+| `via-life-run-marathon-sam-son-bien-xanh-2026` | 2026-04-04 | ✗ | ✗ | done |
+| `ha-giang-discovery-marathon-2026` | 2026-04-03 | ✗ | ✗ | done |
+| `kon-ka-kinh-jungle-paths-2026` | 2026-03-22 | ✗ | ✗ | done |
+| `kapy-wings-dash-splash-2026` | 2026-03-21 | ✗ | ✗ | done |
+| `pho-hien-marathon-2026` | 2026-03-21 | ✗ | ✗ | done |
+| `giai-chay-viet-da-dak-lak-2026` | 2026-03-20 | ✗ | ✗ | done |
+| `vietnam-ultra-marathon-2026` | 2026-03-14 | ✗ | ✗ | done |
+| `con-son-kiep-bac-half-marathon-2026` | 2026-03-07 | ✗ | ✗ | done |
+| `ma-da-ride-run-the-legacy-trail` | 2026-01-24 | ✗ | ✗ | done |
+| `2030-entrepreneurs-sports-festival-olympic-2030-9th-edition-2025-entrepreneurs-archery-event-seazen` | 2026-01-04 | ✗ | ✗ | done |
+| `lang-son-geopark-ultra-trail-2025` | 2025-12-27 | ✗ | ✗ | done |
+| `cu-chi-tunnel-historic-trail-2025` | 2025-12-20 | ✗ | ✗ | done |
+| `vietnam-ultra-run-beyond-limits-2025` | 2025-12-19 | ✗ | ✗ | done |
+
+### Batch 11 review (2026-12-25)
+
+Data commit `a0287fb`. 20 single races (Đà Lạt Music Night Run already filled as a series member), before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Courses | 1 | 20 |
+| Edition number | 1 | 4 |
+| Participants | 1 | 8 |
+| Winners | 0 | 6 |
+| Cut-offs | 1 | 6 |
+| Prizes | 1 | 3 |
+| Weather | 1 | 19 |
+
+Checks (batches 11 and 12 together): every winner entry found on its saved page; 20 random values read against their pages and pictures, none wrong.
+
+Still open:
+- Vietnam Ultra Marathon 2026: now `cancelled`, the organizer's page of 13/2/2026 says "VUM will not take place in 2026".
+- Việt dã Đắk Lắk 2026: raced on 22/3 by the seller's schedule; stored 20-22/3 with 22/3 as the main day. No report found.
+- Côn Sơn - Kiếp Bạc 2026: seller says the start is at Đền Kiếp Bạc, the report describes routes around Côn Sơn; the general venue is kept.
+- Vietnam Ultra Run 2025: the 24-hour race is not a distance and is not stored. Mã Đà: two "45km" courses (ride and run), so its 9-hour cut-off and prizes are left out.
+- Needs a browser: result pages on truerace.org and tikpik.vn (Hà Giang, Phong Nha).
+- Corrected with this commit: SeaStar Nha Trang 2026 main day 28/6 and its weather.
 
 ## Batch 12
 
 | Race | Date | No participants | No courses | Status |
 | --- | --- | --- | --- | --- |
-| `amata-happy-run-2025` | 2025-12-14 | ✗ | ✗ | to do |
-| `tien-phong-half-marathon-2025` | 2025-12-14 |  |  | to do |
-| `son-la-ultra-trail-2025` | 2025-12-05 | ✗ | ✗ | to do |
-| `giai-marathon-lai-chau-lan-thu-ii-nam-2025-loi-goi-dai-ngan-buoc-chan-khat-vong` | 2025-11-30 | ✗ | ✗ | to do |
-| `meandpet-run-2025` | 2025-11-22 | ✗ | ✗ | to do |
-| `ta-nang-ultra-trail-2025` | 2025-11-21 | ✗ | ✗ | to do |
-| `lien-minh-buoc-chay-gia-dinh-2025` | 2025-11-09 | ✗ | ✗ | to do |
-| `hcmc-skyrun-2025` | 2025-10-26 | ✗ | ✗ | to do |
-| `vietnam-women-run-2025` | 2025-10-18 | ✗ | ✗ | to do |
-| `kun-fun-run-dong-thap-2025` | 2025-10-10 | ✗ | ✗ | to do |
-| `color-run-ecolakes-2025` | 2025-10-05 | ✗ | ✗ | to do |
-| `run-for-the-heart-chay-vi-trai-tim-2025` | 2025-09-28 | ✗ | ✗ | to do |
-| `green-can-gio-marathon-hdbank-2025` | 2025-09-26 | ✗ | ✗ | to do |
-| `aeon-binh-tan-ho-chi-minh-aeon-ekiden-2025-september` | 2025-09-14 | ✗ | ✗ | to do |
-| `tmg-hoi-an-heritage-half-marathon-2025` | 2025-09-13 | ✗ | ✗ | to do |
-| `ninh-binh-heritage-half-marathon-2025` | 2025-08-30 | ✗ | ✗ | to do |
-| `hanh-trinh-80-nam-vi-an-ninh-to-quoc` | 2025-08-24 | ✗ | ✗ | to do |
-| `viet-nam-toi-do-2025` | 2025-08-24 | ✗ | ✗ | to do |
-| `social-run-buoc-chan-gan-ket` | 2025-08-16 | ✗ | ✗ | to do |
-| `viet-nam-tri-factor-hcmc-triathlon-championship-2025` | 2025-08-15 | ✗ | ✗ | to do |
+| `amata-happy-run-2025` | 2025-12-14 | ✗ | ✗ | done |
+| `tien-phong-half-marathon-2025` | 2025-12-14 |  |  | done |
+| `son-la-ultra-trail-2025` | 2025-12-05 | ✗ | ✗ | done |
+| `giai-marathon-lai-chau-lan-thu-ii-nam-2025-loi-goi-dai-ngan-buoc-chan-khat-vong` | 2025-11-30 | ✗ | ✗ | done |
+| `meandpet-run-2025` | 2025-11-22 | ✗ | ✗ | done |
+| `ta-nang-ultra-trail-2025` | 2025-11-21 | ✗ | ✗ | done |
+| `lien-minh-buoc-chay-gia-dinh-2025` | 2025-11-09 | ✗ | ✗ | done |
+| `hcmc-skyrun-2025` | 2025-10-26 | ✗ | ✗ | done |
+| `vietnam-women-run-2025` | 2025-10-18 | ✗ | ✗ | done |
+| `kun-fun-run-dong-thap-2025` | 2025-10-10 | ✗ | ✗ | done |
+| `color-run-ecolakes-2025` | 2025-10-05 | ✗ | ✗ | done |
+| `run-for-the-heart-chay-vi-trai-tim-2025` | 2025-09-28 | ✗ | ✗ | done |
+| `green-can-gio-marathon-hdbank-2025` | 2025-09-26 | ✗ | ✗ | done |
+| `aeon-binh-tan-ho-chi-minh-aeon-ekiden-2025-september` | 2025-09-14 | ✗ | ✗ | done |
+| `tmg-hoi-an-heritage-half-marathon-2025` | 2025-09-13 | ✗ | ✗ | done |
+| `ninh-binh-heritage-half-marathon-2025` | 2025-08-30 | ✗ | ✗ | done |
+| `hanh-trinh-80-nam-vi-an-ninh-to-quoc` | 2025-08-24 | ✗ | ✗ | done |
+| `viet-nam-toi-do-2025` | 2025-08-24 | ✗ | ✗ | done |
+| `social-run-buoc-chan-gan-ket` | 2025-08-16 | ✗ | ✗ | done |
+| `viet-nam-tri-factor-hcmc-triathlon-championship-2025` | 2025-08-15 | ✗ | ✗ | done |
+
+### Batch 12 review (2026-12-25)
+
+Data commit `b0805f9`. 20 single races, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Courses | 1 | 16 |
+| Edition number | 0 | 5 |
+| Participants | 1 | 9 |
+| Winners | 0 | 5 |
+| Finishers per distance | 0 | 1 |
+| Cut-offs | 0 | 5 |
+| Prizes | 0 | 2 |
+| Weather | 0 | 18 |
+
+Still open:
+- HCMC Skyrun 2025 is a stair race (Bitexco, 51 floors, 1,055 steps): no course type for it, and the inferred `trail_run` type is wrong. Same question as Sedona Skyrun.
+- Tà Năng Ultra Trail 2025: worldsmarathons.com lists a "Ta Nang Trail Challenge" as postponed without a new date; nothing stored, unclear whether it is this race.
+- Lai Châu 2025: 1,500 stored, Dân Việt says nearly 2,000 (flagged). Hành trình 80 năm: Nhân Dân gives two counts, left out. Women Run: organizer says over 3,000, maybe with online entries; 2,000 stored.
+- Tri Factor 2025: "TF Enduro" and "Freshmen" are not accepted as course labels. AKP names two winners without a distance.
+- Prices seen but not stored: TMG Hội An, Tri Factor.
 
 ## Batch 13
 
