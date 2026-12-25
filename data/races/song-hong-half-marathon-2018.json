@@ -1,0 +1,259 @@
+{
+  "id": "a7bfe0a4-b85a-4da0-9fdb-43c414d8a19c",
+  "slug": "song-hong-half-marathon-2018",
+  "name": "SONG HONG HALF MARATHON 2018",
+  "types": [
+    "road_run"
+  ],
+  "date": "2018-12-09",
+  "endDate": null,
+  "mainDate": null,
+  "seriesId": "song-hong-half-marathon",
+  "organizerId": "sporting-republic",
+  "organizer": "Sporting Republic",
+  "edition": 12,
+  "courses": [
+    {
+      "label": "3km",
+      "meters": 3000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
+  "location": {
+    "venue": "Khu Đô thị Quốc tế Ciputra, Hà Nội",
+    "city": "Hà Nội"
+  },
+  "geo": {
+    "lat": 21.078644,
+    "lng": 105.80141,
+    "source": "manual",
+    "precision": "venue",
+    "current": {
+      "province": "01",
+      "ward": "00091"
+    },
+    "legacy": {
+      "province": "01",
+      "district": "003",
+      "ward": "00091"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 1502.7,
+        "minutes": 1150,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 10.9,
+        "minutes": 14,
+        "method": "road",
+        "near": true
+      },
+      "da-nang": {
+        "km": 781.5,
+        "minutes": 638,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 1284,
+        "minutes": 1028,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 1397.4,
+        "minutes": 1148,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 1614,
+        "minutes": 1271,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 124.1,
+        "minutes": 96,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 679.2,
+        "minutes": 553,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 1593.6,
+        "minutes": 1233,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 1091.6,
+        "minutes": 865,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 1290,
+        "minutes": 1062,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 303.6,
+        "minutes": 245,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 168.7,
+        "minutes": 126,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
+  "prices": [],
+  "currency": "VND",
+  "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
+  "registrations": [],
+  "links": [],
+  "participants": {
+    "count": 750,
+    "sourceUrl": "https://en.nhandan.vn/run-4-tigers-draws-over-750-runners-post68511.html",
+    "quote": "Over 750 runners from 31 countries and territories joined",
+    "confidence": "high"
+  },
+  "weather": {
+    "date": "2018-12-09",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 11.8,
+    "temperatureMaxC": 12.4,
+    "humidityAvgPercent": 89,
+    "rainMm": 3.4,
+    "windMaxKmh": 15.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.078644&longitude=105.80141&start_date=2018-12-09&end_date=2018-12-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [],
+  "overrides": {
+    "organizerId": {
+      "value": "sporting-republic",
+      "reason": "Nhan Dan recap of the 2018 race",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "seriesId": {
+      "value": "song-hong-half-marathon",
+      "reason": "Nhan Dan recap of the 2018 race",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Khu Đô thị Quốc tế Ciputra, Hà Nội",
+        "city": "Hà Nội"
+      },
+      "reason": "city filled in: the venue text names Hà Nội",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2018-12-09",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 11.8,
+        "temperatureMaxC": 12.4,
+        "humidityAvgPercent": 89,
+        "rainMm": 3.4,
+        "windMaxKmh": 15.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.078644&longitude=105.80141&start_date=2018-12-09&end_date=2018-12-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
+    }
+  },
+  "sources": [
+    {
+      "site": "en-nhandan-vn",
+      "role": "reference",
+      "url": "https://en.nhandan.vn/run-4-tigers-draws-over-750-runners-post68511.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "SONG HONG HALF MARATHON 2018",
+          "date": "2018-12-09",
+          "types": [
+            "road_run"
+          ],
+          "venue": "Khu Đô thị Quốc tế Ciputra, Hà Nội",
+          "organizer": "Sporting Republic",
+          "edition": 12,
+          "participants": {
+            "count": 750,
+            "quote": "Over 750 runners from 31 countries and territories joined"
+          },
+          "note": "Nhan Dan recap of the 2018 race"
+        }
+      }
+    },
+    {
+      "site": "dantri-com-vn",
+      "role": "reference",
+      "url": "https://dantri.com.vn/the-thao/duong-dua-xanh-hanoi-half-marathon-2018-tai-ciputra-hanoi-20181211162514968.htm",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "SONG HONG HALF MARATHON 2018",
+          "date": "2018-12-09",
+          "distances": [
+            "3km",
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "participants": {
+            "count": 700,
+            "quote": "đã thu hút gần 700 vận động viên tham gia từ 31 quốc gia"
+          },
+          "note": "Dan Tri recap: distances; states a different turnout (nearly 700)"
+        }
+      }
+    }
+  ],
+  "confidence": "multi-sourced",
+  "createdAt": "2026-12-25T07:43:33.702Z",
+  "updatedAt": "2026-12-25T07:43:33.702Z"
+}

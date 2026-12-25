@@ -12,7 +12,20 @@
   "organizerId": "great-race-vietnam",
   "organizer": "Great Race Vietnam",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "8km",
+      "meters": 8000,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Làng Nương - Yên Tử",
     "city": null
@@ -116,6 +129,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -129,9 +147,96 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
-  "flags": [],
-  "overrides": {},
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://daidoanket.vn/tren-2-000-van-dong-vien-chinh-phuc-dinh-phu-van-10304113.html",
+    "quote": "Tham gia giải có trên 2.000 vận động viên chuyên nghiệp và không chuyên đến từ gần 30 tỉnh, thành trong cả nước",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "8km",
+      "division": "men",
+      "name": "Phạm Văn Đông",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://daidoanket.vn/tren-2-000-van-dong-vien-chinh-phuc-dinh-phu-van-10304113.html",
+      "quote": "VĐV Phạm Văn Đông, số BIB 81655 về Nhất nội dung nam ở cự ly 8km"
+    },
+    {
+      "distance": "8km",
+      "division": "women",
+      "name": "Ngô Thị Tuyết Chinh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://daidoanket.vn/tren-2-000-van-dong-vien-chinh-phuc-dinh-phu-van-10304113.html",
+      "quote": "VĐV Ngô Thị Tuyết Chinh, số BIB 81418 đã về Nhất nội dung nữ ở cự ly 8km"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Phùng Huy Giỏi",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://daidoanket.vn/tren-2-000-van-dong-vien-chinh-phuc-dinh-phu-van-10304113.html",
+      "quote": "VĐV Phùng Huy Giỏi, số BIB 52021 về Nhất nội dung nam ở cự ly 5km"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Thành",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://daidoanket.vn/tren-2-000-van-dong-vien-chinh-phuc-dinh-phu-van-10304113.html",
+      "quote": "VĐV Nguyễn Thị Thành, số BIB 52392 đã về Nhất nội dung của nữ ở cự ly 5km"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "8km",
+      "minutes": 360,
+      "sourceUrl": "https://dtinews.dantri.com.vn/print/20250312213445590.htm"
+    },
+    {
+      "distance": "5km",
+      "minutes": 240,
+      "sourceUrl": "https://dtinews.dantri.com.vn/print/20250312213445590.htm"
+    }
+  ],
+  "weather": {
+    "date": "2025-04-20",
+    "fromHour": 7,
+    "toHour": 12,
+    "temperatureMinC": 24.9,
+    "temperatureMaxC": 30.2,
+    "humidityAvgPercent": 80,
+    "rainMm": 0,
+    "windMaxKmh": 17.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0420805&longitude=106.7178343&start_date=2025-04-20&end_date=2025-04-20&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "sources disagree on race day: actiup 2025-04-20, daidoanket-vn 2025-04-20, thoibaotaichinhvietnam-vn 2025-04-19, baophapluat-vn 2025-04-20, dtinews-dantri-com-vn 2025-04-20",
+    "participants-conflict: sources state 2000, 3000 participants"
+  ],
+  "overrides": {
+    "weather": {
+      "value": {
+        "date": "2025-04-20",
+        "fromHour": 7,
+        "toHour": 12,
+        "temperatureMinC": 24.9,
+        "temperatureMaxC": 30.2,
+        "humidityAvgPercent": 80,
+        "rainMm": 0,
+        "windMaxKmh": 17.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0420805&longitude=106.7178343&start_date=2025-04-20&end_date=2025-04-20&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 7:00-12:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -160,9 +265,122 @@
           "name": "Great Race Vietnam"
         }
       }
+    },
+    {
+      "site": "daidoanket-vn",
+      "role": "reference",
+      "url": "https://daidoanket.vn/tren-2-000-van-dong-vien-chinh-phuc-dinh-phu-van-10304113.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải leo núi Yên Tử 2025 - Chinh phục đỉnh Phù Vân",
+          "date": "2025-04-20",
+          "distances": [
+            "5km",
+            "8km"
+          ],
+          "participants": {
+            "count": 2000,
+            "quote": "Tham gia giải có trên 2.000 vận động viên chuyên nghiệp và không chuyên đến từ gần 30 tỉnh, thành trong cả nước"
+          },
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Thành",
+              "quote": "VĐV Nguyễn Thị Thành, số BIB 52392 đã về Nhất nội dung của nữ ở cự ly 5km"
+            },
+            {
+              "distance": "8km",
+              "division": "women",
+              "name": "Ngô Thị Tuyết Chinh",
+              "quote": "VĐV Ngô Thị Tuyết Chinh, số BIB 81418 đã về Nhất nội dung nữ ở cự ly 8km"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Phùng Huy Giỏi",
+              "quote": "VĐV Phùng Huy Giỏi, số BIB 52021 về Nhất nội dung nam ở cự ly 5km"
+            },
+            {
+              "distance": "8km",
+              "division": "men",
+              "name": "Phạm Văn Đông",
+              "quote": "VĐV Phạm Văn Đông, số BIB 81655 về Nhất nội dung nam ở cự ly 8km"
+            }
+          ],
+          "note": "post-race recap: winners, participants"
+        }
+      }
+    },
+    {
+      "site": "thoibaotaichinhvietnam-vn",
+      "role": "reference",
+      "url": "https://thoibaotaichinhvietnam.vn/hon-3000-nguoi-tham-gia-hanh-trinh-leo-nui-day-thu-thach-tai-yen-tu-2025-174973.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải leo núi Yên Tử 2025 - Chinh phục đỉnh Phù Vân",
+          "date": "2025-04-19",
+          "participants": {
+            "count": 3000,
+            "quote": "thu hút sự tham gia của hơn 3.000 vận động viên đến từ gần 30 tỉnh, thành trên toàn quốc"
+          },
+          "note": "recap states another participant count (and dates the race 19/4, others 20/4)"
+        }
+      }
+    },
+    {
+      "site": "baophapluat-vn",
+      "role": "reference",
+      "url": "https://baophapluat.vn/hang-ngan-vdv-chinh-phuc-dinh-phu-van-tai-giai-leo-nui-yen-tu-2025-post546008.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải leo núi Yên Tử 2025 - Chinh phục đỉnh Phù Vân",
+          "date": "2025-04-20",
+          "distances": [
+            "5km",
+            "8km"
+          ],
+          "startTime": "07:00",
+          "note": "post-race recap: start times"
+        }
+      }
+    },
+    {
+      "site": "dtinews-dantri-com-vn",
+      "role": "reference",
+      "url": "https://dtinews.dantri.com.vn/print/20250312213445590.htm",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải leo núi Yên Tử 2025 - Chinh phục đỉnh Phù Vân",
+          "date": "2025-04-20",
+          "distances": [
+            "5km",
+            "8km"
+          ],
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 240
+            },
+            {
+              "distance": "8km",
+              "minutes": 360
+            }
+          ],
+          "note": "pre-race article: cut-offs"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "conflicting",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:36:37.343Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

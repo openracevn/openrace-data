@@ -11,11 +11,36 @@
   "seriesId": "song-hong-half-marathon",
   "organizerId": "sporting-republic",
   "organizer": "Sporting Republic",
-  "edition": null,
-  "courses": [],
+  "edition": 15,
+  "courses": [
+    {
+      "label": "2km",
+      "meters": 2000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Khu Đô thị Quốc tế Ciputra, Hà Nội",
-    "city": null
+    "city": "Hà Nội"
   },
   "geo": {
     "lat": 21.078644,
@@ -144,7 +169,24 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 300,
+    "sourceUrl": "https://nhadautu.vn/hanoi-half-marathon-2024--song-khoe-va-bao-ve-thien-nhien-d91717.html",
+    "quote": "Hơn 300 người tham gia giải là các runner đến từ 26 quốc gia",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2024-12-08",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 15,
+    "temperatureMaxC": 16.8,
+    "humidityAvgPercent": 67,
+    "rainMm": 0,
+    "windMaxKmh": 13.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.078644&longitude=105.80141&start_date=2024-12-08&end_date=2024-12-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -153,6 +195,30 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Khu Đô thị Quốc tế Ciputra, Hà Nội",
+        "city": "Hà Nội"
+      },
+      "reason": "city filled in: the venue text names Hà Nội",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-12-08",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 15,
+        "temperatureMaxC": 16.8,
+        "humidityAvgPercent": 67,
+        "rainMm": 0,
+        "windMaxKmh": 13.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.078644&longitude=105.80141&start_date=2024-12-08&end_date=2024-12-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -191,9 +257,34 @@
           "name": "Sporting Republic"
         }
       }
+    },
+    {
+      "site": "nhadautu-vn",
+      "role": "reference",
+      "url": "https://nhadautu.vn/hanoi-half-marathon-2024--song-khoe-va-bao-ve-thien-nhien-d91717.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "SONG HONG HALF MARATHON 2024",
+          "date": "2024-12-08",
+          "edition": 15,
+          "distances": [
+            "2km",
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "participants": {
+            "count": 300,
+            "quote": "Hơn 300 người tham gia giải là các runner đến từ 26 quốc gia"
+          },
+          "note": "post-race report of the 2024 race"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

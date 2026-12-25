@@ -7,15 +7,34 @@
   ],
   "date": "2026-06-26",
   "endDate": "2026-06-28",
-  "mainDate": null,
-  "seriesId": null,
+  "mainDate": "2026-06-28",
+  "seriesId": "skechers-friendship-walk",
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "700m",
+      "meters": 700,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Đường Trần Bạch Đằng - Thủ Thiêm",
-    "city": null
+    "city": "Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.778745,
@@ -113,7 +132,85 @@
       }
     }
   },
-  "prices": [],
+  "prices": [
+    {
+      "distance": "700m",
+      "tier": "Super Early Bird",
+      "kind": "super_early",
+      "audience": null,
+      "price": 80000,
+      "from": "2026-03-15",
+      "to": "2026-03-15",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "700m",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 100000,
+      "from": "2026-03-16",
+      "to": "2026-04-15",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "700m",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 150000,
+      "from": "2026-04-16",
+      "to": "2026-06-20",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "5km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 290000,
+      "from": "2026-03-16",
+      "to": "2026-04-15",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "5km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 390000,
+      "from": "2026-04-16",
+      "to": "2026-06-20",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "10km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 390000,
+      "from": "2026-03-16",
+      "to": "2026-04-15",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "10km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 490000,
+      "from": "2026-04-16",
+      "to": "2026-06-20",
+      "inferred": [],
+      "site": "actiup"
+    }
+  ],
   "currency": "VND",
   "registrationStatus": "closed",
   "registrationOpens": null,
@@ -134,7 +231,36 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 6000,
+    "sourceUrl": "https://vnexpress.net/6-000-nguoi-tham-gia-giai-chay-skechers-friendship-walk-run-2026-5094300.html",
+    "quote": "Skechers Friendship Walk & Run 2026 thu hút khoảng 6.000 người tham gia",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "10km",
+      "minutes": 135,
+      "sourceUrl": "https://actiup.net/vi/event/skechers-friendship-walk-and-run-2026"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://actiup.net/vi/event/skechers-friendship-walk-and-run-2026"
+    }
+  ],
+  "weather": {
+    "date": "2026-06-28",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26.6,
+    "temperatureMaxC": 31,
+    "humidityAvgPercent": 83,
+    "rainMm": 0.8,
+    "windMaxKmh": 8.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.778745&longitude=106.7153932&start_date=2026-06-28&end_date=2026-06-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +269,35 @@
       ],
       "reason": "inferred from race name/price-tier text (run); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "seriesId": {
+      "value": "skechers-friendship-walk",
+      "reason": "VnExpress and Doanh nghiệp Hội nhập: Skechers Friendship Walk was renamed Skechers Friendship Walk & Run in 2026 (https://vnexpress.net/6-000-nguoi-tham-gia-giai-chay-skechers-friendship-walk-run-2026-5094300.html)",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đường Trần Bạch Đằng - Thủ Thiêm",
+        "city": "Hồ Chí Minh"
+      },
+      "reason": "city filled in: Thủ Thiêm is in Hồ Chí Minh City",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-06-28",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26.6,
+        "temperatureMaxC": 31,
+        "humidityAvgPercent": 83,
+        "rainMm": 0.8,
+        "windMaxKmh": 8.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.778745&longitude=106.7153932&start_date=2026-06-28&end_date=2026-06-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -150,7 +305,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/skechers-friendship-walk-and-run-2026",
-      "lastCheckedAt": "2026-09-23T18:31:03.908Z",
+      "lastCheckedAt": "2026-12-25T07:39:24.054Z",
       "lastChangedAt": "2026-09-23T18:31:03.908Z",
       "extracted": {
         "facts": {
@@ -161,7 +316,75 @@
           "organizer": "Nexus Sport Events",
           "currency": "VND",
           "registrationStatus": "closed",
-          "fromPrice": 80000
+          "fromPrice": 80000,
+          "distances": [
+            "700m",
+            "5km",
+            "10km"
+          ],
+          "startTime": "05:00",
+          "mainDate": "2026-06-28",
+          "prices": [
+            {
+              "distance": "700m",
+              "tier": "Super Early Bird",
+              "from": "15/03/2026",
+              "to": "15/03/2026",
+              "price": 80000
+            },
+            {
+              "distance": "700m",
+              "tier": "Early Bird",
+              "from": "16/03/2026",
+              "to": "15/04/2026",
+              "price": 100000
+            },
+            {
+              "distance": "700m",
+              "tier": "Regular",
+              "from": "16/04/2026",
+              "to": "20/06/2026",
+              "price": 150000
+            },
+            {
+              "distance": "5km",
+              "tier": "Early Bird",
+              "from": "16/03/2026",
+              "to": "15/04/2026",
+              "price": 290000
+            },
+            {
+              "distance": "5km",
+              "tier": "Regular",
+              "from": "16/04/2026",
+              "to": "20/06/2026",
+              "price": 390000
+            },
+            {
+              "distance": "10km",
+              "tier": "Early Bird",
+              "from": "16/03/2026",
+              "to": "15/04/2026",
+              "price": 390000
+            },
+            {
+              "distance": "10km",
+              "tier": "Regular",
+              "from": "16/04/2026",
+              "to": "20/06/2026",
+              "price": 490000
+            }
+          ],
+          "cutoffs": [
+            {
+              "distance": "10km",
+              "minutes": 135
+            },
+            {
+              "distance": "5km",
+              "minutes": 90
+            }
+          ]
         },
         "links": [
           {
@@ -174,9 +397,34 @@
           "name": "Nexus Sport Events"
         }
       }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/6-000-nguoi-tham-gia-giai-chay-skechers-friendship-walk-run-2026-5094300.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Skechers Friendship Walk & Run 2026",
+          "date": "2026-06-28",
+          "distances": [
+            "700m",
+            "5km",
+            "10km"
+          ],
+          "participants": {
+            "count": 6000,
+            "approx": true,
+            "quote": "Skechers Friendship Walk & Run 2026 thu hút khoảng 6.000 người tham gia",
+            "sourceUrl": "https://vnexpress.net/6-000-nguoi-tham-gia-giai-chay-skechers-friendship-walk-run-2026-5094300.html"
+          },
+          "note": "VnExpress post-race report"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

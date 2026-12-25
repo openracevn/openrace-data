@@ -11,8 +11,33 @@
   "seriesId": "quang-binh-international-marathon",
   "organizerId": "bolt-event",
   "organizer": "BOLT EVENT",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "TP. Đồng Hới, Quảng Bình",
     "city": null
@@ -113,7 +138,140 @@
       }
     }
   },
-  "prices": [],
+  "prices": [
+    {
+      "distance": "5km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 499000,
+      "from": "2024-04-21",
+      "to": "2024-05-21",
+      "inferred": [],
+      "site": "quangbinhmarathon-com"
+    },
+    {
+      "distance": "10km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 699000,
+      "from": "2024-04-21",
+      "to": "2024-05-21",
+      "inferred": [],
+      "site": "quangbinhmarathon-com"
+    },
+    {
+      "distance": "21km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 999000,
+      "from": "2024-04-21",
+      "to": "2024-05-21",
+      "inferred": [],
+      "site": "quangbinhmarathon-com"
+    },
+    {
+      "distance": "42km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 1099000,
+      "from": "2024-04-21",
+      "to": "2024-05-21",
+      "inferred": [],
+      "site": "quangbinhmarathon-com"
+    },
+    {
+      "distance": "5km",
+      "tier": "Standard",
+      "kind": "regular",
+      "audience": null,
+      "price": 629000,
+      "from": "2024-05-22",
+      "to": "2024-06-22",
+      "inferred": [],
+      "site": "quangbinhmarathon-com"
+    },
+    {
+      "distance": "10km",
+      "tier": "Standard",
+      "kind": "regular",
+      "audience": null,
+      "price": 899000,
+      "from": "2024-05-22",
+      "to": "2024-06-22",
+      "inferred": [],
+      "site": "quangbinhmarathon-com"
+    },
+    {
+      "distance": "21km",
+      "tier": "Standard",
+      "kind": "regular",
+      "audience": null,
+      "price": 1249000,
+      "from": "2024-05-22",
+      "to": "2024-06-22",
+      "inferred": [],
+      "site": "quangbinhmarathon-com"
+    },
+    {
+      "distance": "42km",
+      "tier": "Standard",
+      "kind": "regular",
+      "audience": null,
+      "price": 1379000,
+      "from": "2024-05-22",
+      "to": "2024-06-22",
+      "inferred": [],
+      "site": "quangbinhmarathon-com"
+    },
+    {
+      "distance": "5km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 799000,
+      "from": "2024-06-23",
+      "to": "2024-07-06",
+      "inferred": [],
+      "site": "quangbinhmarathon-com"
+    },
+    {
+      "distance": "10km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 1129000,
+      "from": "2024-06-23",
+      "to": "2024-07-06",
+      "inferred": [],
+      "site": "quangbinhmarathon-com"
+    },
+    {
+      "distance": "21km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 1619000,
+      "from": "2024-06-23",
+      "to": "2024-07-06",
+      "inferred": [],
+      "site": "quangbinhmarathon-com"
+    },
+    {
+      "distance": "42km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 1729000,
+      "from": "2024-06-23",
+      "to": "2024-07-06",
+      "inferred": [],
+      "site": "quangbinhmarathon-com"
+    }
+  ],
   "currency": "VND",
   "registrationStatus": "closed",
   "registrationOpens": null,
@@ -134,7 +292,120 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 3000,
+    "sourceUrl": "https://baovanhoa.vn/the-thao/ngay-hoi-chay-marathon-voi-nhieu-trai-nghiem-thu-vi-ben-bo-nhat-le-100105.html",
+    "quote": "với sự tham gia của gần 3.000 vận động viên (VĐV)",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hà Văn Dược",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://giaoducthoidai.vn/hon-3000-van-dong-vien-tham-gia-giai-marathon-quoc-te-o-quang-binh-post693494.html",
+      "quote": "Giải Nhất, Nhì, Ba lần lượt được trao cho các vận động viên Hà Văn Dược"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Mỹ Duyên",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://giaoducthoidai.vn/hon-3000-van-dong-vien-tham-gia-giai-marathon-quoc-te-o-quang-binh-post693494.html",
+      "quote": "vận động viên Phạm Thị Mỹ Duyên về Nhất"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Đinh Thanh Huệ",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://giaoducthoidai.vn/hon-3000-van-dong-vien-tham-gia-giai-marathon-quoc-te-o-quang-binh-post693494.html",
+      "quote": "vận động viên Đinh Thanh Huệ đạt giải Nhất"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Doãn Oanh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://giaoducthoidai.vn/hon-3000-van-dong-vien-tham-gia-giai-marathon-quoc-te-o-quang-binh-post693494.html",
+      "quote": "giải Nhất được trao cho vận động viên Doãn Oanh"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Trần Bá Cường",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://giaoducthoidai.vn/hon-3000-van-dong-vien-tham-gia-giai-marathon-quoc-te-o-quang-binh-post693494.html",
+      "quote": "vận động viên Trần Bá Cường đạt giải Nhất"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Lưu Thị Thanh Tâm",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://giaoducthoidai.vn/hon-3000-van-dong-vien-tham-gia-giai-marathon-quoc-te-o-quang-binh-post693494.html",
+      "quote": "Giải Nhất được trao cho Lưu Thị Thanh Tâm"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lê Văn Bình",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://giaoducthoidai.vn/hon-3000-van-dong-vien-tham-gia-giai-marathon-quoc-te-o-quang-binh-post693494.html",
+      "quote": "giải Nhất trao cho vận động viên Lê Văn Bình"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Thiên Nga",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://giaoducthoidai.vn/hon-3000-van-dong-vien-tham-gia-giai-marathon-quoc-te-o-quang-binh-post693494.html",
+      "quote": "vận động viên Nguyễn Thị Thiên Nga giải Nhất"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 390,
+      "sourceUrl": "https://web.archive.org/web/20240716084330id_/https://quangbinhmarathon.com/dieu-le-giai-quangbinh-international-marathon"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://web.archive.org/web/20240716084330id_/https://quangbinhmarathon.com/dieu-le-giai-quangbinh-international-marathon"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://web.archive.org/web/20240716084330id_/https://quangbinhmarathon.com/dieu-le-giai-quangbinh-international-marathon"
+    },
+    {
+      "distance": "5km",
+      "minutes": 75,
+      "sourceUrl": "https://web.archive.org/web/20240716084330id_/https://quangbinhmarathon.com/dieu-le-giai-quangbinh-international-marathon"
+    }
+  ],
+  "weather": {
+    "date": "2024-07-28",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 28.1,
+    "temperatureMaxC": 31.9,
+    "humidityAvgPercent": 72,
+    "rainMm": 0.2,
+    "windMaxKmh": 24.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=17.466814&longitude=106.60448&start_date=2024-07-28&end_date=2024-07-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +414,27 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "edition": {
+      "value": 1,
+      "reason": "Dân trí (copied on the official site, https://web.archive.org/web/20250124110542id_/https://quangbinhmarathon.com/giai-chay-mua-he-quang-binh-international-marathon-2025-tro-lai-voi-nhieu-thu-vi/) calls 2024 the first season; stored point was geocoded near Biên Hòa, replaced with the Đồng Hới point of the 2025 race",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-07-28",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 28.1,
+        "temperatureMaxC": 31.9,
+        "humidityAvgPercent": 72,
+        "rainMm": 0.2,
+        "windMaxKmh": 24.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=17.466814&longitude=106.60448&start_date=2024-07-28&end_date=2024-07-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -172,9 +464,233 @@
           "name": "BOLT EVENT"
         }
       }
+    },
+    {
+      "site": "giaoducthoidai-vn",
+      "role": "reference",
+      "url": "https://giaoducthoidai.vn/hon-3000-van-dong-vien-tham-gia-giai-marathon-quoc-te-o-quang-binh-post693494.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "QUANG BINH INTERNATIONAL MARATHON",
+          "date": "2024-07-28",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hà Văn Dược",
+              "quote": "Giải Nhất, Nhì, Ba lần lượt được trao cho các vận động viên Hà Văn Dược"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Mỹ Duyên",
+              "quote": "vận động viên Phạm Thị Mỹ Duyên về Nhất"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Đinh Thanh Huệ",
+              "quote": "vận động viên Đinh Thanh Huệ đạt giải Nhất"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Doãn Oanh",
+              "quote": "giải Nhất được trao cho vận động viên Doãn Oanh"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Trần Bá Cường",
+              "quote": "vận động viên Trần Bá Cường đạt giải Nhất"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Lưu Thị Thanh Tâm",
+              "quote": "Giải Nhất được trao cho Lưu Thị Thanh Tâm"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lê Văn Bình",
+              "quote": "giải Nhất trao cho vận động viên Lê Văn Bình"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Thiên Nga",
+              "quote": "vận động viên Nguyễn Thị Thiên Nga giải Nhất"
+            }
+          ],
+          "note": "Giáo dục & Thời đại post-race report: distances and winners"
+        }
+      }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/ngay-hoi-chay-marathon-voi-nhieu-trai-nghiem-thu-vi-ben-bo-nhat-le-100105.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "QUANG BINH INTERNATIONAL MARATHON",
+          "date": "2024-07-28",
+          "participants": {
+            "count": 3000,
+            "quote": "với sự tham gia của gần 3.000 vận động viên (VĐV)"
+          },
+          "note": "Báo Văn hóa post-race report: participants"
+        }
+      }
+    },
+    {
+      "site": "quangbinhmarathon-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20240716084330id_/https://quangbinhmarathon.com/dieu-le-giai-quangbinh-international-marathon",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "QUANG BINH INTERNATIONAL MARATHON",
+          "date": "2024-07-28",
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 75
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            },
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "42km",
+              "minutes": 390
+            }
+          ],
+          "note": "Wayback of the official 2024 rules page: time limits"
+        }
+      }
+    },
+    {
+      "site": "quangbinhmarathon-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20240716103003id_/https://quangbinhmarathon.com",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "QUANG BINH INTERNATIONAL MARATHON",
+          "date": "2024-07-28",
+          "prices": [
+            {
+              "distance": "5km",
+              "tier": "Early Bird",
+              "from": "21/04",
+              "to": "21/05",
+              "price": 499000
+            },
+            {
+              "distance": "10km",
+              "tier": "Early Bird",
+              "from": "21/04",
+              "to": "21/05",
+              "price": 699000
+            },
+            {
+              "distance": "21km",
+              "tier": "Early Bird",
+              "from": "21/04",
+              "to": "21/05",
+              "price": 999000
+            },
+            {
+              "distance": "42km",
+              "tier": "Early Bird",
+              "from": "21/04",
+              "to": "21/05",
+              "price": 1099000
+            },
+            {
+              "distance": "5km",
+              "tier": "Standard",
+              "from": "22/05",
+              "to": "22/06",
+              "price": 629000,
+              "kind": "regular"
+            },
+            {
+              "distance": "10km",
+              "tier": "Standard",
+              "from": "22/05",
+              "to": "22/06",
+              "price": 899000,
+              "kind": "regular"
+            },
+            {
+              "distance": "21km",
+              "tier": "Standard",
+              "from": "22/05",
+              "to": "22/06",
+              "price": 1249000,
+              "kind": "regular"
+            },
+            {
+              "distance": "42km",
+              "tier": "Standard",
+              "from": "22/05",
+              "to": "22/06",
+              "price": 1379000,
+              "kind": "regular"
+            },
+            {
+              "distance": "5km",
+              "tier": "Late",
+              "from": "23/06",
+              "to": "06/07",
+              "price": 799000
+            },
+            {
+              "distance": "10km",
+              "tier": "Late",
+              "from": "23/06",
+              "to": "06/07",
+              "price": 1129000
+            },
+            {
+              "distance": "21km",
+              "tier": "Late",
+              "from": "23/06",
+              "to": "06/07",
+              "price": 1619000
+            },
+            {
+              "distance": "42km",
+              "tier": "Late",
+              "from": "23/06",
+              "to": "06/07",
+              "price": 1729000
+            }
+          ],
+          "note": "Wayback of the official 2024 home page: price table"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

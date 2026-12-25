@@ -3,14 +3,15 @@
   "slug": "sedona-skyrun-2025",
   "name": "SEDONA SKYRUN 2025",
   "types": [
-    "trail_run"
+    "city_trail"
   ],
   "date": "2025-08-10",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "sedona-skyrun",
   "organizerId": "sedona-suites-ho-chi-minh-city",
   "organizer": "Sedona Suites Ho Chi Minh City",
-  "edition": null,
+  "edition": 2,
   "courses": [],
   "location": {
     "venue": "Sedona Suites, Saigon Centre, 67 Lê Lợi, phường Bến Nghé, quận 1, TP. HCM",
@@ -115,6 +116,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -138,14 +144,48 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 300,
+    "sourceUrl": "https://vietnamnet.vn/sedona-skyrun-2025-va-nhung-khoanh-khac-dang-nho-2438942.html",
+    "quote": "Năm nay, SkyRun thu hút gần 300 người tham gia",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2025-08-10",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.5,
+    "temperatureMaxC": 29.8,
+    "humidityAvgPercent": 87,
+    "rainMm": 0,
+    "windMaxKmh": 4.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7734379&longitude=106.7008326&start_date=2025-08-10&end_date=2025-08-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
       "value": [
-        "trail_run"
+        "city_trail"
       ],
-      "reason": "inferred from race name/price-tier text (skyrun); no source states an explicit type",
-      "at": "2026-09-26T13:21:53.036Z"
+      "reason": "a stair race up a 42-floor tower, not a trail race",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-08-10",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.5,
+        "temperatureMaxC": 29.8,
+        "humidityAvgPercent": 87,
+        "rainMm": 0,
+        "windMaxKmh": 4.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7734379&longitude=106.7008326&start_date=2025-08-10&end_date=2025-08-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -184,9 +224,42 @@
           "name": "Sedona Suites Ho Chi Minh City"
         }
       }
+    },
+    {
+      "site": "vietnamnet-vn",
+      "role": "reference",
+      "url": "https://vietnamnet.vn/sedona-skyrun-2025-va-nhung-khoanh-khac-dang-nho-2438942.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "SEDONA SKYRUN 2025",
+          "date": "2025-08-10",
+          "participants": {
+            "count": 300,
+            "quote": "Năm nay, SkyRun thu hút gần 300 người tham gia"
+          },
+          "note": "post-race recap; course label 195m is the same 42-floor Saigon Centre course as the 2024 report names it"
+        }
+      }
+    },
+    {
+      "site": "vir-com-vn",
+      "role": "reference",
+      "url": "https://vir.com.vn/runners-gear-up-as-sedona-skyrun-makes-a-comeback-131560.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "SEDONA SKYRUN 2025",
+          "date": "2025-08-10",
+          "edition": 2,
+          "note": "preview of the held edition: second edition, standing course record"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

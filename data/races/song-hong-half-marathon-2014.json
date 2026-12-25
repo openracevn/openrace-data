@@ -1,0 +1,101 @@
+{
+  "id": "90a4de7f-3440-4081-82ee-7d8d54b1086a",
+  "slug": "song-hong-half-marathon-2014",
+  "name": "SONG HONG HALF MARATHON 2014",
+  "types": [
+    "road_run"
+  ],
+  "date": "2014-12-07",
+  "endDate": null,
+  "mainDate": null,
+  "seriesId": "song-hong-half-marathon",
+  "organizerId": null,
+  "organizer": "Hanoi Red River Runners",
+  "edition": null,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
+  "location": {
+    "venue": null,
+    "city": null
+  },
+  "geo": null,
+  "prices": [],
+  "currency": "VND",
+  "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
+  "registrations": [],
+  "links": [],
+  "participants": null,
+  "flags": [],
+  "overrides": {
+    "seriesId": {
+      "value": "song-hong-half-marathon",
+      "reason": "organizer's post with 2014 results link: the edition was held",
+      "at": "2026-12-25T07:43:33.702Z"
+    }
+  },
+  "sources": [
+    {
+      "site": "redriverrunners-wordpress-com",
+      "role": "reference",
+      "url": "https://redriverrunners.wordpress.com/2014/12/07/song-hong-2014-preliminary-times",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "SONG HONG HALF MARATHON 2014",
+          "date": "2014-12-07",
+          "types": [
+            "road_run"
+          ],
+          "organizer": "Hanoi Red River Runners",
+          "note": "organizer's post with 2014 results link: the edition was held"
+        }
+      }
+    },
+    {
+      "site": "ovietnam-vietnamnews-vn",
+      "role": "reference",
+      "url": "https://ovietnam.vietnamnews.vn/runners-to-race-in-name-of-local-wildlife-post263007.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "SONG HONG HALF MARATHON 2014",
+          "date": "2014-12-07",
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "note": "Viet Nam News preview of the 2014 race: distances"
+        }
+      }
+    }
+  ],
+  "confidence": "multi-sourced",
+  "createdAt": "2026-12-25T07:43:33.702Z",
+  "updatedAt": "2026-12-25T07:43:33.702Z"
+}

@@ -8,11 +8,36 @@
   "date": "2026-08-02",
   "endDate": null,
   "mainDate": null,
-  "seriesId": null,
+  "seriesId": "quang-binh-international-marathon",
   "organizerId": "bolt-event",
   "organizer": "BOLT EVENT",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Phường Đồng Hới, Tỉnh Quảng Trị",
     "city": null
@@ -134,7 +159,89 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 3500,
+    "sourceUrl": "https://baoquangtri.vn/the-thao/202608/quang-tri-amazing-marathon-2026-thu-hut-gan-3500-van-dong-vien-tham-gia-91c1e3d",
+    "quote": "đã diễn ra sôi nổi với sự tham gia của gần 3.500 vận động viên",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Đào Bá Thành",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/nhung-man-but-pha-an-tuong-tren-duong-chay-quang-tri-amazing-marathon-2026-20260803181851017.htm",
+      "quote": "Đào Bá Thành là người cán đích đầu tiên ở nội dung nam"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Doãn Thị Oanh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/nhung-man-but-pha-an-tuong-tren-duong-chay-quang-tri-amazing-marathon-2026-20260803181851017.htm",
+      "quote": "Doãn Thị Oanh tiếp tục khẳng định đẳng cấp khi giành ngôi vô địch"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Phạm Ngọc Hoàng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/nhung-man-but-pha-an-tuong-tren-duong-chay-quang-tri-amazing-marathon-2026-20260803181851017.htm",
+      "quote": "Phạm Ngọc Hoàng khẳng định phong độ xuất sắc khi giành chức vô địch nam"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lê Thị Phượng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/nhung-man-but-pha-an-tuong-tren-duong-chay-quang-tri-amazing-marathon-2026-20260803181851017.htm",
+      "quote": "Lê Thị Phượng là người bước lên bục vinh quang"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Hoàng Minh Nhật",
+      "time": "0:36:23",
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/nhung-man-but-pha-an-tuong-tren-duong-chay-quang-tri-amazing-marathon-2026-20260803181851017.htm",
+      "quote": "cuộc cạnh tranh nghẹt thở giữa Nguyễn Hoàng Minh Nhật"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lê Trọng Phú",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/nhung-man-but-pha-an-tuong-tren-duong-chay-quang-tri-amazing-marathon-2026-20260803181851017.htm",
+      "quote": "Lê Trọng Phú là người cán đích đầu tiên ở nội dung nam"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Lê Thị Như Quỳnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/nhung-man-but-pha-an-tuong-tren-duong-chay-quang-tri-amazing-marathon-2026-20260803181851017.htm",
+      "quote": "Lê Thị Như Quỳnh xuất sắc giành vị trí số một"
+    }
+  ],
+  "weather": {
+    "date": "2026-08-02",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26,
+    "temperatureMaxC": 28.4,
+    "humidityAvgPercent": 88,
+    "rainMm": 7.2,
+    "windMaxKmh": 12.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=17.466814&longitude=106.60448&start_date=2026-08-02&end_date=2026-08-02&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +250,27 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "seriesId": {
+      "value": "quang-binh-international-marathon",
+      "reason": "Same Bolt Event race in Đồng Hới on the first weekend of August, with the Camel Cup and Aqua Warriors; tienphong.vn 2026 registration article follows on from the 2025 season (https://tienphong.vn/quang-tri-mo-cong-dang-ky-chuoi-marathon-va-hai-mon-phoi-hop-dau-tien-tai-mien-trung-mua-2026-post1824737.tpo)",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-08-02",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26,
+        "temperatureMaxC": 28.4,
+        "humidityAvgPercent": 88,
+        "rainMm": 7.2,
+        "windMaxKmh": 12.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=17.466814&longitude=106.60448&start_date=2026-08-02&end_date=2026-08-02&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -173,9 +301,92 @@
           "name": "BOLT EVENT"
         }
       }
+    },
+    {
+      "site": "thethaovanhoa-vn",
+      "role": "reference",
+      "url": "https://thethaovanhoa.vn/nhung-man-but-pha-an-tuong-tren-duong-chay-quang-tri-amazing-marathon-2026-20260803181851017.htm",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Quang Tri Amazing Marathon 2026",
+          "date": "2026-08-02",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Đào Bá Thành",
+              "quote": "Đào Bá Thành là người cán đích đầu tiên ở nội dung nam"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Doãn Thị Oanh",
+              "quote": "Doãn Thị Oanh tiếp tục khẳng định đẳng cấp khi giành ngôi vô địch"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Phạm Ngọc Hoàng",
+              "quote": "Phạm Ngọc Hoàng khẳng định phong độ xuất sắc khi giành chức vô địch nam"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lê Thị Phượng",
+              "quote": "Lê Thị Phượng là người bước lên bục vinh quang"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Hoàng Minh Nhật",
+              "time": "0:36:23",
+              "quote": "cuộc cạnh tranh nghẹt thở giữa Nguyễn Hoàng Minh Nhật"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lê Trọng Phú",
+              "quote": "Lê Trọng Phú là người cán đích đầu tiên ở nội dung nam"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Lê Thị Như Quỳnh",
+              "quote": "Lê Thị Như Quỳnh xuất sắc giành vị trí số một"
+            }
+          ],
+          "note": "Thể thao & Văn hóa post-race report: winners"
+        }
+      }
+    },
+    {
+      "site": "baoquangtri-vn",
+      "role": "reference",
+      "url": "https://baoquangtri.vn/the-thao/202608/quang-tri-amazing-marathon-2026-thu-hut-gan-3500-van-dong-vien-tham-gia-91c1e3d",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Quang Tri Amazing Marathon 2026",
+          "date": "2026-08-02",
+          "participants": {
+            "count": 3500,
+            "quote": "đã diễn ra sôi nổi với sự tham gia của gần 3.500 vận động viên"
+          },
+          "note": "Báo Quảng Trị post-race report: participants"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

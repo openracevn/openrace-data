@@ -7,14 +7,34 @@
   ],
   "date": "2026-08-09",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "save-turtles-run",
   "organizerId": "tap-doan-khach-san-akyn",
   "organizer": "Tập đoàn Khách sạn AKYN - Khách sạn The Secret Côn Đảo",
   "coOrganizerIds": [
     "khach-san-the-secret-con-dao"
   ],
-  "edition": null,
-  "courses": [],
+  "edition": 5,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Khách sạn The Secret Côn Đảo - 08 Tôn Đức Thắng, Đặc Khu Côn Đảo, Thành phố Hồ Chí Minh",
     "city": null
@@ -114,6 +134,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -121,7 +146,74 @@
     }
   ],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 700,
+    "sourceUrl": "https://thesecretcondao.com/save-turtles-news/chay-bo-vi-rua-bien-2026-ghi-dau-cot-moc-5-nam-lan-toa-tinh-yeu-con-dao-va-rua-bien-vuot-xa-vach-dich",
+    "quote": "took place with the participation of more than 700 runners",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Tiến Danh",
+      "time": "1:28:41",
+      "nationality": null,
+      "sourceUrl": "https://thesecretcondao.com/save-turtles-news/chay-bo-vi-rua-bien-2026-ghi-dau-cot-moc-5-nam-lan-toa-tinh-yeu-con-dao-va-rua-bien-vuot-xa-vach-dich"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lê Thị Kim Chi",
+      "time": "1:39:23",
+      "nationality": null,
+      "sourceUrl": "https://thesecretcondao.com/save-turtles-news/chay-bo-vi-rua-bien-2026-ghi-dau-cot-moc-5-nam-lan-toa-tinh-yeu-con-dao-va-rua-bien-vuot-xa-vach-dich"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lê Văn Chí Công",
+      "time": "0:36:39",
+      "nationality": null,
+      "sourceUrl": "https://thesecretcondao.com/save-turtles-news/chay-bo-vi-rua-bien-2026-ghi-dau-cot-moc-5-nam-lan-toa-tinh-yeu-con-dao-va-rua-bien-vuot-xa-vach-dich"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Thị Hiệp",
+      "time": "0:42:42",
+      "nationality": null,
+      "sourceUrl": "https://thesecretcondao.com/save-turtles-news/chay-bo-vi-rua-bien-2026-ghi-dau-cot-moc-5-nam-lan-toa-tinh-yeu-con-dao-va-rua-bien-vuot-xa-vach-dich"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Thế Việt Nhân",
+      "time": "0:20:24",
+      "nationality": null,
+      "sourceUrl": "https://thesecretcondao.com/save-turtles-news/chay-bo-vi-rua-bien-2026-ghi-dau-cot-moc-5-nam-lan-toa-tinh-yeu-con-dao-va-rua-bien-vuot-xa-vach-dich"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Khổng Trần Gia Hân",
+      "time": "0:25:40",
+      "nationality": null,
+      "sourceUrl": "https://thesecretcondao.com/save-turtles-news/chay-bo-vi-rua-bien-2026-ghi-dau-cot-moc-5-nam-lan-toa-tinh-yeu-con-dao-va-rua-bien-vuot-xa-vach-dich"
+    }
+  ],
+  "weather": {
+    "date": "2026-08-09",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 28.3,
+    "temperatureMaxC": 29.3,
+    "humidityAvgPercent": 79,
+    "rainMm": 0.5,
+    "windMaxKmh": 31.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=8.6856447&longitude=106.6128558&start_date=2026-08-09&end_date=2026-08-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -142,6 +234,22 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Tập đoàn Khách sạn AKYN - Khách sạn The Secret Côn Đảo\" packed several bodies into one entity; primary organizer tap-doan-khach-san-akyn, co-organizers khach-san-the-secret-con-dao",
       "at": "2026-09-28T12:41:20.805Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-08-09",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 28.3,
+        "temperatureMaxC": 29.3,
+        "humidityAvgPercent": 79,
+        "rainMm": 0.5,
+        "windMaxKmh": 31.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=8.6856447&longitude=106.6128558&start_date=2026-08-09&end_date=2026-08-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -167,9 +275,100 @@
           "name": "Tập đoàn Khách sạn AKYN - Khách sạn The Secret Côn Đảo"
         }
       }
+    },
+    {
+      "site": "vir-com-vn",
+      "role": "reference",
+      "url": "https://vir.com.vn/save-turtles-run-returns-to-con-dao-for-fifth-anniversary-155048.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Chạy Bộ Vì Rùa Biển 2026",
+          "date": "2026-08-09",
+          "edition": 5,
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "note": "preview: fifth season, distances"
+        }
+      }
+    },
+    {
+      "site": "thesecretcondao-com",
+      "role": "reference",
+      "url": "https://thesecretcondao.com/save-turtles-news/chay-bo-vi-rua-bien-2026-ghi-dau-cot-moc-5-nam-lan-toa-tinh-yeu-con-dao-va-rua-bien-vuot-xa-vach-dich",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Chạy Bộ Vì Rùa Biển 2026",
+          "date": "2026-08-09",
+          "participants": {
+            "count": 700,
+            "quote": "took place with the participation of more than 700 runners"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Tiến Danh",
+              "time": "1:28:41"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lê Thị Kim Chi",
+              "time": "1:39:23"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lê Văn Chí Công",
+              "time": "0:36:39"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Thị Hiệp",
+              "time": "0:42:42"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Thế Việt Nhân",
+              "time": "0:20:24"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Khổng Trần Gia Hân",
+              "time": "0:25:40"
+            }
+          ],
+          "note": "organizer's post-race recap"
+        }
+      }
+    },
+    {
+      "site": "thesecretcondao-com",
+      "role": "reference",
+      "url": "https://thesecretcondao.com/vi/save-turtles-run/results/2026",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Chạy Bộ Vì Rùa Biển 2026",
+          "date": "2026-08-09",
+          "startTime": "04:30",
+          "note": "organizer's results page banner: race day and time"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.805Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

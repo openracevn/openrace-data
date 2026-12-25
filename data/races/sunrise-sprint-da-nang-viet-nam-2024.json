@@ -3,107 +3,119 @@
   "slug": "sunrise-sprint-da-nang-viet-nam-2024",
   "name": "SUNRISE SPRINT Việt Nam 2024 tại Đà Nẵng",
   "types": [
-    "other"
+    "triathlon"
   ],
   "date": "2024-05-11",
   "endDate": null,
-  "seriesId": null,
+  "mainDate": null,
+  "seriesId": "sunrise-sprint-viet-nam-in-da-nang",
   "organizerId": "sunrise-events-vietnam",
   "organizer": "Sunrise Events Vietnam",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "Sprint",
+      "meters": 25750,
+      "type": "triathlon",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Đà Nẵng",
-    "city": null
+    "venue": "Đà Nẵng, Việt Nam",
+    "city": "Đà Nẵng"
   },
   "geo": {
-    "lat": 16.068501,
-    "lng": 108.2240242,
+    "lat": 16.0568518,
+    "lng": 108.212869,
     "source": "nominatim",
-    "precision": "province",
+    "precision": "venue",
     "current": {
       "province": "48",
-      "ward": null
+      "ward": "20242"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "48",
+      "district": "492",
+      "ward": "20242"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 611.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 859.3,
+        "minutes": 648,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 605.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 767.5,
+        "minutes": 612,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 0.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1.9,
+        "minutes": 2,
+        "method": "road",
         "near": true
       },
       "nha-trang": {
-        "km": 438.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 501.8,
+        "minutes": 396,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 459.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 629.2,
+        "minutes": 514,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 721,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1018.5,
+        "minutes": 776,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 555.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 801.6,
+        "minutes": 639,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 80.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 95.2,
+        "minutes": 84,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 648.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 900.7,
+        "minutes": 688,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 276.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 309.8,
+        "minutes": 236,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 378.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 520.7,
+        "minutes": 433,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 834.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1076,
+        "minutes": 848,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 556.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 851.3,
+        "minutes": 672,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +123,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -118,8 +135,90 @@
     }
   ],
   "links": [],
+  "participants": null,
+  "winners": [
+    {
+      "distance": "Sprint",
+      "division": "men",
+      "name": "Launay Charly",
+      "time": null,
+      "nationality": "France",
+      "sourceUrl": "https://sggp.org.vn/fabien-celeste-va-ana-garcia-rodas-gianh-chien-thang-cuoc-thi-nguoi-sat-post739498.html",
+      "quote": "kết quả chung cuộc, giải nhất của nam thuộc về vận động viên Launay Charly (Pháp)"
+    },
+    {
+      "distance": "Sprint",
+      "division": "women",
+      "name": "Rouchard Zieminska Justyna",
+      "time": null,
+      "nationality": "Poland",
+      "sourceUrl": "https://sggp.org.vn/fabien-celeste-va-ana-garcia-rodas-gianh-chien-thang-cuoc-thi-nguoi-sat-post739498.html",
+      "quote": "Giải nhất của nữ thuộc về vận động viên Rouchard Zieminska Justyna (Ba Lan)"
+    }
+  ],
+  "weather": {
+    "date": "2024-05-11",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 26.1,
+    "temperatureMaxC": 32.7,
+    "humidityAvgPercent": 69,
+    "rainMm": 0,
+    "windMaxKmh": 20.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0568518&longitude=108.212869&start_date=2024-05-11&end_date=2024-05-11&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "seriesId": {
+      "value": "sunrise-sprint-viet-nam-in-da-nang",
+      "reason": "same annual race as the series; sprint triathlon 750m+20km+5km on 11-5 at Son Thuy beach: https://www.sggp.org.vn/giai-sunrise-sprint-viet-nam-thay-doi-duong-boi-do-song-to-post739343.html",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "types": {
+      "value": [
+        "triathlon"
+      ],
+      "reason": "same annual race as the series; sprint triathlon 750m+20km+5km on 11-5 at Son Thuy beach: https://www.sggp.org.vn/giai-sunrise-sprint-viet-nam-thay-doi-duong-boi-do-song-to-post739343.html",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "Sprint",
+          "meters": 25750,
+          "type": "triathlon",
+          "elevationGain": null
+        }
+      ],
+      "reason": "same annual race as the series; sprint triathlon 750m+20km+5km on 11-5 at Son Thuy beach: https://www.sggp.org.vn/giai-sunrise-sprint-viet-nam-thay-doi-duong-boi-do-song-to-post739343.html",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đà Nẵng, Việt Nam",
+        "city": "Đà Nẵng"
+      },
+      "reason": "city filled in: the venue text names Đà Nẵng",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-05-11",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 26.1,
+        "temperatureMaxC": 32.7,
+        "humidityAvgPercent": 69,
+        "rainMm": 0,
+        "windMaxKmh": 20.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0568518&longitude=108.212869&start_date=2024-05-11&end_date=2024-05-11&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -142,9 +241,39 @@
           "name": "Sunrise Events Vietnam"
         }
       }
+    },
+    {
+      "site": "sggp-org-vn",
+      "role": "reference",
+      "url": "https://sggp.org.vn/fabien-celeste-va-ana-garcia-rodas-gianh-chien-thang-cuoc-thi-nguoi-sat-post739498.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "SUNRISE SPRINT Việt Nam 2024 tại Đà Nẵng",
+          "date": "2024-05-11",
+          "winners": [
+            {
+              "distance": "Sprint",
+              "division": "men",
+              "name": "Launay Charly",
+              "nationality": "France",
+              "quote": "kết quả chung cuộc, giải nhất của nam thuộc về vận động viên Launay Charly (Pháp)"
+            },
+            {
+              "distance": "Sprint",
+              "division": "women",
+              "name": "Rouchard Zieminska Justyna",
+              "nationality": "Poland",
+              "quote": "Giải nhất của nữ thuộc về vận động viên Rouchard Zieminska Justyna (Ba Lan)"
+            }
+          ],
+          "note": "post-race report: Sunrise Sprint winners of 11-5"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T07:11:10.278Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

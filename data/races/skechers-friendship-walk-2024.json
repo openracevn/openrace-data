@@ -12,10 +12,23 @@
   "organizerId": "skechers-viet-nam",
   "organizer": "SKECHERS VIETNAM",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Công viên Bờ sông Sài Gòn - Khu đô thị mới Thủ Thiêm (TP. Thủ Đức, TP.HCM)​",
-    "city": null
+    "city": "Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.770489,
@@ -113,7 +126,52 @@
       }
     }
   },
-  "prices": [],
+  "prices": [
+    {
+      "distance": "5km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 220000,
+      "from": "2024-02-23",
+      "to": "2024-03-24",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "10km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 390000,
+      "from": "2024-02-23",
+      "to": "2024-03-24",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "5km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 250000,
+      "from": "2024-03-25",
+      "to": "2024-05-01",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "10km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 450000,
+      "from": "2024-03-25",
+      "to": "2024-05-01",
+      "inferred": [],
+      "site": "actiup"
+    }
+  ],
   "currency": "VND",
   "registrationStatus": "closed",
   "registrationOpens": null,
@@ -134,13 +192,83 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 4000,
+    "sourceUrl": "https://vnexpress.net/4-000-nguoi-tham-gia-giai-chay-offline-dau-tien-cua-skechers-4743531.html",
+    "quote": "Skechers Friendship Walk 2024 thu hút 4.000 người tham gia",
+    "confidence": "medium"
+  },
+  "prizes": [
+    {
+      "distance": "10km",
+      "division": null,
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://actiup.net/vi/event/skechers-friendship-walk-2024",
+      "quote": "Giải nhất 10.000.000 VNĐ"
+    },
+    {
+      "distance": "10km",
+      "division": null,
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://actiup.net/vi/event/skechers-friendship-walk-2024",
+      "quote": "Giải nhì 7.000.000 VNĐ"
+    },
+    {
+      "distance": "10km",
+      "division": null,
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://actiup.net/vi/event/skechers-friendship-walk-2024",
+      "quote": "Giải ba 5.000.000 VNĐ"
+    }
+  ],
+  "weather": {
+    "date": "2024-05-05",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 27.6,
+    "temperatureMaxC": 33.5,
+    "humidityAvgPercent": 76,
+    "rainMm": 0.1,
+    "windMaxKmh": 10.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.770489&longitude=106.712074&start_date=2024-05-05&end_date=2024-05-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
       "value": "skechers-viet-nam",
       "reason": "organizer cleanup (plan 013): \"SKECHERS VIETNAM\" is a duplicate or role-text variant of skechers-viet-nam",
       "at": "2026-09-28T12:41:20.809Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên Bờ sông Sài Gòn - Khu đô thị mới Thủ Thiêm (TP. Thủ Đức, TP.HCM)​",
+        "city": "Hồ Chí Minh"
+      },
+      "reason": "city filled in: Thủ Thiêm is in Hồ Chí Minh City",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-05-05",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 27.6,
+        "temperatureMaxC": 33.5,
+        "humidityAvgPercent": 76,
+        "rainMm": 0.1,
+        "windMaxKmh": 10.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.770489&longitude=106.712074&start_date=2024-05-05&end_date=2024-05-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -148,7 +276,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/skechers-friendship-walk-2024",
-      "lastCheckedAt": "2026-09-23T18:32:23.498Z",
+      "lastCheckedAt": "2026-12-25T07:39:24.054Z",
       "lastChangedAt": "2026-09-23T18:32:23.498Z",
       "extracted": {
         "facts": {
@@ -157,7 +285,65 @@
           "venue": "Công viên Bờ sông Sài Gòn - Khu đô thị mới Thủ Thiêm (TP. Thủ Đức, TP.HCM)​",
           "organizer": "SKECHERS VIETNAM",
           "registrationStatus": "closed",
-          "fromPrice": 220000
+          "fromPrice": 220000,
+          "distances": [
+            "5km",
+            "10km"
+          ],
+          "startTime": "05:30",
+          "prices": [
+            {
+              "distance": "5km",
+              "tier": "Early Bird",
+              "from": "23/02/2024",
+              "to": "24/03/2024",
+              "price": 220000
+            },
+            {
+              "distance": "10km",
+              "tier": "Early Bird",
+              "from": "23/02/2024",
+              "to": "24/03/2024",
+              "price": 390000
+            },
+            {
+              "distance": "5km",
+              "tier": "Regular",
+              "from": "25/03/2024",
+              "to": "01/05/2024",
+              "price": 250000
+            },
+            {
+              "distance": "10km",
+              "tier": "Regular",
+              "from": "25/03/2024",
+              "to": "01/05/2024",
+              "price": 450000
+            }
+          ],
+          "prizes": [
+            {
+              "distance": "10km",
+              "place": 1,
+              "amount": 10000000,
+              "currency": "VND",
+              "quote": "Giải nhất 10.000.000 VNĐ"
+            },
+            {
+              "distance": "10km",
+              "place": 2,
+              "amount": 7000000,
+              "currency": "VND",
+              "quote": "Giải nhì 7.000.000 VNĐ"
+            },
+            {
+              "distance": "10km",
+              "place": 3,
+              "amount": 5000000,
+              "currency": "VND",
+              "quote": "Giải ba 5.000.000 VNĐ"
+            }
+          ]
         },
         "links": [
           {
@@ -170,9 +356,33 @@
           "name": "SKECHERS VIETNAM"
         }
       }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/4-000-nguoi-tham-gia-giai-chay-offline-dau-tien-cua-skechers-4743531.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Skechers Friendship Walk 2024",
+          "date": "2024-05-05",
+          "distances": [
+            "5km",
+            "10km"
+          ],
+          "participants": {
+            "count": 4000,
+            "approx": true,
+            "quote": "Skechers Friendship Walk 2024 thu hút 4.000 người tham gia",
+            "sourceUrl": "https://vnexpress.net/4-000-nguoi-tham-gia-giai-chay-offline-dau-tien-cua-skechers-4743531.html"
+          },
+          "note": "VnExpress post-race report"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

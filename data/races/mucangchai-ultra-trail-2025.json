@@ -118,9 +118,13 @@
   "registrationStatus": "closed",
   "registrationOpens": null,
   "registrationCloses": null,
-  "status": "scheduled",
+  "status": "cancelled",
   "postponedTo": null,
-  "statusSource": null,
+  "statusSource": {
+    "url": "https://www.asiatrailmaster.com/news/2025/10/1/mu-cang-chai-ultra-trail-amp-atm-championship-final-cancelled",
+    "quote": "the local authorities informed the organiser of Mu Cang Chai Ultra Trail that the upcoming event, scheduled from 3 to 5 October, cannot be held in the given circumstances.",
+    "at": "2026-12-25"
+  },
   "registrations": [
     {
       "site": "actiup",
@@ -140,6 +144,18 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2025-10-03",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 19.1,
+    "temperatureMaxC": 27.5,
+    "humidityAvgPercent": 80,
+    "rainMm": 1,
+    "windMaxKmh": 7.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.851612&longitude=104.089619&start_date=2025-10-03&end_date=2025-10-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -148,6 +164,36 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "status": {
+      "value": "cancelled",
+      "reason": "cancelled after typhoon Bualoi (Asia Trail Master; Bao Lao Cai says postponed to the 2026 season)",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "statusSource": {
+      "value": {
+        "url": "https://www.asiatrailmaster.com/news/2025/10/1/mu-cang-chai-ultra-trail-amp-atm-championship-final-cancelled",
+        "quote": "the local authorities informed the organiser of Mu Cang Chai Ultra Trail that the upcoming event, scheduled from 3 to 5 October, cannot be held in the given circumstances.",
+        "at": "2026-12-25"
+      },
+      "reason": "cancelled after typhoon Bualoi (Asia Trail Master; Bao Lao Cai says postponed to the 2026 season)",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-10-03",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 19.1,
+        "temperatureMaxC": 27.5,
+        "humidityAvgPercent": 80,
+        "rainMm": 1,
+        "windMaxKmh": 7.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.851612&longitude=104.089619&start_date=2025-10-03&end_date=2025-10-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -187,5 +233,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

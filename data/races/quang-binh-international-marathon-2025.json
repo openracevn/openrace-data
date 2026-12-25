@@ -12,7 +12,32 @@
   "organizerId": "bolt-event",
   "organizer": "BOLT EVENT",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Quảng trường Hồ Chí Minh, đường Hùng Vương, phường Đồng Hới, tỉnh Quảng Trị",
     "city": null
@@ -134,7 +159,98 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 3000,
+    "sourceUrl": "https://baoquangtri.vn/thoi-su/202508/khep-lai-mua-giai-international-marathon-quang-tri-2025-nhieu-cam-xuc-8b82b21",
+    "quote": "khép lại hành trình thi đấu đầy cảm xúc của gần 3.000 vận động viên",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Trần Văn Thập",
+      "time": "2:57:23",
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/quang-tri-international-marathon-2025-vinh-danh-nhung-doi-chan-xuat-sac-20250803114920754.htm",
+      "quote": "Trần Văn Thập (nam, 2 giờ 57 phút 23 giây)"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Lê Minh Tuân",
+      "time": "3:16:44",
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/quang-tri-international-marathon-2025-vinh-danh-nhung-doi-chan-xuat-sac-20250803114920754.htm",
+      "quote": "Lê Minh Tuân (nữ, 3 giờ 16 phút 44)"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Phạm Ngọc Hoàng",
+      "time": "1:17:42",
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/quang-tri-international-marathon-2025-vinh-danh-nhung-doi-chan-xuat-sac-20250803114920754.htm",
+      "quote": "Phạm Ngọc Hoàng (nam, 1 giờ 17 phút 42 giây )"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Doãn Thị Oanh",
+      "time": "1:26:29",
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/quang-tri-international-marathon-2025-vinh-danh-nhung-doi-chan-xuat-sac-20250803114920754.htm",
+      "quote": "Doãn Thị Oanh (nữ, 1 giờ 26 phút 29 giây)"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lê Trọng Phú",
+      "time": "0:36:29",
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/quang-tri-international-marathon-2025-vinh-danh-nhung-doi-chan-xuat-sac-20250803114920754.htm",
+      "quote": "Lê Trọng Phú (nam, 36 phút 29 giây)"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Phùng Thị Kim Anh",
+      "time": "0:46:27",
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/quang-tri-international-marathon-2025-vinh-danh-nhung-doi-chan-xuat-sac-20250803114920754.htm",
+      "quote": "Phùng Thị Kim Anh (nữ, 46 phút 27 giây)"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Trần Minh Quý",
+      "time": "0:16:38",
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/quang-tri-international-marathon-2025-vinh-danh-nhung-doi-chan-xuat-sac-20250803114920754.htm",
+      "quote": "Trần Minh Quý (nam, 16 phút 38)"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Hồng Hạnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://dantri.com.vn/the-thao/quang-tri-international-marathon-2025-vinh-danh-nhung-doi-chan-xuat-sac-20250803114920754.htm",
+      "quote": "Nguyễn Thị Hồng Hạnh (nữ)"
+    }
+  ],
+  "weather": {
+    "date": "2025-08-03",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 28.3,
+    "temperatureMaxC": 31.6,
+    "humidityAvgPercent": 73,
+    "rainMm": 0,
+    "windMaxKmh": 6.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=17.466814&longitude=106.60448&start_date=2025-08-03&end_date=2025-08-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +259,22 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-08-03",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 28.3,
+        "temperatureMaxC": 31.6,
+        "humidityAvgPercent": 73,
+        "rainMm": 0,
+        "windMaxKmh": 6.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=17.466814&longitude=106.60448&start_date=2025-08-03&end_date=2025-08-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -173,9 +305,105 @@
           "name": "BOLT EVENT"
         }
       }
+    },
+    {
+      "site": "dantri-com-vn",
+      "role": "reference",
+      "url": "https://dantri.com.vn/the-thao/quang-tri-international-marathon-2025-vinh-danh-nhung-doi-chan-xuat-sac-20250803114920754.htm",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "QUANG TRI INTERNATIONAL MARATHON 2025",
+          "date": "2025-08-03",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Trần Văn Thập",
+              "time": "2:57:23",
+              "quote": "Trần Văn Thập (nam, 2 giờ 57 phút 23 giây)"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lê Minh Tuân",
+              "time": "3:16:44",
+              "quote": "Lê Minh Tuân (nữ, 3 giờ 16 phút 44)"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Phạm Ngọc Hoàng",
+              "time": "1:17:42",
+              "quote": "Phạm Ngọc Hoàng (nam, 1 giờ 17 phút 42 giây )"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Doãn Thị Oanh",
+              "time": "1:26:29",
+              "quote": "Doãn Thị Oanh (nữ, 1 giờ 26 phút 29 giây)"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lê Trọng Phú",
+              "time": "0:36:29",
+              "quote": "Lê Trọng Phú (nam, 36 phút 29 giây)"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phùng Thị Kim Anh",
+              "time": "0:46:27",
+              "quote": "Phùng Thị Kim Anh (nữ, 46 phút 27 giây)"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Trần Minh Quý",
+              "time": "0:16:38",
+              "quote": "Trần Minh Quý (nam, 16 phút 38)"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Hồng Hạnh",
+              "quote": "Nguyễn Thị Hồng Hạnh (nữ)"
+            }
+          ],
+          "note": "Dân trí post-race report: winners and times"
+        }
+      }
+    },
+    {
+      "site": "baoquangtri-vn",
+      "role": "reference",
+      "url": "https://baoquangtri.vn/thoi-su/202508/khep-lai-mua-giai-international-marathon-quang-tri-2025-nhieu-cam-xuc-8b82b21",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "QUANG TRI INTERNATIONAL MARATHON 2025",
+          "date": "2025-08-03",
+          "participants": {
+            "count": 3000,
+            "quote": "khép lại hành trình thi đấu đầy cảm xúc của gần 3.000 vận động viên"
+          },
+          "startTime": "03:00",
+          "note": "Báo Quảng Trị post-race report: participants and first start"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

@@ -7,7 +7,7 @@
   ],
   "date": "2026-08-29",
   "endDate": "2026-08-30",
-  "mainDate": null,
+  "mainDate": "2026-08-30",
   "seriesId": "vtv-lpbank-international-marathon",
   "organizerId": "thanh-an-media",
   "organizer": "Đài Truyền hình Việt Nam (VTV), Công ty Cổ phần Thành An Media - Đơn vị đồng hành: Ngân hàng TMCP Lộc Phát Việt Nam (LPBank)",
@@ -15,11 +15,30 @@
     "dai-truyen-hinh-viet-nam-vtv",
     "lpbank"
   ],
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "6.8km",
+      "meters": 6800,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "12km",
+      "meters": 12000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Đầm Vân Long, Ninh Bình",
-    "city": null
+    "city": "Ninh Bình"
   },
   "geo": {
     "lat": 20.372536,
@@ -138,7 +157,111 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://tienphong.vn/giai-marathon-quoc-te-vtv-lpbank-2026-gan-5000-van-dong-vien-chinh-phuc-cung-duong-di-san-van-long-post1872466.tpo",
+    "quote": "Sự kiện quy tụ gần 5.000 vận động viên (VĐV) trong nước và quốc tế",
+    "confidence": "high"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Hoàng Thịnh",
+      "time": "1:12:11",
+      "nationality": null,
+      "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=21km"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "1:20:55",
+      "nationality": null,
+      "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=21km"
+    },
+    {
+      "distance": "12km",
+      "division": "men",
+      "name": "Lương Đức Phước",
+      "time": "0:39:25",
+      "nationality": null,
+      "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=12km"
+    },
+    {
+      "distance": "12km",
+      "division": "women",
+      "name": "Đoàn Thu Hằng",
+      "time": "0:45:48",
+      "nationality": null,
+      "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=12km"
+    },
+    {
+      "distance": "6.8km",
+      "division": "men",
+      "name": "Sầm Văn Đời",
+      "time": "0:22:42",
+      "nationality": null,
+      "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=6-8km"
+    },
+    {
+      "distance": "6.8km",
+      "division": "women",
+      "name": "Phạm Thị Nhung",
+      "time": "0:30:39",
+      "nationality": null,
+      "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=6-8km"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "21km",
+      "starters": null,
+      "finishers": 1407,
+      "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=21km"
+    },
+    {
+      "distance": "12km",
+      "starters": null,
+      "finishers": 558,
+      "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=12km"
+    },
+    {
+      "distance": "6.8km",
+      "starters": null,
+      "finishers": 1206,
+      "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=6-8km"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026"
+    },
+    {
+      "distance": "12km",
+      "minutes": 135,
+      "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026"
+    },
+    {
+      "distance": "6.8km",
+      "minutes": 90,
+      "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026"
+    }
+  ],
+  "weather": {
+    "date": "2026-08-30",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.9,
+    "temperatureMaxC": 32.5,
+    "humidityAvgPercent": 84,
+    "rainMm": 0,
+    "windMaxKmh": 6.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.372536&longitude=105.870407&start_date=2026-08-30&end_date=2026-08-30&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -160,6 +283,40 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Đài Truyền hình Việt Nam (VTV), Công ty Cổ phần Thành An Media - Đơn vị đồng hành: Ngân hàng TMCP Lộc Phát Việt Nam (LPBank)\" packed several bodies into one entity; primary organizer thanh-an-media, co-organizers dai-truyen-hinh-viet-nam-vtv, lpbank",
       "at": "2026-09-28T12:41:20.877Z"
+    },
+    "edition": {
+      "value": 3,
+      "reason": "https://vtcnews.vn/hanh-trinh-lpbank-kien-tao-gia-tri-ben-vung-qua-tung-cung-duong-marathon-ar1036952.html states: Ba mùa giải, ba vùng đất (2024 Cát Bà, 2025 Đại Lải, 2026 Vân Long); \"Sau hai mùa giải đầu tiên ... Mùa giải năm 2026 tiếp tục\"",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "mainDate": {
+      "value": "2026-08-30",
+      "reason": "https://result.5bib.com/giai-chay/vtv-lpbank-2026 starts all three distances on 2026-08-30",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đầm Vân Long, Ninh Bình",
+        "city": "Ninh Bình"
+      },
+      "reason": "city filled in: the venue text names Ninh Bình",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-08-30",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.9,
+        "temperatureMaxC": 32.5,
+        "humidityAvgPercent": 84,
+        "rainMm": 0,
+        "windMaxKmh": 6.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.372536&longitude=105.870407&start_date=2026-08-30&end_date=2026-08-30&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -191,9 +348,154 @@
           "name": "Đài Truyền hình Việt Nam (VTV), Công ty Cổ phần Thành An Media - Đơn vị đồng hành: Ngân hàng TMCP Lộc Phát Việt Nam (LPBank)"
         }
       }
+    },
+    {
+      "site": "5bib",
+      "role": "reference",
+      "url": "https://result.5bib.com/giai-chay/vtv-lpbank-2026",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "VTV LPBANK INTERNATIONAL MARATHON 2026",
+          "date": "2026-08-29",
+          "cutoffs": [
+            {
+              "distance": "6.8km",
+              "minutes": 90
+            },
+            {
+              "distance": "12km",
+              "minutes": 135
+            },
+            {
+              "distance": "21km",
+              "minutes": 210
+            }
+          ],
+          "startTime": "05:30",
+          "note": "timing company race page: start and cut-off times"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/giai-marathon-quoc-te-vtv-lpbank-2026-gan-5000-van-dong-vien-chinh-phuc-cung-duong-di-san-van-long-post1872466.tpo",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "VTV LPBANK INTERNATIONAL MARATHON 2026",
+          "date": "2026-08-29",
+          "participants": {
+            "count": 5000,
+            "quote": "Sự kiện quy tụ gần 5.000 vận động viên (VĐV) trong nước và quốc tế"
+          },
+          "distances": [
+            "6.8km",
+            "12km",
+            "21km"
+          ],
+          "note": "post-race recap: participants and distances"
+        }
+      }
+    },
+    {
+      "site": "thethaovanhoa-vn",
+      "role": "reference",
+      "url": "https://thethaovanhoa.vn/giai-marathon-quoc-te-vtv-lpbank-2026-gan-4000-van-dong-vien-chinh-phuc-cung-duong-di-san-van-long-2026083017390472.htm",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "VTV LPBANK INTERNATIONAL MARATHON 2026",
+          "date": "2026-08-29",
+          "participants": {
+            "count": 4000,
+            "quote": "Sự kiện quy tụ gần 4.000 vận động viên (VĐV) trong nước và quốc tế"
+          },
+          "note": "post-race recap states another count"
+        }
+      }
+    },
+    {
+      "site": "5bib",
+      "role": "reference",
+      "url": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "VTV LPBANK INTERNATIONAL MARATHON 2026",
+          "date": "2026-08-29",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Hoàng Thịnh",
+              "time": "1:12:11",
+              "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=21km"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "1:20:55",
+              "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=21km"
+            },
+            {
+              "distance": "12km",
+              "division": "men",
+              "name": "Lương Đức Phước",
+              "time": "0:39:25",
+              "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=12km"
+            },
+            {
+              "distance": "12km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "time": "0:45:48",
+              "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=12km"
+            },
+            {
+              "distance": "6.8km",
+              "division": "men",
+              "name": "Sầm Văn Đời",
+              "time": "0:22:42",
+              "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=6-8km"
+            },
+            {
+              "distance": "6.8km",
+              "division": "women",
+              "name": "Phạm Thị Nhung",
+              "time": "0:30:39",
+              "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=6-8km"
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "21km",
+              "finishers": 1407,
+              "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=21km"
+            },
+            {
+              "distance": "12km",
+              "finishers": 558,
+              "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=12km"
+            },
+            {
+              "distance": "6.8km",
+              "finishers": 1206,
+              "sourceUrl": "https://result.5bib.com/giai-chay/vtv-lpbank-2026/ket-qua?course=6-8km"
+            }
+          ],
+          "note": "5BIB result pages: winners (chip time) and finishers"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

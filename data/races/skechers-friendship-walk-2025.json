@@ -7,15 +7,28 @@
   ],
   "date": "2025-08-23",
   "endDate": "2025-08-24",
-  "mainDate": null,
+  "mainDate": "2025-08-24",
   "seriesId": "skechers-friendship-walk",
   "organizerId": "skechers-viet-nam",
   "organizer": "Skechers Việt Nam",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Đường Trần Bạch Đằng - Thủ Thiêm",
-    "city": null
+    "city": "Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.778745,
@@ -113,7 +126,52 @@
       }
     }
   },
-  "prices": [],
+  "prices": [
+    {
+      "distance": "5km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 290000,
+      "from": "2025-05-15",
+      "to": "2025-06-15",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "10km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 350000,
+      "from": "2025-05-15",
+      "to": "2025-06-15",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "5km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 490000,
+      "from": "2025-06-16",
+      "to": "2025-08-15",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "10km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 550000,
+      "from": "2025-06-16",
+      "to": "2025-08-15",
+      "inferred": [],
+      "site": "actiup"
+    }
+  ],
   "currency": "VND",
   "registrationStatus": "closed",
   "registrationOpens": null,
@@ -135,14 +193,63 @@
     }
   ],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "10km",
+      "minutes": 135,
+      "sourceUrl": "https://actiup.net/vi/event/skechers-friendship-walk-2025"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://actiup.net/vi/event/skechers-friendship-walk-2025"
+    }
+  ],
+  "weather": {
+    "date": "2025-08-24",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.9,
+    "temperatureMaxC": 29.6,
+    "humidityAvgPercent": 83,
+    "rainMm": 0.4,
+    "windMaxKmh": 14.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.778745&longitude=106.7153932&start_date=2025-08-24&end_date=2025-08-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "location": {
+      "value": {
+        "venue": "Đường Trần Bạch Đằng - Thủ Thiêm",
+        "city": "Hồ Chí Minh"
+      },
+      "reason": "city filled in: Thủ Thiêm is in Hồ Chí Minh City",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-08-24",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.9,
+        "temperatureMaxC": 29.6,
+        "humidityAvgPercent": 83,
+        "rainMm": 0.4,
+        "windMaxKmh": 14.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.778745&longitude=106.7153932&start_date=2025-08-24&end_date=2025-08-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/skechers-friendship-walk-2025",
-      "lastCheckedAt": "2026-09-23T18:31:31.643Z",
+      "lastCheckedAt": "2026-12-25T07:39:24.054Z",
       "lastChangedAt": "2026-09-23T18:31:31.643Z",
       "extracted": {
         "facts": {
@@ -153,7 +260,53 @@
           "organizer": "Skechers Việt Nam",
           "currency": "VND",
           "registrationStatus": "closed",
-          "fromPrice": 290000
+          "fromPrice": 290000,
+          "distances": [
+            "5km",
+            "10km"
+          ],
+          "startTime": "05:00",
+          "mainDate": "2025-08-24",
+          "prices": [
+            {
+              "distance": "5km",
+              "tier": "Early Bird",
+              "from": "15/05/2025",
+              "to": "15/06/2025",
+              "price": 290000
+            },
+            {
+              "distance": "10km",
+              "tier": "Early Bird",
+              "from": "15/05/2025",
+              "to": "15/06/2025",
+              "price": 350000
+            },
+            {
+              "distance": "5km",
+              "tier": "Regular",
+              "from": "16/06/2025",
+              "to": "15/08/2025",
+              "price": 490000
+            },
+            {
+              "distance": "10km",
+              "tier": "Regular",
+              "from": "16/06/2025",
+              "to": "15/08/2025",
+              "price": 550000
+            }
+          ],
+          "cutoffs": [
+            {
+              "distance": "10km",
+              "minutes": 135
+            },
+            {
+              "distance": "5km",
+              "minutes": 90
+            }
+          ]
         },
         "links": [
           {
@@ -166,9 +319,23 @@
           "name": "Skechers Việt Nam"
         }
       }
+    },
+    {
+      "site": "bibpix-net",
+      "role": "reference",
+      "url": "https://bibpix.net/en/SkechersFriendshipWalk2025",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Skechers Friendship Walk 2025",
+          "date": "2025-08-24",
+          "note": "race photo gallery: confirms the 2025 edition was run on 24 August"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

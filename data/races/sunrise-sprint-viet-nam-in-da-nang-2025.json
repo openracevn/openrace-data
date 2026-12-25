@@ -3,107 +3,119 @@
   "slug": "2025-sunrise-sprint-viet-nam-in-da-nang",
   "name": "2025 SUNRISE SPRINT Viet Nam in Da Nang",
   "types": [
-    "other"
+    "triathlon"
   ],
   "date": "2025-05-10",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "sunrise-sprint-viet-nam-in-da-nang",
   "organizerId": "sunrise-events-vietnam",
   "organizer": "Sunrise Events Vietnam",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "Sprint",
+      "meters": 25750,
+      "type": "triathlon",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Đà Nẵng",
-    "city": null
+    "venue": "Đà Nẵng, Việt Nam",
+    "city": "Đà Nẵng"
   },
   "geo": {
-    "lat": 16.068501,
-    "lng": 108.2240242,
+    "lat": 16.0568518,
+    "lng": 108.212869,
     "source": "nominatim",
-    "precision": "province",
+    "precision": "venue",
     "current": {
       "province": "48",
-      "ward": null
+      "ward": "20242"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "48",
+      "district": "492",
+      "ward": "20242"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 611.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 859.3,
+        "minutes": 648,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 605.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 767.5,
+        "minutes": 612,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 0.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1.9,
+        "minutes": 2,
+        "method": "road",
         "near": true
       },
       "nha-trang": {
-        "km": 438.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 501.8,
+        "minutes": 396,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 459.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 629.2,
+        "minutes": 514,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 721,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1018.5,
+        "minutes": 776,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 555.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 801.6,
+        "minutes": 639,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 80.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 95.2,
+        "minutes": 84,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 648.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 900.7,
+        "minutes": 688,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 276.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 309.8,
+        "minutes": 236,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 378.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 520.7,
+        "minutes": 433,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 834.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1076,
+        "minutes": 848,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 556.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 851.3,
+        "minutes": 672,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +123,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,8 +141,66 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "winners": [
+    {
+      "distance": "Sprint",
+      "division": "men",
+      "name": "Brad Roode",
+      "time": "1:04:51",
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/ironkids-da-nang-2025-nhung-nguoi-thep-nhi-toa-sang-tren-duong-dua-mua-he-185250510135437915.htm",
+      "quote": "Kết quả cụ thể, ở nhóm nam, hạng 1 là VĐV Brad Roode (thành tích 1 giờ 4 phút 51 giây)"
+    },
+    {
+      "distance": "Sprint",
+      "division": "women",
+      "name": "Aleksandra Grafo",
+      "time": "1:11:29",
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/ironkids-da-nang-2025-nhung-nguoi-thep-nhi-toa-sang-tren-duong-dua-mua-he-185250510135437915.htm",
+      "quote": "Ở nhóm nữ, hạng 1 là VĐV Aleksandra Grafo (1 giờ 11 phút 29 giây)"
+    }
+  ],
+  "weather": {
+    "date": "2025-05-10",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 27.3,
+    "temperatureMaxC": 34,
+    "humidityAvgPercent": 66,
+    "rainMm": 1.1,
+    "windMaxKmh": 11.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0568518&longitude=108.212869&start_date=2025-05-10&end_date=2025-05-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "location": {
+      "value": {
+        "venue": "Đà Nẵng, Việt Nam",
+        "city": "Đà Nẵng"
+      },
+      "reason": "city filled in: the venue text names Đà Nẵng",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-05-10",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 27.3,
+        "temperatureMaxC": 34,
+        "humidityAvgPercent": 66,
+        "rainMm": 1.1,
+        "windMaxKmh": 11.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0568518&longitude=108.212869&start_date=2025-05-10&end_date=2025-05-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -154,9 +229,52 @@
           "name": "Sunrise Events Vietnam"
         }
       }
+    },
+    {
+      "site": "thanhnien-vn",
+      "role": "reference",
+      "url": "https://thanhnien.vn/ironkids-da-nang-2025-nhung-nguoi-thep-nhi-toa-sang-tren-duong-dua-mua-he-185250510135437915.htm",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "2025 SUNRISE SPRINT Viet Nam in Da Nang",
+          "date": "2025-05-10",
+          "winners": [
+            {
+              "distance": "Sprint",
+              "division": "men",
+              "name": "Brad Roode",
+              "time": "1:04:51",
+              "quote": "Kết quả cụ thể, ở nhóm nam, hạng 1 là VĐV Brad Roode (thành tích 1 giờ 4 phút 51 giây)"
+            },
+            {
+              "distance": "Sprint",
+              "division": "women",
+              "name": "Aleksandra Grafo",
+              "time": "1:11:29",
+              "quote": "Ở nhóm nữ, hạng 1 là VĐV Aleksandra Grafo (1 giờ 11 phút 29 giây)"
+            }
+          ],
+          "types": [
+            "triathlon"
+          ],
+          "distances": [
+            "Sprint"
+          ],
+          "courses": [
+            {
+              "distance": "Sprint",
+              "type": "triathlon",
+              "elevationGain": null
+            }
+          ],
+          "note": "race-day report: Sunrise Sprint winners and times"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T07:11:10.278Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

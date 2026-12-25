@@ -1,0 +1,255 @@
+{
+  "id": "c9a54c3d-100e-497e-95ad-437c5faf00a2",
+  "slug": "song-hong-half-marathon-2017",
+  "name": "SONG HONG HALF MARATHON 2017",
+  "types": [
+    "road_run"
+  ],
+  "date": "2017-12-10",
+  "endDate": null,
+  "mainDate": null,
+  "seriesId": "song-hong-half-marathon",
+  "organizerId": "sporting-republic",
+  "organizer": "Sporting Republic",
+  "edition": 11,
+  "courses": [
+    {
+      "label": "3km",
+      "meters": 3000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
+  "location": {
+    "venue": "Khu Đô thị Quốc tế Ciputra, Hà Nội",
+    "city": "Hà Nội"
+  },
+  "geo": {
+    "lat": 21.078644,
+    "lng": 105.80141,
+    "source": "manual",
+    "precision": "venue",
+    "current": {
+      "province": "01",
+      "ward": "00091"
+    },
+    "legacy": {
+      "province": "01",
+      "district": "003",
+      "ward": "00091"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 1502.7,
+        "minutes": 1150,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 10.9,
+        "minutes": 14,
+        "method": "road",
+        "near": true
+      },
+      "da-nang": {
+        "km": 781.5,
+        "minutes": 638,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 1284,
+        "minutes": 1028,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 1397.4,
+        "minutes": 1148,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 1614,
+        "minutes": 1271,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 124.1,
+        "minutes": 96,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 679.2,
+        "minutes": 553,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 1593.6,
+        "minutes": 1233,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 1091.6,
+        "minutes": 865,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 1290,
+        "minutes": 1062,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 303.6,
+        "minutes": 245,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 168.7,
+        "minutes": 126,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
+  "prices": [],
+  "currency": "VND",
+  "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
+  "registrations": [],
+  "links": [],
+  "participants": {
+    "count": 800,
+    "sourceUrl": "https://dtinews.dantri.com.vn/print/20171211083630980.htm",
+    "quote": "More than 800 people participated in the event",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2017-12-10",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 15.5,
+    "temperatureMaxC": 17.5,
+    "humidityAvgPercent": 73,
+    "rainMm": 0,
+    "windMaxKmh": 9.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.078644&longitude=105.80141&start_date=2017-12-10&end_date=2017-12-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [],
+  "overrides": {
+    "organizerId": {
+      "value": "sporting-republic",
+      "reason": "VNA recap of the 2017 race (DTiNews)",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "seriesId": {
+      "value": "song-hong-half-marathon",
+      "reason": "VNA recap of the 2017 race (DTiNews)",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Khu Đô thị Quốc tế Ciputra, Hà Nội",
+        "city": "Hà Nội"
+      },
+      "reason": "city filled in: the venue text names Hà Nội",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2017-12-10",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 15.5,
+        "temperatureMaxC": 17.5,
+        "humidityAvgPercent": 73,
+        "rainMm": 0,
+        "windMaxKmh": 9.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.078644&longitude=105.80141&start_date=2017-12-10&end_date=2017-12-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
+    }
+  },
+  "sources": [
+    {
+      "site": "dtinews-dantri-com-vn",
+      "role": "reference",
+      "url": "https://dtinews.dantri.com.vn/print/20171211083630980.htm",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "SONG HONG HALF MARATHON 2017",
+          "date": "2017-12-10",
+          "types": [
+            "road_run"
+          ],
+          "distances": [
+            "3km",
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "organizer": "Sporting Republic",
+          "edition": 11,
+          "participants": {
+            "count": 800,
+            "quote": "More than 800 people participated in the event"
+          },
+          "note": "VNA recap of the 2017 race (DTiNews)"
+        }
+      }
+    },
+    {
+      "site": "moitruong-net-vn",
+      "role": "reference",
+      "url": "https://moitruong.net.vn/giai-chay-vi-gau-cham-dut-tinh-trang-nuoi-nhot-gau-thu-hut-800-nguoi-tham-gia-32958.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "SONG HONG HALF MARATHON 2017",
+          "date": "2017-12-10",
+          "venue": "Khu Đô thị Quốc tế Ciputra, Hà Nội",
+          "note": "moitruong.net.vn: 2017 race at Ciputra"
+        }
+      }
+    }
+  ],
+  "confidence": "multi-sourced",
+  "createdAt": "2026-12-25T07:43:33.702Z",
+  "updatedAt": "2026-12-25T07:43:33.702Z"
+}

@@ -11,8 +11,21 @@
   "seriesId": "mucangchai-ultra-trail",
   "organizerId": "viet-jungle",
   "organizer": "VIET JUNGLE",
-  "edition": null,
-  "courses": [],
+  "edition": 4,
+  "courses": [
+    {
+      "label": "50km",
+      "meters": 50000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "100km",
+      "meters": 100000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Sân tiểu khuôn viên, Trung tâm huyện Mù Cang Chải",
     "city": null
@@ -135,6 +148,66 @@
     }
   ],
   "participants": null,
+  "winners": [
+    {
+      "distance": "100km",
+      "division": "men",
+      "name": "Nguyen Tien Vo",
+      "time": "13:33:07",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=114756"
+    },
+    {
+      "distance": "100km",
+      "division": "women",
+      "name": "Do Dang Ha Thu",
+      "time": "18:11:29",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=114756"
+    },
+    {
+      "distance": "50km",
+      "division": "men",
+      "name": "Vu Tien Viet Dung",
+      "time": "5:29:10",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=114755"
+    },
+    {
+      "distance": "50km",
+      "division": "women",
+      "name": "Nguyen Thi Ngoc Anh",
+      "time": "6:44:03",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=114755"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "100km",
+      "starters": null,
+      "finishers": 49,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=114756"
+    },
+    {
+      "distance": "50km",
+      "starters": null,
+      "finishers": 259,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=114755"
+    }
+  ],
+  "weather": {
+    "date": "2024-09-13",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 20.5,
+    "temperatureMaxC": 27.2,
+    "humidityAvgPercent": 80,
+    "rainMm": 1,
+    "windMaxKmh": 5.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.851612&longitude=104.089619&start_date=2024-09-13&end_date=2024-09-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +216,27 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "edition": {
+      "value": 4,
+      "reason": "DUV: '4th Mucangchai Ultra Trail', 14.09.2024, https://statistik.d-u-v.org/getresultevent.php?event=114755",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-09-13",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 20.5,
+        "temperatureMaxC": 27.2,
+        "humidityAvgPercent": 80,
+        "rainMm": 1,
+        "windMaxKmh": 5.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.851612&longitude=104.089619&start_date=2024-09-13&end_date=2024-09-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -173,9 +267,86 @@
           "name": "VIET JUNGLE"
         }
       }
+    },
+    {
+      "site": "statistik-d-u-v-org",
+      "role": "reference",
+      "url": "https://statistik.d-u-v.org/getresultevent.php",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Mucangchai Ultra Trail 2024",
+          "date": "2024-09-13",
+          "endDate": "2024-09-14",
+          "distances": [
+            "50km",
+            "100km"
+          ],
+          "courses": [
+            {
+              "distance": "50km",
+              "type": "trail_run",
+              "elevationGain": null
+            },
+            {
+              "distance": "100km",
+              "type": "trail_run",
+              "elevationGain": null
+            }
+          ],
+          "winners": [
+            {
+              "distance": "50km",
+              "division": "men",
+              "name": "Vu Tien Viet Dung",
+              "time": "5:29:10",
+              "nationality": "Vietnam",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=114755"
+            },
+            {
+              "distance": "50km",
+              "division": "women",
+              "name": "Nguyen Thi Ngoc Anh",
+              "time": "6:44:03",
+              "nationality": "Vietnam",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=114755"
+            },
+            {
+              "distance": "100km",
+              "division": "men",
+              "name": "Nguyen Tien Vo",
+              "time": "13:33:07",
+              "nationality": "Vietnam",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=114756"
+            },
+            {
+              "distance": "100km",
+              "division": "women",
+              "name": "Do Dang Ha Thu",
+              "time": "18:11:29",
+              "nationality": "Vietnam",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=114756"
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "50km",
+              "finishers": 259,
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=114755"
+            },
+            {
+              "distance": "100km",
+              "finishers": 49,
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=114756"
+            }
+          ],
+          "note": "DUV results: 4th edition"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

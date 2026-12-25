@@ -7,12 +7,25 @@
   ],
   "date": "2026-04-18",
   "endDate": "2026-04-19",
-  "mainDate": null,
+  "mainDate": "2026-04-19",
   "seriesId": "yen-tu-mountain-hiking",
   "organizerId": "great-race-vietnam",
   "organizer": "Great Race Vietnam",
-  "edition": null,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "8km",
+      "meters": 8000,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Di sản Văn hóa Thế giới Yên Tử, tỉnh Quảng Ninh",
     "city": null
@@ -128,9 +141,77 @@
     }
   ],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 1168,
+    "sourceUrl": "https://baophapluat.vn/hon-1-000-runner-chinh-phuc-dinh-phu-van.html",
+    "quote": "Giải leo núi Yên Tử năm 2026 với chủ đề “Chinh phục đỉnh Phù Vân” đã thu hút 1.168 vận động viên trong và ngoài nước tham gia",
+    "confidence": "high"
+  },
+  "winners": [
+    {
+      "distance": "8km",
+      "division": "men",
+      "name": "Chang A Chính",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://chinhsachcuocsong.vnanet.vn/lan-toa-suc-manh-va-ket-noi-di-san-tai-giai-leo-nui-yen-tu-nam-2026/84824.html",
+      "quote": "VĐV Chang A Chính, nhà vô địch cự ly 8km nam."
+    },
+    {
+      "distance": "8km",
+      "division": "women",
+      "name": "Bùi Thị Bình",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://chinhsachcuocsong.vnanet.vn/lan-toa-suc-manh-va-ket-noi-di-san-tai-giai-leo-nui-yen-tu-nam-2026/84824.html",
+      "quote": "Vận động viên Bùi Thị Bình, nhà vô địch cự ly 8km nữ."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Lê Kim Hòa",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://chinhsachcuocsong.vnanet.vn/lan-toa-suc-manh-va-ket-noi-di-san-tai-giai-leo-nui-yen-tu-nam-2026/84824.html",
+      "quote": "Vận động viên Lê Kim Hòa, nhà vô địch cự ly 5km nữ."
+    }
+  ],
+  "weather": {
+    "date": "2026-04-19",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.6,
+    "temperatureMaxC": 27.6,
+    "humidityAvgPercent": 87,
+    "rainMm": 0.6,
+    "windMaxKmh": 11.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0420805&longitude=106.7178343&start_date=2026-04-19&end_date=2026-04-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "mainDate": {
+      "value": "2026-04-19",
+      "reason": "baophapluat.vn, vov.vn, tienphong.vn: the race was held on 19/4, the second day of the record",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-04-19",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.6,
+        "temperatureMaxC": 27.6,
+        "humidityAvgPercent": 87,
+        "rainMm": 0.6,
+        "windMaxKmh": 11.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0420805&longitude=106.7178343&start_date=2026-04-19&end_date=2026-04-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -155,9 +236,98 @@
           "name": "Great Race Vietnam"
         }
       }
+    },
+    {
+      "site": "baophapluat-vn",
+      "role": "reference",
+      "url": "https://baophapluat.vn/hon-1-000-runner-chinh-phuc-dinh-phu-van.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải leo núi Yên Tử - Chinh phục đỉnh Phù Vân 2026",
+          "date": "2026-04-19",
+          "distances": [
+            "5km",
+            "8km"
+          ],
+          "participants": {
+            "count": 1168,
+            "quote": "Giải leo núi Yên Tử năm 2026 với chủ đề “Chinh phục đỉnh Phù Vân” đã thu hút 1.168 vận động viên trong và ngoài nước tham gia"
+          },
+          "note": "post-race recap: courses, participants, race day"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/hon-1300-nguoi-tham-gia-giai-leo-nui-yen-tu-post1836862.tpo",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải leo núi Yên Tử - Chinh phục đỉnh Phù Vân 2026",
+          "date": "2026-04-19",
+          "participants": {
+            "count": 1300,
+            "quote": "giải quy tụ hơn 1.300 vận động viên, người đam mê leo núi trong và ngoài nước"
+          },
+          "note": "recap states another participant count"
+        }
+      }
+    },
+    {
+      "site": "chinhsachcuocsong-vnanet-vn",
+      "role": "reference",
+      "url": "https://chinhsachcuocsong.vnanet.vn/lan-toa-suc-manh-va-ket-noi-di-san-tai-giai-leo-nui-yen-tu-nam-2026/84824.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải leo núi Yên Tử - Chinh phục đỉnh Phù Vân 2026",
+          "date": "2026-04-19",
+          "winners": [
+            {
+              "distance": "8km",
+              "division": "men",
+              "name": "Chang A Chính",
+              "quote": "VĐV Chang A Chính, nhà vô địch cự ly 8km nam."
+            },
+            {
+              "distance": "8km",
+              "division": "women",
+              "name": "Bùi Thị Bình",
+              "quote": "Vận động viên Bùi Thị Bình, nhà vô địch cự ly 8km nữ."
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Lê Kim Hòa",
+              "quote": "Vận động viên Lê Kim Hòa, nhà vô địch cự ly 5km nữ."
+            }
+          ],
+          "note": "photo captions name the champions"
+        }
+      }
+    },
+    {
+      "site": "vov-vn",
+      "role": "reference",
+      "url": "https://vov.vn/du-lich/hon-1000-nguoi-chinh-phuc-dinh-di-san-yen-tu-post1285236.vov",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải leo núi Yên Tử - Chinh phục đỉnh Phù Vân 2026",
+          "date": "2026-04-19",
+          "edition": 2,
+          "note": "recap states this was the 2nd time the race was organised"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

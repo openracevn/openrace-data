@@ -7,17 +7,37 @@
   ],
   "date": "2024-10-19",
   "endDate": null,
-  "seriesId": null,
+  "mainDate": null,
+  "seriesId": "vtv-lpbank-international-marathon",
   "organizerId": "thanh-an-media",
   "organizer": "Đài Truyền Hình Việt Nam (VTV) & Công ty Cổ phần Thành An Media",
   "coOrganizerIds": [
     "dai-truyen-hinh-viet-nam-vtv"
   ],
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Đảo Cát Bà, Hải Phòng",
-    "city": null
+    "city": "Hải Phòng"
   },
   "geo": {
     "lat": 20.8830967,
@@ -114,6 +134,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -127,7 +152,59 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 3600,
+    "sourceUrl": "https://chinhsachcuocsong.vnanet.vn/khoang-3600-van-dong-vien-giai-marathon-quoc-te-vtv-lpbank-tai-cat-ba/49363.html",
+    "quote": "thu hút 3.600 vận động viên chuyên nghiệp và nghiệp dư đến từ 8 quốc gia, vùng lãnh thổ",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Edwin Kiptoo",
+      "time": "1:13:25",
+      "nationality": null,
+      "sourceUrl": "https://vtv.vn/cac-mon-khac/truc-tiep-giai-marathon-quoc-te-vtv-lpbank-2024-15h30-hom-nay-tren-vtv2-va-vtvgo-2024101912460708.htm",
+      "quote": "Edwin Kiptoo vô địch cự ly 21km nam với thành tích 1 giờ 13 phút 25"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Doãn Thị Oanh",
+      "time": "1:29:57",
+      "nationality": null,
+      "sourceUrl": "https://vtv.vn/cac-mon-khac/truc-tiep-giai-marathon-quoc-te-vtv-lpbank-2024-15h30-hom-nay-tren-vtv2-va-vtvgo-2024101912460708.htm",
+      "quote": "VĐV Doãn Thị Oanh về đích đầu tiên cự ly 21km nữ với thành tích 1 giờ 29 phút 57"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lương Đức Phước",
+      "time": "0:35:31",
+      "nationality": null,
+      "sourceUrl": "https://vtv.vn/cac-mon-khac/truc-tiep-giai-marathon-quoc-te-vtv-lpbank-2024-15h30-hom-nay-tren-vtv2-va-vtvgo-2024101912460708.htm",
+      "quote": "Lương Đức Phước vô địch cự ly 10km nam với thành tích 35 phút 31"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Đoàn Thu Hằng",
+      "time": "0:40:20",
+      "nationality": null,
+      "sourceUrl": "https://vtv.vn/cac-mon-khac/truc-tiep-giai-marathon-quoc-te-vtv-lpbank-2024-15h30-hom-nay-tren-vtv2-va-vtvgo-2024101912460708.htm",
+      "quote": "Đoàn Thu Hằng vô địch cự ly 10km nữ với thành tích 40 phút 20"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Sầm Văn Đời",
+      "time": "0:17:21",
+      "nationality": null,
+      "sourceUrl": "https://vtv.vn/cac-mon-khac/truc-tiep-giai-marathon-quoc-te-vtv-lpbank-2024-15h30-hom-nay-tren-vtv2-va-vtvgo-2024101912460708.htm",
+      "quote": "Sầm Văn Đời vô địch cự ly 5km nam với thành tích 17 phút 21"
+    }
+  ],
   "flags": [],
   "overrides": {
     "types": {
@@ -148,6 +225,24 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Đài Truyền Hình Việt Nam (VTV) & Công ty Cổ phần Thành An Media\" packed several bodies into one entity; primary organizer thanh-an-media, co-organizers dai-truyen-hinh-viet-nam-vtv",
       "at": "2026-09-28T12:41:20.881Z"
+    },
+    "edition": {
+      "value": 1,
+      "reason": "https://vtv.vn/cac-mon-khac/truc-tiep-giai-marathon-quoc-te-vtv-lpbank-2024-15h30-hom-nay-tren-vtv2-va-vtvgo-2024101912460708.htm states: Giải Marathon Quốc tế VTV LPBank mùa đầu tiên với tên gọi \"Sắc màu Hoàng hôn Cát Bà 2024\"",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "seriesId": {
+      "value": "vtv-lpbank-international-marathon",
+      "reason": "https://vtv.vn/cac-mon-khac/truc-tiep-giai-marathon-quoc-te-vtv-lpbank-2024-15h30-hom-nay-tren-vtv2-va-vtvgo-2024101912460708.htm states: Giải Marathon Quốc tế VTV LPBank mùa đầu tiên với tên gọi \"Sắc màu Hoàng hôn Cát Bà 2024\"",
+      "at": "2026-12-25T07:43:33.702Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đảo Cát Bà, Hải Phòng",
+        "city": "Hải Phòng"
+      },
+      "reason": "city filled in: the venue text names Hải Phòng",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -178,9 +273,83 @@
           "name": "Đài Truyền Hình Việt Nam (VTV) & Công ty Cổ phần Thành An Media"
         }
       }
+    },
+    {
+      "site": "vtv-vn",
+      "role": "reference",
+      "url": "https://vtv.vn/cac-mon-khac/truc-tiep-giai-marathon-quoc-te-vtv-lpbank-2024-15h30-hom-nay-tren-vtv2-va-vtvgo-2024101912460708.htm",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Marathon Quốc Tế VTV LPBank - Sắc Màu Hoàng Hôn Cát Bà 2024",
+          "date": "2024-10-19",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Edwin Kiptoo",
+              "time": "1:13:25",
+              "quote": "Edwin Kiptoo vô địch cự ly 21km nam với thành tích 1 giờ 13 phút 25"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Doãn Thị Oanh",
+              "time": "1:29:57",
+              "quote": "VĐV Doãn Thị Oanh về đích đầu tiên cự ly 21km nữ với thành tích 1 giờ 29 phút 57"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lương Đức Phước",
+              "time": "0:35:31",
+              "quote": "Lương Đức Phước vô địch cự ly 10km nam với thành tích 35 phút 31"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "time": "0:40:20",
+              "quote": "Đoàn Thu Hằng vô địch cự ly 10km nữ với thành tích 40 phút 20"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Sầm Văn Đời",
+              "time": "0:17:21",
+              "quote": "Sầm Văn Đời vô địch cự ly 5km nam với thành tích 17 phút 21"
+            }
+          ],
+          "note": "VTV post-race recap: winners"
+        }
+      }
+    },
+    {
+      "site": "chinhsachcuocsong-vnanet-vn",
+      "role": "reference",
+      "url": "https://chinhsachcuocsong.vnanet.vn/khoang-3600-van-dong-vien-giai-marathon-quoc-te-vtv-lpbank-tai-cat-ba/49363.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Marathon Quốc Tế VTV LPBank - Sắc Màu Hoàng Hôn Cát Bà 2024",
+          "date": "2024-10-19",
+          "participants": {
+            "count": 3600,
+            "quote": "thu hút 3.600 vận động viên chuyên nghiệp và nghiệp dư đến từ 8 quốc gia, vùng lãnh thổ"
+          },
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "note": "VNA recap: participants and distances"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.881Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }

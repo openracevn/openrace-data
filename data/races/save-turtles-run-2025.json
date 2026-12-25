@@ -14,8 +14,27 @@
   "coOrganizerIds": [
     "khach-san-the-secret-con-dao"
   ],
-  "edition": null,
-  "courses": [],
+  "edition": 4,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Khách sạn The Secret Côn Đảo (08 Tôn Đức Thắng, huyện Côn Đảo, tỉnh Bà Rịa - Vũng Tàu)",
     "city": null
@@ -133,7 +152,74 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 560,
+    "sourceUrl": "https://news.tuoitre.vn/save-turtles-run-draws-international-runners-to-ho-chi-minh-citys-con-dao-103250817171008831.htm",
+    "quote": "A total of 560 runners, including foreigners, joined scenic routes across Con Dao Special Zone",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Kento Kabashima",
+      "time": "1:19:38",
+      "nationality": null,
+      "sourceUrl": "https://accessrace.com/save-turtle-run-2025-chay-bo-vi-rua-bien"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Đặng Thị Oanh",
+      "time": "1:50:36",
+      "nationality": null,
+      "sourceUrl": "https://accessrace.com/save-turtle-run-2025-chay-bo-vi-rua-bien"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Đào Văn Tiến",
+      "time": "0:48:41",
+      "nationality": null,
+      "sourceUrl": "https://accessrace.com/save-turtle-run-2025-chay-bo-vi-rua-bien"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Thị Hiệp",
+      "time": "0:42:41",
+      "nationality": null,
+      "sourceUrl": "https://accessrace.com/save-turtle-run-2025-chay-bo-vi-rua-bien"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lê Văn Chí Công",
+      "time": "0:20:30",
+      "nationality": null,
+      "sourceUrl": "https://accessrace.com/save-turtle-run-2025-chay-bo-vi-rua-bien"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Hùng Thị Hoà",
+      "time": "0:28:41",
+      "nationality": null,
+      "sourceUrl": "https://accessrace.com/save-turtle-run-2025-chay-bo-vi-rua-bien"
+    }
+  ],
+  "weather": {
+    "date": "2025-08-17",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 28.1,
+    "temperatureMaxC": 28.5,
+    "humidityAvgPercent": 72,
+    "rainMm": 0,
+    "windMaxKmh": 35.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=8.6856447&longitude=106.6128558&start_date=2025-08-17&end_date=2025-08-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -154,6 +240,22 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Tập đoàn Khách sạn AKYN - Khách sạn The Secret Côn Đảo\" packed several bodies into one entity; primary organizer tap-doan-khach-san-akyn, co-organizers khach-san-the-secret-con-dao",
       "at": "2026-09-28T12:41:20.801Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-08-17",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 28.1,
+        "temperatureMaxC": 28.5,
+        "humidityAvgPercent": 72,
+        "rainMm": 0,
+        "windMaxKmh": 35.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=8.6856447&longitude=106.6128558&start_date=2025-08-17&end_date=2025-08-17&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T07:43:33.702Z"
     }
   },
   "sources": [
@@ -184,9 +286,100 @@
           "name": "Tập đoàn Khách sạn AKYN - Khách sạn The Secret Côn Đảo"
         }
       }
+    },
+    {
+      "site": "news-tuoitre-vn",
+      "role": "reference",
+      "url": "https://news.tuoitre.vn/save-turtles-run-draws-international-runners-to-ho-chi-minh-citys-con-dao-103250817171008831.htm",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Chạy Bộ Vì Rùa Biển 2025",
+          "date": "2025-08-17",
+          "edition": 4,
+          "participants": {
+            "count": 560,
+            "quote": "A total of 560 runners, including foreigners, joined scenic routes across Con Dao Special Zone"
+          },
+          "note": "post-race recap"
+        }
+      }
+    },
+    {
+      "site": "vir-com-vn",
+      "role": "reference",
+      "url": "https://vir.com.vn/more-than-500-athletes-join-save-turtles-run-in-con-dao-134892.html",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Chạy Bộ Vì Rùa Biển 2025",
+          "date": "2025-08-17",
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "startTime": "04:00",
+          "note": "post-race recap"
+        }
+      }
+    },
+    {
+      "site": "accessrace-com",
+      "role": "reference",
+      "url": "https://accessrace.com/save-turtle-run-2025-chay-bo-vi-rua-bien",
+      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastChangedAt": "2026-12-25T07:43:33.702Z",
+      "extracted": {
+        "facts": {
+          "name": "Chạy Bộ Vì Rùa Biển 2025",
+          "date": "2025-08-17",
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lê Văn Chí Công",
+              "time": "0:20:30"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Hùng Thị Hoà",
+              "time": "0:28:41"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Đào Văn Tiến",
+              "time": "0:48:41"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Thị Hiệp",
+              "time": "0:42:41"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Kento Kabashima",
+              "time": "1:19:38"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Đặng Thị Oanh",
+              "time": "1:50:36"
+            }
+          ],
+          "note": "timing company's result list"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:08.778Z"
+  "updatedAt": "2026-12-25T07:43:33.702Z"
 }
