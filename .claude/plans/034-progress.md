@@ -10,16 +10,46 @@ What comes next is the first unit not marked done or dead end. Plan: [034-2026-1
 
 | Series | On record | Missing | No edition number | No participants | No courses | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| `vpbank-hanoi-international-marathon` | 4 | 3 | 2 | 2 | 0 | to do |
-| `danang-international-marathon` | 11 | 3 | 5 | 2 | 0 | to do |
-| `trang-an-marathon` | 3 | 3 | 2 | 3 | 2 | to do |
-| `vnexpress-marathon-ha-noi` | 1 | 5 | 0 | 1 | 0 | to do |
-| `ultra-trail-cao-bang` | 2 | 3 | 1 | 2 | 1 | to do |
-| `giai-marathon-ca-mau-cup-petrovietnam` | 2 | 4 | 1 | 2 | 1 | to do |
-| `dalat-ultra-trail` | 4 | 0 | 4 | 3 | 3 | to do |
-| `vietnam-trail-marathon` | 8 | 1 | 4 | 1 | 5 | to do |
+| `vpbank-hanoi-international-marathon` | 4 | 3 | 2 | 2 | 0 | done |
+| `danang-international-marathon` | 11 | 3 | 5 | 2 | 0 | done |
+| `trang-an-marathon` | 3 | 3 | 2 | 3 | 2 | done |
+| `vnexpress-marathon-ha-noi` | 1 | 5 | 0 | 1 | 0 | done |
+| `ultra-trail-cao-bang` | 2 | 3 | 1 | 2 | 1 | done |
+| `giai-marathon-ca-mau-cup-petrovietnam` | 2 | 4 | 1 | 2 | 1 | done |
+| `dalat-ultra-trail` | 4 | 0 | 4 | 3 | 3 | done |
+| `vietnam-trail-marathon` | 8 | 1 | 4 | 1 | 5 | done |
 | `can-tho-heritage-marathon` | 3 | 0 | 3 | 3 | 2 | to do |
 | `vietnam-international-half-marathon` | 3 | 0 | 2 | 3 | 3 | to do |
+
+### Batch 1 review (2026-12-25)
+
+The owner stopped the batch early to review it: 8 of 10 series done, `can-tho-heritage-marathon` and `vietnam-international-half-marathon` not started. Data commit `86c3603`.
+
+Past races of the 8 series, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Past races on record | 32 | 53 |
+| Edition number | 14 | 39 |
+| Participants | 16 | 46 |
+| Winners | 0 | 44 |
+| Finishers per distance | 0 | 10 |
+| Course records | 0 | 8 |
+| Cut-offs | 0 | 15 |
+| Prizes | 0 | 10 |
+| Weather | 0 | 32 |
+| Flags | 0 | 31 (23 on winning times) |
+
+Checks: every winner and record entry (356) found on its saved page; 32 random values read against their pages, none wrong.
+
+Still open:
+- VPBank Hà Nội: three early editions not found. The 2019-2022 "VPBank Hanoi Marathon" may be another series.
+- Weather is missing where only a province-level point is known (all of Vietnam Trail Marathon, most Cao Bằng and Cà Mau races).
+- Đà Nẵng 2018 women's 21km: Viet Nam News gives 1:13:05, faster than the men's winner. Stored as stated; no second source.
+- Đà Nẵng calls 2022 the 8th and 2023 the 10th edition.
+- 5BIB's Cao Bằng 2024 100km page shows a "fastest time" of 08:01:54, but its winner ran 13:08:47. The winner's time is stored.
+- Dalat stopped early: winners of 2019, 2023 and 2024, and courses for 2023 and 2025 not looked for.
+- Before batch 2: `state/geo.json` is 948 KB and the GitHub read used by `flush` stops at 1 MB. Read it another way first.
 
 ## Batch 2
 

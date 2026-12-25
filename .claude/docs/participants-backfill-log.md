@@ -106,3 +106,15 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 | ly-son-cross-island-2024 | 600 | dantri.com.vn |
 | ly-son-cross-island-2025 | 600 (gần) | baoquangngai.vn |
 | ly-son-cross-island-2026 | 800 (hơn) | baoquangngai.vn (baovanhoa says "gần 800"; not stored as second source) |
+
+## 2026-12-25: plan 034 batch 1 (past editions of 8 series)
+
+46 of 53 past races have a count. Not found, or not looked for because the batch stopped early (Dalat, Cao Bằng):
+
+- dalat-ultra-trail-2022
+- dalat-ultra-trail-2023
+- dalat-ultra-trail-2025
+- trang-an-marathon-2022
+- ultra-trail-cao-bang-2025
+- ultra-trail-cao-bang-2026
+- vietnam-trail-marathon-2022
