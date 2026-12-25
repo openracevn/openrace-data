@@ -1,6 +1,6 @@
-# 034: Fill the past-race archive, 10 series first
+# 034: Fill the past-race archive, batch by batch
 
-Status: **draft 2026-12-25, not started.** Nothing is read, staged or committed until the owner says to start. To start, open a session and say **"run plan 034"**: it does the pilot, then stops and reports.
+Status: **draft 2026-12-25, not started.** Nothing is read, staged or committed until the owner says to start. To start, or to carry on after a stop, open a session and say **"run plan 034"**: it takes the next batch that isn't done and keeps going, for hours if it can, until every batch is done or a stop rule applies.
 
 ## Roadmap fit
 
@@ -23,13 +23,21 @@ Old results don't change, so a past edition filled once needs little upkeep. `np
 | Editions known to exist but not on record | 148 of 392 |
 | Past races with no prices (some may have been free) | 295 of 400 |
 
-**The 148 overstates the work.** 58 of them are one series, Tiền Phong Marathon, whose 67th edition is on record next to 9 races. Its early editions predate the web and probably can't be sourced, so they are left out of this plan.
+**The 148 overstates the work.** 58 of them are one series, Tiền Phong Marathon, whose 67th edition is on record next to 9 races. Its early editions predate the web and probably can't be sourced, so nobody searches for them one by one: the series gets one look for a published list of past editions, and the rest is logged as a dead end.
 
-## The pilot: 10 series
+## The batches
 
-Well-known races with real gaps, mixing road and trail, and big and small organizers. HCMC Marathon and Hạ Long are left out: their missing counts were already searched (`.claude/docs/participants-backfill-log.md`).
+The run covers all 78 series and the 178 past races that belong to no series. Upcoming races stay with the daily schedules.
 
-"Missing editions" is the highest edition number known, less the races on record. The last two columns count past races only.
+| Batches | What | Order |
+| --- | --- | --- |
+| 1 | The 10 series below | Tests the method on a mix of road and trail, big and small organizers |
+| 2 to 8 | The other 68 series, 10 at a time (8 in the last) | Most gaps first |
+| 9 to 17 | The 178 past races in no series, 20 at a time (18 in the last) | Newest first, while their pages are still online |
+
+A race that turns out to belong to a series is moved to it. Races found on the way join the current batch if they are in its series, else the last batch. Races already searched for a participant count (`.claude/docs/participants-backfill-log.md`) are not searched for it again, only for the other facts.
+
+**Batch 1.** "Missing editions" is the highest edition number known, less the races on record. The last two columns count past races only.
 
 | Series | On record | Missing editions | No participants | No courses |
 | --- | --- | --- | --- | --- |
@@ -68,7 +76,7 @@ An organizer's edition number can count a year that was cancelled or held online
 
 Every Part B value carries its `sourceUrl`, and a verbatim quote where the page has a sentence to quote. Unknown is `null` or absent, never 0. Names and shapes are settled in step 2.
 
-The fields are additive and consumers already ignore unknown fields, so `SCHEMA_VERSION` stays 3. The API, MCP server and website don't show them until a follow-up plan in those repos, after the pilot shows how much was found.
+The fields are additive and consumers already ignore unknown fields, so `SCHEMA_VERSION` stays 3. The API, MCP server and website don't show them until a follow-up plan in those repos, once batch 1 shows how much was found.
 
 **People:** only winners (and a course record's holder) are named, as published by the organizer or press. No other runner's name or time is stored, and no names from children's races. A winner who asks to be removed is removed.
 
@@ -94,19 +102,37 @@ Before reading a site for the first time, check its `robots.txt` and terms. If t
 
 ## Steps
 
-1. **Set up.** `git pull`, `npm run -s validate`, `npm run claim -- --list`. Run it where the sources are reachable: a cloud session with a restricted network blocks Wayback, the ticket sellers and the newspapers.
-2. **Add the Part B fields.** `scripts/lib/schema.ts` (optional fields), merging in `reconcile.ts`, a way to stage them through `flush`, checks in `validate`, tests, `npm run schema`. Done before the pilot, so each page is read once for everything.
-3. **Pilot.** One `update-race` unit per series, Parts A and B together. Save every page under `.agent-read/<unit>/`, stage in `.staging/`, `npm run flush -- --dry-run`, then one `flush`.
-4. **Check.** `npm run validate`, then compare 20 random filled values, at least 8 of them from Part B, with their source pages by eye. A misread is fixed, and its cause noted, before going on. Then **report and stop**, in this file: for each gap column and each Part B fact, how many were found, not found or not held; which source each came from; how long it took; mistakes found in the 20.
-5. **Decide on the rest**, with the owner, from the pilot's numbers:
+**Once, before batch 1**
 
-| Pilot result, over missing editions, participants and courses (Part B facts are judged one by one, by the same shares) | Next |
-| --- | --- |
-| Half or more of the gaps filled, and at most 1 of the 20 values wrong | Do the rest in batches of 10 series, biggest first, then races with no series |
-| Between a quarter and half filled | Continue only with the field and source types that worked |
-| Under a quarter filled, or 2 or more of the 20 wrong | Stop, and record why |
+1. Work where the sources are reachable: a cloud session with a restricted network blocks Wayback, the ticket sellers and the newspapers. The machine must stay awake for the run.
+2. Add the Part B fields: `scripts/lib/schema.ts` (optional fields), merging in `reconcile.ts`, a way to stage them through `flush`, checks in `validate`, tests, `npm run schema`. Done first, so each page is read once for everything.
+3. Write `.claude/plans/034-progress.md`: every batch with its units, and a status for each (to do, done, dead end). This file, not the session's memory, says what comes next.
+
+**For each batch**
+
+1. `git pull`, `npm run -s validate`, claim the batch's units.
+2. Work the units with `update-race`, Parts A and B together, at most 4 workers at once. One request at a time per site, with a pause between requests.
+3. `npm run flush -- --dry-run`, then one `flush`: one commit per batch.
+4. Check: `npm run validate`, Main is green, and 10 random filled values (20 in batch 1), some from Part B, compared with their saved pages. A misread is fixed and its cause noted before the next batch.
+5. Update `034-progress.md` with the numbers below, commit and push it, then start the next batch.
+
+**Recorded per batch:** gaps found, not found and not held, for each column and each Part B fact; the sources that worked; the time taken; misreads. After batch 1, the time it took gives the estimate for the other 16.
+
+## Stopping and carrying on
+
+The run doesn't wait for the owner between batches. It stops, and says why, when:
+
+- 2 or more of a batch's checked values are wrong (batch 1 included): the cause is fixed and the batch re-checked before going on;
+- `validate` or Main fails and the cause isn't fixed within the batch;
+- the API can't take the changes (D1's free plan allows 100,000 row writes a day): it carries on the next day.
+
+A usage limit or a closed session only pauses it. Staged work is on disk, finished batches are committed, and "run plan 034" picks up at the first unit not marked done.
+
+A site that blocks or limits reading is left alone for the rest of the batch, and its units are tried from the next source. A fact that no source had in two batches in a row is only taken when it's on a page already open.
+
+**Done means** every unit is marked done or dead end. Some gaps will stay open because nothing was ever published; those are logged, not guessed.
 
 ## Not in this plan
 
 - Every runner's results, rankings and live tracking (roadmap non-goals).
-- Showing the new facts in the API, the MCP server and the website: a follow-up plan once the pilot is judged.
+- Showing the new facts in the API, the MCP server and the website: a follow-up plan.
