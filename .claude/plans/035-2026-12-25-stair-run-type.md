@@ -1,6 +1,6 @@
 # 035: A race type for stair races
 
-Written: 2026-12-25. Status: **Draft**, waiting for the owner's approval.
+Written: 2026-12-25. Status: **Done 2026-12-25** (approved the same day).
 Depends on: none
 Related: [034-progress.md](034-progress.md) ("Left for the owner"), plan 006 (race type lists are copied by hand in each repo).
 
@@ -24,6 +24,7 @@ Serves path step 1, **trusted data**: a wrong type is a wrong fact. It also serv
 ## Owner decisions (2026-12-25)
 
 - Add a stair type, and write this plan first.
+- Plan approved, run right away.
 
 ## How it is stored
 
@@ -63,10 +64,12 @@ Start phrase: "run plan 035". It runs every step without asking.
 
 ## Run log
 
-- [ ] 1 API
-- [ ] 2 MCP
-- [ ] 3 Site
-- [ ] 4 Data: code
-- [ ] 5 Data: races
-- [ ] 6 Live check
-- [ ] 7 Docs
+- [x] 1 API: `372abde`, deployed
+- [x] 2 MCP: `50cad29`, deployed by its workflow
+- [x] 3 Site: `a13f30a`, built by Cloudflare. It shows the four races' new data after its next daily rebuild.
+- [x] 4 Data, code: `5974d70`
+- [x] 5 Data, races: `8cef827`. Sedona: 5 winners and 3 course records, each matched to its saved page. The 2024 report names its winner in Japanese, so that entry has no quote.
+- [x] 6 Live check: `type=stair_run` returns the four races; a search for "skyrun" with `trail_run` or `city_trail` returns none.
+- [x] 7 Docs
+
+Left for the owner: the API passes winners and course records on only inside each source's facts, not as fields of their own (all races, not just these).

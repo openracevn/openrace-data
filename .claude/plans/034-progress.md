@@ -796,7 +796,7 @@ Races dated before 2026-12-25, before the plan and after it:
 ## Left for the owner (2026-12-25)
 
 Decided by the owner (2026-12-25):
-- **Stair races** (Sedona Skyrun, HCMC Skyrun 2025): add a stair type, see [plan 035](035-2026-12-25-stair-run-type.md).
+- **Stair races** (Sedona Skyrun, HCMC Skyrun 2025): stair type added and Sedona's results stored, see [plan 035](035-2026-12-25-stair-run-type.md).
 - **Global Gate Hạ Long 2026:** the 42km stays on record.
 - **Galaxy Run and Galaxy Run 2** are one series now, `vnexpress-marathon-galaxy-run` (commit `5e07cb8`).
 - **Cited sites that refuse automated reading:** the owner asked for these 12 pages to be read in Chrome, each opened once. This covers those pages only; the rule for new sites is unchanged. All 12 support what is stored:
