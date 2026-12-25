@@ -229,6 +229,28 @@
       "sourceUrl": "https://tienphong.vn/hong-le-va-anh-khoi-vo-dich-giai-chay-hai-phong-legacy-marathon-2026-post1843986.tpo"
     }
   ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 390,
+      "sourceUrl": "https://drive.google.com/file/d/17z2ah_-lPJBRJldoyesjVhGMrtd4S3v-/view"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://drive.google.com/file/d/17z2ah_-lPJBRJldoyesjVhGMrtd4S3v-/view"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://drive.google.com/file/d/17z2ah_-lPJBRJldoyesjVhGMrtd4S3v-/view"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://drive.google.com/file/d/17z2ah_-lPJBRJldoyesjVhGMrtd4S3v-/view"
+    }
+  ],
   "weather": {
     "date": "2026-05-17",
     "fromHour": 2,
@@ -278,6 +300,32 @@
       },
       "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 2:00-7:59 Vietnam time",
       "at": "2026-12-25T08:01:37.537Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "42km",
+          "minutes": 390,
+          "sourceUrl": "https://drive.google.com/file/d/17z2ah_-lPJBRJldoyesjVhGMrtd4S3v-/view"
+        },
+        {
+          "distance": "21km",
+          "minutes": 210,
+          "sourceUrl": "https://drive.google.com/file/d/17z2ah_-lPJBRJldoyesjVhGMrtd4S3v-/view"
+        },
+        {
+          "distance": "10km",
+          "minutes": 120,
+          "sourceUrl": "https://drive.google.com/file/d/17z2ah_-lPJBRJldoyesjVhGMrtd4S3v-/view"
+        },
+        {
+          "distance": "5km",
+          "minutes": 90,
+          "sourceUrl": "https://drive.google.com/file/d/17z2ah_-lPJBRJldoyesjVhGMrtd4S3v-/view"
+        }
+      ],
+      "reason": "organizer's rules file: 42km 01:30 02:00 06:30 08:30 / 21km 03:30 04:00 03:30 07:30 / 10km 06:00 06:30 02:00 08:30 / 5km 06:30 07:00 01:30 08:30 (columns: present, start, COT, end); https://drive.google.com/file/d/17z2ah_-lPJBRJldoyesjVhGMrtd4S3v-/view",
+      "at": "2026-12-25T09:18:31.663Z"
     }
   },
   "sources": [
@@ -429,5 +477,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:01:37.537Z"
+  "updatedAt": "2026-12-25T09:18:31.663Z"
 }

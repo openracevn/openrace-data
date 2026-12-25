@@ -154,6 +154,23 @@
     }
   ],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "9.5km",
+      "minutes": 180,
+      "sourceUrl": "https://drive.google.com/file/d/1NWvOn69r7ty5r_oKMqDWx39FVHuGaEwm/view"
+    },
+    {
+      "distance": "5.5km",
+      "minutes": 120,
+      "sourceUrl": "https://drive.google.com/file/d/1NWvOn69r7ty5r_oKMqDWx39FVHuGaEwm/view"
+    },
+    {
+      "distance": "1.5km",
+      "minutes": 60,
+      "sourceUrl": "https://drive.google.com/file/d/1NWvOn69r7ty5r_oKMqDWx39FVHuGaEwm/view"
+    }
+  ],
   "weather": {
     "date": "2026-06-28",
     "fromHour": 5,
@@ -227,6 +244,27 @@
       },
       "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
       "at": "2026-12-25T08:40:53.597Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "9.5km",
+          "minutes": 180,
+          "sourceUrl": "https://drive.google.com/file/d/1NWvOn69r7ty5r_oKMqDWx39FVHuGaEwm/view"
+        },
+        {
+          "distance": "5.5km",
+          "minutes": 120,
+          "sourceUrl": "https://drive.google.com/file/d/1NWvOn69r7ty5r_oKMqDWx39FVHuGaEwm/view"
+        },
+        {
+          "distance": "1.5km",
+          "minutes": 60,
+          "sourceUrl": "https://drive.google.com/file/d/1NWvOn69r7ty5r_oKMqDWx39FVHuGaEwm/view"
+        }
+      ],
+      "reason": "organizer's rules file: Thời gian giới hạn hoàn thành: Cự ly 9,5 km: 3 tiếng; Cự ly 5,5 km: 2 tiếng; Cự ly 1,5 km: 1 tiếng; https://drive.google.com/file/d/1NWvOn69r7ty5r_oKMqDWx39FVHuGaEwm/view",
+      "at": "2026-12-25T09:18:31.663Z"
     }
   },
   "sources": [
@@ -262,5 +300,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:40:53.597Z"
+  "updatedAt": "2026-12-25T09:18:31.663Z"
 }
