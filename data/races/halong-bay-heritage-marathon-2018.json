@@ -166,9 +166,7 @@
     "service": "Open-Meteo",
     "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9486771&longitude=107.0975562&start_date=2018-11-25&end_date=2018-11-25&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
-  "flags": [
-    "participants-conflict: sources state 9000, 2000 participants"
-  ],
+  "flags": [],
   "overrides": {
     "organizerId": {
       "value": "cong-ty-dha-viet-nam",
@@ -223,25 +221,6 @@
           "venue": "Quang Ninh Museum Library",
           "organizer": "Công ty DHA Việt Nam",
           "note": "Wayback snapshot of halongmarathon.com, 2018-08-07: 'NEXT RACE 25/11/2018' countdown, distances 21/10/5km (+42km per site-wide pattern), venue Quang Ninh Museum Library"
-        }
-      }
-    },
-    {
-      "site": "vov-gov-vn",
-      "role": "reference",
-      "url": "https://vov.gov.vn/hon-9000-nguoi-du-giai-marathon-tren-cung-duong-bao-bien-dep-nhat-viet-nam-dtnew-561699",
-      "lastCheckedAt": "2026-09-29T04:11:41.854Z",
-      "lastChangedAt": "2026-09-29T04:11:41.854Z",
-      "extracted": {
-        "facts": {
-          "name": "Halong Bay Heritage Marathon 2018",
-          "date": "2018-11-25",
-          "participants": {
-            "count": 9000,
-            "sourceUrl": "https://vov.gov.vn/hon-9000-nguoi-du-giai-marathon-tren-cung-duong-bao-bien-dep-nhat-viet-nam-dtnew-561699",
-            "quote": "Hơn 9.000 người dự giải Marathon trên cung đường bao biển đẹp nhất Việt Nam"
-          },
-          "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
     },
