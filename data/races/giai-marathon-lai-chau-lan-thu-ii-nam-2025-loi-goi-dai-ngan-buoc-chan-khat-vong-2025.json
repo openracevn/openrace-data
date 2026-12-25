@@ -11,11 +11,36 @@
   "seriesId": null,
   "organizerId": "vietrace365",
   "organizer": "VIETRACE365",
-  "edition": null,
-  "courses": [],
+  "edition": 2,
+  "courses": [
+    {
+      "label": "5.6km",
+      "meters": 5600,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Quảng trường Nhân dân tỉnh Lai Châu",
-    "city": null
+    "city": "Lai Châu"
   },
   "geo": {
     "lat": 22.3900903,
@@ -134,8 +159,65 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 1500,
+    "sourceUrl": "https://nhandan.vn/hon-1500-van-dong-vien-tham-gia-giai-marathon-lai-chau-2025-post926915.html",
+    "quote": "Giải lần này quy tụ hơn 1.500 vận động viên đến từ tất cả các địa phương trong cả nước và một số nước trên thế giới.",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Trương Văn Quân",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovephapluat.vn/the-thao-giai-tri/the-thao/marathon-lai-chau-2025-nhung-buoc-chan-khat-vong-giua-mien-dai-ngan-nang-gio-188832.html",
+      "quote": "Vận động viên Trương Văn Quân (tỉnh Thái Nguyên) về đích đầu tiên ở cự ly 42km nam."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Vũ Thị Ninh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovephapluat.vn/the-thao-giai-tri/the-thao/marathon-lai-chau-2025-nhung-buoc-chan-khat-vong-giua-mien-dai-ngan-nang-gio-188832.html",
+      "quote": "chiến thắng của Vũ Thị Ninh - vận động viên đến từ Công ty Điện lực Lai Châu, người đã xuất sắc giành ngôi vô địch cự ly 42km nữ"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Tòng Văn Hoàn",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovephapluat.vn/the-thao-giai-tri/the-thao/marathon-lai-chau-2025-nhung-buoc-chan-khat-vong-giua-mien-dai-ngan-nang-gio-188832.html",
+      "quote": "Vận động viên Tòng Văn Hoàn của tỉnh Lai Châu về đích đầu tiên ở cự ly 21km nam."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Linh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://laichau.gov.vn/tin-tuc-su-kien/hoat-dong-cua-lanh-dao-tinh/giai-marathon-lai-chau-lan-thu-ii-nam-2025-thu-hut-tren-2.000-dai-bieu-va-van-dong-vien-tham-gia.html",
+      "quote": "Vận động viên Nguyễn Thị Linh của tỉnh Lai Châu về đích đầu tiên ở cự ly 21 km nữ."
+    }
+  ],
+  "weather": {
+    "date": "2025-11-30",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 7.2,
+    "temperatureMaxC": 16.2,
+    "humidityAvgPercent": 61,
+    "rainMm": 0,
+    "windMaxKmh": 6.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=22.3900903&longitude=103.474361&start_date=2025-11-30&end_date=2025-11-30&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "participants-conflict: sources state 1500, 2000 participants"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -143,6 +225,60 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5.6km",
+          "meters": 5600,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "ActiUp seller's schedule picture (start times of 42, 21, 10, 5.6 km): https://pix.actiup.net/2025/09/25/1758794751321651/lt-lc.jpg",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường Nhân dân tỉnh Lai Châu",
+        "city": "Lai Châu"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-11-30",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 7.2,
+        "temperatureMaxC": 16.2,
+        "humidityAvgPercent": 61,
+        "rainMm": 0,
+        "windMaxKmh": 6.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=22.3900903&longitude=103.474361&start_date=2025-11-30&end_date=2025-11-30&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:52:33.493Z"
     }
   },
   "sources": [
@@ -173,9 +309,102 @@
           "name": "VIETRACE365"
         }
       }
+    },
+    {
+      "site": "nhandan-vn",
+      "role": "reference",
+      "url": "https://nhandan.vn/hon-1500-van-dong-vien-tham-gia-giai-marathon-lai-chau-2025-post926915.html",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI MARATHON LAI CHÂU LẦN THỨ II NĂM 2025 - LỜI GỌI ĐẠI NGÀN, BƯỚC CHÂN KHÁT VỌNG",
+          "date": "2025-11-30",
+          "participants": {
+            "count": 1500,
+            "quote": "Giải lần này quy tụ hơn 1.500 vận động viên đến từ tất cả các địa phương trong cả nước và một số nước trên thế giới."
+          },
+          "edition": 2,
+          "note": "post-race report"
+        }
+      }
+    },
+    {
+      "site": "danviet-vn",
+      "role": "reference",
+      "url": "https://danviet.vn/lai-chau-marathon-2025-ban-hoa-ca-cua-nang-gio-dai-ngan-va-nhung-buoc-chan-khat-vong-d1383037.html",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI MARATHON LAI CHÂU LẦN THỨ II NĂM 2025 - LỜI GỌI ĐẠI NGÀN, BƯỚC CHÂN KHÁT VỌNG",
+          "date": "2025-11-30",
+          "participants": {
+            "count": 2000,
+            "quote": "ý chí bền bỉ của gần 2.000 vận động viên"
+          },
+          "note": "post-race report (another runner count)"
+        }
+      }
+    },
+    {
+      "site": "baovephapluat-vn",
+      "role": "reference",
+      "url": "https://baovephapluat.vn/the-thao-giai-tri/the-thao/marathon-lai-chau-2025-nhung-buoc-chan-khat-vong-giua-mien-dai-ngan-nang-gio-188832.html",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI MARATHON LAI CHÂU LẦN THỨ II NĂM 2025 - LỜI GỌI ĐẠI NGÀN, BƯỚC CHÂN KHÁT VỌNG",
+          "date": "2025-11-30",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Trương Văn Quân",
+              "quote": "Vận động viên Trương Văn Quân (tỉnh Thái Nguyên) về đích đầu tiên ở cự ly 42km nam."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Vũ Thị Ninh",
+              "quote": "chiến thắng của Vũ Thị Ninh - vận động viên đến từ Công ty Điện lực Lai Châu, người đã xuất sắc giành ngôi vô địch cự ly 42km nữ"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Tòng Văn Hoàn",
+              "quote": "Vận động viên Tòng Văn Hoàn của tỉnh Lai Châu về đích đầu tiên ở cự ly 21km nam."
+            }
+          ],
+          "note": "post-race report: winners"
+        }
+      }
+    },
+    {
+      "site": "laichau-gov-vn",
+      "role": "reference",
+      "url": "https://laichau.gov.vn/tin-tuc-su-kien/hoat-dong-cua-lanh-dao-tinh/giai-marathon-lai-chau-lan-thu-ii-nam-2025-thu-hut-tren-2.000-dai-bieu-va-van-dong-vien-tham-gia.html",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI MARATHON LAI CHÂU LẦN THỨ II NĂM 2025 - LỜI GỌI ĐẠI NGÀN, BƯỚC CHÂN KHÁT VỌNG",
+          "date": "2025-11-30",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Linh",
+              "quote": "Vận động viên Nguyễn Thị Linh của tỉnh Lai Châu về đích đầu tiên ở cự ly 21 km nữ."
+            }
+          ],
+          "note": "province portal report: 21km women's winner"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:50:16.534Z"
+  "updatedAt": "2026-12-25T08:52:33.493Z"
 }

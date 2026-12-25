@@ -12,10 +12,17 @@
   "organizerId": "setiabecamex",
   "organizer": "SetiaBecamex",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Phố đi bộ - ẩm thực EcoLakes Walk, EcoLakes Mỹ Phước, Khu phố 6, Phường Thới Hòa, Thành phố Hồ Chí Minh",
-    "city": null
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
     "lat": 11.0967709,
@@ -135,6 +142,68 @@
     }
   ],
   "participants": null,
+  "prizes": [
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg"
+    }
+  ],
+  "weather": {
+    "date": "2025-10-05",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.3,
+    "temperatureMaxC": 28.6,
+    "humidityAvgPercent": 90,
+    "rainMm": 0,
+    "windMaxKmh": 10.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0967709&longitude=106.6501512&start_date=2025-10-05&end_date=2025-10-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +212,96 @@
       ],
       "reason": "inferred from race name/price-tier text (run); no source states an explicit type",
       "at": "2026-09-26T13:13:32.746Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Seller's pictures on the ActiUp page: schedule https://pix.actiup.net/2025/07/05/1751700569757644/agenda-color25.jpg states 'đường chạy 5km' (route map https://pix.actiup.net/2025/07/05/1751700551541623/maps-color25.jpg says 5.2km); prize table https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg.",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "prizes": {
+      "value": [
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 1,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 1,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg"
+        }
+      ],
+      "reason": "Seller's pictures on the ActiUp page: schedule https://pix.actiup.net/2025/07/05/1751700569757644/agenda-color25.jpg states 'đường chạy 5km' (route map https://pix.actiup.net/2025/07/05/1751700551541623/maps-color25.jpg says 5.2km); prize table https://pix.actiup.net/2025/07/03/1751519125468265/PRIZE-ecolakes.jpg.",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Phố đi bộ - ẩm thực EcoLakes Walk, EcoLakes Mỹ Phước, Khu phố 6, Phường Thới Hòa, Thành phố Hồ Chí Minh",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-10-05",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.3,
+        "temperatureMaxC": 28.6,
+        "humidityAvgPercent": 90,
+        "rainMm": 0,
+        "windMaxKmh": 10.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0967709&longitude=106.6501512&start_date=2025-10-05&end_date=2025-10-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:52:33.493Z"
     }
   },
   "sources": [
@@ -177,5 +336,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:50:16.534Z"
+  "updatedAt": "2026-12-25T08:52:33.493Z"
 }

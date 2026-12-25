@@ -15,7 +15,7 @@
   "courses": [],
   "location": {
     "venue": "Trước Quảng Trường Beso – Thiso Mall Sala, Nguyễn Cơ Thạch, Thủ Đức",
-    "city": null
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.7720643,
@@ -141,6 +141,18 @@
   ],
   "links": [],
   "participants": null,
+  "weather": {
+    "date": "2025-08-16",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.1,
+    "temperatureMaxC": 27.2,
+    "humidityAvgPercent": 90,
+    "rainMm": 1.1,
+    "windMaxKmh": 11.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7720643&longitude=106.7217734&start_date=2025-08-16&end_date=2025-08-16&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -149,6 +161,30 @@
       ],
       "reason": "inferred from race name/price-tier text (run); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Trước Quảng Trường Beso – Thiso Mall Sala, Nguyễn Cơ Thạch, Thủ Đức",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-08-16",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.1,
+        "temperatureMaxC": 27.2,
+        "humidityAvgPercent": 90,
+        "rainMm": 1.1,
+        "windMaxKmh": 11.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7720643&longitude=106.7217734&start_date=2025-08-16&end_date=2025-08-16&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:52:33.493Z"
     }
   },
   "sources": [
@@ -201,5 +237,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:50:16.534Z"
+  "updatedAt": "2026-12-25T08:52:33.493Z"
 }

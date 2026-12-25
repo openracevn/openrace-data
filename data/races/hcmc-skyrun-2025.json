@@ -7,106 +7,111 @@
   ],
   "date": "2025-10-26",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "sporting-republic",
   "organizer": "Skyrun Sports / Sporting Republic",
   "coOrganizerIds": [
     "skyrun-sports"
   ],
-  "edition": null,
+  "edition": 7,
   "courses": [],
   "location": {
-    "venue": "TP. Hồ Chí Minh, Việt Nam",
-    "city": null
+    "venue": "Tòa nhà Bitexco Financial Tower",
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
-    "lat": 10.7737261,
-    "lng": 106.7166008,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 10.7718634,
+    "lng": 106.7044633,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "79",
-      "ward": null
+      "ward": "26740"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "79",
+      "district": "760",
+      "ward": "26740"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1.6,
+        "minutes": 3,
+        "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1144,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1495.2,
+        "minutes": 1137,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 610.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 861.9,
+        "minutes": 654,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 315.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 409.1,
+        "minutes": 312,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 228.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 297,
+        "minutes": 227,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 130.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 170.9,
+        "minutes": 137,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1119.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1522.4,
+        "minutes": 1167,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 639.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 945.2,
+        "minutes": 730,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 62.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 96.5,
+        "minutes": 91,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 430.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 597.3,
+        "minutes": 480,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 254.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 358,
+        "minutes": 266,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1321.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1833.3,
+        "minutes": 1372,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1132.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1579,
+        "minutes": 1199,
+        "method": "road",
         "near": false
       }
     }
@@ -114,6 +119,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -158,6 +168,19 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Skyrun Sports / Sporting Republic\" packed several bodies into one entity; primary organizer sporting-republic, co-organizers skyrun-sports",
       "at": "2026-09-28T12:41:20.745Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Tòa nhà Bitexco Financial Tower",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "venue from https://thanhnien.vn/runner-khiem-thi-chinh-phuc-toa-nha-51-tang-185251106224130555.htm ; '7th edition' on the finisher medal in the seller's race-kit picture https://pix.actiup.net/2025/09/25/1758770241680133/racekit-hcmcskyrun.jpg",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "edition": {
+      "value": 7,
+      "reason": "venue from https://thanhnien.vn/runner-khiem-thi-chinh-phuc-toa-nha-51-tang-185251106224130555.htm ; '7th edition' on the finisher medal in the seller's race-kit picture https://pix.actiup.net/2025/09/25/1758770241680133/racekit-hcmcskyrun.jpg",
+      "at": "2026-12-25T08:52:33.493Z"
     }
   },
   "sources": [
@@ -196,9 +219,23 @@
           "name": "Skyrun Sports / Sporting Republic"
         }
       }
+    },
+    {
+      "site": "thanhnien-vn",
+      "role": "reference",
+      "url": "https://thanhnien.vn/runner-khiem-thi-chinh-phuc-toa-nha-51-tang-185251106224130555.htm",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "HCMC SKYRUN 2025",
+          "date": "2025-10-26",
+          "note": "newspaper report after the race: stair race up the Bitexco tower, 51 floors, 1,055 steps"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.745Z"
+  "updatedAt": "2026-12-25T08:52:33.493Z"
 }

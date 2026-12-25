@@ -3,7 +3,9 @@
   "slug": "viet-nam-tri-factor-hcmc-triathlon-championship-2025",
   "name": "VIET NAM TRI FACTOR CHAMPIONSHIP x HO CHI MINH CITY CHAMPIONSHIP NĂM 2025",
   "types": [
-    "triathlon"
+    "triathlon",
+    "duathlon",
+    "aquathlon"
   ],
   "date": "2025-08-15",
   "endDate": "2025-08-17",
@@ -12,15 +14,40 @@
   "organizerId": "cong-ty-tnhh-dau-tu-thuong-mai-dich-vu-unique",
   "organizer": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "Sprint",
+      "meters": null,
+      "type": "triathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "Sprint",
+      "meters": null,
+      "type": "duathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "Sprint",
+      "meters": null,
+      "type": "aquathlon",
+      "elevationGain": null
+    },
+    {
+      "label": "Kids",
+      "meters": null,
+      "type": "triathlon",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Cần Giờ - TP HCM",
-    "city": null
+    "venue": "Đồn biên phòng Cần Thạnh, xã Cần Giờ",
+    "city": "Thành phố Hồ Chí Minh"
   },
   "geo": {
-    "lat": 10.3941245,
-    "lng": 106.9325441,
-    "source": "nominatim",
+    "lat": 10.4158929,
+    "lng": 106.9638351,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "79",
@@ -34,80 +61,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 56.3,
-        "minutes": 77,
+        "km": 61.3,
+        "minutes": 82,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1549.4,
-        "minutes": 1209,
+        "km": 1554.3,
+        "minutes": 1216,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 916.1,
-        "minutes": 724,
+        "km": 921.1,
+        "minutes": 733,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 460,
-        "minutes": 364,
+        "km": 460.6,
+        "minutes": 383,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 343.6,
-        "minutes": 293,
+        "km": 348.6,
+        "minutes": 298,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 212.3,
-        "minutes": 196,
+        "km": 217.3,
+        "minutes": 203,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1583.5,
-        "minutes": 1234,
+        "km": 1581.5,
+        "minutes": 1246,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 998.8,
-        "minutes": 799,
+        "km": 1004.3,
+        "minutes": 809,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 135.4,
-        "minutes": 152,
+        "km": 140.4,
+        "minutes": 158,
         "method": "road",
         "near": true
       },
       "quy-nhon": {
-        "km": 665.9,
-        "minutes": 527,
+        "km": 648.9,
+        "minutes": 551,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 412.1,
-        "minutes": 336,
+        "km": 417.1,
+        "minutes": 345,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1857,
-        "minutes": 1442,
+        "km": 1892.4,
+        "minutes": 1451,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1633.2,
-        "minutes": 1266,
+        "km": 1638.2,
+        "minutes": 1278,
         "method": "road",
         "near": false
       }
@@ -116,6 +143,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -130,14 +162,82 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2025-08-15",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 24.1,
+    "temperatureMaxC": 28.6,
+    "humidityAvgPercent": 91,
+    "rainMm": 12.8,
+    "windMaxKmh": 15.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4158929&longitude=106.9638351&start_date=2025-08-15&end_date=2025-08-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
       "value": [
-        "triathlon"
+        "triathlon",
+        "duathlon",
+        "aquathlon"
       ],
-      "reason": "inferred: source URL and slug say 'triathlon-championship' (Tri Factor series); no source states an explicit type",
-      "at": "2026-09-26T13:30:54.869Z"
+      "reason": "Seller's picture on the ActiUp page, official event schedule https://pix.actiup.net/2025/08/06/1754466534413331/LICH-TF@4x-100.jpg: TF Enduro, Triathlon Sprint, Duathlon Sprint, Aquathlon Sprint, TF Freshmen, TF Kids; swim start (T1) at Cần Thạnh border guard station.",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "Sprint",
+          "meters": null,
+          "type": "triathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "Sprint",
+          "meters": null,
+          "type": "duathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "Sprint",
+          "meters": null,
+          "type": "aquathlon",
+          "elevationGain": null
+        },
+        {
+          "label": "Kids",
+          "meters": null,
+          "type": "triathlon",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Seller's picture on the ActiUp page, official event schedule https://pix.actiup.net/2025/08/06/1754466534413331/LICH-TF@4x-100.jpg: TF Enduro, Triathlon Sprint, Duathlon Sprint, Aquathlon Sprint, TF Freshmen, TF Kids; swim start (T1) at Cần Thạnh border guard station.",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đồn biên phòng Cần Thạnh, xã Cần Giờ",
+        "city": "Thành phố Hồ Chí Minh"
+      },
+      "reason": "Seller's picture on the ActiUp page, official event schedule https://pix.actiup.net/2025/08/06/1754466534413331/LICH-TF@4x-100.jpg: TF Enduro, Triathlon Sprint, Duathlon Sprint, Aquathlon Sprint, TF Freshmen, TF Kids; swim start (T1) at Cần Thạnh border guard station.",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-08-15",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 24.1,
+        "temperatureMaxC": 28.6,
+        "humidityAvgPercent": 91,
+        "rainMm": 12.8,
+        "windMaxKmh": 15.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4158929&longitude=106.9638351&start_date=2025-08-15&end_date=2025-08-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T08:52:33.493Z"
     }
   },
   "sources": [
@@ -173,5 +273,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:36:37.343Z"
+  "updatedAt": "2026-12-25T08:52:33.493Z"
 }

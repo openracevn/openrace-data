@@ -12,10 +12,35 @@
   "organizerId": "cong-ty-tnhh-belove-mountain",
   "organizer": "Công ty TNHH Belove Mountain",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": 800
+    },
+    {
+      "label": "25km",
+      "meters": 25000,
+      "type": "trail_run",
+      "elevationGain": 1500
+    },
+    {
+      "label": "55km",
+      "meters": 55000,
+      "type": "trail_run",
+      "elevationGain": 4000
+    },
+    {
+      "label": "100km",
+      "meters": 100000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Thị Trấn Tà Xùa, Tỉnh Sơn La",
-    "city": null
+    "city": "Sơn La"
   },
   "geo": {
     "lat": 21.3270227,
@@ -134,7 +159,76 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 1000,
+    "sourceUrl": "https://en.baosonla.org.vn/the-thao/son-la-ultra-trail-2025-opens-aH19FXWDR.html",
+    "quote": "opened in Ta Xua commune on December 5 with the participation of nearly 1,000 domestic and international runners",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "100km",
+      "division": "men",
+      "name": "Vang A Tung",
+      "time": "17:41:45",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=135970",
+      "quote": "1 17:41:45 h Vang, A-Tung VIE 2003 M"
+    },
+    {
+      "distance": "100km",
+      "division": "women",
+      "name": "Alisa Matveeva",
+      "time": "21:11:41",
+      "nationality": "Russia",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=135970",
+      "quote": "21:11:41 h Matveeva, Alisa RUS 1991 F, rank F 1"
+    },
+    {
+      "distance": "55km",
+      "division": "men",
+      "name": "Sung A Su",
+      "time": "7:36:19",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=135971",
+      "quote": "1 7:36:19 h Sung, A-Su VIE 2002 M"
+    },
+    {
+      "distance": "55km",
+      "division": "women",
+      "name": "Nguyen Ngoc Anh",
+      "time": "9:50:16",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=135971",
+      "quote": "9:50:16 h Nguyen, Ngoc-Anh VIE F, rank F 1"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "100km",
+      "starters": null,
+      "finishers": 72,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=135971"
+    },
+    {
+      "distance": "55km",
+      "starters": null,
+      "finishers": 111,
+      "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=135971"
+    }
+  ],
+  "weather": {
+    "date": "2025-12-05",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 6.3,
+    "temperatureMaxC": 8.9,
+    "humidityAvgPercent": 96,
+    "rainMm": 3.5,
+    "windMaxKmh": 8.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.3270227&longitude=104.4930825&start_date=2025-12-05&end_date=2025-12-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +237,60 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "trail_run",
+          "elevationGain": 800
+        },
+        {
+          "label": "25km",
+          "meters": 25000,
+          "type": "trail_run",
+          "elevationGain": 1500
+        },
+        {
+          "label": "55km",
+          "meters": 55000,
+          "type": "trail_run",
+          "elevationGain": 4000
+        },
+        {
+          "label": "100km",
+          "meters": 100000,
+          "type": "trail_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "ActiUp seller's course pictures with elevation gain: https://pix.actiup.net/2025/06/25/1750825116633309/10KM-SON-LA.jpg https://pix.actiup.net/2025/06/25/1750825126201792/25KM-SON-LA.jpg https://pix.actiup.net/2025/06/25/1750825139017258/55KM-SON-LA.jpg ; 100km from https://en.baosonla.org.vn/the-thao/son-la-ultra-trail-2025-opens-aH19FXWDR.html",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Thị Trấn Tà Xùa, Tỉnh Sơn La",
+        "city": "Sơn La"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-12-05",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 6.3,
+        "temperatureMaxC": 8.9,
+        "humidityAvgPercent": 96,
+        "rainMm": 3.5,
+        "windMaxKmh": 8.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.3270227&longitude=104.4930825&start_date=2025-12-05&end_date=2025-12-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T08:52:33.493Z"
     }
   },
   "sources": [
@@ -174,9 +322,91 @@
           "name": "Công ty TNHH Belove Mountain"
         }
       }
+    },
+    {
+      "site": "en-baosonla-org-vn",
+      "role": "reference",
+      "url": "https://en.baosonla.org.vn/the-thao/son-la-ultra-trail-2025-opens-aH19FXWDR.html",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "SƠN LA ULTRA TRAIL 2025",
+          "date": "2025-12-05",
+          "participants": {
+            "count": 1000,
+            "quote": "opened in Ta Xua commune on December 5 with the participation of nearly 1,000 domestic and international runners"
+          },
+          "note": "provincial newspaper: the race opened"
+        }
+      }
+    },
+    {
+      "site": "statistik-d-u-v-org",
+      "role": "reference",
+      "url": "https://statistik.d-u-v.org/getresultevent.php",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "SƠN LA ULTRA TRAIL 2025",
+          "date": "2025-12-05",
+          "winners": [
+            {
+              "distance": "55km",
+              "division": "men",
+              "name": "Sung A Su",
+              "time": "7:36:19",
+              "nationality": "Vietnam",
+              "quote": "1 7:36:19 h Sung, A-Su VIE 2002 M",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=135971"
+            },
+            {
+              "distance": "55km",
+              "division": "women",
+              "name": "Nguyen Ngoc Anh",
+              "time": "9:50:16",
+              "nationality": "Vietnam",
+              "quote": "9:50:16 h Nguyen, Ngoc-Anh VIE F, rank F 1",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=135971"
+            },
+            {
+              "distance": "100km",
+              "division": "men",
+              "name": "Vang A Tung",
+              "time": "17:41:45",
+              "nationality": "Vietnam",
+              "quote": "1 17:41:45 h Vang, A-Tung VIE 2003 M",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=135970"
+            },
+            {
+              "distance": "100km",
+              "division": "women",
+              "name": "Alisa Matveeva",
+              "time": "21:11:41",
+              "nationality": "Russia",
+              "quote": "21:11:41 h Matveeva, Alisa RUS 1991 F, rank F 1",
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=135970"
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "55km",
+              "finishers": 111,
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=135971"
+            },
+            {
+              "distance": "100km",
+              "finishers": 72,
+              "sourceUrl": "https://statistik.d-u-v.org/getresultevent.php?event=135971"
+            }
+          ],
+          "note": "DUV ultramarathon statistics result lists (55km and 100km), 1st man and 1st woman"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:50:16.534Z"
+  "updatedAt": "2026-12-25T08:52:33.493Z"
 }

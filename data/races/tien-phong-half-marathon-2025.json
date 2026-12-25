@@ -11,7 +11,7 @@
   "seriesId": null,
   "organizerId": "bao-tien-phong",
   "organizer": "Báo Tiền Phong",
-  "edition": null,
+  "edition": 1,
   "courses": [
     {
       "label": "5km",
@@ -34,7 +34,7 @@
   ],
   "location": {
     "venue": "Khu đô thị Vạn Phúc, Quốc lộ 13, Phường Hiệp Bình, TP Hồ Chí Minh (Địa chỉ cũ: Quốc lộ 13, Phường Hiệp Bình Phước, Thành phố Thủ Đức, TP Hồ Chí Minh)",
-    "city": "TP Hồ Chí Minh"
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.8445703,
@@ -193,6 +193,91 @@
     "quote": "Gần 2.000 vận động viên cùng lan tỏa lối sống xanh",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Thành Đạt",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://bongdaplus.vn/the-thao/giai-tien-phong-half-marathon-nam-2025-vinh-danh-cac-vdv-xuat-sac-4887452512.html",
+      "quote": "Nam: Nguyễn Thành Đạt (nhất)"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lê Thị Hà",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://bongdaplus.vn/the-thao/giai-tien-phong-half-marathon-nam-2025-vinh-danh-cac-vdv-xuat-sac-4887452512.html",
+      "quote": "Nữ: Lê Thị Hà (nhất)"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lê Hữu Lộc",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://bongdaplus.vn/the-thao/giai-tien-phong-half-marathon-nam-2025-vinh-danh-cac-vdv-xuat-sac-4887452512.html",
+      "quote": "Nam: Lê Hữu Lộc (nhất)"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Thị Ngọc Lan",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://bongdaplus.vn/the-thao/giai-tien-phong-half-marathon-nam-2025-vinh-danh-cac-vdv-xuat-sac-4887452512.html",
+      "quote": "Nữ: Nguyễn Thị Ngọc Lan (nhất)"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Trương Nhật Linh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://bongdaplus.vn/the-thao/giai-tien-phong-half-marathon-nam-2025-vinh-danh-cac-vdv-xuat-sac-4887452512.html",
+      "quote": "Nam: Trương Nhật Linh (nhất)"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Lê Thị Kim Chi",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://bongdaplus.vn/the-thao/giai-tien-phong-half-marathon-nam-2025-vinh-danh-cac-vdv-xuat-sac-4887452512.html",
+      "quote": "Nữ: Lê Thị Kim Chi (nhất)"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://bongdaplus.vn/the-thao/giai-tien-phong-half-marathon-nam-2025-vinh-danh-cac-vdv-xuat-sac-4887452512.html"
+    },
+    {
+      "distance": "10km",
+      "minutes": 150,
+      "sourceUrl": "https://bongdaplus.vn/the-thao/giai-tien-phong-half-marathon-nam-2025-vinh-danh-cac-vdv-xuat-sac-4887452512.html"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://bongdaplus.vn/the-thao/giai-tien-phong-half-marathon-nam-2025-vinh-danh-cac-vdv-xuat-sac-4887452512.html"
+    }
+  ],
+  "weather": {
+    "date": "2025-12-14",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.6,
+    "temperatureMaxC": 29.1,
+    "humidityAvgPercent": 81,
+    "rainMm": 0,
+    "windMaxKmh": 6.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8445703&longitude=106.7066421&start_date=2025-12-14&end_date=2025-12-14&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -201,6 +286,30 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Khu đô thị Vạn Phúc, Quốc lộ 13, Phường Hiệp Bình, TP Hồ Chí Minh (Địa chỉ cũ: Quốc lộ 13, Phường Hiệp Bình Phước, Thành phố Thủ Đức, TP Hồ Chí Minh)",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-12-14",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.6,
+        "temperatureMaxC": 29.1,
+        "humidityAvgPercent": 81,
+        "rainMm": 0,
+        "windMaxKmh": 6.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8445703&longitude=106.7066421&start_date=2025-12-14&end_date=2025-12-14&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:52:33.493Z"
     }
   },
   "sources": [
@@ -328,9 +437,76 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "bongdaplus-vn",
+      "role": "reference",
+      "url": "https://bongdaplus.vn/the-thao/giai-tien-phong-half-marathon-nam-2025-vinh-danh-cac-vdv-xuat-sac-4887452512.html",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "Tiền Phong Half Marathon 2025",
+          "date": "2025-12-14",
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Trương Nhật Linh",
+              "quote": "Nam: Trương Nhật Linh (nhất)"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Lê Thị Kim Chi",
+              "quote": "Nữ: Lê Thị Kim Chi (nhất)"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lê Hữu Lộc",
+              "quote": "Nam: Lê Hữu Lộc (nhất)"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Thị Ngọc Lan",
+              "quote": "Nữ: Nguyễn Thị Ngọc Lan (nhất)"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Thành Đạt",
+              "quote": "Nam: Nguyễn Thành Đạt (nhất)"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lê Thị Hà",
+              "quote": "Nữ: Lê Thị Hà (nhất)"
+            }
+          ],
+          "cutoffs": [
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "10km",
+              "minutes": 150
+            },
+            {
+              "distance": "5km",
+              "minutes": 90
+            }
+          ],
+          "edition": 1,
+          "note": "post-race report: winners and time limits"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:50:16.534Z"
+  "updatedAt": "2026-12-25T08:52:33.493Z"
 }

@@ -12,10 +12,35 @@
   "organizerId": "cong-ty-zaha-vietnam",
   "organizer": "Công ty Zaha Vietnam",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "2.9km",
+      "meters": 2900,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "9.2km",
+      "meters": 9200,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Trung Tâm Triển Lãm Viêt Nam - Cổ Loa, Đông Anh, Hà Nội",
-    "city": null
+    "city": "Hà Nội"
   },
   "geo": {
     "lat": 21.0858196,
@@ -134,7 +159,102 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 21539,
+    "sourceUrl": "https://vietnamnews.vn/sports/1723882/runners-set-a-patriotic-record-at-my-vie-t-nam-marathon.html",
+    "quote": "With a huge number of 21,539 participants",
+    "confidence": "high"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Edwin Yebei Kiptoo",
+      "time": "2:41:04",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1723882/runners-set-a-patriotic-record-at-my-vie-t-nam-marathon.html",
+      "quote": "Edwin Yebei Kiptoo, who has triumphed in many different races in Việt Nam, topped the men's class with a time of 2hr 41.04min."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Jerop Abigael",
+      "time": "3:13:18",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1723882/runners-set-a-patriotic-record-at-my-vie-t-nam-marathon.html",
+      "quote": "The women's side saw Jerop Abigael win first place with a time of 3:13.18."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Glady Kiptoo",
+      "time": "1:13:22",
+      "nationality": "Kenya",
+      "sourceUrl": "https://vietnamnews.vn/sports/1723882/runners-set-a-patriotic-record-at-my-vie-t-nam-marathon.html",
+      "quote": "In the 21km class, Glady Kiptoo, also from Kenya, won the men's gold medal, clocking in at 1:13.22."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Doãn Thị Oanh",
+      "time": "1:24:17",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamnews.vn/sports/1723882/runners-set-a-patriotic-record-at-my-vie-t-nam-marathon.html",
+      "quote": "Vietnamese runner Doãn Thị Oanh took the women's title after running 1:24.17."
+    },
+    {
+      "distance": "9.2km",
+      "division": "men",
+      "name": "Lò Bảo Tâm",
+      "time": "0:34:11",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1723882/runners-set-a-patriotic-record-at-my-vie-t-nam-marathon.html",
+      "quote": "Lò Bảo Tâm (34.11min) and Nguyễn Thị Hà (38.29) were champions in the men's and women's 9.2km classes"
+    },
+    {
+      "distance": "9.2km",
+      "division": "women",
+      "name": "Nguyễn Thị Hà",
+      "time": "0:38:29",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1723882/runners-set-a-patriotic-record-at-my-vie-t-nam-marathon.html",
+      "quote": "Lò Bảo Tâm (34.11min) and Nguyễn Thị Hà (38.29) were champions in the men's and women's 9.2km classes"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 390,
+      "sourceUrl": "https://pix.actiup.net/2025/08/06/1754476156039977/raceday.jpg"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://pix.actiup.net/2025/08/06/1754476156039977/raceday.jpg"
+    },
+    {
+      "distance": "9.2km",
+      "minutes": 120,
+      "sourceUrl": "https://pix.actiup.net/2025/08/06/1754476156039977/raceday.jpg"
+    },
+    {
+      "distance": "2.9km",
+      "minutes": 90,
+      "sourceUrl": "https://pix.actiup.net/2025/08/06/1754476156039977/raceday.jpg"
+    }
+  ],
+  "weather": {
+    "date": "2025-08-24",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.3,
+    "temperatureMaxC": 31.4,
+    "humidityAvgPercent": 88,
+    "rainMm": 0.5,
+    "windMaxKmh": 11.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0858196&longitude=105.8622146&start_date=2025-08-24&end_date=2025-08-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +263,86 @@
       ],
       "reason": "inferred from race name/price-tier text (giải chạy); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "2.9km",
+          "meters": 2900,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "9.2km",
+          "meters": 9200,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Seller's picture on the ActiUp page, race-day schedule https://pix.actiup.net/2025/08/06/1754476156039977/raceday.jpg.",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "42km",
+          "minutes": 390,
+          "sourceUrl": "https://pix.actiup.net/2025/08/06/1754476156039977/raceday.jpg"
+        },
+        {
+          "distance": "21km",
+          "minutes": 210,
+          "sourceUrl": "https://pix.actiup.net/2025/08/06/1754476156039977/raceday.jpg"
+        },
+        {
+          "distance": "9.2km",
+          "minutes": 120,
+          "sourceUrl": "https://pix.actiup.net/2025/08/06/1754476156039977/raceday.jpg"
+        },
+        {
+          "distance": "2.9km",
+          "minutes": 90,
+          "sourceUrl": "https://pix.actiup.net/2025/08/06/1754476156039977/raceday.jpg"
+        }
+      ],
+      "reason": "Seller's picture on the ActiUp page, race-day schedule https://pix.actiup.net/2025/08/06/1754476156039977/raceday.jpg.",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Trung Tâm Triển Lãm Viêt Nam - Cổ Loa, Đông Anh, Hà Nội",
+        "city": "Hà Nội"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-08-24",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.3,
+        "temperatureMaxC": 31.4,
+        "humidityAvgPercent": 88,
+        "rainMm": 0.5,
+        "windMaxKmh": 11.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0858196&longitude=105.8622146&start_date=2025-08-24&end_date=2025-08-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:52:33.493Z"
     }
   },
   "sources": [
@@ -173,9 +373,91 @@
           "name": "Công ty Zaha Vietnam"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1723882/runners-set-a-patriotic-record-at-my-vie-t-nam-marathon.html",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "Việt Nam Tôi Đó (My Việt Nam) Marathon 2025",
+          "date": "2025-08-24",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Edwin Yebei Kiptoo",
+              "time": "2:41:04",
+              "quote": "Edwin Yebei Kiptoo, who has triumphed in many different races in Việt Nam, topped the men's class with a time of 2hr 41.04min."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Jerop Abigael",
+              "time": "3:13:18",
+              "quote": "The women's side saw Jerop Abigael win first place with a time of 3:13.18."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Glady Kiptoo",
+              "time": "1:13:22",
+              "quote": "In the 21km class, Glady Kiptoo, also from Kenya, won the men's gold medal, clocking in at 1:13.22.",
+              "nationality": "Kenya"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Doãn Thị Oanh",
+              "time": "1:24:17",
+              "quote": "Vietnamese runner Doãn Thị Oanh took the women's title after running 1:24.17.",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "9.2km",
+              "division": "men",
+              "name": "Lò Bảo Tâm",
+              "time": "0:34:11",
+              "quote": "Lò Bảo Tâm (34.11min) and Nguyễn Thị Hà (38.29) were champions in the men's and women's 9.2km classes"
+            },
+            {
+              "distance": "9.2km",
+              "division": "women",
+              "name": "Nguyễn Thị Hà",
+              "time": "0:38:29",
+              "quote": "Lò Bảo Tâm (34.11min) and Nguyễn Thị Hà (38.29) were champions in the men's and women's 9.2km classes"
+            }
+          ],
+          "participants": {
+            "count": 21539,
+            "quote": "With a huge number of 21,539 participants"
+          },
+          "note": "post-race report (Viet Nam News, 24/08/2025)"
+        }
+      }
+    },
+    {
+      "site": "baolaocai-vn",
+      "role": "reference",
+      "url": "https://baolaocai.vn/giai-chay-viet-nam-toi-do-2025-xac-lap-ky-luc-viet-nam-post880411.html",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "Việt Nam tôi đó - My Vietnam 2025",
+          "date": "2025-08-24",
+          "participants": {
+            "count": 21529,
+            "quote": "21.529 là số vận động viên chính thức đăng ký tham gia giải"
+          },
+          "note": "post-race report (Báo Lào Cai, 24/08/2025)"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:50:16.534Z"
+  "updatedAt": "2026-12-25T08:52:33.493Z"
 }

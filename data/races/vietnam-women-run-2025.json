@@ -7,15 +7,34 @@
   ],
   "date": "2025-10-18",
   "endDate": "2025-10-19",
-  "mainDate": null,
+  "mainDate": "2025-10-19",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-content-share-viet-nam",
   "organizer": "CÔNG TY TNHH CONTENT SHARE VIỆT NAM",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "The Global City - TP. Hồ Chí Minh",
-    "city": null
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.8032397,
@@ -134,7 +153,24 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://thanhnien.vn/dien-vien-lan-phuong-cung-vietnam-women-run-lan-toa-cam-hung-185251021213058902.htm",
+    "quote": "Giải có 3 cự ly 5 km, 10 km và 21 km tại The Global City quy tụ gần 2.000 người tham gia",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2025-10-19",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.9,
+    "temperatureMaxC": 30.1,
+    "humidityAvgPercent": 87,
+    "rainMm": 0,
+    "windMaxKmh": 7.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8032397&longitude=106.7748005&start_date=2025-10-19&end_date=2025-10-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -143,6 +179,59 @@
       ],
       "reason": "inferred from race name/price-tier text (run); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "distances from https://thanhnien.vn/dien-vien-lan-phuong-cung-vietnam-women-run-lan-toa-cam-hung-185251021213058902.htm ; run day 19/10 from the ActiUp seller's schedule picture https://pix.actiup.net/2025/06/16/1750041478569341/lich-trinh-du-kien_modul-6_b.png",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "mainDate": {
+      "value": "2025-10-19",
+      "reason": "distances from https://thanhnien.vn/dien-vien-lan-phuong-cung-vietnam-women-run-lan-toa-cam-hung-185251021213058902.htm ; run day 19/10 from the ActiUp seller's schedule picture https://pix.actiup.net/2025/06/16/1750041478569341/lich-trinh-du-kien_modul-6_b.png",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "location": {
+      "value": {
+        "venue": "The Global City - TP. Hồ Chí Minh",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-10-19",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.9,
+        "temperatureMaxC": 30.1,
+        "humidityAvgPercent": 87,
+        "rainMm": 0,
+        "windMaxKmh": 7.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8032397&longitude=106.7748005&start_date=2025-10-19&end_date=2025-10-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:52:33.493Z"
     }
   },
   "sources": [
@@ -174,9 +263,27 @@
           "name": "CÔNG TY TNHH CONTENT SHARE VIỆT NAM"
         }
       }
+    },
+    {
+      "site": "thanhnien-vn",
+      "role": "reference",
+      "url": "https://thanhnien.vn/dien-vien-lan-phuong-cung-vietnam-women-run-lan-toa-cam-hung-185251021213058902.htm",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "VietNam Women Run 2025",
+          "date": "2025-10-19",
+          "participants": {
+            "count": 2000,
+            "quote": "Giải có 3 cự ly 5 km, 10 km và 21 km tại The Global City quy tụ gần 2.000 người tham gia"
+          },
+          "note": "post-race report: on-site runners"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:50:16.534Z"
+  "updatedAt": "2026-12-25T08:52:33.493Z"
 }

@@ -7,103 +7,115 @@
   ],
   "date": "2025-10-10",
   "endDate": "2025-10-11",
+  "mainDate": "2025-10-11",
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "800m",
+      "meters": 800,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Đồng Tháp",
-    "city": null
+    "venue": "Quảng trường Văn Miếu, phường Cao Lãnh",
+    "city": "Đồng Tháp"
   },
   "geo": {
-    "lat": 10.425183,
-    "lng": 105.9271362,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 10.4643135,
+    "lng": 105.6354223,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "82",
-      "ward": null
+      "ward": "29869"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "87",
+      "district": "866",
+      "ward": "29869"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 92.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 143.8,
+        "minutes": 119,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1179.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1561.3,
+        "minutes": 1212,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 674.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 978.5,
+        "minutes": 747,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 409.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 552.9,
+        "minutes": 429,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 321.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 435,
+        "minutes": 339,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 46.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 84.1,
+        "minutes": 71,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1161.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1588.5,
+        "minutes": 1242,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 695.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1024.2,
+        "minutes": 814,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 126.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 230.1,
+        "minutes": 200,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 517,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 741.2,
+        "minutes": 597,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 339.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 474.5,
+        "minutes": 358,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1342.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1899.4,
+        "minutes": 1447,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1177,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1645.1,
+        "minutes": 1274,
+        "method": "road",
         "near": false
       }
     }
@@ -123,6 +135,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -130,6 +147,24 @@
     }
   ],
   "links": [],
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://baodautu.vn/khai-mac-giai-vpbank-dat-sen-hong-music-marathon-dong-thap-nam-2025-d410300.html",
+    "quote": "vào sáng ngày 11/10, tại Quảng trường Văn Miếu, hơn 2.000 runner “nhí” tham gia Giải chạy KUN Fun Run Đồng Tháp 2025",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2025-10-11",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24,
+    "temperatureMaxC": 29.9,
+    "humidityAvgPercent": 86,
+    "rainMm": 0.1,
+    "windMaxKmh": 5.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4643135&longitude=105.6354223&start_date=2025-10-11&end_date=2025-10-11&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -138,6 +173,47 @@
       ],
       "reason": "inferred from race name/price-tier text (fun run); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "800m",
+          "meters": 800,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "newspaper report: https://baodautu.vn/khai-mac-giai-vpbank-dat-sen-hong-music-marathon-dong-thap-nam-2025-d410300.html",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường Văn Miếu, phường Cao Lãnh",
+        "city": "Đồng Tháp"
+      },
+      "reason": "newspaper report: https://baodautu.vn/khai-mac-giai-vpbank-dat-sen-hong-music-marathon-dong-thap-nam-2025-d410300.html",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "mainDate": {
+      "value": "2025-10-11",
+      "reason": "newspaper report: https://baodautu.vn/khai-mac-giai-vpbank-dat-sen-hong-music-marathon-dong-thap-nam-2025-d410300.html",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-10-11",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24,
+        "temperatureMaxC": 29.9,
+        "humidityAvgPercent": 86,
+        "rainMm": 0.1,
+        "windMaxKmh": 5.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4643135&longitude=105.6354223&start_date=2025-10-11&end_date=2025-10-11&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:52:33.493Z"
     }
   },
   "sources": [
@@ -187,9 +263,27 @@
         },
         "readBy": "agent"
       }
+    },
+    {
+      "site": "baodautu-vn",
+      "role": "reference",
+      "url": "https://baodautu.vn/khai-mac-giai-vpbank-dat-sen-hong-music-marathon-dong-thap-nam-2025-d410300.html",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "KUN FUN RUN ĐỒNG THÁP 2025",
+          "date": "2025-10-11",
+          "participants": {
+            "count": 2000,
+            "quote": "vào sáng ngày 11/10, tại Quảng trường Văn Miếu, hơn 2.000 runner “nhí” tham gia Giải chạy KUN Fun Run Đồng Tháp 2025"
+          },
+          "note": "post-race report"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-27T02:15:30.856Z"
+  "updatedAt": "2026-12-25T08:52:33.493Z"
 }

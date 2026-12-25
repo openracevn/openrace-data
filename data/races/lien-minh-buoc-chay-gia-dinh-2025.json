@@ -7,103 +7,121 @@
   ],
   "date": "2025-11-09",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "yeah1",
   "organizer": "YeaH1",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "7km",
+      "meters": 7000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "TP. Hồ Chí Minh, Việt Nam",
-    "city": null
+    "venue": "Khu đô thị Thủ Thiêm, đường Trần Bạch Đằng",
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
-    "lat": 10.7737261,
-    "lng": 106.7166008,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 10.7809246,
+    "lng": 106.7184601,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "79",
-      "ward": null
+      "ward": "27094"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "79",
+      "district": "769",
+      "ward": "27118"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 4.3,
+        "minutes": 7,
+        "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1144,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1494.8,
+        "minutes": 1137,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 610.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 861.5,
+        "minutes": 654,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 315.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 407.8,
+        "minutes": 310,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 228.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 295.8,
+        "minutes": 225,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 130.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 173.2,
+        "minutes": 140,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1119.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1522,
+        "minutes": 1167,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 639.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 944.8,
+        "minutes": 730,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 62.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 95.3,
+        "minutes": 89,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 430.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 596.1,
+        "minutes": 478,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 254.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 357.6,
+        "minutes": 266,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1321.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1832.9,
+        "minutes": 1372,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1132.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1578.6,
+        "minutes": 1199,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +129,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -118,6 +141,24 @@
     }
   ],
   "links": [],
+  "participants": {
+    "count": 6000,
+    "sourceUrl": "https://yeah1.com/su-kien/6000-chan-chay-bung-no-cam-xuc-tren-duong-chay-ngat-huong-72h-tai-lien-minh-buoc-chay-gia-dinh-a59-d127137",
+    "quote": "thu hút 6000 chân chạy ở mọi lứa tuổi",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2025-11-09",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.4,
+    "temperatureMaxC": 29.9,
+    "humidityAvgPercent": 87,
+    "rainMm": 0.3,
+    "windMaxKmh": 4.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7809246&longitude=106.7184601&start_date=2025-11-09&end_date=2025-11-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -126,6 +167,48 @@
       ],
       "reason": "inferred from race name/price-tier text (chạy); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "7km",
+          "meters": 7000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "organizer's post-race report: https://yeah1.com/su-kien/6000-chan-chay-bung-no-cam-xuc-tren-duong-chay-ngat-huong-72h-tai-lien-minh-buoc-chay-gia-dinh-a59-d127137",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Khu đô thị Thủ Thiêm, đường Trần Bạch Đằng",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "organizer's post-race report: https://yeah1.com/su-kien/6000-chan-chay-bung-no-cam-xuc-tren-duong-chay-ngat-huong-72h-tai-lien-minh-buoc-chay-gia-dinh-a59-d127137",
+      "at": "2026-12-25T08:52:33.493Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-11-09",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.4,
+        "temperatureMaxC": 29.9,
+        "humidityAvgPercent": 87,
+        "rainMm": 0.3,
+        "windMaxKmh": 4.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7809246&longitude=106.7184601&start_date=2025-11-09&end_date=2025-11-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:52:33.493Z"
     }
   },
   "sources": [
@@ -151,9 +234,27 @@
           "name": "YeaH1"
         }
       }
+    },
+    {
+      "site": "yeah1-com",
+      "role": "reference",
+      "url": "https://yeah1.com/su-kien/6000-chan-chay-bung-no-cam-xuc-tren-duong-chay-ngat-huong-72h-tai-lien-minh-buoc-chay-gia-dinh-a59-d127137",
+      "lastCheckedAt": "2026-12-25T08:52:33.493Z",
+      "lastChangedAt": "2026-12-25T08:52:33.493Z",
+      "extracted": {
+        "facts": {
+          "name": "Liên Minh Bước Chạy Gia Đình 2025",
+          "date": "2025-11-09",
+          "participants": {
+            "count": 6000,
+            "quote": "thu hút 6000 chân chạy ở mọi lứa tuổi"
+          },
+          "note": "organizer's post-race report"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:52:33.493Z"
 }
