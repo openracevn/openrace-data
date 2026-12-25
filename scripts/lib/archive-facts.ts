@@ -200,6 +200,14 @@ const RULES: { [K in ArchiveList]: { key: (e: ArchiveFacts[K][number]) => string
   },
 };
 
+/** Runners who shared a win: one page names them for the same race with the same time (or none). Empty when nobody did. */
+function jointWinners(stated: readonly ArchiveFacts["winners"][number][]): ArchiveFacts["winners"][number][] {
+  const first = stated[0]!;
+  const page = stated.filter((e) => e.sourceUrl === first.sourceUrl);
+  const people = page.filter((e, i) => !page.slice(0, i).some((x) => samePerson(x.name, e.name)));
+  return people.length > 1 && page.every((e) => e.time === first.time) ? people : [];
+}
+
 type Served = Pick<Race, ArchiveList>;
 
 /**
@@ -222,11 +230,20 @@ export function mergeArchive(sources: readonly { site: string; url: string; fact
     if (found.size === 0) return;
     const out: ArchiveFacts[K][number][] = [];
     for (const [key, stated] of found) {
-      let best = stated[0]!.entry;
-      for (const { entry } of stated.slice(1)) if (!rule.differ(best, entry) && rule.full(entry) > rule.full(best)) best = entry;
-      out.push(best);
-      // Every pair: a first source without a time agrees with two that disagree on it.
-      if (stated.some(({ entry: a }, i) => stated.slice(i + 1).some(({ entry: b }) => rule.differ(a, b)))) {
+      const joint = list === "winners" ? jointWinners(stated.map((x) => x.entry as ArchiveFacts["winners"][number])) : [];
+      const isJoint = (e: unknown) => (joint as unknown[]).includes(e);
+      const fullest = (first: ArchiveFacts[K][number]) => {
+        let best = first;
+        for (const { entry } of stated) if (!rule.differ(best, entry) && rule.full(entry) > rule.full(best)) best = entry;
+        return best;
+      };
+      if (joint.length > 0) out.push(...(joint as ArchiveFacts[K][number][]).map(fullest));
+      else out.push(fullest(stated[0]!.entry));
+      // Every pair: a first source without a time agrees with two that disagree on it. A page
+      // that names one of two joint winners doesn't disagree with the page that names both.
+      const agrees = (e: ArchiveFacts[K][number]) => isJoint(e) || (joint as ArchiveFacts[K][number][]).some((j) => !rule.differ(j, e));
+      const open = stated.filter(({ entry }) => !agrees(entry));
+      if (open.length > 0 && stated.some(({ entry: a }, i) => stated.slice(i + 1).some(({ entry: b }) => rule.differ(a, b)))) {
         flags.push(`${list}-conflict: ${key}: ${stated.map(({ site, entry }) => `${site} ${rule.say(entry)}`).join("; ")}`);
       }
     }

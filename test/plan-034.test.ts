@@ -74,6 +74,19 @@ describe("past-edition facts (plan 034)", () => {
     assert.ok(!samePerson("Phạm Thị Hồng Lệ", "Hoàng Thị Ngọc Hoa"));
   });
 
+  it("keeps both runners of a shared win, and still flags two names with two times", () => {
+    const page = (second: Record<string, unknown>) => ({ site: "a", url: "https://a.example/r", facts: factsOf({ winners: [win(), win({ name: "Đỗ Trung Kiên", ...second })] }) });
+    const one = { site: "b", url: "https://b.example/r", facts: factsOf({ winners: [win({ name: "Đỗ Trung Kiên" })] }) };
+    const tie = mergeArchive([page({}), one]);
+    assert.equal(tie.fields.winners!.length, 2);
+    assert.deepEqual(tie.flags, []);
+    const split = mergeArchive([page({ time: "2:40:00" })]);
+    assert.equal(split.fields.winners!.length, 1);
+    assert.match(split.flags[0]!, /winners-conflict/);
+    const other = { site: "c", url: "https://c.example/r", facts: factsOf({ winners: [win({ name: "Lê Văn Tuấn" })] }) };
+    assert.match(mergeArchive([page({}), other]).flags[0]!, /winners-conflict/);
+  });
+
   it("flags a distance the race doesn't have, and refuses an impossible winning time", () => {
     const course = { label: "21km", meters: 21_097, type: null, elevationGain: null };
     const w = { distance: "42km", division: "men" as const, name: "A", time: "1:10:00", nationality: null, sourceUrl: "https://a.example" };
