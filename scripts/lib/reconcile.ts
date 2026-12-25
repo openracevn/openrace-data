@@ -1,8 +1,8 @@
-import { archiveFlags, mergeArchive } from "./archive-facts.ts";
+import { alignDistances, archiveFlags, mergeArchive } from "./archive-facts.ts";
 import { guessCityFromText } from "./geo.ts";
 import { canonicalSourceUrl } from "./slug.ts";
 import { vndRate } from "./fx.ts";
-import { normalizeExtraction, type SourceExtraction, type SourceFacts } from "./extraction.ts";
+import { normalizeDistance, normalizeExtraction, type SourceExtraction, type SourceFacts } from "./extraction.ts";
 import { MIN_PRICE, type CanonicalRace, type Link, type Overrides, type PriceTier, type Race, type RaceSource, type Registration, type SourceRole } from "./schema.ts";
 import { classifyLink, type SitesConfig } from "./sites.ts";
 
@@ -368,7 +368,7 @@ export function applyOverrides(fields: CanonicalRace, overrides: Overrides): Can
   // race overridden to one day has no main day (Hạ Long 2026, whose site still says
   // 20-22/11, was skipped as an invalid record). A mainDate override is kept as set.
   if (!overrides.mainDate && out.mainDate !== null && (out.endDate === null || out.mainDate < out.date || out.mainDate > out.endDate)) out.mainDate = null;
-  return out;
+  return alignDistances(out, normalizeDistance);
 }
 
 /**

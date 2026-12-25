@@ -1,3 +1,4 @@
+import { alignDistances } from "../scripts/lib/archive-facts.ts";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
@@ -126,6 +127,19 @@ describe("past-edition facts (plan 034)", () => {
     assert.equal(noWeather(at("venue"), "2026-12-25"), null);
     assert.match(noWeather(at("province"), "2026-12-25")!, /province/);
     assert.match(noWeather({ ...(at("venue") as object), date: "2026-12-22" } as never, "2026-12-25")!, /recent/);
+  });
+});
+
+describe("distances of past-race facts", () => {
+  const course = (label: string) => ({ label, meters: null, type: "aquathlon" as const, elevationGain: null });
+  const cut = (distance: string) => ({ distance, minutes: 105, sourceUrl: "https://a.example" });
+
+  it("take the name of the one course they fit", () => {
+    const at = (labels: string[]) => alignDistances({ courses: labels.map(course), cutoffs: [cut("5.8km")] }, normalizeDistance).cutoffs![0]!.distance;
+    assert.equal(at(["5.75km", "18km"]), "5.75km");
+    assert.equal(at(["5.8km", "5.75km"]), "5.8km");
+    assert.equal(at(["5.75km", "5.8 km"]), "5.8km");
+    assert.equal(at(["18km"]), "5.8km");
   });
 });
 

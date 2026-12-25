@@ -241,6 +241,26 @@ function order(e: { distance: string | null }): number {
   return e.distance === null ? Number.NEGATIVE_INFINITY : -(courseMeters(e.distance) ?? 0);
 }
 
+/**
+ * Entries named as the race names the course. Reading rounds a distance to one decimal
+ * ("5.75km" -> "5.8km"), while the race may list it in full. Only when one course fits.
+ */
+export function alignDistances<R extends Partial<Pick<Race, "courses" | ArchiveList>>>(race: R, normalize: Normalize): R {
+  const labels = (race.courses ?? []).map((c) => c.label);
+  const known = new Set(labels.map((l) => l.toLowerCase()));
+  const named = (distance: string): string => {
+    if (known.has(distance.toLowerCase())) return distance;
+    const fits = labels.filter((l) => normalize(l) === distance);
+    return fits.length === 1 ? fits[0]! : distance;
+  };
+  const out = { ...race };
+  for (const list of ARCHIVE_LISTS) {
+    const entries = race[list] as { distance: string | null }[] | undefined;
+    if (entries) Object.assign(out, { [list]: entries.map((e) => (e.distance === null ? e : { ...e, distance: named(e.distance) })) });
+  }
+  return out;
+}
+
 /** Entries for a distance the race doesn't list: a misread, or a course still missing. */
 export function archiveFlags(race: Partial<Pick<Race, "courses" | ArchiveList>>): string[] {
   const labels = new Set((race.courses ?? []).map((c) => c.label.toLowerCase()));

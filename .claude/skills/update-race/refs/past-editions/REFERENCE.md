@@ -36,7 +36,7 @@ They go in an `add` op's `fields`, on the page that states them (`attachTo` for 
 
 ## People
 
-Only winners and record holders are named. No other runner's name or time goes into a bundle, a quote, the logs that are committed, or a commit message. Nobody from a children's race, not even the winner. Choose or cut the quote so it names no one else.
+Only winners and record holders are named. No other runner's name or time goes into a bundle, a quote, the logs that are committed, or a commit message. Nobody from a children's race, not even the winner. Nobody a page shows to be under 18, even when they won an open race: leave that winner out and log it. Choose or cut the quote so it names no one else.
 
 ## Sources, in order
 
