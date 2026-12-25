@@ -20,36 +20,36 @@
       "label": "15km",
       "meters": 15000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 218
     },
     {
       "label": "25km",
       "meters": 25000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 523
     },
     {
       "label": "50km",
       "meters": 50000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 1490
     },
     {
       "label": "70km",
       "meters": 70000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 1800
     },
     {
       "label": "100km",
       "meters": 100000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 2715
     }
   ],
   "location": {
     "venue": "Xã Măng Đen, Tỉnh Quảng Ngãi",
-    "city": null
+    "city": "Quảng Ngãi"
   },
   "geo": {
     "lat": 14.6014606,
@@ -316,6 +316,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -329,7 +334,132 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 800,
+    "sourceUrl": "https://thethaovanhoa.vn/800-vdv-tranh-tai-o-mang-den-utra-trail-2026-20260118221218183.htm",
+    "quote": "thu hút sự tham gia của 800 VĐV",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "100km",
+      "division": "men",
+      "name": "Dau Tuan Kiet",
+      "time": "14:34:10",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/20332/races/55946"
+    },
+    {
+      "distance": "100km",
+      "division": "women",
+      "name": "Pham Ngoc Dan Chau",
+      "time": "20:36:32",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/20332/races/55946"
+    },
+    {
+      "distance": "70km",
+      "division": "men",
+      "name": "Trần Minh Tuyên",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/800-vdv-tranh-tai-o-mang-den-utra-trail-2026-20260118221218183.htm"
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "name": "Nguyen Thi Kim Anh",
+      "time": "10:35:41",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/20332/races/55944"
+    },
+    {
+      "distance": "50km",
+      "division": "men",
+      "name": "Dao Duy Thach",
+      "time": "6:37:00",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/20332/races/55942"
+    },
+    {
+      "distance": "50km",
+      "division": "women",
+      "name": "Phan Tuong Vy",
+      "time": "9:26:12",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/20332/races/55942"
+    },
+    {
+      "distance": "25km",
+      "division": "men",
+      "name": "Ho Duy Tri",
+      "time": "2:38:23",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/20332/races/55940"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "name": "Nguyen Thi Nhat Le",
+      "time": "2:41:19",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/20332/races/55940"
+    },
+    {
+      "distance": "15km",
+      "division": "men",
+      "name": "Văn Hoàng Bảo",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/800-vdv-tranh-tai-o-mang-den-utra-trail-2026-20260118221218183.htm"
+    },
+    {
+      "distance": "15km",
+      "division": "women",
+      "name": "Đoàn Ánh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thethaovanhoa.vn/800-vdv-tranh-tai-o-mang-den-utra-trail-2026-20260118221218183.htm"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "100km",
+      "starters": null,
+      "finishers": 29,
+      "sourceUrl": "https://utmb.world/utmb-index/events/20332/races/55946"
+    },
+    {
+      "distance": "70km",
+      "starters": null,
+      "finishers": 52,
+      "sourceUrl": "https://utmb.world/utmb-index/events/20332/races/55944"
+    },
+    {
+      "distance": "50km",
+      "starters": null,
+      "finishers": 109,
+      "sourceUrl": "https://utmb.world/utmb-index/events/20332/races/55942"
+    },
+    {
+      "distance": "25km",
+      "starters": null,
+      "finishers": 156,
+      "sourceUrl": "https://utmb.world/utmb-index/events/20332/races/55940"
+    }
+  ],
+  "weather": {
+    "date": "2026-01-16",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 10,
+    "temperatureMaxC": 23.8,
+    "humidityAvgPercent": 66,
+    "rainMm": 0,
+    "windMaxKmh": 8.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=14.6014606&longitude=108.2916225&start_date=2026-01-16&end_date=2026-01-16&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -355,6 +485,30 @@
       "value": 2,
       "reason": "Search results (irace.vn, dulichquangngai.vn) state 2026 is 'mùa 2' after the first season; irace 2027 page is 'mùa 3'",
       "at": "2026-09-29T05:00:21.337Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Xã Măng Đen, Tỉnh Quảng Ngãi",
+        "city": "Quảng Ngãi"
+      },
+      "reason": "city filled in: the venue text names Quảng Ngãi",
+      "at": "2026-12-25T08:11:17.134Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-01-16",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 10,
+        "temperatureMaxC": 23.8,
+        "humidityAvgPercent": 66,
+        "rainMm": 0,
+        "windMaxKmh": 8.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=14.6014606&longitude=108.2916225&start_date=2026-01-16&end_date=2026-01-16&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -584,9 +738,297 @@
           "note": "Tạp chí Du lịch TPHCM (2026-01-16): opening ceremony, nearly 800 athletes, 5 distances, organized by Hiệp hội Du lịch Măng Đen"
         }
       }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/events/20332",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Măng Đen Ultra Trail 2026",
+          "date": "2026-01-16",
+          "distances": [
+            "15km",
+            "25km",
+            "50km",
+            "70km",
+            "100km"
+          ],
+          "courses": [
+            {
+              "distance": "15km",
+              "type": "trail_run",
+              "elevationGain": 218
+            },
+            {
+              "distance": "25km",
+              "type": "trail_run",
+              "elevationGain": 523
+            },
+            {
+              "distance": "50km",
+              "type": "trail_run",
+              "elevationGain": 1490
+            },
+            {
+              "distance": "70km",
+              "type": "trail_run",
+              "elevationGain": 1800
+            },
+            {
+              "distance": "100km",
+              "type": "trail_run",
+              "elevationGain": 2715
+            }
+          ],
+          "note": "UTMB Index event page 2026: elevation gain per course"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/events/20332/races/55940",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Măng Đen Ultra Trail 2026",
+          "date": "2026-01-16",
+          "distances": [
+            "25km"
+          ],
+          "courses": [
+            {
+              "distance": "25km",
+              "type": "trail_run",
+              "elevationGain": 523
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "25km",
+              "finishers": 156
+            }
+          ],
+          "winners": [
+            {
+              "distance": "25km",
+              "division": "men",
+              "name": "Ho Duy Tri",
+              "time": "02:38:23"
+            },
+            {
+              "distance": "25km",
+              "division": "women",
+              "name": "Nguyen Thi Nhat Le",
+              "time": "02:41:19"
+            }
+          ],
+          "note": "UTMB Index race page, 25km"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/events/20332/races/55942",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Măng Đen Ultra Trail 2026",
+          "date": "2026-01-16",
+          "distances": [
+            "50km"
+          ],
+          "courses": [
+            {
+              "distance": "50km",
+              "type": "trail_run",
+              "elevationGain": 1490
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "50km",
+              "finishers": 109
+            }
+          ],
+          "winners": [
+            {
+              "distance": "50km",
+              "division": "men",
+              "name": "Dao Duy Thach",
+              "time": "06:37:00"
+            },
+            {
+              "distance": "50km",
+              "division": "women",
+              "name": "Phan Tuong Vy",
+              "time": "09:26:12"
+            }
+          ],
+          "note": "UTMB Index race page, 50km"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/events/20332/races/55944",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Măng Đen Ultra Trail 2026",
+          "date": "2026-01-16",
+          "distances": [
+            "70km"
+          ],
+          "courses": [
+            {
+              "distance": "70km",
+              "type": "trail_run",
+              "elevationGain": 1800
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "70km",
+              "finishers": 52
+            }
+          ],
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Nguyen Thi Kim Anh",
+              "time": "10:35:41"
+            }
+          ],
+          "note": "UTMB Index race page, 70km"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/events/20332/races/55946",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Măng Đen Ultra Trail 2026",
+          "date": "2026-01-16",
+          "distances": [
+            "100km"
+          ],
+          "courses": [
+            {
+              "distance": "100km",
+              "type": "trail_run",
+              "elevationGain": 2715
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "100km",
+              "finishers": 29
+            }
+          ],
+          "winners": [
+            {
+              "distance": "100km",
+              "division": "men",
+              "name": "Dau Tuan Kiet",
+              "time": "14:34:10"
+            },
+            {
+              "distance": "100km",
+              "division": "women",
+              "name": "Pham Ngoc Dan Chau",
+              "time": "20:36:32"
+            }
+          ],
+          "note": "UTMB Index race page, 100km"
+        }
+      }
+    },
+    {
+      "site": "thethaovanhoa-vn",
+      "role": "reference",
+      "url": "https://thethaovanhoa.vn/800-vdv-tranh-tai-o-mang-den-utra-trail-2026-20260118221218183.htm",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Măng Đen Ultra Trail 2026",
+          "date": "2026-01-16",
+          "participants": {
+            "count": 800,
+            "quote": "thu hút sự tham gia của 800 VĐV"
+          },
+          "winners": [
+            {
+              "distance": "100km",
+              "division": "men",
+              "name": "Đậu Tuấn Kiệt"
+            },
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Trần Minh Tuyên"
+            },
+            {
+              "distance": "50km",
+              "division": "men",
+              "name": "Đào Duy Thạch"
+            },
+            {
+              "distance": "25km",
+              "division": "men",
+              "name": "Hồ Duy Trí"
+            },
+            {
+              "distance": "15km",
+              "division": "men",
+              "name": "Văn Hoàng Bảo"
+            },
+            {
+              "distance": "100km",
+              "division": "women",
+              "name": "Phạm Ngọc Đan Châu"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Nguyễn Thị Kim Anh"
+            },
+            {
+              "distance": "50km",
+              "division": "women",
+              "name": "Phan Thị Tường Vy"
+            },
+            {
+              "distance": "25km",
+              "division": "women",
+              "name": "Nguyễn Thị Nhật Lệ"
+            },
+            {
+              "distance": "15km",
+              "division": "women",
+              "name": "Đoàn Ánh"
+            }
+          ],
+          "note": "Thể thao & Văn hóa post-race recap: athletes and winners"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-29T06:28:53.208Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

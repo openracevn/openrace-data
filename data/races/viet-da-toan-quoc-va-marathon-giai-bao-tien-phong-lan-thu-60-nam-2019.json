@@ -12,7 +12,32 @@
   "organizerId": "bao-tien-phong",
   "organizer": null,
   "edition": 60,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Thành phố Vũng Tàu",
     "city": "Bà Rịa - Vũng Tàu"
@@ -116,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -123,6 +153,74 @@
     "sourceUrl": "https://dantri.com.vn/the-thao/giai-chay-viet-da-tien-phong-lan-thu-60-2019-nhieu-net-doi-moi-hap-dan-20190314144455069.htm",
     "quote": "sự tham gia đăng ký thi đấu của gần 2000 VĐV",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Bùi Thế Anh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/anh-wins-fifth-tien-phong-marathon-title-E220626.html",
+      "quote": "Bui The Anh won the Tiền Phong (Vanguard) Newspaper Marathon yesterday in the city of Vung Tau."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/anh-wins-fifth-tien-phong-marathon-title-E220626.html",
+      "quote": "Pham Thi Hong Le of Binh Dinh topped the women’s race."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Văn Lai",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/anh-wins-fifth-tien-phong-marathon-title-E220626.html",
+      "quote": "In the 21km professional men’s race, national team member Nguyen Van Lai of the Military took the win."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Huệ",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/anh-wins-fifth-tien-phong-marathon-title-E220626.html",
+      "quote": "The women’s title went to Pham Thi Hue of Quang Ninh, also a national team runner."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Đỗ Quốc Luật",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/anh-wins-fifth-tien-phong-marathon-title-E220626.html",
+      "quote": "In the 10km professional men’s event, Do Quoc Luat of the Military secured his fifth title in a row."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/en/anh-wins-fifth-tien-phong-marathon-title-E220626.html",
+      "quote": "Nguyen Thi Oanh from Bac Giang won the 5km for professional women."
+    }
+  ],
+  "weather": {
+    "date": "2019-03-24",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26.3,
+    "temperatureMaxC": 30.5,
+    "humidityAvgPercent": 77,
+    "rainMm": 0.3,
+    "windMaxKmh": 24.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4021918&longitude=107.1385198&start_date=2019-03-24&end_date=2019-03-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -248,6 +346,22 @@
       },
       "reason": "dantri.com.vn 20190314144455069: 'diễn ra sáng Chủ nhật 24/3/2019 tại thành phố Vũng Tàu, tỉnh Bà Rịa Vũng Tàu'; Wayback tienphongmarathon.com 20190124 agrees. Point = stored point of vung-tau-discovery-night-run-2024 (venue 'Thành Phố Vũng Tàu').",
       "at": "2026-12-07T05:02:39.478Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2019-03-24",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26.3,
+        "temperatureMaxC": 30.5,
+        "humidityAvgPercent": 77,
+        "rainMm": 0.3,
+        "windMaxKmh": 24.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4021918&longitude=107.1385198&start_date=2019-03-24&end_date=2019-03-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -269,9 +383,67 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "vietnamnet-vn",
+      "role": "reference",
+      "url": "https://vietnamnet.vn/en/anh-wins-fifth-tien-phong-marathon-title-E220626.html",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Tiền Phong Marathon 2019",
+          "date": "2019-03-24",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Bùi Thế Anh",
+              "quote": "Bui The Anh won the Tiền Phong (Vanguard) Newspaper Marathon yesterday in the city of Vung Tau."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "quote": "Pham Thi Hong Le of Binh Dinh topped the women’s race."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Văn Lai",
+              "quote": "In the 21km professional men’s race, national team member Nguyen Van Lai of the Military took the win."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Huệ",
+              "quote": "The women’s title went to Pham Thi Hue of Quang Ninh, also a national team runner."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Đỗ Quốc Luật",
+              "quote": "In the 10km professional men’s event, Do Quoc Luat of the Military secured his fifth title in a row."
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "quote": "Nguyen Thi Oanh from Bac Giang won the 5km for professional women."
+            }
+          ],
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "note": "post-race recap: distances 5, 10, 21, 42.195km and winners"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-29T04:52:15.910Z",
-  "updatedAt": "2026-12-07T05:02:39.478Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

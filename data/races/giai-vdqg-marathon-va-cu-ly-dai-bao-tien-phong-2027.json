@@ -11,7 +11,7 @@
   "seriesId": "tien-phong-marathon",
   "organizerId": "tienphong-marathon",
   "organizer": "Tienphong Marathon",
-  "edition": null,
+  "edition": 68,
   "courses": [
     {
       "label": "5km",
@@ -318,6 +318,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -383,6 +388,11 @@
       "value": "tien-phong-marathon",
       "reason": "Same event as the national Marathon and long-distance championship of Bao Tien Phong (editions 2019-2026 already in series tien-phong-marathon: lan 60 2019 ... lan 67 2026); late-March date, Bac Giang 2027, 5/10/21/42km; irace seller account 'Tienphong Marathon' is the same brand. Edition number not stated, not set.",
       "at": "2026-12-07T04:33:17.900Z"
+    },
+    "edition": {
+      "value": 68,
+      "reason": "Tuổi Trẻ states it: 'Giải marathon quốc gia lần thứ 68 năm 2027 sẽ về với tỉnh Bắc Ninh' (https://tuoitre.vn/hoang-nguyen-thanh-pham-thi-hong-le-vo-dich-42-195km-giai-marathon-quoc-gia-2026-20260329102512663.htm)",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -828,5 +838,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-11-29T21:04:30.624Z",
-  "updatedAt": "2026-12-07T04:33:17.900Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

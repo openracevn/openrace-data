@@ -12,7 +12,14 @@
   "organizerId": "vnexpress",
   "organizer": "VnExpress",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "1km",
+      "meters": 1000,
+      "type": "other",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Công viên Lưu Hữu Phước, đường Hòa Bình, phường Ninh Kiều, thành phố Cần Thơ",
     "city": "Cần Thơ"
@@ -123,7 +130,24 @@
   "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://tienphong.vn/hon-2000-thanh-vien-cung-truong-giang-luong-the-thanh-le-phuong-khuay-dong-ngay-hoi-gia-dinh-long-chau-post1855260.tpo",
+    "quote": "đã thu hút hơn 2.000 thành viên từ 500 gia đình ba thế hệ tham gia",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2026-06-28",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.9,
+    "temperatureMaxC": 29.6,
+    "humidityAvgPercent": 90,
+    "rainMm": 5.8,
+    "windMaxKmh": 9.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.0421843&longitude=105.7942724&start_date=2026-06-28&end_date=2026-06-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -232,6 +256,34 @@
       },
       "reason": "The race page's Google Maps link pins the venue here; the stored point was the map view's centre",
       "at": "2026-12-22T08:14:28.995Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "1km",
+          "meters": 1000,
+          "type": "other",
+          "elevationGain": null
+        }
+      ],
+      "reason": "tienphong.vn 29/06/2026: a 1km companion walk for three-generation families (same type as the Nha Trang and Thanh Hoa family walks)",
+      "at": "2026-12-25T08:11:17.134Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-06-28",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.9,
+        "temperatureMaxC": 29.6,
+        "humidityAvgPercent": 90,
+        "rainMm": 5.8,
+        "windMaxKmh": 9.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.0421843&longitude=105.7942724&start_date=2026-06-28&end_date=2026-06-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -314,9 +366,30 @@
           "website": "https://vnexpress.net/"
         }
       }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/hon-2000-thanh-vien-cung-truong-giang-luong-the-thanh-le-phuong-khuay-dong-ngay-hoi-gia-dinh-long-chau-post1855260.tpo",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Long Châu Family Day 2026",
+          "date": "2026-06-28",
+          "distances": [
+            "1km"
+          ],
+          "participants": {
+            "count": 2000,
+            "quote": "đã thu hút hơn 2.000 thành viên từ 500 gia đình ba thế hệ tham gia"
+          },
+          "note": "Tien Phong post-event report"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-25T04:11:49.673Z",
-  "updatedAt": "2026-12-22T08:14:28.995Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

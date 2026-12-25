@@ -208,6 +208,74 @@
     "quote": "Hơn 7.500 VĐV đến từ khắp mọi miền của Tổ quốc về tham gia giải",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/nguyen-thanh-ngoc-hoa-vo-dich-noi-dung-gian-kho-nhat-cua-tien-phong-marathon-185250330075605806.htm",
+      "quote": "Ở cự ly gian khó nhất là 42,195 km nam, Hoàng Nguyên Thanh"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/nguyen-thanh-ngoc-hoa-vo-dich-noi-dung-gian-kho-nhat-cua-tien-phong-marathon-185250330075605806.htm",
+      "quote": "Hoàng Thị Ngọc Hoa về nhất cự ly 42,195 km nữ tại giải"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Trung Cường",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/nguyen-thanh-ngoc-hoa-vo-dich-noi-dung-gian-kho-nhat-cua-tien-phong-marathon-185250330075605806.htm",
+      "quote": "Ở 21 km nam, Nguyễn Trung Cường vượt qua các đối thủ cạnh tranh"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "1:17:44",
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/nguyen-thanh-ngoc-hoa-vo-dich-noi-dung-gian-kho-nhat-cua-tien-phong-marathon-185250330075605806.htm",
+      "quote": "Ở cự ly 21 km nữ, chiến thắng gọi tên gương mặt quen thuộc khác trên đường chạy dài điền kinh Việt Nam là Phạm Thị Hồng Lệ"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Đỗ Quốc Luật",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/nguyen-thanh-ngoc-hoa-vo-dich-noi-dung-gian-kho-nhat-cua-tien-phong-marathon-185250330075605806.htm",
+      "quote": "Giành chiến thắng ở cự ly 10 km nam cũng là gương mặt quen thuộc Đỗ Quốc Luật"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/nguyen-thanh-ngoc-hoa-vo-dich-noi-dung-gian-kho-nhat-cua-tien-phong-marathon-185250330075605806.htm",
+      "quote": "Nguyễn Thị Oanh tranh tài cự ly 5 km nữ và khẳng định sức mạnh với danh hiệu vô địch"
+    }
+  ],
+  "weather": {
+    "date": "2025-03-28",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 22.7,
+    "temperatureMaxC": 33.3,
+    "humidityAvgPercent": 82,
+    "rainMm": 0,
+    "windMaxKmh": 4.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.802493&longitude=107.0953385&start_date=2025-03-28&end_date=2025-03-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -229,6 +297,22 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Liên đoàn Điền kinh Việt Nam - Báo Tiền Phong - UBND tỉnh Quảng Trị\" packed several bodies into one entity; primary organizer bao-tien-phong, co-organizers lien-doan-dien-kinh-viet-nam, ubnd-tinh-quang-tri",
       "at": "2026-09-28T12:41:20.832Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-03-28",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 22.7,
+        "temperatureMaxC": 33.3,
+        "humidityAvgPercent": 82,
+        "rainMm": 0,
+        "windMaxKmh": 4.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.802493&longitude=107.0953385&start_date=2025-03-28&end_date=2025-03-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -368,9 +452,62 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "thanhnien-vn",
+      "role": "reference",
+      "url": "https://thanhnien.vn/nguyen-thanh-ngoc-hoa-vo-dich-noi-dung-gian-kho-nhat-cua-tien-phong-marathon-185250330075605806.htm",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Tiền Phong Marathon 2025",
+          "date": "2025-03-28",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "Ở cự ly gian khó nhất là 42,195 km nam, Hoàng Nguyên Thanh"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "quote": "Hoàng Thị Ngọc Hoa về nhất cự ly 42,195 km nữ tại giải"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "quote": "Ở cự ly 21 km nữ, chiến thắng gọi tên gương mặt quen thuộc khác trên đường chạy dài điền kinh Việt Nam là Phạm Thị Hồng Lệ",
+              "time": "1:17:44"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "quote": "Ở 21 km nam, Nguyễn Trung Cường vượt qua các đối thủ cạnh tranh"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Đỗ Quốc Luật",
+              "quote": "Giành chiến thắng ở cự ly 10 km nam cũng là gương mặt quen thuộc Đỗ Quốc Luật"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "quote": "Nguyễn Thị Oanh tranh tài cự ly 5 km nữ và khẳng định sức mạnh với danh hiệu vô địch"
+            }
+          ],
+          "note": "post-race report"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:10:16.106Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

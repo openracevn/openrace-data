@@ -318,6 +318,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -391,6 +396,35 @@
     }
   ],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 390,
+      "sourceUrl": "https://5bib.com/vi/events/nghe-an-legacy-marathon-2026"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://5bib.com/vi/events/nghe-an-legacy-marathon-2026"
+    },
+    {
+      "distance": "10km",
+      "minutes": 150,
+      "sourceUrl": "https://5bib.com/vi/events/nghe-an-legacy-marathon-2026"
+    }
+  ],
+  "weather": {
+    "date": "2026-12-06",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 22.6,
+    "temperatureMaxC": 25,
+    "humidityAvgPercent": 97,
+    "rainMm": 0,
+    "windMaxKmh": 6.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=18.7979381&longitude=105.7304068&start_date=2026-12-06&end_date=2026-12-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "seriesId": {
@@ -407,6 +441,22 @@
       "value": null,
       "reason": "ActiUp description: 'Ngày nhận racekit: 5/12/2026' / 'Ngày chạy: 6/12/2026'; ActiUp start_date 2026-12-05 is the kit day. iRace, irace.vn/su-kien ('06/12/2026 04:00 - 10:00') and legacymarathon.com ('06/12/2026') agree on 6/12",
       "at": "2026-10-17T13:14:46.772Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-12-06",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 22.6,
+        "temperatureMaxC": 25,
+        "humidityAvgPercent": 97,
+        "rainMm": 0,
+        "windMaxKmh": 6.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=18.7979381&longitude=105.7304068&start_date=2026-12-06&end_date=2026-12-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -997,9 +1047,44 @@
           "name": "Công ty CP Zaha Việt Nam"
         }
       }
+    },
+    {
+      "site": "5bib",
+      "role": "reference",
+      "url": "https://5bib.com/vi/events/nghe-an-legacy-marathon-2026",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Nghệ An Legacy Marathon 2026",
+          "date": "2026-12-06",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "startTime": "04:00",
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 390
+            },
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "10km",
+              "minutes": 150
+            }
+          ],
+          "note": "5BIB race page: start times and time limits (5km row contradicts itself, left out)"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-10T21:01:29.402Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

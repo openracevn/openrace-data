@@ -202,6 +202,56 @@
     "quote": "Giải đã quy tụ được hơn 4.000 vận động viên chuyên nghiệp và phong trào tham gia tranh tài",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "2:36:02",
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/hoang-nguyen-thanh-le-thi-tuyet-vo-dich-giai-marathon-quoc-gia-2023-2023032610045112.htm",
+      "quote": "Hoàng Nguyên Thanh và Lê Thị Tuyết đã giành huy chương vàng tại Giải marathon quốc gia 2023 ở nội dung marathon 42,195km"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Lê Thị Tuyết",
+      "time": "2:54:33",
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/hoang-nguyen-thanh-le-thi-tuyet-vo-dich-giai-marathon-quoc-gia-2023-2023032610045112.htm",
+      "quote": "Hoàng Nguyên Thanh và Lê Thị Tuyết đã giành huy chương vàng tại Giải marathon quốc gia 2023 ở nội dung marathon 42,195km"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/hoang-nguyen-thanh-le-thi-tuyet-vo-dich-giai-marathon-quoc-gia-2023-2023032610045112.htm",
+      "quote": "VĐV quốc gia Phạm Thị Hồng Lệ vô địch cự ly 21km"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Đỗ Quốc Luật",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/hoang-nguyen-thanh-le-thi-tuyet-vo-dich-giai-marathon-quoc-gia-2023-2023032610045112.htm",
+      "quote": "VĐV Đỗ Quốc Luật vô địch cự ly 10km nam tuyển"
+    }
+  ],
+  "weather": {
+    "date": "2023-03-26",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 17.1,
+    "temperatureMaxC": 24.4,
+    "humidityAvgPercent": 67,
+    "rainMm": 0,
+    "windMaxKmh": 7.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=22.4061543&longitude=103.4357574&start_date=2023-03-26&end_date=2023-03-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "seriesId": {
@@ -225,6 +275,22 @@
       ],
       "reason": "tienphong.vn post-1520145 (lần thứ 64): 'Sự kiện do báo Tiền Phong phối hợp UBND tỉnh Lai Châu, Tổng cục Thể dục Thể thao tổ chức'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2023-03-26",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 17.1,
+        "temperatureMaxC": 24.4,
+        "humidityAvgPercent": 67,
+        "rainMm": 0,
+        "windMaxKmh": 7.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=22.4061543&longitude=103.4357574&start_date=2023-03-26&end_date=2023-03-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -299,9 +365,51 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "tuoitre-vn",
+      "role": "reference",
+      "url": "https://tuoitre.vn/hoang-nguyen-thanh-le-thi-tuyet-vo-dich-giai-marathon-quoc-gia-2023-2023032610045112.htm",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Tiền Phong Marathon 2023",
+          "date": "2023-03-26",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "Hoàng Nguyên Thanh và Lê Thị Tuyết đã giành huy chương vàng tại Giải marathon quốc gia 2023 ở nội dung marathon 42,195km",
+              "time": "2:36:02"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lê Thị Tuyết",
+              "quote": "Hoàng Nguyên Thanh và Lê Thị Tuyết đã giành huy chương vàng tại Giải marathon quốc gia 2023 ở nội dung marathon 42,195km",
+              "time": "2:54:33"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "quote": "VĐV quốc gia Phạm Thị Hồng Lệ vô địch cự ly 21km"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Đỗ Quốc Luật",
+              "quote": "VĐV Đỗ Quốc Luật vô địch cự ly 10km nam tuyển"
+            }
+          ],
+          "note": "post-race report"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-29T04:53:00.325Z",
-  "updatedAt": "2026-12-25T08:10:16.106Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

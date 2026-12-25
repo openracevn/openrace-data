@@ -241,6 +241,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -248,6 +253,74 @@
     "sourceUrl": "https://www.vietnamplus.vn/gan-3700-van-dong-vien-tham-du-giai-tien-phong-marathon-tai-con-dao/778249.vnp",
     "quote": "quy tụ gần 3.700 vận động viên gồm cả chuyên nghiệp và phong trào",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://danviet.vn/tien-phong-marathon-2022-hoang-nguyen-thanh-hoang-thi-ngoc-hoa-gianh-hcv-20220327074305918.htm",
+      "quote": "Hoàng Nguyên Thanh cán đích đầu tiên với thời gian 2 giờ 41 phút"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": "2:53:56",
+      "nationality": null,
+      "sourceUrl": "https://danviet.vn/tien-phong-marathon-2022-hoang-nguyen-thanh-hoang-thi-ngoc-hoa-gianh-hcv-20220327074305918.htm",
+      "quote": "Hoàng Thị Ngọc Hoa cũng giành HCV với thành tích 2 giờ 53 phút 56 giây"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Văn Lai",
+      "time": "1:11:41",
+      "nationality": null,
+      "sourceUrl": "https://danviet.vn/tien-phong-marathon-2022-hoang-nguyen-thanh-hoang-thi-ngoc-hoa-gianh-hcv-20220327074305918.htm",
+      "quote": "Nội dung bán marathon nam, Nguyễn Văn Lai (Quân Đội, 1 giờ 11 phút 41 giây) cán đích đầu tiên"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "1:22:41",
+      "nationality": null,
+      "sourceUrl": "https://danviet.vn/tien-phong-marathon-2022-hoang-nguyen-thanh-hoang-thi-ngoc-hoa-gianh-hcv-20220327074305918.htm",
+      "quote": "21km nữ tuyển 1.Phạm Thị Hồng Lệ (Bình Định): 1:22:41"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Đỗ Quốc Luật",
+      "time": "0:31:28",
+      "nationality": null,
+      "sourceUrl": "https://danviet.vn/tien-phong-marathon-2022-hoang-nguyen-thanh-hoang-thi-ngoc-hoa-gianh-hcv-20220327074305918.htm",
+      "quote": "10km nam tuyển 1. Đỗ Quốc Luật (Quân Đội): 31:28:42"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": "0:17:47",
+      "nationality": null,
+      "sourceUrl": "https://danviet.vn/tien-phong-marathon-2022-hoang-nguyen-thanh-hoang-thi-ngoc-hoa-gianh-hcv-20220327074305918.htm",
+      "quote": "Nguyễn Thị Oanh lần thứ 6 liên tiếp giành HCV 5km nữ tuyển Tiền Phong Marathon"
+    }
+  ],
+  "weather": {
+    "date": "2022-03-27",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 27.4,
+    "temperatureMaxC": 28.2,
+    "humidityAvgPercent": 80,
+    "rainMm": 0,
+    "windMaxKmh": 11.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=8.6778963&longitude=106.6011901&start_date=2022-03-27&end_date=2022-03-27&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -273,6 +346,22 @@
       ],
       "reason": "tienphong.vn tien-phong-marathon-2022-mo-cong-dang-ky-post1410403: 'Giải do báo Tiền Phong phối hợp Liên đoàn Điền kinh Việt Nam và Sở Văn hóa - Thể thao tỉnh Bà Rịa Vũng Tàu tổ chức'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2022-03-27",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 27.4,
+        "temperatureMaxC": 28.2,
+        "humidityAvgPercent": 80,
+        "rainMm": 0,
+        "windMaxKmh": 11.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=8.6778963&longitude=106.6011901&start_date=2022-03-27&end_date=2022-03-27&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -388,9 +477,66 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "danviet-vn",
+      "role": "reference",
+      "url": "https://danviet.vn/tien-phong-marathon-2022-hoang-nguyen-thanh-hoang-thi-ngoc-hoa-gianh-hcv-20220327074305918.htm",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Tiền Phong Marathon 2022",
+          "date": "2022-03-25",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "Hoàng Nguyên Thanh cán đích đầu tiên với thời gian 2 giờ 41 phút"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "quote": "Hoàng Thị Ngọc Hoa cũng giành HCV với thành tích 2 giờ 53 phút 56 giây",
+              "time": "2:53:56"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Văn Lai",
+              "quote": "Nội dung bán marathon nam, Nguyễn Văn Lai (Quân Đội, 1 giờ 11 phút 41 giây) cán đích đầu tiên",
+              "time": "1:11:41"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "quote": "21km nữ tuyển 1.Phạm Thị Hồng Lệ (Bình Định): 1:22:41",
+              "time": "1:22:41"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Đỗ Quốc Luật",
+              "quote": "10km nam tuyển 1. Đỗ Quốc Luật (Quân Đội): 31:28:42",
+              "time": "0:31:28"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "quote": "Nguyễn Thị Oanh lần thứ 6 liên tiếp giành HCV 5km nữ tuyển Tiền Phong Marathon",
+              "time": "0:17:47"
+            }
+          ],
+          "note": "post-race report"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-29T04:46:51.499Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

@@ -210,6 +210,74 @@
     "quote": "Hơn 12.000 vận động viên dự Giải Vô địch quốc gia Marathon 2026",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "2:22:19",
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/hoang-nguyen-thanh-pham-thi-hong-le-vo-dich-42-195km-giai-marathon-quoc-gia-2026-20260329102512663.htm",
+      "quote": "Hoàng Nguyên Thanh về đích đầu tiên với thời gian 2 giờ 22 phút 19 giây"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "2:42:06",
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/hoang-nguyen-thanh-pham-thi-hong-le-vo-dich-42-195km-giai-marathon-quoc-gia-2026-20260329102512663.htm",
+      "quote": "Hai VĐV Hoàng Nguyên Thanh (Bình Phước), Phạm Thị Hồng Lệ (Gia Lai) là nhà vô địch marathon nam, nữ của giải"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Dương Minh Hùng",
+      "time": "1:10:03",
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/hoang-nguyen-thanh-pham-thi-hong-le-vo-dich-42-195km-giai-marathon-quoc-gia-2026-20260329102512663.htm",
+      "quote": "Dương Minh Hùng giành chiến thắng với thành tích 1 giờ 10 phút 3 giây"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lê Thị Lam",
+      "time": "1:21:18",
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/hoang-nguyen-thanh-pham-thi-hong-le-vo-dich-42-195km-giai-marathon-quoc-gia-2026-20260329102512663.htm",
+      "quote": "chiến thắng sít sao của Lê Thị Lam với thành tích 1 giờ 21 phút 18 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lương Đức Phước",
+      "time": "0:31:55",
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/hoang-nguyen-thanh-pham-thi-hong-le-vo-dich-42-195km-giai-marathon-quoc-gia-2026-20260329102512663.htm",
+      "quote": "Cự ly 10km tuyển nam, Lương Đức Phước về nhất với thời gian 31 phút 55 giây"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": "0:16:30",
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/hoang-nguyen-thanh-pham-thi-hong-le-vo-dich-42-195km-giai-marathon-quoc-gia-2026-20260329102512663.htm",
+      "quote": "Ở cự ly 5km nữ, tuyển thủ quốc gia Nguyễn Thị Oanh tiếp tục thể hiện đẳng cấp khi về nhất với 16 phút 30 giây"
+    }
+  ],
+  "weather": {
+    "date": "2026-03-29",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 22.5,
+    "temperatureMaxC": 30.4,
+    "humidityAvgPercent": 71,
+    "rainMm": 0,
+    "windMaxKmh": 8.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2388&longitude=109.1967&start_date=2026-03-29&end_date=2026-03-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -218,6 +286,22 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-03-29",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 22.5,
+        "temperatureMaxC": 30.4,
+        "humidityAvgPercent": 71,
+        "rainMm": 0,
+        "windMaxKmh": 8.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2388&longitude=109.1967&start_date=2026-03-29&end_date=2026-03-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -361,9 +445,67 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "tuoitre-vn",
+      "role": "reference",
+      "url": "https://tuoitre.vn/hoang-nguyen-thanh-pham-thi-hong-le-vo-dich-42-195km-giai-marathon-quoc-gia-2026-20260329102512663.htm",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Tiền Phong Marathon 2026",
+          "date": "2026-03-29",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "Hoàng Nguyên Thanh về đích đầu tiên với thời gian 2 giờ 22 phút 19 giây",
+              "time": "2:22:19"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "quote": "Hai VĐV Hoàng Nguyên Thanh (Bình Phước), Phạm Thị Hồng Lệ (Gia Lai) là nhà vô địch marathon nam, nữ của giải",
+              "time": "2:42:06"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Dương Minh Hùng",
+              "quote": "Dương Minh Hùng giành chiến thắng với thành tích 1 giờ 10 phút 3 giây",
+              "time": "1:10:03"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lê Thị Lam",
+              "quote": "chiến thắng sít sao của Lê Thị Lam với thành tích 1 giờ 21 phút 18 giây",
+              "time": "1:21:18"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lương Đức Phước",
+              "quote": "Cự ly 10km tuyển nam, Lương Đức Phước về nhất với thời gian 31 phút 55 giây",
+              "time": "0:31:55"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "quote": "Ở cự ly 5km nữ, tuyển thủ quốc gia Nguyễn Thị Oanh tiếp tục thể hiện đẳng cấp khi về nhất với 16 phút 30 giây",
+              "time": "0:16:30"
+            }
+          ],
+          "note": "post-race report"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:10:16.106Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

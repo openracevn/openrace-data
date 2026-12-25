@@ -45,7 +45,7 @@
   ],
   "location": {
     "venue": "METROPOLE THỦ THIÊM",
-    "city": null
+    "city": "Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.7775,
@@ -354,9 +354,82 @@
       "foundOn": "irace.vn"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 10000,
+    "sourceUrl": "https://nhandan.vn/10-nghin-van-dong-vien-tranh-tai-tai-giai-chay-run-to-live-mua-thu-2-post863980.html",
+    "quote": "10 nghìn vận động viên tranh tài ở các cự ly chạy tại giải Run To Live mùa thứ 2",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "1:12:30",
+      "nationality": null,
+      "sourceUrl": "https://nhandan.vn/10-nghin-van-dong-vien-tranh-tai-tai-giai-chay-run-to-live-mua-thu-2-post863980.html",
+      "quote": "vận động viên Hoàng Nguyên Thanh với thành tích (1 giờ 12 phút 30 giây) đã giành chức Vô địch"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "1:21:37",
+      "nationality": null,
+      "sourceUrl": "https://nhandan.vn/10-nghin-van-dong-vien-tranh-tai-tai-giai-chay-run-to-live-mua-thu-2-post863980.html",
+      "quote": "vận động viên Phạm Thị Hồng Lệ đã giành chiến thắng chung cuộc với thời gian 1 giờ 21 phút 37 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Anh Trí",
+      "time": "0:33:56",
+      "nationality": null,
+      "sourceUrl": "https://nhandan.vn/10-nghin-van-dong-vien-tranh-tai-tai-giai-chay-run-to-live-mua-thu-2-post863980.html",
+      "quote": "Nguyễn Anh Trí (33 phút 56)"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Đoàn Thị Hiền",
+      "time": "0:41:11",
+      "nationality": null,
+      "sourceUrl": "https://nhandan.vn/10-nghin-van-dong-vien-tranh-tai-tai-giai-chay-run-to-live-mua-thu-2-post863980.html",
+      "quote": "Nội dung nữ thuộc về Đoàn Thị Hiền (41 phút 11)"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Văn Khang",
+      "time": "0:17:15",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1693538/thanh-le-win-second-run-to-live.html",
+      "quote": "Nguyễn Văn Khang (17.15min)"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Trương Hồng Uyên",
+      "time": "0:20:07",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1693538/thanh-le-win-second-run-to-live.html",
+      "quote": "Trương Hồng Uyên (20.07min) took the top places"
+    }
+  ],
+  "weather": {
+    "date": "2025-03-09",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25,
+    "temperatureMaxC": 29.1,
+    "humidityAvgPercent": 71,
+    "rainMm": 0,
+    "windMaxKmh": 6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7775&longitude=106.712432&start_date=2025-03-09&end_date=2025-03-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [
-    "sources disagree on race day: irace 2025-03-09, nhandan-vn 2025-03-09, pace8 2025-03-13"
+    "sources disagree on race day: irace 2025-03-09, nhandan-vn 2025-03-09, pace8 2025-03-13, nhandan-vn 2025-03-09, vietnamnews-vn 2025-03-09"
   ],
   "overrides": {
     "organizer": {
@@ -397,6 +470,30 @@
       "value": null,
       "reason": "Race day 9 March 2025: irace.vn 'Thời gian: 09/03/2025', nhandan.vn, and the organizer Báo SGGP's own report (en.sggp.org.vn 'early morning of March 9'; event days March 7-9). pace8.vn's '13-14 tháng 03, 2025' is a pre-sale reseller date that no report supports.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "location": {
+      "value": {
+        "venue": "METROPOLE THỦ THIÊM",
+        "city": "Hồ Chí Minh"
+      },
+      "reason": "city filled in: The Metropole Thủ Thiêm is in Ho Chi Minh City",
+      "at": "2026-12-25T08:11:17.134Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-03-09",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25,
+        "temperatureMaxC": 29.1,
+        "humidityAvgPercent": 71,
+        "rainMm": 0,
+        "windMaxKmh": 6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7775&longitude=106.712432&start_date=2025-03-09&end_date=2025-03-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -626,9 +723,115 @@
           "note": "reseller corroborates organizer (Báo Sài Gòn Giải Phóng) and 5/10/21km distances; its own schema.org date (2025-03-13/14) conflicts with irace.vn/nhandan.vn's 2025-03-09 — keeping the two-source date as shown, flagging the conflict here rather than overriding"
         }
       }
+    },
+    {
+      "site": "nhandan-vn",
+      "role": "reference",
+      "url": "https://nhandan.vn/10-nghin-van-dong-vien-tranh-tai-tai-giai-chay-run-to-live-mua-thu-2-post863980.html",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Run To Live 2025",
+          "date": "2025-03-09",
+          "participants": {
+            "count": 10000,
+            "quote": "10 nghìn vận động viên tranh tài ở các cự ly chạy tại giải Run To Live mùa thứ 2"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:12:30",
+              "quote": "vận động viên Hoàng Nguyên Thanh với thành tích (1 giờ 12 phút 30 giây) đã giành chức Vô địch"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "1:21:37",
+              "quote": "vận động viên Phạm Thị Hồng Lệ đã giành chiến thắng chung cuộc với thời gian 1 giờ 21 phút 37 giây"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Anh Trí",
+              "time": "0:33:56",
+              "quote": "Nguyễn Anh Trí (33 phút 56)"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Đoàn Thị Hiền",
+              "time": "0:41:11",
+              "quote": "Nội dung nữ thuộc về Đoàn Thị Hiền (41 phút 11)"
+            }
+          ],
+          "note": "Nhân Dân post-race report, 2025"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1693538/thanh-le-win-second-run-to-live.html",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Run To Live 2025",
+          "date": "2025-03-09",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:12:30",
+              "quote": "He finished in a time of 1:12:30."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "1:21:37",
+              "quote": "Lệ clocked a time of 1:21:37."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Anh Trí",
+              "time": "0:33:56",
+              "quote": "Nguyễn Anh Trí (33.56min)"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Đoàn Thị Hiền",
+              "time": "0:41:11",
+              "quote": "Đoàn Thị Hiền (41.11min)"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Văn Khang",
+              "time": "0:17:15",
+              "quote": "Nguyễn Văn Khang (17.15min)"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Trương Hồng Uyên",
+              "time": "0:20:07",
+              "quote": "Trương Hồng Uyên (20.07min) took the top places"
+            }
+          ],
+          "note": "Vietnam News post-race report, 2025"
+        }
+      }
     }
   ],
   "confidence": "conflicting",
   "createdAt": "2026-09-27T08:06:39.781Z",
-  "updatedAt": "2026-12-25T08:10:16.106Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

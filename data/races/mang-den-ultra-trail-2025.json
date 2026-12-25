@@ -29,19 +29,25 @@
       "label": "25km",
       "meters": 25000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 750
     },
     {
       "label": "50km",
       "meters": 50000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 2000
     },
     {
       "label": "75km",
       "meters": 75000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 3000
+    },
+    {
+      "label": "100km",
+      "meters": 100000,
+      "type": "trail_run",
+      "elevationGain": 4600
     }
   ],
   "location": {
@@ -405,9 +411,119 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 3000,
+    "sourceUrl": "https://tuoitre.vn/mang-den-ultra-trail-2025-by-livespo-giai-chay-dia-hinh-sieu-dai-20250220141341501.htm",
+    "quote": "Qua 3 ngày tranh tài, 3.000 vận động viên trong ngoài nước được khám phá đại ngàn Tây Nguyên",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "100km",
+      "division": "men",
+      "name": "Tran Ngoc Manh",
+      "time": "17:27:53",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/17414/races/47384/years/112136"
+    },
+    {
+      "distance": "100km",
+      "division": "women",
+      "name": "Nguyen Thi Duong",
+      "time": "19:48:47",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/17414/races/47384/years/112136"
+    },
+    {
+      "distance": "75km",
+      "division": "men",
+      "name": "Tran Van Nghia",
+      "time": "11:14:45",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/17414/races/46968/years/110978"
+    },
+    {
+      "distance": "75km",
+      "division": "women",
+      "name": "Nguyen Quynh",
+      "time": "13:57:46",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/17414/races/46968/years/110978"
+    },
+    {
+      "distance": "50km",
+      "division": "men",
+      "name": "Do Trong Nhon",
+      "time": "4:49:45",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/17414/races/46970/years/110980"
+    },
+    {
+      "distance": "50km",
+      "division": "women",
+      "name": "Nguyen Thi Ngoc Anh",
+      "time": "6:05:54",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/17414/races/46970/years/110980"
+    },
+    {
+      "distance": "25km",
+      "division": "men",
+      "name": "Dao Duy Thach",
+      "time": "2:11:43",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/17414/races/46972/years/110982"
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "name": "Nguyen Thi Tra Giang",
+      "time": "2:31:21",
+      "nationality": null,
+      "sourceUrl": "https://utmb.world/utmb-index/events/17414/races/46972/years/110982"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "100km",
+      "starters": 108,
+      "finishers": 83,
+      "sourceUrl": "https://utmb.world/utmb-index/events/17414/races/47384/years/112136"
+    },
+    {
+      "distance": "75km",
+      "starters": 149,
+      "finishers": 97,
+      "sourceUrl": "https://utmb.world/utmb-index/events/17414/races/46968/years/110978"
+    },
+    {
+      "distance": "50km",
+      "starters": 472,
+      "finishers": 438,
+      "sourceUrl": "https://utmb.world/utmb-index/events/17414/races/46970/years/110980"
+    },
+    {
+      "distance": "25km",
+      "starters": 597,
+      "finishers": 590,
+      "sourceUrl": "https://utmb.world/utmb-index/events/17414/races/46972/years/110982"
+    }
+  ],
+  "weather": {
+    "date": "2025-02-15",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 14,
+    "temperatureMaxC": 24.6,
+    "humidityAvgPercent": 74,
+    "rainMm": 0,
+    "windMaxKmh": 11.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=14.6014606&longitude=108.2916225&start_date=2025-02-15&end_date=2025-02-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [
-    "sources disagree on race day: irace 2025-02-15..2025-02-16, actiup 2025-02-15..2025-02-16, baovanhoa-vn 2025-02-14, tuoitre-vn 2025-02-14"
+    "winners-conflict: 50km women: utmb-world Nguyen Thi Ngoc Anh 6:05:54; thethaovanhoa-vn Nguyễn Thị Thanh Phúc 6:56:23",
+    "sources disagree on race day: irace 2025-02-15..2025-02-16, actiup 2025-02-15..2025-02-16, baovanhoa-vn 2025-02-14, tuoitre-vn 2025-02-14, utmb-world 2025-02-15, utmb-world 2025-02-15, utmb-world 2025-02-15, utmb-world 2025-02-14, thethaovanhoa-vn 2025-02-15"
   ],
   "overrides": {
     "types": {
@@ -436,6 +552,64 @@
       "value": "2025-02-15",
       "reason": "Racing is 15-16 Feb 2025: ticket.irace.vn 'Giải chạy Măng Đen Ultra Trail 2025 15/02/2025'; ActiUp API start 2025-02-15 02:00, end 2025-02-16 10:00 (ultra cut-off). The 14th is the expo and opening ceremony (baovanhoa.vn: event 14-16.2, 'Lễ khai mạc ... tối 14.2'; tuoitre 20/02/2025 reports it closed 16-2), which explains the sources that say 14 Feb.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "15km",
+          "meters": 15000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "25km",
+          "meters": 25000,
+          "type": "trail_run",
+          "elevationGain": 750
+        },
+        {
+          "label": "50km",
+          "meters": 50000,
+          "type": "trail_run",
+          "elevationGain": 2000
+        },
+        {
+          "label": "75km",
+          "meters": 75000,
+          "type": "trail_run",
+          "elevationGain": 3000
+        },
+        {
+          "label": "100km",
+          "meters": 100000,
+          "type": "trail_run",
+          "elevationGain": 4600
+        }
+      ],
+      "reason": "The 100km was run on 14 Feb 2025: UTMB Index lists 83 finishers (https://utmb.world/utmb-index/events/17414/races/47384/years/112136); Thể thao & Văn hóa and Tuổi Trẻ recaps name 100km too",
+      "at": "2026-12-25T08:11:17.134Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-02-15",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 14,
+        "temperatureMaxC": 24.6,
+        "humidityAvgPercent": 74,
+        "rainMm": 0,
+        "windMaxKmh": 11.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=14.6014606&longitude=108.2916225&start_date=2025-02-15&end_date=2025-02-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -776,7 +950,7 @@
       "site": "tuoitre-vn",
       "role": "reference",
       "url": "https://tuoitre.vn/mang-den-ultra-trail-2025-by-livespo-giai-chay-dia-hinh-sieu-dai-20250220141341501.htm",
-      "lastCheckedAt": "2026-09-29T06:27:42.599Z",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
       "lastChangedAt": "2026-09-29T06:27:42.599Z",
       "extracted": {
         "facts": {
@@ -786,12 +960,222 @@
             "trail_run"
           ],
           "city": "Kon Tum",
-          "note": "Tuổi Trẻ recap (2025-02-20): 3-day race, 3,000 athletes, LiveSpo sponsor"
+          "participants": {
+            "count": 3000,
+            "quote": "Qua 3 ngày tranh tài, 3.000 vận động viên trong ngoài nước được khám phá đại ngàn Tây Nguyên"
+          },
+          "note": "post-race recap: athletes over the 3 days"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/events/17414/races/46972/years/110982",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Măng Đen Ultra Trail 2025",
+          "date": "2025-02-15",
+          "distances": [
+            "25km"
+          ],
+          "courses": [
+            {
+              "distance": "25km",
+              "type": "trail_run",
+              "elevationGain": 750
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "25km",
+              "starters": 597,
+              "finishers": 590
+            }
+          ],
+          "winners": [
+            {
+              "distance": "25km",
+              "division": "men",
+              "name": "Dao Duy Thach",
+              "time": "02:11:43"
+            },
+            {
+              "distance": "25km",
+              "division": "women",
+              "name": "Nguyen Thi Tra Giang",
+              "time": "02:31:21"
+            }
+          ],
+          "note": "UTMB Index result page, 25km"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/events/17414/races/46970/years/110980",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Măng Đen Ultra Trail 2025",
+          "date": "2025-02-15",
+          "distances": [
+            "50km"
+          ],
+          "courses": [
+            {
+              "distance": "50km",
+              "type": "trail_run",
+              "elevationGain": 2000
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "50km",
+              "starters": 472,
+              "finishers": 438
+            }
+          ],
+          "winners": [
+            {
+              "distance": "50km",
+              "division": "men",
+              "name": "Do Trong Nhon",
+              "time": "04:49:45"
+            },
+            {
+              "distance": "50km",
+              "division": "women",
+              "name": "Nguyen Thi Ngoc Anh",
+              "time": "06:05:54"
+            }
+          ],
+          "note": "UTMB Index result page, 50km"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/events/17414/races/46968/years/110978",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Măng Đen Ultra Trail 2025",
+          "date": "2025-02-15",
+          "distances": [
+            "75km"
+          ],
+          "courses": [
+            {
+              "distance": "75km",
+              "type": "trail_run",
+              "elevationGain": 3000
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "75km",
+              "starters": 149,
+              "finishers": 97
+            }
+          ],
+          "winners": [
+            {
+              "distance": "75km",
+              "division": "men",
+              "name": "Tran Van Nghia",
+              "time": "11:14:45"
+            },
+            {
+              "distance": "75km",
+              "division": "women",
+              "name": "Nguyen Quynh",
+              "time": "13:57:46"
+            }
+          ],
+          "note": "UTMB Index result page, 75km"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/events/17414/races/47384/years/112136",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Măng Đen Ultra Trail 2025",
+          "date": "2025-02-14",
+          "distances": [
+            "100km"
+          ],
+          "courses": [
+            {
+              "distance": "100km",
+              "type": "trail_run",
+              "elevationGain": 4600
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "100km",
+              "starters": 108,
+              "finishers": 83
+            }
+          ],
+          "winners": [
+            {
+              "distance": "100km",
+              "division": "men",
+              "name": "Tran Ngoc Manh",
+              "time": "17:27:53"
+            },
+            {
+              "distance": "100km",
+              "division": "women",
+              "name": "Nguyen Thi Duong",
+              "time": "19:48:47"
+            }
+          ],
+          "note": "UTMB Index result page, 100km"
+        }
+      }
+    },
+    {
+      "site": "thethaovanhoa-vn",
+      "role": "reference",
+      "url": "https://thethaovanhoa.vn/nu-hoang-chay-bo-viet-nam-vo-dich-mang-den-ultra-trail-ngay-lan-dau-tham-du-20250216170509881.htm",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Măng Đen Ultra Trail 2025",
+          "date": "2025-02-15",
+          "distances": [
+            "50km"
+          ],
+          "winners": [
+            {
+              "distance": "50km",
+              "division": "women",
+              "name": "Nguyễn Thị Thanh Phúc",
+              "time": "6:56:23",
+              "quote": "Nguyễn Thị Thanh Phúc đã vô địch nội dung 50km nữ ở giải Măng Đen Ultra Trail 2025"
+            }
+          ],
+          "note": "Thể thao & Văn hóa: 50km women's winner (disagrees with UTMB ranking)"
         }
       }
     }
   ],
   "confidence": "conflicting",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:00:09.401Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

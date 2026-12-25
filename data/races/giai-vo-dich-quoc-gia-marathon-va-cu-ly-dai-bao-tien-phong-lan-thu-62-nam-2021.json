@@ -157,6 +157,38 @@
     "quote": "Trong tổng số hơn 4.500 vận động viên đăng ký thi đấu tại Tiền Phong Marathon năm 2021",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "2:26:56",
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/hcd-marathon-pham-tien-san-tien-phong-marathon-la-mot-cuoc-chien-thuc-su-post1323759.tpo",
+      "quote": "nhà vô địch Hoàng Nguyên Thanh (Bình Phước: 2:26:56)"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/hong-le-tro-lai-ngoi-hau-tien-phong-marathon-post1323716.tpo",
+      "quote": "HCĐ SEA Games Phạm Thị Hồng Lệ cán đích đầu tiên cự ly 42,195km"
+    }
+  ],
+  "weather": {
+    "date": "2021-03-28",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 19.2,
+    "temperatureMaxC": 29.9,
+    "humidityAvgPercent": 63,
+    "rainMm": 0,
+    "windMaxKmh": 9.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=13.9769765&longitude=108.0016279&start_date=2021-03-28&end_date=2021-03-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "seriesId": {
@@ -180,6 +212,22 @@
       ],
       "reason": "tienphong.vn tien-phong-marathon-2021-cung-nhau-ve-dich-post1323544: 'báo Tiền Phong và Liên đoàn Điền kinh Việt Nam đã nhận được sự phối hợp, ủng hộ hết sức nhiệt tình của lãnh đạo tỉnh Gia Lai'; 'Gia Lai và Agribank phối hợp với báo Tiền Phong tổ chức'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2021-03-28",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 19.2,
+        "temperatureMaxC": 29.9,
+        "humidityAvgPercent": 63,
+        "rainMm": 0,
+        "windMaxKmh": 9.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=13.9769765&longitude=108.0016279&start_date=2021-03-28&end_date=2021-03-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -229,9 +277,54 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/hong-le-tro-lai-ngoi-hau-tien-phong-marathon-post1323716.tpo",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Tiền Phong Marathon 2021",
+          "date": "2021-03-28",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "quote": "HCĐ SEA Games Phạm Thị Hồng Lệ cán đích đầu tiên cự ly 42,195km"
+            }
+          ],
+          "note": "women's marathon report"
+        }
+      }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/hcd-marathon-pham-tien-san-tien-phong-marathon-la-mot-cuoc-chien-thuc-su-post1323759.tpo",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Tiền Phong Marathon 2021",
+          "date": "2021-03-28",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "nhà vô địch Hoàng Nguyên Thanh (Bình Phước: 2:26:56)",
+              "time": "2:26:56"
+            }
+          ],
+          "note": "men's marathon winner and time"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-29T04:51:21.179Z",
-  "updatedAt": "2026-12-25T08:10:16.106Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

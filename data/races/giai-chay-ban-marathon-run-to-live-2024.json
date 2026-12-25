@@ -18,6 +18,18 @@
   "edition": 1,
   "courses": [
     {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
       "label": "21km",
       "meters": 21097,
       "type": null,
@@ -26,7 +38,7 @@
   ],
   "location": {
     "venue": "METROPOLE THỦ THIÊM, THÀNH PHỐ THỦ ĐỨC",
-    "city": null
+    "city": "Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.7775,
@@ -139,8 +151,83 @@
     }
   ],
   "links": [],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 6000,
+    "sourceUrl": "https://nhandan.vn/6000-van-dong-vien-tranh-tai-tai-giai-chay-bo-run-to-live-post799379.html",
+    "quote": "hơn 6.000 vận động viên đến từ khắp nơi trên cả nước và nước ngoài đã tranh tài",
+    "confidence": "high"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "1:09:29",
+      "nationality": null,
+      "sourceUrl": "https://nhandan.vn/6000-van-dong-vien-tranh-tai-tai-giai-chay-bo-run-to-live-post799379.html",
+      "quote": "Hoàng Nguyên Thanh đã về đích đầu tiên với thời gian 1 giờ 9 phút 29 giây"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": "1:17:40",
+      "nationality": null,
+      "sourceUrl": "https://nhandan.vn/6000-van-dong-vien-tranh-tai-tai-giai-chay-bo-run-to-live-post799379.html",
+      "quote": "vận động viên Hoàng Thị Ngọc Hoa giành chiến thắng với thời gian 1 giờ 17 phút 40 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Anh Trí",
+      "time": "0:35:39",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1651714/thanh-hoa-win-first-run-to-live-marathon.html",
+      "quote": "Nguyễn Anh Trí won the top place of the men's side on 35.39min."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Phạm Thị Thuý Hạnh",
+      "time": "0:42:20",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1651714/thanh-hoa-win-first-run-to-live-marathon.html",
+      "quote": "Phạm Thị Thuý Hạnh took the women's first position, clocking 42.20."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Chí Kiên",
+      "time": "0:17:04",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1651714/thanh-hoa-win-first-run-to-live-marathon.html",
+      "quote": "Nguyễn Chí Kiên (17.04) on the male side"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Lê Thị Hà",
+      "time": "0:19:38",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1651714/thanh-hoa-win-first-run-to-live-marathon.html",
+      "quote": "Lê Thị Hà (19.38) on the female"
+    }
+  ],
+  "weather": {
+    "date": "2024-03-10",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.3,
+    "temperatureMaxC": 32.2,
+    "humidityAvgPercent": 64,
+    "rainMm": 0,
+    "windMaxKmh": 15.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7775&longitude=106.712432&start_date=2024-03-10&end_date=2024-03-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 10km women: vietnamnews-vn Phạm Thị Thuý Hạnh 0:42:20; baovanhoa-vn Phạm Thị Thúy Hạnh 0:42:43; nguoiquansat-vn Phạm Thị Thúy Hạnh 0:42:23"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -171,6 +258,54 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Miracle Entertainment Group - Báo Sài Gòn Giải Phóng - Sở VHTT Hồ Chí Minh\" packed several bodies into one entity; primary organizer miracle-entertainment-group, co-organizers bao-sai-gon-giai-phong, so-van-hoa-va-the-thao-tp-ho-chi-minh",
       "at": "2026-09-28T12:41:20.728Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": null,
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": null,
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": null,
+          "elevationGain": null
+        }
+      ],
+      "reason": "Báo Văn Hóa (baovanhoa.vn/the-thao/lan-toa-thong-diep-chay-vi-cuoc-song-33582.html) and Người Quan Sát 2024 reports: the race had 5km, 10km and 21km; the record held 21km only",
+      "at": "2026-12-25T08:11:17.134Z"
+    },
+    "location": {
+      "value": {
+        "venue": "METROPOLE THỦ THIÊM, THÀNH PHỐ THỦ ĐỨC",
+        "city": "Hồ Chí Minh"
+      },
+      "reason": "city filled in: The Metropole Thủ Thiêm is in Ho Chi Minh City",
+      "at": "2026-12-25T08:11:17.134Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-03-10",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.3,
+        "temperatureMaxC": 32.2,
+        "humidityAvgPercent": 64,
+        "rainMm": 0,
+        "windMaxKmh": 15.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7775&longitude=106.712432&start_date=2024-03-10&end_date=2024-03-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -200,7 +335,7 @@
       "site": "nhandan-vn",
       "role": "reference",
       "url": "https://nhandan.vn/6000-van-dong-vien-tranh-tai-tai-giai-chay-bo-run-to-live-post799379.html",
-      "lastCheckedAt": "2026-09-27T08:10:13.932Z",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
       "lastChangedAt": "2026-09-27T08:10:13.932Z",
       "extracted": {
         "facts": {
@@ -211,12 +346,215 @@
           "distances": [
             "21km"
           ],
-          "note": "states this is edition 1 ('lần thứ nhất năm 2024'), corroborates organizer and venue"
+          "participants": {
+            "count": 6000,
+            "quote": "hơn 6.000 vận động viên đến từ khắp nơi trên cả nước và nước ngoài đã tranh tài"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:09:29",
+              "quote": "Hoàng Nguyên Thanh đã về đích đầu tiên với thời gian 1 giờ 9 phút 29 giây"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "1:17:40",
+              "quote": "vận động viên Hoàng Thị Ngọc Hoa giành chiến thắng với thời gian 1 giờ 17 phút 40 giây"
+            }
+          ],
+          "note": "Nhân Dân post-race report, 2024"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1651714/thanh-hoa-win-first-run-to-live-marathon.html",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Run To Live 2024",
+          "date": "2024-03-10",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:09:29",
+              "quote": "Hoàng Nguyên Thanh wins the men's 21km class of the Run to Live 2024"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "1:17:37",
+              "quote": "Hoàng Thị Ngọc Hoa finishes first in the women's 21km class of the Run to Live 2024"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Anh Trí",
+              "time": "0:35:39",
+              "quote": "Nguyễn Anh Trí won the top place of the men's side on 35.39min."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phạm Thị Thuý Hạnh",
+              "time": "0:42:20",
+              "quote": "Phạm Thị Thuý Hạnh took the women's first position, clocking 42.20."
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Chí Kiên",
+              "time": "0:17:04",
+              "quote": "Nguyễn Chí Kiên (17.04) on the male side"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Lê Thị Hà",
+              "time": "0:19:38",
+              "quote": "Lê Thị Hà (19.38) on the female"
+            }
+          ],
+          "note": "Vietnam News post-race report, 2024"
+        }
+      }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/lan-toa-thong-diep-chay-vi-cuoc-song-33582.html",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Run To Live 2024",
+          "date": "2024-03-10",
+          "distances": [
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:09:29",
+              "quote": "Hoàng Nguyên Thanh với thành tích 1 giờ 9 phút 29 đã giành chức vô địch ở nội dung dành cho nam"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "1:17:40",
+              "quote": "Nội dung 21km nữ với chiến thắng thuộc về Hoàng Thị Ngọc Hoa (1 giờ 17 phút 40)"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Anh Trí",
+              "time": "0:35:43",
+              "quote": "Nguyễn Anh Trí (35 phút 43 giây)"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "time": "0:42:43",
+              "quote": "Phạm Thị Thúy Hạnh (42 phút 43 giây)"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Chí Kiên",
+              "time": "0:17:08",
+              "quote": "Nguyễn Chí Kiên 17 phút 08 giây"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Lê Thị Hà",
+              "time": "0:19:41",
+              "quote": "Lê Thị Hà giành giải nhất nữ với thành tích 19 phút 41 giây"
+            }
+          ],
+          "note": "Báo Văn Hóa post-race report, 2024: states 5km, 10km and 21km"
+        }
+      }
+    },
+    {
+      "site": "nguoiquansat-vn",
+      "role": "reference",
+      "url": "https://nguoiquansat.vn/run-to-live-2024-giai-chay-ket-noi-va-chia-se-120359.html",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Run To Live 2024",
+          "date": "2024-03-10",
+          "participants": {
+            "count": 7000,
+            "quote": "Run To Live 2024 đã gây được tiếng vang khi thu hút gần 7000 VĐV tham gia"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "1:09:29",
+              "quote": "Hoàng Nguyên Thanh, \"ông hoàng marathon\" với kinh nghiệm và tài năng của mình đã vượt qua mọi thách thức để giành chức vô địch 21km nam với thời gian ấn tượng 1 giờ 09 phút 29 giây"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "1:17:40",
+              "quote": "Hoàng Thị Ngọc Hoa không kém phần ấn tượng khi về đích đầu tiên trong nội dung 21km nữ với thời gian 1 giờ 17 phút 40 giây"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Anh Trí",
+              "time": "0:35:43",
+              "quote": "vị trí thứ nhất thuộc về Nguyễn Anh Trí với thời gian 35 phút 43 giây"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "time": "0:42:23",
+              "quote": "Phạm Thị Thúy Hạnh đã trở thành VĐV xuất sắc về đích đầu tiên với thời gian 42 phút 23 giây"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Lê Thị Hà",
+              "time": "0:19:41",
+              "quote": "VĐV Lê Thị Hà đã vượt qua nhiều đối thủ trên đường đua để về nhất ở nội dung chạy 5km nữ với thời gian 19 phút 41 giây"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Chí Kiên",
+              "time": "0:17:08",
+              "quote": "hạng nhất đã thuộc về Nguyễn Chí Kiên với 17 phút 08 giây"
+            }
+          ],
+          "note": "Người Quan Sát recap, 2024"
         }
       }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:10:16.106Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

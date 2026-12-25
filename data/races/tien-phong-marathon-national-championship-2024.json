@@ -344,6 +344,65 @@
     "quote": "giải đấu kỷ lục về số lượng VĐV đăng ký với gần 12.000 VĐV cả chuyên nghiệp lẫn phong trào",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "2:26:05",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/hoang-nguyen-thanh-ngoc-hoa-vo-dich-tien-phong-marathon-2024-2265424.html",
+      "quote": "Hoàng Nguyên Thanh về nhất nội dung full marathon với thành tích 2 giờ 26 phút 5 giây"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": "2:51:29",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/hoang-nguyen-thanh-ngoc-hoa-vo-dich-tien-phong-marathon-2024-2265424.html",
+      "quote": "Ở nội dung 42km nữ, Hoàng Thị Ngọc Hoa cán đích đầu tiên"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Trung Cường",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/hoang-nguyen-thanh-ngoc-hoa-vo-dich-tien-phong-marathon-2024-2265424.html",
+      "quote": "Nguyễn Trung Cường (Hà Tĩnh) về nhất cự ly 21km hệ nam tuyển"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/hoang-nguyen-thanh-ngoc-hoa-vo-dich-tien-phong-marathon-2024-2265424.html",
+      "quote": "Ở nội dung của nữ, Phạm Thị Hồng Lệ (Bình Định) là người cán đích đầu tiên"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Đỗ Quốc Luật",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnet.vn/hoang-nguyen-thanh-ngoc-hoa-vo-dich-tien-phong-marathon-2024-2265424.html",
+      "quote": "Đỗ Quốc Luật tiếp tục độc hành trên con đường chinh phục những đỉnh cao mới"
+    }
+  ],
+  "weather": {
+    "date": "2024-03-29",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.4,
+    "temperatureMaxC": 30.1,
+    "humidityAvgPercent": 85,
+    "rainMm": 0,
+    "windMaxKmh": 8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=13.095037&longitude=109.2991634&start_date=2024-03-29&end_date=2024-03-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -357,6 +416,22 @@
       "value": "tien-phong-marathon",
       "reason": "same national championship series (Tiền Phong Marathon); ActiUp page states 65th",
       "at": "2026-09-29T04:54:59.200Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-03-29",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.4,
+        "temperatureMaxC": 30.1,
+        "humidityAvgPercent": 85,
+        "rainMm": 0,
+        "windMaxKmh": 8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=13.095037&longitude=109.2991634&start_date=2024-03-29&end_date=2024-03-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -576,9 +651,57 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "vietnamnet-vn",
+      "role": "reference",
+      "url": "https://vietnamnet.vn/hoang-nguyen-thanh-ngoc-hoa-vo-dich-tien-phong-marathon-2024-2265424.html",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Tiền Phong Marathon 2024",
+          "date": "2024-03-29",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "Hoàng Nguyên Thanh về nhất nội dung full marathon với thành tích 2 giờ 26 phút 5 giây",
+              "time": "2:26:05"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "quote": "Ở nội dung 42km nữ, Hoàng Thị Ngọc Hoa cán đích đầu tiên",
+              "time": "2:51:29"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "quote": "Nguyễn Trung Cường (Hà Tĩnh) về nhất cự ly 21km hệ nam tuyển"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "quote": "Ở nội dung của nữ, Phạm Thị Hồng Lệ (Bình Định) là người cán đích đầu tiên"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Đỗ Quốc Luật",
+              "quote": "Đỗ Quốc Luật tiếp tục độc hành trên con đường chinh phục những đỉnh cao mới"
+            }
+          ],
+          "note": "post-race report"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:10:16.106Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

@@ -141,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -148,6 +153,47 @@
     "sourceUrl": "https://www.vietnamplus.vn/2000-van-dong-vien-tham-gia-giai-chay-marathon-quoc-gia-tai-dao-ly-son-post650018.vnp",
     "quote": "gần 2.000 vận động viên đến từ các tỉnh, thành trong cả nước đã tham gia",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "2:36:56",
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/tien-phong-marathon-2020-duong-dua-nhieu-bat-ngo-post1253933.tpo",
+      "quote": "Hoàng Nguyên Thanh đã vượt qua các đối thủ sừng sỏ để cán đích đầu tiên nội dung marathon với thành tích 2 giờ 36 phút 56 giây"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/tien-phong-marathon-2020-duong-dua-nhieu-bat-ngo-post1253933.tpo",
+      "quote": "Hoàng Thị Ngọc Hoa cũng vô địch với thành tích 3 giờ"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Thúy Hạnh",
+      "time": "1:31:20",
+      "nationality": null,
+      "sourceUrl": "https://tienphong.vn/tien-phong-marathon-2020-duong-dua-nhieu-bat-ngo-post1253933.tpo",
+      "quote": "Phạm Thị Thúy Hạnh (Hà Nam) đã tận dụng cơ hội để đăng quang với thời gian 1 giờ 31 phút 20 giây"
+    }
+  ],
+  "weather": {
+    "date": "2020-07-05",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 28,
+    "temperatureMaxC": 28.3,
+    "humidityAvgPercent": 82,
+    "rainMm": 0,
+    "windMaxKmh": 6.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.3809098&longitude=109.1174595&start_date=2020-07-05&end_date=2020-07-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -173,6 +219,22 @@
       ],
       "reason": "vietnamplus.vn post650018: 'lần thứ 61 do Liên đoàn Điền kinh Việt Nam phối hợp với Sở Văn hóa, Thể thao và Du lịch tỉnh Quảng Ngãi, báo Tiền Phong tổ chức tại đảo Lý Sơn'. Báo Tiền Phong is the title owner of the championship (series primary in 2024-26); VAA and the provincial Sở are co-organizers.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2020-07-05",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 28,
+        "temperatureMaxC": 28.3,
+        "humidityAvgPercent": 82,
+        "rainMm": 0,
+        "windMaxKmh": 6.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.3809098&longitude=109.1174595&start_date=2020-07-05&end_date=2020-07-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
     }
   },
   "sources": [
@@ -222,9 +284,45 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/tien-phong-marathon-2020-duong-dua-nhieu-bat-ngo-post1253933.tpo",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Tiền Phong Marathon 2020",
+          "date": "2020-07-05",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "Hoàng Nguyên Thanh đã vượt qua các đối thủ sừng sỏ để cán đích đầu tiên nội dung marathon với thành tích 2 giờ 36 phút 56 giây",
+              "time": "2:36:56"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "quote": "Hoàng Thị Ngọc Hoa cũng vô địch với thành tích 3 giờ"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "quote": "Phạm Thị Thúy Hạnh (Hà Nam) đã tận dụng cơ hội để đăng quang với thời gian 1 giờ 31 phút 20 giây",
+              "time": "1:31:20"
+            }
+          ],
+          "note": "post-race report"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-29T04:51:48.729Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }

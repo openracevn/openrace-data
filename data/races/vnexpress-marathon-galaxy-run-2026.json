@@ -11,8 +11,21 @@
   "seriesId": "vnexpress-marathon-galaxy-run",
   "organizerId": "vnexpress",
   "organizer": "VnExpress",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Đường Trần Bạch Đằng, phường An Khánh, TP Hồ Chí Minh",
     "city": "Hồ Chí Minh"
@@ -116,11 +129,88 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://vnexpress.net/5-000-runner-chinh-phuc-duong-dua-galaxy-run-5088202.html",
+    "quote": "5.000 VĐV đa thế hệ xuất phát từ 5h, ngày 21/6",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Bùi Minh Tưởng",
+      "time": "0:33:35",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/5-000-runner-chinh-phuc-duong-dua-galaxy-run-5088202.html",
+      "quote": "Ở cự ly 10km, Bùi Minh Tưởng về nhất nam sau 33 phút 35 giây còn Nguyễn Thị Phương Trinh nhất nữ sau 40 phút 26 giây."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Thị Phương Trinh",
+      "time": "0:40:26",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/5-000-runner-chinh-phuc-duong-dua-galaxy-run-5088202.html",
+      "quote": "Ở cự ly 10km, Bùi Minh Tưởng về nhất nam sau 33 phút 35 giây còn Nguyễn Thị Phương Trinh nhất nữ sau 40 phút 26 giây."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Văn Khang",
+      "time": "0:16:21",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/5-000-runner-chinh-phuc-duong-dua-galaxy-run-5088202.html",
+      "quote": "Ở cự ly 5km, Nguyễn Văn Khang và Phạm Thị Thúy Hạnh trở thành nhà vô địch với thành tích lần lượt 16 phút 21 giây và 18 phút 46 giây."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Phạm Thị Thúy Hạnh",
+      "time": "0:18:46",
+      "nationality": null,
+      "sourceUrl": "https://vnexpress.net/5-000-runner-chinh-phuc-duong-dua-galaxy-run-5088202.html",
+      "quote": "Ở cự ly 5km, Nguyễn Văn Khang và Phạm Thị Thúy Hạnh trở thành nhà vô địch với thành tích lần lượt 16 phút 21 giây và 18 phút 46 giây."
+    }
+  ],
+  "weather": {
+    "date": "2026-06-21",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26.6,
+    "temperatureMaxC": 31.6,
+    "humidityAvgPercent": 80,
+    "rainMm": 0.3,
+    "windMaxKmh": 5.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.778745&longitude=106.7153932&start_date=2026-06-21&end_date=2026-06-21&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "weather": {
+      "value": {
+        "date": "2026-06-21",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26.6,
+        "temperatureMaxC": 31.6,
+        "humidityAvgPercent": 80,
+        "rainMm": 0.3,
+        "windMaxKmh": 5.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.778745&longitude=106.7153932&start_date=2026-06-21&end_date=2026-06-21&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:11:17.134Z"
+    }
+  },
   "sources": [
     {
       "site": "vnexpress-marathon",
@@ -170,9 +260,77 @@
         },
         "readBy": "agent"
       }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/5-000-runner-chinh-phuc-duong-dua-galaxy-run-5088202.html",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Galaxy Run 2026",
+          "date": "2026-06-21",
+          "distances": [
+            "5km",
+            "10km"
+          ],
+          "startTime": "05:00",
+          "participants": {
+            "count": 5000,
+            "quote": "5.000 VĐV đa thế hệ xuất phát từ 5h, ngày 21/6"
+          },
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Văn Khang",
+              "time": "0:16:21",
+              "quote": "Ở cự ly 5km, Nguyễn Văn Khang và Phạm Thị Thúy Hạnh trở thành nhà vô địch với thành tích lần lượt 16 phút 21 giây và 18 phút 46 giây."
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "time": "0:18:46",
+              "quote": "Ở cự ly 5km, Nguyễn Văn Khang và Phạm Thị Thúy Hạnh trở thành nhà vô địch với thành tích lần lượt 16 phút 21 giây và 18 phút 46 giây."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Bùi Minh Tưởng",
+              "time": "0:33:35",
+              "quote": "Ở cự ly 10km, Bùi Minh Tưởng về nhất nam sau 33 phút 35 giây còn Nguyễn Thị Phương Trinh nhất nữ sau 40 phút 26 giây."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Thị Phương Trinh",
+              "time": "0:40:26",
+              "quote": "Ở cự ly 10km, Bùi Minh Tưởng về nhất nam sau 33 phút 35 giây còn Nguyễn Thị Phương Trinh nhất nữ sau 40 phút 26 giây."
+            }
+          ],
+          "note": "VnExpress post-race report"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/samsung-lan-dau-to-chuc-giai-chay-lan-toa-song-khoe-da-the-he-5082464.html",
+      "lastCheckedAt": "2026-12-25T08:11:17.134Z",
+      "lastChangedAt": "2026-12-25T08:11:17.134Z",
+      "extracted": {
+        "facts": {
+          "name": "Galaxy Run 2026",
+          "date": "2026-06-21",
+          "edition": 1,
+          "note": "VnExpress: Samsung organised the race for the first time"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-25T04:11:49.673Z",
-  "updatedAt": "2026-09-28T13:50:23.300Z"
+  "updatedAt": "2026-12-25T08:11:17.134Z"
 }
