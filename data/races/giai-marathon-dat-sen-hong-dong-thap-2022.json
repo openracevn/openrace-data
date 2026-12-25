@@ -7,7 +7,7 @@
   ],
   "date": "2022-11-26",
   "endDate": "2022-11-27",
-  "mainDate": null,
+  "mainDate": "2022-11-27",
   "seriesId": "vpbank-dat-sen-hong-music-marathon",
   "organizerId": "nexus-sport-events",
   "organizer": "Tỉnh Ủy – Ủy ban Nhân dân tỉnh Đồng Tháp (chỉ đạo); Sở Văn hoá, Thể thao và Du lịch tỉnh Đồng Tháp, Công ty Cổ phần Truyền thông Nexus và Công ty Cổ phần Văn hóa Tổng hợp Bến Thành (tổ chức)",
@@ -502,12 +502,26 @@
   "registrations": [],
   "links": [],
   "participants": {
-    "count": 3100,
-    "sourceUrl": "https://nhandan.vn/giai-marathon-dat-sen-hong-the-thao-vi-cong-dong-post727043.html",
-    "quote": "Giải Marathon Đất sen hồng Đồng Tháp 2022, là sự kiện thể thao thu hút hơn 3.100 vận động viên trong nước và quốc tế tham dự",
-    "confidence": "medium"
+    "count": 3200,
+    "sourceUrl": "https://tuoitre.vn/giai-marathon-dat-sen-hong-vui-khoe-la-chinh-20221127113744264.htm",
+    "quote": "với hơn 3.200 vận động viên tham gia",
+    "confidence": "high"
   },
-  "flags": [],
+  "weather": {
+    "date": "2022-11-27",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 24,
+    "temperatureMaxC": 26.7,
+    "humidityAvgPercent": 97,
+    "rainMm": 0,
+    "windMaxKmh": 11.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4562617&longitude=105.6329173&start_date=2022-11-27&end_date=2022-11-27&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "sources disagree on race day: dongthapmarathon-com 2022-11-26..2022-11-27, baocantho-com-vn 2022-11-26, nhandan-vn 2022-11-26, tuoitre-vn 2022-11-27, baodongthap-vn 2022-11-27"
+  ],
   "overrides": {
     "seriesId": {
       "value": "vpbank-dat-sen-hong-music-marathon",
@@ -518,6 +532,27 @@
       "value": "nexus-sport-events",
       "reason": "organizerId for this year: race organizer text names 'Công ty Cổ phần Truyền thông Nexus ... (tổ chức)' with Sở VHTTDL Đồng Tháp (dongthapmarathon.com Wayback 2022-10-07, already a source of the race); vietnamnews 1594356 photo credit 'Nexus Sport Events' for the 2022 event. Bến Thành co-organizer has no entity: not added.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "mainDate": {
+      "value": "2022-11-27",
+      "reason": "the race report gives this as the day all distances ran: https://tuoitre.vn/giai-marathon-dat-sen-hong-vui-khoe-la-chinh-20221127113744264.htm",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2022-11-27",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 24,
+        "temperatureMaxC": 26.7,
+        "humidityAvgPercent": 97,
+        "rainMm": 0,
+        "windMaxKmh": 11.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4562617&longitude=105.6329173&start_date=2022-11-27&end_date=2022-11-27&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T08:26:42.515Z"
     }
   },
   "sources": [
@@ -809,9 +844,46 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "tuoitre-vn",
+      "role": "reference",
+      "url": "https://tuoitre.vn/giai-marathon-dat-sen-hong-vui-khoe-la-chinh-20221127113744264.htm",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Marathon Đất Sen Hồng - Đồng Tháp 2022",
+          "date": "2022-11-27",
+          "startTime": "03:00",
+          "participants": {
+            "count": 3200,
+            "quote": "với hơn 3.200 vận động viên tham gia"
+          },
+          "note": "race-day report, 27/11/2022"
+        }
+      }
+    },
+    {
+      "site": "baodongthap-vn",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20240617144327/https://baodongthap.vn/the-thao/giai-marathon-dat-sen-hong-dong-thap-nam-2022-thanh-cong-tot-dep-109930.aspx",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Marathon Đất Sen Hồng - Đồng Tháp 2022",
+          "date": "2022-11-27",
+          "participants": {
+            "count": 3600,
+            "quote": "Giải đấu quy tụ hơn 3.600 VĐV chuyên nghiệp và không chuyên nghiệp"
+          },
+          "note": "post-race report (Wayback); disagrees on the count"
+        }
+      }
     }
   ],
-  "confidence": "multi-sourced",
+  "confidence": "conflicting",
   "createdAt": "2026-09-27T02:23:28.320Z",
-  "updatedAt": "2026-12-25T08:25:37.623Z"
+  "updatedAt": "2026-12-25T08:26:42.515Z"
 }

@@ -132,6 +132,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -139,6 +144,18 @@
     "sourceUrl": "https://dantri.com.vn/suc-khoe/giai-chay-hanh-trinh-tiep-suc-trao-546-trieu-dong-toi-nguoi-benh-ung-thu-20241208162340883.htm",
     "quote": "Hơn 1.500 vận động viên cùng tham gia đường chạy tại khu vực Hồ Tây",
     "confidence": "medium"
+  },
+  "weather": {
+    "date": "2024-12-08",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 15,
+    "temperatureMaxC": 16.8,
+    "humidityAvgPercent": 67,
+    "rainMm": 0,
+    "windMaxKmh": 13.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0580419&longitude=105.8139655&start_date=2024-12-08&end_date=2024-12-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -163,6 +180,22 @@
       ],
       "reason": "organizerId for this year: dantri.com.vn 2024-12-08: 'giải chạy \"Hành trình tiếp sức\" do Bệnh viện K phát động ... Chương trình do Bệnh viện K, Quỹ Ngày mai tươi sáng và đơn vị tài trợ tổ chức'. NOTE: 2025 edition is set to cong-ty-dha-viet-nam although daibieunhandan.vn (2025-10-15) says 'lần II do Bệnh viện K tổ chức'; DHA's role not confirmed by any page I found: lead should review.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-12-08",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 15,
+        "temperatureMaxC": 16.8,
+        "humidityAvgPercent": 67,
+        "rainMm": 0,
+        "windMaxKmh": 13.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0580419&longitude=105.8139655&start_date=2024-12-08&end_date=2024-12-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:26:42.515Z"
     }
   },
   "sources": [
@@ -197,5 +230,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-29T08:07:25.931Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T08:26:42.515Z"
 }

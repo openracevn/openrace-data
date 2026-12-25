@@ -7,7 +7,7 @@
   ],
   "date": "2024-11-30",
   "endDate": "2024-12-01",
-  "mainDate": null,
+  "mainDate": "2024-12-01",
   "seriesId": "viettel-marathon",
   "organizerId": "vietcontent",
   "organizer": "Liên đoàn Điền kinh Việt Nam, Liên đoàn Điền kinh Lào, Liên đoàn Điền kinh Campuchia tổ chức; Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel Group) đồng tổ chức và tài trợ; Hiệp hội Điền kinh Châu Á giám sát và tư vấn, Công ty Vietcontent thực hiện",
@@ -43,13 +43,13 @@
     }
   ],
   "location": {
-    "venue": "Khu liên hợp thể thao Quốc gia, Mỹ Đình, Quận Nam Từ Liêm, Thành phố Hà Nội",
-    "city": null
+    "venue": "Đường Lê Đức Thọ (trước cổng Sân vận động Quốc gia Mỹ Đình), Hà Nội",
+    "city": "Hà Nội"
   },
   "geo": {
     "lat": 21.0205027,
     "lng": 105.7639271,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "01",
@@ -63,80 +63,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1500,
-        "minutes": 1144,
+        "km": 1499.5,
+        "minutes": 1148,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 12.8,
-        "minutes": 16,
+        "km": 12.3,
+        "minutes": 18,
         "method": "road",
         "near": true
       },
       "da-nang": {
-        "km": 777.6,
-        "minutes": 632,
+        "km": 778.4,
+        "minutes": 635,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1281.4,
-        "minutes": 1018,
+        "km": 1280.9,
+        "minutes": 1026,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1408.8,
-        "minutes": 1137,
+        "km": 1394.3,
+        "minutes": 1145,
         "method": "road",
         "near": false
       },
       "can-tho": {
         "km": 1610.9,
-        "minutes": 1263,
+        "minutes": 1269,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 118.2,
-        "minutes": 99,
+        "km": 128.1,
+        "minutes": 101,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 675.3,
-        "minutes": 549,
+        "km": 676.1,
+        "minutes": 550,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1591,
-        "minutes": 1225,
+        "km": 1590.5,
+        "minutes": 1231,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 1089.3,
-        "minutes": 858,
+        "km": 1088.4,
+        "minutes": 863,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 1286.1,
-        "minutes": 1056,
+        "km": 1286.9,
+        "minutes": 1059,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 311.4,
-        "minutes": 249,
+        "km": 310,
+        "minutes": 252,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 171.7,
-        "minutes": 129,
+        "km": 172.7,
+        "minutes": 131,
         "method": "road",
         "near": false
       }
@@ -145,6 +145,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -169,7 +174,59 @@
     "quote": "About 10,000 runners check in at the Viettel Marathon Series 2024's Việt Nam leg",
     "confidence": "medium"
   },
-  "flags": [],
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "2:28:21",
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/ky-luc-moi-duoc-thiet-lap-tai-viettel-marathon-ha-noi-2024-10353442.html",
+      "quote": "Hoàng Nguyên Thanh vô địch cự ly 42,195 km đường chạy quốc tế Viettel Marathon 2024 chặng Hà Nội"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": "2:39:49",
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/ky-luc-moi-duoc-thiet-lap-tai-viettel-marathon-ha-noi-2024-10353442.html",
+      "quote": "VĐV Nguyễn Thị Oanh về đích với 2 giờ 39 phút 49 giây"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyễn Trung Cường",
+      "time": "1:07:24",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1688104/oanh-sets-national-record-again-at-viettel-marathon-series.html",
+      "quote": "The winners of the 21km event were Nguyễn Trung Cường (1:07.24) in the men’s class and Đoàn Thu Hằng (1:2.09) in the women’s."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Đoàn Thu Hằng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1688104/oanh-sets-national-record-again-at-viettel-marathon-series.html",
+      "quote": "The winners of the 21km event were Nguyễn Trung Cường (1:07.24) in the men’s class and Đoàn Thu Hằng (1:2.09) in the women’s."
+    }
+  ],
+  "weather": {
+    "date": "2024-12-01",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 15.6,
+    "temperatureMaxC": 22.4,
+    "humidityAvgPercent": 80,
+    "rainMm": 0,
+    "windMaxKmh": 4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0205027&longitude=105.7639271&start_date=2024-12-01&end_date=2024-12-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "sources disagree on race day: actiup 2024-11-30..2024-12-01, vietnamnews-vn 2024-11-30, daibieunhandan-vn 2024-12-01, vietnamnews-vn 2024-12-01"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -230,6 +287,135 @@
       ],
       "reason": "organizerId/series/edition/courses. Organizers: official site viettelmarathon.com: 'Giải Viettel Marathon 2024 ... do Liên đoàn Điền kinh Châu Á, Liên đoàn Điền kinh Việt Nam và Tập đoàn Công nghiệp - Viễn thông Quân đội phối hợp với Liên đoàn Điền kinh Campuchia và Liên đoàn Điền kinh Lào tổ chức'; ActiUp (race source): '... Công ty Vietcontent thực hiện' and site contact info@vietcontent.com.vn; nhandan.vn: 'Viettel Group là đơn vị đồng tổ chức và tài trợ'. Series: vietnamnews 1692243 'Viettel Marathon Series ... in its second edition this November [2025]' and 1688801 'first year of organisation'. Edition 1: vietnamnews 1688801 says 'the first year of organisation' (series launched 2024). Courses: vietnamnews.vn/sports/1688094: 'will begin with the 42km category ... followed by the 21km, 10km and 5km'",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đường Lê Đức Thọ (trước cổng Sân vận động Quốc gia Mỹ Đình), Hà Nội",
+        "city": "Hà Nội"
+      },
+      "reason": "42km course map on the organizer's site (https://viettelmarathon.com/gioi-thieu-giai-viettel-marathon-ha-noi-viet-nam-2024-d52113.html, image https://viettelmarathon.com/files/BAN_DO_VT2024_427.jpg): XUẤT PHÁT: TRÊN ĐƯỜNG LÊ ĐỨC THỌ (TRƯỚC CỔNG SÂN VẬN ĐỘNG QUỐC GIA); same point as before; mainDate: the recap of the race morning",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 21.0205027,
+        "lng": 105.7639271,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "01",
+          "ward": "00592"
+        },
+        "legacy": {
+          "province": "01",
+          "district": "019",
+          "ward": "00625"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 1499.5,
+            "minutes": 1148,
+            "method": "road",
+            "near": false
+          },
+          "ha-noi": {
+            "km": 12.3,
+            "minutes": 18,
+            "method": "road",
+            "near": true
+          },
+          "da-nang": {
+            "km": 778.4,
+            "minutes": 635,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 1280.9,
+            "minutes": 1026,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 1394.3,
+            "minutes": 1145,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 1610.9,
+            "minutes": 1269,
+            "method": "road",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 128.1,
+            "minutes": 101,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 676.1,
+            "minutes": 550,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 1590.5,
+            "minutes": 1231,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 1088.4,
+            "minutes": 863,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 1286.9,
+            "minutes": 1059,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 310,
+            "minutes": 252,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 172.7,
+            "minutes": 131,
+            "method": "road",
+            "near": false
+          }
+        }
+      },
+      "reason": "42km course map on the organizer's site (https://viettelmarathon.com/gioi-thieu-giai-viettel-marathon-ha-noi-viet-nam-2024-d52113.html, image https://viettelmarathon.com/files/BAN_DO_VT2024_427.jpg): XUẤT PHÁT: TRÊN ĐƯỜNG LÊ ĐỨC THỌ (TRƯỚC CỔNG SÂN VẬN ĐỘNG QUỐC GIA); same point as before; mainDate: the recap of the race morning",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "mainDate": {
+      "value": "2024-12-01",
+      "reason": "42km course map on the organizer's site (https://viettelmarathon.com/gioi-thieu-giai-viettel-marathon-ha-noi-viet-nam-2024-d52113.html, image https://viettelmarathon.com/files/BAN_DO_VT2024_427.jpg): XUẤT PHÁT: TRÊN ĐƯỜNG LÊ ĐỨC THỌ (TRƯỚC CỔNG SÂN VẬN ĐỘNG QUỐC GIA); same point as before; mainDate: the recap of the race morning",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-12-01",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 15.6,
+        "temperatureMaxC": 22.4,
+        "humidityAvgPercent": 80,
+        "rainMm": 0,
+        "windMaxKmh": 4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0205027&longitude=105.7639271&start_date=2024-12-01&end_date=2024-12-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:26:42.515Z"
     }
   },
   "sources": [
@@ -284,9 +470,82 @@
           "note": "check-in count stated on the page, verified by backfill-verify (dry)"
         }
       }
+    },
+    {
+      "site": "daibieunhandan-vn",
+      "role": "reference",
+      "url": "https://daibieunhandan.vn/ky-luc-moi-duoc-thiet-lap-tai-viettel-marathon-ha-noi-2024-10353442.html",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "VIETTEL MARATHON HANOI VIETNAM 2024",
+          "date": "2024-12-01",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "Hoàng Nguyên Thanh vô địch cự ly 42,195 km đường chạy quốc tế Viettel Marathon 2024 chặng Hà Nội",
+              "time": "2:28:21"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "quote": "VĐV Nguyễn Thị Oanh về đích với 2 giờ 39 phút 49 giây",
+              "time": "2:39:49"
+            }
+          ],
+          "note": "post-race recap: race morning 1/12, 42km winners"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1688104/oanh-sets-national-record-again-at-viettel-marathon-series.html",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "VIETTEL MARATHON HANOI VIETNAM 2024",
+          "date": "2024-12-01",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "quote": "it was Thanh who crossed the finish line first, with a time of 2:28.21.",
+              "time": "2:28:21"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "quote": "Oanh still managed to finish first in a time of 2:39.50",
+              "time": "2:39:50"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyễn Trung Cường",
+              "quote": "The winners of the 21km event were Nguyễn Trung Cường (1:07.24) in the men’s class and Đoàn Thu Hằng (1:2.09) in the women’s.",
+              "time": "1:07:24"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "quote": "The winners of the 21km event were Nguyễn Trung Cường (1:07.24) in the men’s class and Đoàn Thu Hằng (1:2.09) in the women’s."
+            }
+          ],
+          "note": "post-race recap: 42km and 21km winners (women 21km time is garbled, left out)"
+        }
+      }
     }
   ],
-  "confidence": "multi-sourced",
+  "confidence": "conflicting",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T08:26:42.515Z"
 }

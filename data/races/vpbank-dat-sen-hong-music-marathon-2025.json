@@ -40,7 +40,7 @@
   ],
   "location": {
     "venue": "Quảng trường Văn Miếu, Phường Cao Lãnh, Tỉnh Đồng Tháp",
-    "city": null
+    "city": "Đồng Tháp"
   },
   "geo": {
     "lat": 10.4643135,
@@ -450,6 +450,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -523,6 +528,92 @@
     "quote": "12.800 vận động viên tham gia giải VPBank Đất Sen Hồng Music Marathon 2025",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Huỳnh Anh Khôi",
+      "time": "2:32:18",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1727207/khoi-wins-da-t-sen-ho-ng-music-marathon.html",
+      "quote": "National top amateur runner Huỳnh Anh Khôi proved his No 1 position after winning the men's 42km category"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Lê Thị Hà",
+      "time": "3:00:42",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1727207/khoi-wins-da-t-sen-ho-ng-music-marathon.html",
+      "quote": "Lê Thị Hà took first place with a time of 3:00.42"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Phạm Ngọc Phan",
+      "time": "1:13:37",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1727207/khoi-wins-da-t-sen-ho-ng-music-marathon.html",
+      "quote": "Phạm Ngọc Phan (1:13.37) in the men’s class"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Khánh Ly",
+      "time": "1:27:21",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1727207/khoi-wins-da-t-sen-ho-ng-music-marathon.html",
+      "quote": "Nguyễn Khánh Ly (1:27.21) in the women’s"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Sùng Páo",
+      "time": "0:34:16",
+      "nationality": null,
+      "sourceUrl": "https://doanhnhan.baophapluat.vn/12000-runner-ve-dich-vpbank-dat-sen-hong-music-marathon-2025-ket-thuc-an-tuong-87596.html",
+      "quote": "Sùng Páo xuất sắc về nhất ở nội dung 10 km nam với thời gian 34 phút 16 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Lê Thị Kim Phượng",
+      "time": "0:40:57",
+      "nationality": null,
+      "sourceUrl": "https://doanhnhan.baophapluat.vn/12000-runner-ve-dich-vpbank-dat-sen-hong-music-marathon-2025-ket-thuc-an-tuong-87596.html",
+      "quote": "Ở nội dung 10 km nữ, Lê Thị Kim Phượng giành ngôi vô địch với thành tích 40 phút 57 giây"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Văn Khang",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://doanhnhan.baophapluat.vn/12000-runner-ve-dich-vpbank-dat-sen-hong-music-marathon-2025-ket-thuc-an-tuong-87596.html",
+      "quote": "runner Nguyễn Văn Khang giành chức vô địch của nam"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Hiệp",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://doanhnhan.baophapluat.vn/12000-runner-ve-dich-vpbank-dat-sen-hong-music-marathon-2025-ket-thuc-an-tuong-87596.html",
+      "quote": "runner Nguyễn Thị Hiệp giành chức vô địch của nữ"
+    }
+  ],
+  "weather": {
+    "date": "2025-10-12",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25,
+    "temperatureMaxC": 29.8,
+    "humidityAvgPercent": 87,
+    "rainMm": 1.2,
+    "windMaxKmh": 4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4643135&longitude=105.6354223&start_date=2025-10-12&end_date=2025-10-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -561,6 +652,30 @@
       ],
       "reason": "A VTV article on the race finish explicitly states 4 cự ly: 5km, 10km, 21km, 42km; matches the distance-named price images (5km.png, 10km.png, 21km.png, 42km.jpg) embedded in the Wayback snapshot of the ActiUp page.",
       "at": "2026-09-27T02:27:36.232Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường Văn Miếu, Phường Cao Lãnh, Tỉnh Đồng Tháp",
+        "city": "Đồng Tháp"
+      },
+      "reason": "city filled in: the venue text names Đồng Tháp",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-10-12",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25,
+        "temperatureMaxC": 29.8,
+        "humidityAvgPercent": 87,
+        "rainMm": 1.2,
+        "windMaxKmh": 4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4643135&longitude=105.6354223&start_date=2025-10-12&end_date=2025-10-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:26:42.515Z"
     }
   },
   "sources": [
@@ -1053,9 +1168,97 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1727207/khoi-wins-da-t-sen-ho-ng-music-marathon.html",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank Đất Sen Hồng Music Marathon 2025",
+          "date": "2025-10-12",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi",
+              "time": "2:32:18",
+              "quote": "National top amateur runner Huỳnh Anh Khôi proved his No 1 position after winning the men's 42km category"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lê Thị Hà",
+              "time": "3:00:42",
+              "quote": "Lê Thị Hà took first place with a time of 3:00.42"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Phạm Ngọc Phan",
+              "time": "1:13:37",
+              "quote": "Phạm Ngọc Phan (1:13.37) in the men’s class"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Khánh Ly",
+              "time": "1:27:21",
+              "quote": "Nguyễn Khánh Ly (1:27.21) in the women’s"
+            }
+          ],
+          "note": "post-race recap"
+        }
+      }
+    },
+    {
+      "site": "doanhnhan-baophapluat-vn",
+      "role": "reference",
+      "url": "https://doanhnhan.baophapluat.vn/12000-runner-ve-dich-vpbank-dat-sen-hong-music-marathon-2025-ket-thuc-an-tuong-87596.html",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank Đất Sen Hồng Music Marathon 2025",
+          "date": "2025-10-12",
+          "venue": "Đường Ngô Thì Nhậm, Cao Lãnh",
+          "city": "Đồng Tháp",
+          "winners": [
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Sùng Páo",
+              "time": "0:34:16",
+              "quote": "Sùng Páo xuất sắc về nhất ở nội dung 10 km nam với thời gian 34 phút 16 giây"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Lê Thị Kim Phượng",
+              "time": "0:40:57",
+              "quote": "Ở nội dung 10 km nữ, Lê Thị Kim Phượng giành ngôi vô địch với thành tích 40 phút 57 giây"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Văn Khang",
+              "quote": "runner Nguyễn Văn Khang giành chức vô địch của nam"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Hiệp",
+              "quote": "runner Nguyễn Thị Hiệp giành chức vô địch của nữ"
+            }
+          ],
+          "note": "race-day report"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T16:12:27.834Z"
+  "updatedAt": "2026-12-25T08:26:42.515Z"
 }

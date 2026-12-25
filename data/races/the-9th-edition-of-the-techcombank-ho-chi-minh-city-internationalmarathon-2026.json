@@ -52,100 +52,100 @@
     }
   ],
   "location": {
-    "venue": "Thành Phố Hồ Chí Minh",
+    "venue": "Thảo Cầm Viên Sài Gòn",
     "city": "Ho Chi Minh City"
   },
   "geo": {
-    "lat": 10.8283337,
-    "lng": 106.761474,
-    "source": "nominatim",
+    "lat": 10.7896064,
+    "lng": 106.7045903,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "79",
-      "ward": "26824"
+      "ward": "26740"
     },
     "legacy": {
       "province": "79",
-      "district": "769",
-      "ward": "26827"
+      "district": "760",
+      "ward": "26737"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 12.1,
-        "minutes": 14,
+        "km": 2.9,
+        "minutes": 4,
         "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1491.1,
-        "minutes": 1130,
+        "km": 1492.3,
+        "minutes": 1133,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 857.8,
-        "minutes": 648,
+        "km": 859,
+        "minutes": 650,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 410.2,
-        "minutes": 293,
+        "km": 409.7,
+        "minutes": 312,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 283.2,
-        "minutes": 218,
+        "km": 297.7,
+        "minutes": 226,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 180.6,
-        "minutes": 145,
+        "km": 171.3,
+        "minutes": 138,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1525.2,
-        "minutes": 1157,
+        "km": 1519.5,
+        "minutes": 1163,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 940.5,
-        "minutes": 722,
+        "km": 942.3,
+        "minutes": 726,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 93.2,
-        "minutes": 85,
+        "km": 97.1,
+        "minutes": 90,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 616,
-        "minutes": 456,
+        "km": 598,
+        "minutes": 479,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 353.8,
-        "minutes": 260,
+        "km": 355,
+        "minutes": 262,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1799.6,
-        "minutes": 1366,
+        "km": 1830.4,
+        "minutes": 1368,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1574.9,
-        "minutes": 1190,
+        "km": 1576.1,
+        "minutes": 1195,
         "method": "road",
         "near": false
       }
@@ -445,6 +445,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -452,7 +457,44 @@
     }
   ],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 25000,
+    "sourceUrl": "https://giaoduc.net.vn/khep-lai-mua-thu-9-giai-marathon-quoc-te-tp-ho-chi-minh-techcombank-huong-toi-dau-moc-mot-thap-ky-post264555.gd",
+    "quote": "sự tham gia của hơn 25.000 vận động viên đến từ 69 quốc gia và vùng lãnh thổ",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Bekele Zebene Alemayehu",
+      "time": "2:28:03",
+      "nationality": "Ethiopia",
+      "sourceUrl": "https://giaoduc.net.vn/khep-lai-mua-thu-9-giai-marathon-quoc-te-tp-ho-chi-minh-techcombank-huong-toi-dau-moc-mot-thap-ky-post264555.gd",
+      "quote": "vận động viên Bekele Zebene Alemayehu đến từ Ethiopia xuất sắc giành ngôi vô địch chung cuộc với thành tích 2:28:03"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Aregu Workie Abeja",
+      "time": "2:42:48",
+      "nationality": "Ethiopia",
+      "sourceUrl": "https://giaoduc.net.vn/khep-lai-mua-thu-9-giai-marathon-quoc-te-tp-ho-chi-minh-techcombank-huong-toi-dau-moc-mot-thap-ky-post264555.gd",
+      "quote": "Vận động viên Aregu Workie Abeja đã cán đích đầu tiên với thành tích 2:42:48"
+    }
+  ],
+  "weather": {
+    "date": "2026-12-06",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26.5,
+    "temperatureMaxC": 30.7,
+    "humidityAvgPercent": 83,
+    "rainMm": 0.4,
+    "windMaxKmh": 2.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7896064&longitude=106.7045903&start_date=2026-12-06&end_date=2026-12-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "seriesId": {
@@ -482,11 +524,11 @@
     },
     "location": {
       "value": {
-        "venue": "Thành Phố Hồ Chí Minh",
+        "venue": "Thảo Cầm Viên Sài Gòn",
         "city": "Ho Chi Minh City"
       },
-      "reason": "Organizer marathonhcmc.com blog 'Đón chờ trải nghiệm đáng nhớ với Ngày thi đấu mới dành cho cự ly 5KM': 'cự ly 5KM chính thức được tổ chức vào một ngày thi đấu riêng. Ngày thi đấu: Thứ Bảy, 05/12/2026', race day 6/12/2026; njuko starts Kids Run 3km/1.5km on 05/12 too. City: organizer home page '06/12/2026, TP. HỒ CHÍ MINH, VIỆT NAM' (same as editions 2023-2025). Courses: njuko competitions Marathon 42.195KM, Half 21.1KM, 10KM, 5KM, KIDS RUN 3KM, KIDS RUN 1.5KM. Prices: njuko price tiers in order (ends at 23:59 ICT), registration opened 27/01/2026 (5km 15/06/2026). Early Bird ends 31/03/2026 per njuko and the organizer image archived 2026-02-18 ('EARLY BIRD By March 31, 2026'); the old 'to 2026-01-30' was the end of the limited first tier. 'Super Early Bird' and 'Early Bird' names for 5km from the organizer's 5km blog; 'Early Bird' and 'Standard (01/04-30/09/2026)' from the organizer images (Kids Run 560,000 / 685,000 match njuko). Phase 1/3/4 are unnamed in every source; kind from njuko order; inferred 'from' = day after the previous tier's end. Kids Run ages 3km 7-14, 1.5km 5-10 (techcombank.com bib blog); 5km min age 10.",
-      "at": "2026-10-13T02:12:57.272Z"
+      "reason": "start venue stated by https://doanhnhan.baophapluat.vn/khai-mac-giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-lan-thu-9-nam-2026-giai-chay-bieu-trung-cua-thanh-pho-mo-dau-tuan-le-du-lich-tp-hcm-lan-toa-tinh-than-mot-buoc-chay-trieu-buoc-tien.html: Các cự ly Marathon, Bán Marathon và 10 km xuất phát tại Thảo Cầm Viên Sài Gòn",
+      "at": "2026-12-25T08:26:42.515Z"
     },
     "courses": {
       "value": [
@@ -825,6 +867,122 @@
       ],
       "reason": "Organizer marathonhcmc.com blog 'Đón chờ trải nghiệm đáng nhớ với Ngày thi đấu mới dành cho cự ly 5KM': 'cự ly 5KM chính thức được tổ chức vào một ngày thi đấu riêng. Ngày thi đấu: Thứ Bảy, 05/12/2026', race day 6/12/2026; njuko starts Kids Run 3km/1.5km on 05/12 too. City: organizer home page '06/12/2026, TP. HỒ CHÍ MINH, VIỆT NAM' (same as editions 2023-2025). Courses: njuko competitions Marathon 42.195KM, Half 21.1KM, 10KM, 5KM, KIDS RUN 3KM, KIDS RUN 1.5KM. Prices: njuko price tiers in order (ends at 23:59 ICT), registration opened 27/01/2026 (5km 15/06/2026). Early Bird ends 31/03/2026 per njuko and the organizer image archived 2026-02-18 ('EARLY BIRD By March 31, 2026'); the old 'to 2026-01-30' was the end of the limited first tier. 'Super Early Bird' and 'Early Bird' names for 5km from the organizer's 5km blog; 'Early Bird' and 'Standard (01/04-30/09/2026)' from the organizer images (Kids Run 560,000 / 685,000 match njuko). Phase 1/3/4 are unnamed in every source; kind from njuko order; inferred 'from' = day after the previous tier's end. Kids Run ages 3km 7-14, 1.5km 5-10 (techcombank.com bib blog); 5km min age 10.",
       "at": "2026-10-13T02:12:57.272Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 10.7896064,
+        "lng": 106.7045903,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "79",
+          "ward": "26740"
+        },
+        "legacy": {
+          "province": "79",
+          "district": "760",
+          "ward": "26737"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 2.9,
+            "minutes": 4,
+            "method": "road",
+            "near": true
+          },
+          "ha-noi": {
+            "km": 1492.3,
+            "minutes": 1133,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 859,
+            "minutes": 650,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 409.7,
+            "minutes": 312,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 297.7,
+            "minutes": 226,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 171.3,
+            "minutes": 138,
+            "method": "road",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 1519.5,
+            "minutes": 1163,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 942.3,
+            "minutes": 726,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 97.1,
+            "minutes": 90,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 598,
+            "minutes": 479,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 355,
+            "minutes": 262,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 1830.4,
+            "minutes": 1368,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 1576.1,
+            "minutes": 1195,
+            "method": "road",
+            "near": false
+          }
+        }
+      },
+      "reason": "start venue stated by https://doanhnhan.baophapluat.vn/khai-mac-giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-lan-thu-9-nam-2026-giai-chay-bieu-trung-cua-thanh-pho-mo-dau-tuan-le-du-lich-tp-hcm-lan-toa-tinh-than-mot-buoc-chay-trieu-buoc-tien.html: Các cự ly Marathon, Bán Marathon và 10 km xuất phát tại Thảo Cầm Viên Sài Gòn",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-12-06",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26.5,
+        "temperatureMaxC": 30.7,
+        "humidityAvgPercent": 83,
+        "rainMm": 0.4,
+        "windMaxKmh": 2.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7896064&longitude=106.7045903&start_date=2026-12-06&end_date=2026-12-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:26:42.515Z"
     }
   },
   "sources": [
@@ -1164,9 +1322,46 @@
           "note": "official registration platform linked from marathonhcmc.com; njuko front API (front-api.njuko.com/edition/url/tcb-hcmc-im-2026) lists each competition's price tiers with end dates, 5km and Kids Run start 2026-12-05, 42/21/10km 2026-12-06"
         }
       }
+    },
+    {
+      "site": "giaoduc-net-vn",
+      "role": "reference",
+      "url": "https://giaoduc.net.vn/khep-lai-mua-thu-9-giai-marathon-quoc-te-tp-ho-chi-minh-techcombank-huong-toi-dau-moc-mot-thap-ky-post264555.gd",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Marathon Quốc tế Thành phố Hồ Chí Minh Techcombank Mùa thứ 9",
+          "date": "2026-12-05",
+          "endDate": "2026-12-06",
+          "participants": {
+            "count": 25000,
+            "quote": "sự tham gia của hơn 25.000 vận động viên đến từ 69 quốc gia và vùng lãnh thổ"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Bekele Zebene Alemayehu",
+              "time": "2:28:03",
+              "nationality": "Ethiopia",
+              "quote": "vận động viên Bekele Zebene Alemayehu đến từ Ethiopia xuất sắc giành ngôi vô địch chung cuộc với thành tích 2:28:03"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Aregu Workie Abeja",
+              "time": "2:42:48",
+              "nationality": "Ethiopia",
+              "quote": "Vận động viên Aregu Workie Abeja đã cán đích đầu tiên với thành tích 2:42:48"
+            }
+          ],
+          "note": "post-race recap: participants and 42km winners"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-20T21:01:27.878Z"
+  "updatedAt": "2026-12-25T08:26:42.515Z"
 }

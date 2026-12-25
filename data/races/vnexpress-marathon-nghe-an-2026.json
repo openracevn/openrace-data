@@ -373,8 +373,37 @@
       "quote": "Nguyễn Thị Hằng Nga (18 phút 09 giây)"
     }
   ],
+  "weather": {
+    "date": "2026-09-27",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 25.2,
+    "temperatureMaxC": 28.5,
+    "humidityAvgPercent": 95,
+    "rainMm": 0,
+    "windMaxKmh": 6.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=18.6689511&longitude=105.6850803&start_date=2026-09-27&end_date=2026-09-27&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "weather": {
+      "value": {
+        "date": "2026-09-27",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 25.2,
+        "temperatureMaxC": 28.5,
+        "humidityAvgPercent": 95,
+        "rainMm": 0,
+        "windMaxKmh": 6.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=18.6689511&longitude=105.6850803&start_date=2026-09-27&end_date=2026-09-27&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T08:26:42.515Z"
+    }
+  },
   "sources": [
     {
       "site": "vnexpress-marathon",
@@ -780,5 +809,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-25T05:01:22.419Z",
-  "updatedAt": "2026-12-25T08:21:47.038Z"
+  "updatedAt": "2026-12-25T08:26:42.515Z"
 }

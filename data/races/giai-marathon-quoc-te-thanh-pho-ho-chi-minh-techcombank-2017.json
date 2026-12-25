@@ -38,100 +38,100 @@
     }
   ],
   "location": {
-    "venue": "Thành Phố Hồ Chí Minh",
+    "venue": "Thảo Cầm Viên Sài Gòn",
     "city": "Ho Chi Minh City"
   },
   "geo": {
-    "lat": 10.8283337,
-    "lng": 106.761474,
-    "source": "nominatim",
+    "lat": 10.7896064,
+    "lng": 106.7045903,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "79",
-      "ward": "26824"
+      "ward": "26740"
     },
     "legacy": {
       "province": "79",
-      "district": "769",
-      "ward": "26827"
+      "district": "760",
+      "ward": "26737"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 12.1,
-        "minutes": 14,
+        "km": 2.9,
+        "minutes": 4,
         "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1491.1,
-        "minutes": 1130,
+        "km": 1492.3,
+        "minutes": 1133,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 857.8,
-        "minutes": 648,
+        "km": 859,
+        "minutes": 650,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 410.2,
-        "minutes": 293,
+        "km": 409.7,
+        "minutes": 312,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 283.2,
-        "minutes": 218,
+        "km": 297.7,
+        "minutes": 226,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 180.6,
-        "minutes": 145,
+        "km": 171.3,
+        "minutes": 138,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1525.2,
-        "minutes": 1157,
+        "km": 1519.5,
+        "minutes": 1163,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 940.5,
-        "minutes": 722,
+        "km": 942.3,
+        "minutes": 726,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 93.2,
-        "minutes": 85,
+        "km": 97.1,
+        "minutes": 90,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 616,
-        "minutes": 456,
+        "km": 598,
+        "minutes": 479,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 353.8,
-        "minutes": 260,
+        "km": 355,
+        "minutes": 262,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1799.6,
-        "minutes": 1366,
+        "km": 1830.4,
+        "minutes": 1368,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1574.9,
-        "minutes": 1190,
+        "km": 1576.1,
+        "minutes": 1195,
         "method": "road",
         "near": false
       }
@@ -140,6 +140,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -147,6 +152,64 @@
     "sourceUrl": "https://vietnamnet.vn/nhung-dau-an-giai-marathon-quoc-te-tphcm-techcombank-2017-413974.html",
     "quote": "để lại nhiều dấu ấn cho hơn 5.000 VĐV chuyên và không chuyên tới từ 44 quốc gia",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Peter Keter",
+      "time": "2:28:47",
+      "nationality": "Kenya",
+      "sourceUrl": "https://vietnamnet.vn/en/over-5000-runners-join-hcm-city-international-marathon-E190956.html",
+      "quote": "Keter Peter of Kenya won the gold medal after a time of 2:28:47"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Jane Rotich",
+      "time": "3:02:34",
+      "nationality": "Kenya",
+      "sourceUrl": "https://vietnamnet.vn/en/over-5000-runners-join-hcm-city-international-marathon-E190956.html",
+      "quote": "Rotich Jane triumphed in the women’s run with a time of 3:02:34"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "42km",
+      "division": "overall",
+      "place": 1,
+      "amount": 5000,
+      "currency": "USD",
+      "sourceUrl": "https://vietnamnet.vn/en/kenya-dominate-intl-marathon-event-in-hanoi-E190991.html"
+    },
+    {
+      "distance": "21km",
+      "division": "overall",
+      "place": 1,
+      "amount": 1000,
+      "currency": "USD",
+      "sourceUrl": "https://vietnamnet.vn/en/kenya-dominate-intl-marathon-event-in-hanoi-E190991.html"
+    },
+    {
+      "distance": "10km",
+      "division": "overall",
+      "place": 1,
+      "amount": 1000,
+      "currency": "USD",
+      "sourceUrl": "https://vietnamnet.vn/en/kenya-dominate-intl-marathon-event-in-hanoi-E190991.html"
+    }
+  ],
+  "weather": {
+    "date": "2017-11-26",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.3,
+    "temperatureMaxC": 28.9,
+    "humidityAvgPercent": 82,
+    "rainMm": 0,
+    "windMaxKmh": 9.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7896064&longitude=106.7045903&start_date=2017-11-26&end_date=2017-11-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -168,6 +231,130 @@
       ],
       "reason": "techcombank.com press release 27/9/2017 (thong-cao-bao-chi-giai-marathon-quoc-te-thanh-pho-ho-chi-minh-techcombank-2017): 'do Sở Du lịch Thành phố Hồ Chí Minh, Sở Văn hóa và Thể thao, Liên đoàn Điền kinh Thành phố phối hợp cùng Công ty Sự kiện Sunrise Việt Nam triển khai tổ chức'.",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Thảo Cầm Viên Sài Gòn",
+        "city": "Ho Chi Minh City"
+      },
+      "reason": "start venue stated by https://vietnamnet.vn/en/over-5000-runners-join-hcm-city-international-marathon-E190956.html: courses running from Thao Cam Vien park in District 1",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 10.7896064,
+        "lng": 106.7045903,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "79",
+          "ward": "26740"
+        },
+        "legacy": {
+          "province": "79",
+          "district": "760",
+          "ward": "26737"
+        },
+        "access": "road",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 2.9,
+            "minutes": 4,
+            "method": "road",
+            "near": true
+          },
+          "ha-noi": {
+            "km": 1492.3,
+            "minutes": 1133,
+            "method": "road",
+            "near": false
+          },
+          "da-nang": {
+            "km": 859,
+            "minutes": 650,
+            "method": "road",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 409.7,
+            "minutes": 312,
+            "method": "road",
+            "near": false
+          },
+          "da-lat": {
+            "km": 297.7,
+            "minutes": 226,
+            "method": "road",
+            "near": false
+          },
+          "can-tho": {
+            "km": 171.3,
+            "minutes": 138,
+            "method": "road",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 1519.5,
+            "minutes": 1163,
+            "method": "road",
+            "near": false
+          },
+          "hue": {
+            "km": 942.3,
+            "minutes": 726,
+            "method": "road",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 97.1,
+            "minutes": 90,
+            "method": "road",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 598,
+            "minutes": 479,
+            "method": "road",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 355,
+            "minutes": 262,
+            "method": "road",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 1830.4,
+            "minutes": 1368,
+            "method": "road",
+            "near": false
+          },
+          "ha-long": {
+            "km": 1576.1,
+            "minutes": 1195,
+            "method": "road",
+            "near": false
+          }
+        }
+      },
+      "reason": "start venue stated by https://vietnamnet.vn/en/over-5000-runners-join-hcm-city-international-marathon-E190956.html: courses running from Thao Cam Vien park in District 1",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2017-11-26",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.3,
+        "temperatureMaxC": 28.9,
+        "humidityAvgPercent": 82,
+        "rainMm": 0,
+        "windMaxKmh": 9.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7896064&longitude=106.7045903&start_date=2017-11-26&end_date=2017-11-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:26:42.515Z"
     }
   },
   "sources": [
@@ -230,9 +417,78 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "vietnamnet-vn",
+      "role": "reference",
+      "url": "https://vietnamnet.vn/en/over-5000-runners-join-hcm-city-international-marathon-E190956.html",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Marathon Quốc tế Thành phố Hồ Chí Minh Techcombank 2017",
+          "date": "2017-11-26",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Peter Keter",
+              "time": "2:28:47",
+              "nationality": "Kenya",
+              "quote": "Keter Peter of Kenya won the gold medal after a time of 2:28:47"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Jane Rotich",
+              "time": "3:02:34",
+              "nationality": "Kenya",
+              "quote": "Rotich Jane triumphed in the women’s run with a time of 3:02:34"
+            }
+          ],
+          "note": "post-race recap: 42km winners"
+        }
+      }
+    },
+    {
+      "site": "vietnamnet-vn",
+      "role": "reference",
+      "url": "https://vietnamnet.vn/en/kenya-dominate-intl-marathon-event-in-hanoi-E190991.html",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Marathon Quốc tế Thành phố Hồ Chí Minh Techcombank 2017",
+          "date": "2017-11-26",
+          "prizes": [
+            {
+              "distance": "42km",
+              "division": "overall",
+              "place": 1,
+              "amount": 5000,
+              "currency": "USD"
+            },
+            {
+              "distance": "21km",
+              "division": "overall",
+              "place": 1,
+              "amount": 1000,
+              "currency": "USD"
+            },
+            {
+              "distance": "10km",
+              "division": "overall",
+              "place": 1,
+              "amount": 1000,
+              "currency": "USD"
+            }
+          ],
+          "note": "post-race recap states first prizes (not split by gender)"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-27T08:01:56.212Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T08:26:42.515Z"
 }

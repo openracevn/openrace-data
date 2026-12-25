@@ -154,8 +154,85 @@
     "quote": "Gần 6.000 VĐV tham gia giải marathon đất sen hồng Đồng Tháp",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Lê Văn Tuấn",
+      "time": "2:43:53",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1595209/tuan-hoa-win-top-prizes-at-2023-dat-sen-hong-marathon.html",
+      "quote": "Lê Văn Tuấn and Hoàng Thị Ngọc Hoa dominated the 2023 Đất Sen Hồng Marathon"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": "3:07:42",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1595209/tuan-hoa-win-top-prizes-at-2023-dat-sen-hong-marathon.html",
+      "quote": "Lê Văn Tuấn and Hoàng Thị Ngọc Hoa dominated the 2023 Đất Sen Hồng Marathon"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Lê Hữu Lộc",
+      "time": "1:16:12",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1595209/tuan-hoa-win-top-prizes-at-2023-dat-sen-hong-marathon.html",
+      "quote": "Lê Hữu Lộc crossed the men's finish line first at 1.16:12"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Đoàn Thị Hiền",
+      "time": "1:31:58",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1595209/tuan-hoa-win-top-prizes-at-2023-dat-sen-hong-marathon.html",
+      "quote": "Đoàn Thị Hiền (1:31:58) ... top three in the women's class"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lý Nhân Tín",
+      "time": "0:34:16",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1595209/tuan-hoa-win-top-prizes-at-2023-dat-sen-hong-marathon.html",
+      "quote": "Lý Nhân Tín (34.16min) won the men's race"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Cao Thị Thanh Thuý",
+      "time": "0:42:25",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1595209/tuan-hoa-win-top-prizes-at-2023-dat-sen-hong-marathon.html",
+      "quote": "Cao Thị Thanh Thuý (42.25) claimed the women's"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lê Kim Dược",
+      "time": "0:17:05",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1595209/tuan-hoa-win-top-prizes-at-2023-dat-sen-hong-marathon.html",
+      "quote": "Lê Kim Dược (17.05) ... topped the men's and women's 5km podium"
+    }
+  ],
+  "weather": {
+    "date": "2023-10-15",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 24.6,
+    "temperatureMaxC": 27.3,
+    "humidityAvgPercent": 95,
+    "rainMm": 0.4,
+    "windMaxKmh": 4.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4562617&longitude=105.6329173&start_date=2023-10-15&end_date=2023-10-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [
-    "sources disagree on race day: dongthapmarathon-com 2023-10-14..2023-10-15, yeuchaybo-com 2023-10-15, thanhnien-vn 2023-10-14"
+    "sources disagree on race day: dongthapmarathon-com 2023-10-14..2023-10-15, yeuchaybo-com 2023-10-15, thanhnien-vn 2023-10-14, vietnamnews-vn 2023-10-15, baodautu-vn 2023-10-15"
   ],
   "overrides": {
     "seriesId": {
@@ -187,6 +264,22 @@
       "value": "nexus-sport-events",
       "reason": "organizerId for this year: vietnamnews.vn/sports/1594356: 'The Masterise Homes Cup event is hosted by the provincial Culture, Sports and Tourism Department and managed by Nexus Sport Events'",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2023-10-15",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 24.6,
+        "temperatureMaxC": 27.3,
+        "humidityAvgPercent": 95,
+        "rainMm": 0.4,
+        "windMaxKmh": 4.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4562617&longitude=105.6329173&start_date=2023-10-15&end_date=2023-10-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T08:26:42.515Z"
     }
   },
   "sources": [
@@ -260,9 +353,91 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1595209/tuan-hoa-win-top-prizes-at-2023-dat-sen-hong-marathon.html",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Marathon Đất Sen Hồng - Đồng Tháp 2023 Cúp Masterise Homes",
+          "date": "2023-10-15",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Lê Văn Tuấn",
+              "time": "2:43:53",
+              "quote": "Lê Văn Tuấn and Hoàng Thị Ngọc Hoa dominated the 2023 Đất Sen Hồng Marathon"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "3:07:42",
+              "quote": "Lê Văn Tuấn and Hoàng Thị Ngọc Hoa dominated the 2023 Đất Sen Hồng Marathon"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Lê Hữu Lộc",
+              "time": "1:16:12",
+              "quote": "Lê Hữu Lộc crossed the men's finish line first at 1.16:12"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Đoàn Thị Hiền",
+              "time": "1:31:58",
+              "quote": "Đoàn Thị Hiền (1:31:58) ... top three in the women's class"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lý Nhân Tín",
+              "time": "0:34:16",
+              "quote": "Lý Nhân Tín (34.16min) won the men's race"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Cao Thị Thanh Thuý",
+              "time": "0:42:25",
+              "quote": "Cao Thị Thanh Thuý (42.25) claimed the women's"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lê Kim Dược",
+              "time": "0:17:05",
+              "quote": "Lê Kim Dược (17.05) ... topped the men's and women's 5km podium"
+            }
+          ],
+          "note": "post-race recap"
+        }
+      }
+    },
+    {
+      "site": "baodautu-vn",
+      "role": "reference",
+      "url": "https://baodautu.vn/hon-6000-van-dong-vien-du-giai-marathon-dat-sen-hong---dong-thap-nam-2023-d200914.html",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Marathon Đất Sen Hồng - Đồng Tháp 2023 Cúp Masterise Homes",
+          "date": "2023-10-15",
+          "startTime": "03:30",
+          "venue": "Quảng trường Văn Miếu",
+          "city": "Đồng Tháp",
+          "note": "race-day report"
+        }
+      }
     }
   ],
   "confidence": "conflicting",
   "createdAt": "2026-09-27T02:24:23.189Z",
-  "updatedAt": "2026-12-25T08:25:37.623Z"
+  "updatedAt": "2026-12-25T08:26:42.515Z"
 }

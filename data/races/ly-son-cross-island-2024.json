@@ -7,7 +7,7 @@
   ],
   "date": "2024-06-01",
   "endDate": "2024-06-02",
-  "mainDate": null,
+  "mainDate": "2024-06-02",
   "seriesId": "ly-son-cross-island",
   "organizerId": "cong-ty-co-phan-duong-chay-xanh",
   "organizer": "CÔNG TY CỔ PHẦN ĐƯỜNG CHẠY XANH",
@@ -33,95 +33,95 @@
     }
   ],
   "location": {
-    "venue": "Huyện Đảo Lý Sơn, tỉnh Quảng Ngãi",
-    "city": null
+    "venue": "Cổng Tò Vò, đảo Lớn, Lý Sơn, tỉnh Quảng Ngãi",
+    "city": "Lý Sơn"
   },
   "geo": {
-    "lat": 14.9953739,
-    "lng": 108.691729,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 15.3809098,
+    "lng": 109.1174595,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "51",
-      "ward": null
+      "ward": "21548"
     },
     "legacy": null,
-    "access": "road",
+    "access": "flight_or_ferry",
     "fromPlaces": {
       "hcmc": {
-        "km": 516.9,
+        "km": 575.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "ha-noi": {
-        "km": 734.9,
+        "km": 716.4,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "da-nang": {
-        "km": 128.5,
+        "km": 121.7,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "nha-trang": {
-        "km": 311.3,
+        "km": 349.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "da-lat": {
-        "km": 340.8,
+        "km": 389.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "can-tho": {
-        "km": 635.3,
+        "km": 695.6,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "hai-phong": {
-        "km": 684.1,
+        "km": 659.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "hue": {
-        "km": 201.3,
+        "km": 202.8,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "vung-tau": {
-        "km": 545.6,
+        "km": 601.6,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "quy-nhon": {
-        "km": 147.1,
+        "km": 178.8,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 268.4,
+        "km": 323.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "sa-pa": {
-        "km": 962.6,
+        "km": 951.6,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "ha-long": {
-        "km": 683.9,
+        "km": 655.7,
         "minutes": null,
         "method": "straight_line",
         "near": false
@@ -171,6 +171,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -194,7 +199,59 @@
     "quote": "Giải thu hút 600 vận động viên đến từ 10 quốc gia tham dự",
     "confidence": "medium"
   },
-  "flags": [],
+  "winners": [
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Ngo Minh Chien",
+      "time": null,
+      "nationality": "Vietnam",
+      "sourceUrl": "https://en.vietnamplus.vn/over-600-athletes-compete-in-ly-son-cross-island-swimming-competition-post287943.vnp",
+      "quote": "Ngo Minh Chien and Le Thị Nhu Quynh of the host Vietnam won the men's and women's 5km categories, respectively."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Le Thị Nhu Quynh",
+      "time": null,
+      "nationality": "Vietnam",
+      "sourceUrl": "https://en.vietnamplus.vn/over-600-athletes-compete-in-ly-son-cross-island-swimming-competition-post287943.vnp",
+      "quote": "Ngo Minh Chien and Le Thị Nhu Quynh of the host Vietnam won the men's and women's 5km categories, respectively."
+    },
+    {
+      "distance": "2km",
+      "division": "men",
+      "name": "Vo Tri Trung",
+      "time": null,
+      "nationality": "Vietnam",
+      "sourceUrl": "https://en.vietnamplus.vn/over-600-athletes-compete-in-ly-son-cross-island-swimming-competition-post287943.vnp",
+      "quote": "Vo Tri Trung and Nguyen Thi Nhat Lam were the winners of the men's and women's 2km events"
+    },
+    {
+      "distance": "2km",
+      "division": "women",
+      "name": "Nguyen Thi Nhat Lam",
+      "time": null,
+      "nationality": "Vietnam",
+      "sourceUrl": "https://en.vietnamplus.vn/over-600-athletes-compete-in-ly-son-cross-island-swimming-competition-post287943.vnp",
+      "quote": "Vo Tri Trung and Nguyen Thi Nhat Lam were the winners of the men's and women's 2km events"
+    }
+  ],
+  "weather": {
+    "date": "2024-06-02",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 28.5,
+    "temperatureMaxC": 29,
+    "humidityAvgPercent": 83,
+    "rainMm": 0,
+    "windMaxKmh": 8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.3809098&longitude=109.1174595&start_date=2024-06-02&end_date=2024-06-02&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "sources disagree on race day: irace 2024-06-01..2024-06-02, actiup 2024-06-01..2024-06-02, dantri-com-vn 2024-06-01, en-vietnamplus-vn 2024-06-02"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -236,6 +293,131 @@
       "value": 2,
       "reason": "dantri 2024-05-13 says 2024 is 'lần thứ hai'; heritagevietnamairlines calls 2024 'năm thứ hai tổ chức'",
       "at": "2026-09-29T04:50:10.427Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Cổng Tò Vò, đảo Lớn, Lý Sơn, tỉnh Quảng Ngãi",
+        "city": "Lý Sơn"
+      },
+      "reason": "5km (main race) start named by https://www.sggp.org.vn/600-van-dong-vien-tu-nhieu-quoc-gia-tham-gia-giai-boi-vuot-bien-ly-son-post742637.html: \"đường bơi của nội dung 5km sẽ xuất phát từ Cổng Tò Vò (đảo Lớn) đến đảo Bé\"; city was missing; point copied from the 2023 edition (island), pending geocoding; mainDate: the recap of the race morning",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 15.3809098,
+        "lng": 109.1174595,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "51",
+          "ward": "21548"
+        },
+        "legacy": null,
+        "access": "flight_or_ferry",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 575.5,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "ha-noi": {
+            "km": 716.4,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "da-nang": {
+            "km": 121.7,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 349.5,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "da-lat": {
+            "km": 389.5,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "can-tho": {
+            "km": 695.6,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 659.5,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "hue": {
+            "km": 202.8,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 601.6,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 178.8,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 323.5,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 951.6,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "ha-long": {
+            "km": 655.7,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          }
+        }
+      },
+      "reason": "5km (main race) start named by https://www.sggp.org.vn/600-van-dong-vien-tu-nhieu-quoc-gia-tham-gia-giai-boi-vuot-bien-ly-son-post742637.html: \"đường bơi của nội dung 5km sẽ xuất phát từ Cổng Tò Vò (đảo Lớn) đến đảo Bé\"; city was missing; point copied from the 2023 edition (island), pending geocoding; mainDate: the recap of the race morning",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "mainDate": {
+      "value": "2024-06-02",
+      "reason": "5km (main race) start named by https://www.sggp.org.vn/600-van-dong-vien-tu-nhieu-quoc-gia-tham-gia-giai-boi-vuot-bien-ly-son-post742637.html: \"đường bơi của nội dung 5km sẽ xuất phát từ Cổng Tò Vò (đảo Lớn) đến đảo Bé\"; city was missing; point copied from the 2023 edition (island), pending geocoding; mainDate: the recap of the race morning",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-06-02",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 28.5,
+        "temperatureMaxC": 29,
+        "humidityAvgPercent": 83,
+        "rainMm": 0,
+        "windMaxKmh": 8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.3809098&longitude=109.1174595&start_date=2024-06-02&end_date=2024-06-02&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:26:42.515Z"
     }
   },
   "sources": [
@@ -352,9 +534,53 @@
           "note": "Participant count stated by the page (backfill, plan 017)"
         }
       }
+    },
+    {
+      "site": "en-vietnamplus-vn",
+      "role": "reference",
+      "url": "https://en.vietnamplus.vn/over-600-athletes-compete-in-ly-son-cross-island-swimming-competition-post287943.vnp",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "Lý Sơn Cross Island 2024",
+          "date": "2024-06-02",
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Ngo Minh Chien",
+              "quote": "Ngo Minh Chien and Le Thị Nhu Quynh of the host Vietnam won the men's and women's 5km categories, respectively.",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Le Thị Nhu Quynh",
+              "quote": "Ngo Minh Chien and Le Thị Nhu Quynh of the host Vietnam won the men's and women's 5km categories, respectively.",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "2km",
+              "division": "men",
+              "name": "Vo Tri Trung",
+              "quote": "Vo Tri Trung and Nguyen Thi Nhat Lam were the winners of the men's and women's 2km events",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "2km",
+              "division": "women",
+              "name": "Nguyen Thi Nhat Lam",
+              "quote": "Vo Tri Trung and Nguyen Thi Nhat Lam were the winners of the men's and women's 2km events",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "post-race recap (VNA): competition on June 2, winners"
+        }
+      }
     }
   ],
-  "confidence": "multi-sourced",
+  "confidence": "conflicting",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-29T04:59:39.990Z"
+  "updatedAt": "2026-12-25T08:26:42.515Z"
 }

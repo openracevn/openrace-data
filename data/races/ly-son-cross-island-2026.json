@@ -33,14 +33,14 @@
     }
   ],
   "location": {
-    "venue": "Đặc khu Lý Sơn, tỉnh Quảng Ngãi",
-    "city": null
+    "venue": "Cổng Tò Vò, đảo Lớn, Lý Sơn, tỉnh Quảng Ngãi",
+    "city": "Lý Sơn"
   },
   "geo": {
-    "lat": 15.3717557,
-    "lng": 109.1189743,
-    "source": "nominatim",
-    "precision": "ward",
+    "lat": 15.3809098,
+    "lng": 109.1174595,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "51",
       "ward": "21548"
@@ -49,79 +49,79 @@
     "access": "flight_or_ferry",
     "fromPlaces": {
       "hcmc": {
-        "km": 574.7,
+        "km": 575.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "ha-noi": {
-        "km": 717.3,
+        "km": 716.4,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "da-nang": {
-        "km": 122.4,
+        "km": 121.7,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "nha-trang": {
-        "km": 348.5,
+        "km": 349.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "da-lat": {
-        "km": 388.5,
+        "km": 389.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "can-tho": {
-        "km": 694.8,
+        "km": 695.6,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "hai-phong": {
-        "km": 660.5,
+        "km": 659.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "hue": {
-        "km": 203.6,
+        "km": 202.8,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "vung-tau": {
-        "km": 600.8,
+        "km": 601.6,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "quy-nhon": {
-        "km": 177.7,
+        "km": 178.8,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 322.6,
+        "km": 323.5,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "sa-pa": {
-        "km": 952.5,
+        "km": 951.6,
         "minutes": null,
         "method": "straight_line",
         "near": false
       },
       "ha-long": {
-        "km": 656.8,
+        "km": 655.7,
         "minutes": null,
         "method": "straight_line",
         "near": false
@@ -198,6 +198,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -215,7 +220,67 @@
     "quote": "thu hút hơn 800 vận động viên tham gia",
     "confidence": "medium"
   },
-  "flags": [],
+  "winners": [
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Hoàng Văn Hải",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/gan-800-kinh-ngu-chinh-phuc-duong-boi-vuot-bien-ly-son-cross-island-2026-234880.html",
+      "quote": "VĐV Hoàng Văn Hải xuất sắc cán đích đầu tiên với thời gian 64 phút"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Như Quỳnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baovanhoa.vn/the-thao/gan-800-kinh-ngu-chinh-phuc-duong-boi-vuot-bien-ly-son-cross-island-2026-234880.html",
+      "quote": "ở nội dung nữ 5km, VĐV Như Quỳnh là người về đích đầu tiên với thành tích 73 phút"
+    },
+    {
+      "distance": "2km",
+      "division": "men",
+      "name": "Vo Tri Trung",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://news.tuoitre.vn/over-800-vietnamese-intl-athletes-compete-in-ly-son-sea-swimming-race-103260608172209111.htm",
+      "quote": "In the 2km race, Vo Tri Trung finished first in the men’s category in 33 minutes, while Ton Nu My Ngoc topped the women’s division in 45 minutes."
+    },
+    {
+      "distance": "2km",
+      "division": "women",
+      "name": "Ton Nu My Ngoc",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://news.tuoitre.vn/over-800-vietnamese-intl-athletes-compete-in-ly-son-sea-swimming-race-103260608172209111.htm",
+      "quote": "In the 2km race, Vo Tri Trung finished first in the men’s category in 33 minutes, while Ton Nu My Ngoc topped the women’s division in 45 minutes."
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "5km",
+      "starters": 400,
+      "finishers": null,
+      "sourceUrl": "https://baoquangngai.vn/an-tuong-giai-boi-vuot-bien-ly-son-cross-island-2026-3582878.html"
+    }
+  ],
+  "weather": {
+    "date": "2026-06-07",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 29.3,
+    "temperatureMaxC": 29.7,
+    "humidityAvgPercent": 80,
+    "rainMm": 0,
+    "windMaxKmh": 22.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.3809098&longitude=109.1174595&start_date=2026-06-07&end_date=2026-06-07&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 5km women: baovanhoa-vn Như Quỳnh; news-tuoitre-vn Le Thi Nhu Huynh"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -257,6 +322,126 @@
       "value": 4,
       "reason": "anninhthudo.vn 2026: 'mùa giải thứ tư liên tiếp', 'năm thứ tư liên tiếp'",
       "at": "2026-09-29T04:50:50.971Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Cổng Tò Vò, đảo Lớn, Lý Sơn, tỉnh Quảng Ngãi",
+        "city": "Lý Sơn"
+      },
+      "reason": "5km (main race) start named by https://baoquangngai.vn/an-tuong-giai-boi-vuot-bien-ly-son-cross-island-2026-3582878.html: \"cự ly 5km ... xuất phát từ khu vực Cổng Tò Vò trên đảo Lớn\"; city was missing; point copied from the 2023 edition (island), pending geocoding",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "geo": {
+      "value": {
+        "lat": 15.3809098,
+        "lng": 109.1174595,
+        "source": "manual",
+        "precision": "venue",
+        "current": {
+          "province": "51",
+          "ward": "21548"
+        },
+        "legacy": null,
+        "access": "flight_or_ferry",
+        "fromPlaces": {
+          "hcmc": {
+            "km": 575.5,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "ha-noi": {
+            "km": 716.4,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "da-nang": {
+            "km": 121.7,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "nha-trang": {
+            "km": 349.5,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "da-lat": {
+            "km": 389.5,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "can-tho": {
+            "km": 695.6,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "hai-phong": {
+            "km": 659.5,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "hue": {
+            "km": 202.8,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "vung-tau": {
+            "km": 601.6,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "quy-nhon": {
+            "km": 178.8,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "buon-ma-thuot": {
+            "km": 323.5,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "sa-pa": {
+            "km": 951.6,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          },
+          "ha-long": {
+            "km": 655.7,
+            "minutes": null,
+            "method": "straight_line",
+            "near": false
+          }
+        }
+      },
+      "reason": "5km (main race) start named by https://baoquangngai.vn/an-tuong-giai-boi-vuot-bien-ly-son-cross-island-2026-3582878.html: \"cự ly 5km ... xuất phát từ khu vực Cổng Tò Vò trên đảo Lớn\"; city was missing; point copied from the 2023 edition (island), pending geocoding",
+      "at": "2026-12-25T08:26:42.515Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-06-07",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 29.3,
+        "temperatureMaxC": 29.7,
+        "humidityAvgPercent": 80,
+        "rainMm": 0,
+        "windMaxKmh": 22.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=15.3809098&longitude=109.1174595&start_date=2026-06-07&end_date=2026-06-07&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:26:42.515Z"
     }
   },
   "sources": [
@@ -435,7 +620,7 @@
       "site": "baoquangngai-vn",
       "role": "reference",
       "url": "https://baoquangngai.vn/an-tuong-giai-boi-vuot-bien-ly-son-cross-island-2026-3582878.html",
-      "lastCheckedAt": "2026-09-29T04:58:55.731Z",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
       "lastChangedAt": "2026-09-29T04:58:55.731Z",
       "extracted": {
         "facts": {
@@ -446,12 +631,86 @@
             "sourceUrl": "https://baoquangngai.vn/an-tuong-giai-boi-vuot-bien-ly-son-cross-island-2026-3582878.html",
             "quote": "thu hút hơn 800 vận động viên tham gia"
           },
-          "note": "Participant count stated by the page (backfill, plan 017)"
+          "turnout": [
+            {
+              "distance": "5km",
+              "starters": 400
+            }
+          ],
+          "note": "post-race recap: 5km starters"
+        }
+      }
+    },
+    {
+      "site": "baovanhoa-vn",
+      "role": "reference",
+      "url": "https://baovanhoa.vn/the-thao/gan-800-kinh-ngu-chinh-phuc-duong-boi-vuot-bien-ly-son-cross-island-2026-234880.html",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "Lý Sơn Cross Island 2026",
+          "date": "2026-06-07",
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Hoàng Văn Hải",
+              "quote": "VĐV Hoàng Văn Hải xuất sắc cán đích đầu tiên với thời gian 64 phút"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Như Quỳnh",
+              "quote": "ở nội dung nữ 5km, VĐV Như Quỳnh là người về đích đầu tiên với thành tích 73 phút"
+            }
+          ],
+          "note": "post-race recap: 5km winners"
+        }
+      }
+    },
+    {
+      "site": "news-tuoitre-vn",
+      "role": "reference",
+      "url": "https://news.tuoitre.vn/over-800-vietnamese-intl-athletes-compete-in-ly-son-sea-swimming-race-103260608172209111.htm",
+      "lastCheckedAt": "2026-12-25T08:26:42.515Z",
+      "lastChangedAt": "2026-12-25T08:26:42.515Z",
+      "extracted": {
+        "facts": {
+          "name": "Lý Sơn Cross Island 2026",
+          "date": "2026-06-07",
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Hoang Van Hai",
+              "quote": "In the men’s 5km event, Hoang Van Hai claimed first place with a time of 64 minutes. Le Thi Nhu Huynh won the women’s 5km title."
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Le Thi Nhu Huynh",
+              "quote": "In the men’s 5km event, Hoang Van Hai claimed first place with a time of 64 minutes. Le Thi Nhu Huynh won the women’s 5km title."
+            },
+            {
+              "distance": "2km",
+              "division": "men",
+              "name": "Vo Tri Trung",
+              "quote": "In the 2km race, Vo Tri Trung finished first in the men’s category in 33 minutes, while Ton Nu My Ngoc topped the women’s division in 45 minutes."
+            },
+            {
+              "distance": "2km",
+              "division": "women",
+              "name": "Ton Nu My Ngoc",
+              "quote": "In the 2km race, Vo Tri Trung finished first in the men’s category in 33 minutes, while Ton Nu My Ngoc topped the women’s division in 45 minutes."
+            }
+          ],
+          "note": "post-race recap: 5km and 2km winners"
         }
       }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-29T04:58:55.731Z"
+  "updatedAt": "2026-12-25T08:26:42.515Z"
 }
