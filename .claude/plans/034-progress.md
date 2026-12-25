@@ -792,3 +792,21 @@ Races dated before 2026-12-25, before the plan and after it:
 | Cut-offs | 0 | 134 |
 | Prizes | 0 | 69 |
 | Weather | 0 | 438 |
+
+## Left for the owner (2026-12-25)
+
+Needs a decision:
+- **Stair races** (Sedona Skyrun, HCMC Skyrun 2025) have no course type. HCMC Skyrun shows as `trail_run`, which is wrong, and Sedona's winners are held back. A new type also touches openrace-api.
+- **Global Gate Hạ Long 2026, 42km:** the rules and the ticket page list it, three post-race reports don't.
+- **Series `vnexpress-marathon-galaxy-run` and `-galaxy-run-2`** look like one series.
+- **Sites that refuse automated reading but are cited from before the plan:** webthethao.vn (3 race files), vtcnews.vn (a BIDV note), marathonhcmc.com, plo.vn, thuonghieucongluan.com.vn (Techcombank HCMC).
+- **Series file:** `data/series.json` has no edit command. Stated edition counts found: Cần Thơ 6, Vietnam International Half 4, Tây Hồ 6, Gemadept 5, Prenn 4, VnExpress Nha Trang 5, VTV LPBank 3, Sedona 3, Save Turtles 5, Mù Cang Chải 5, VnExpress Quy Nhơn 7, Yên Tử Heritage 3, Hanoi Heritage 3, VnExpress Đà Nẵng 3, VnExpress Hải Phòng 4, VnExpress Huế 6. Two descriptions are outdated: Andros (cites a page closed by robots.txt) and Tiền Phong (says editions 55-59 are not tracked).
+- **Duplicate organizers:** `skechers-vietnam` and `skechers-viet-nam`.
+
+Could be added later:
+- Hà Giang Discovery Marathon 9/10/2022 (42, 21, 12, 6km; results on truerace.org), Tây Hồ 11/4/2027, Gemadept Hải Phòng 19/10/2025, Minh Đạm 2022, Sunrise Sprint Phú Quốc 2022, Sông Hồng 2007-2012, Yên Tử Mountain Hiking 2012, Long Châu Đà Nẵng walk 8/2025.
+- Single races that may belong in a series: Techcombank Hà Nội and HCMC, HDBank Green, AEON Ekiden, SeaStar, Aqua Warriors, HCMC Night Run Eximbank, Mekong Delta, Tự Hào Tổ Quốc Tôi, Bình Dương New City, Đồng Nai/Bình Phước Marathon, My Vietnam, KUN Fun Run, Run For The Heart, Women Run, TMG Hội An, Ninh Bình Heritage.
+
+To check:
+- Organizers of `bac-ninh-legacy-marathon-2027` and Minh Đạm 2024; series links of Mù Cang Chải 2020, Quảng Trị 2026 and the seriesless Gemadept Hải Phòng 2026; VnExpress Nghệ An's venue; the Hội An leg of Viettel 2025; three unexplained winner flags from batch 1.
+- Cát Bà island is missing from the ward boundaries, so races there get no ward.
