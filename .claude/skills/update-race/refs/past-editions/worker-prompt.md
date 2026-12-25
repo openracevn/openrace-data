@@ -23,8 +23,8 @@ Never: commit, push, `flush` without `--dry-run`, `npm run edit` without `--dry-
 Reply in at most 20 lines: editions added, edition numbers filled, per fact how many gaps found / not found / not held (edition, courses, participants, winners, turnout, records, cut-offs, prizes), sources that worked, sources that refused or need a browser, `statedEditionCount` if a page states it, new locations that need geocoding, minutes taken, and whether the dry run accepted the bundle.
 
 Learned in batches 2 and 3:
-- Save a host's robots.txt with its own command and read it before fetching any page there.
-- Closed to us: vietnam.vn, thuonghieucongluan.com.vn, legacymarathon.com, plo.vn, doanhnhanplus.vn, ironman.com, androslakesrace.com, and SportStats result lists (they load from `/api/`).
+- Save a host's robots.txt with its own command and read it before fetching any page there. Read it on both the bare and the `www.` address: when either one refuses Claude, the site is closed.
+- Closed to us: vietnam.vn, thuonghieucongluan.com.vn, legacymarathon.com, plo.vn, doanhnhanplus.vn, vtcnews.vn, ironman.com, androslakesrace.com, and SportStats result lists (they load from `/api/`).
 - A past edition needs a page that confirms it was held; an announcement alone isn't enough.
 - A participant count is about this race's runners: not visitors ("du khách"), not several cities together, not a planned number.
 - Races outside Vietnam are out of scope, except editions of a Vietnamese organizer's series: stop and say so.
