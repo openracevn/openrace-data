@@ -7,6 +7,7 @@
   ],
   "date": "2025-04-05",
   "endDate": "2025-04-06",
+  "mainDate": null,
   "seriesId": "cuc-phuong-jungle-paths",
   "organizerId": "race-jungle",
   "organizer": "Race Jungle",
@@ -17,93 +18,97 @@
     "city": null
   },
   "geo": {
-    "lat": 20.2572484,
-    "lng": 105.9718894,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 20.257704,
+    "lng": 105.707825,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "37",
-      "ward": null
+      "ward": "14404"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "37",
+      "district": "372",
+      "ward": "14404"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1057.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1405.4,
+        "minutes": 1079,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 86.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 113.9,
+        "minutes": 106,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 523.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 684.3,
+        "minutes": 566,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 955.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1186.8,
+        "minutes": 957,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 961.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1300.2,
+        "minutes": 1076,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1136.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1516.8,
+        "minutes": 1200,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 99.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 168.1,
+        "minutes": 145,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 455.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 582,
+        "minutes": 481,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1108.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1496.4,
+        "minutes": 1162,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 799.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 994.3,
+        "minutes": 794,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 872.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1192.8,
+        "minutes": 990,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 319.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 431.4,
+        "minutes": 331,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 138.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 224.8,
+        "minutes": 177,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +116,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,6 +134,7 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
   "flags": [],
   "overrides": {
     "types": {
@@ -167,5 +178,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:00:09.401Z"
 }
