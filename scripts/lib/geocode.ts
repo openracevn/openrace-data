@@ -79,7 +79,18 @@ export function geoTargetFromExtraction(input: unknown): GeoTarget | null {
   return { id: "", name: "", types: [], location: { venue: null, city: null }, mapsUrls: [...mapsUrls] };
 }
 
+/**
+ * The lookup only searches inside Vietnam, so a place abroad comes back as something here with
+ * a similar name ("Siem Reap, Cambodia" → a street in Hà Nội). "Lào" keeps its accent: Lao Cai,
+ * Cù Lao.
+ */
+export function isAbroad(location: GeoTarget["location"]): boolean {
+  const parts = [location.venue, location.city].filter((p): p is string => !!p).map((p) => p.normalize("NFC").trim());
+  return parts.some((p) => /(^|[,(-])\s*(cambodia|campuchia|cam-pu-chia|lào|laos|thailand|thái lan|singapore|malaysia)\s*\)?$/iu.test(p));
+}
+
 async function lookupEntry(target: GeoTarget, key: string): Promise<GeoCacheEntry> {
+  if (isAbroad(target.location)) return { geo: null, query: key, at: new Date().toISOString(), note: "outside Vietnam" };
   const point = await pointFor(target);
   const located = point ? locate(point.lat, point.lng) : null;
   if (point && located) {

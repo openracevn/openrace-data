@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { geocodeQueries, nameMatchesQuery } from "../scripts/lib/geocode.ts";
+import { geocodeQueries, isAbroad, nameMatchesQuery } from "../scripts/lib/geocode.ts";
 
 describe("geocodeQueries: what Nominatim is asked, most specific first", () => {
   it("drops a parenthetical note and also tries the bare names without unit prefixes", () => {
@@ -54,5 +54,13 @@ describe("nameMatchesQuery: reject Nominatim's loose matches", () => {
   it("drops a result that only shares an admin area with the query (seen live)", () => {
     assert.equal(nameMatchesQuery("Khách Sạn Thanh Long", "Thành Phố Hồ Chí Minh, Ho Chi Minh City"), false);
     assert.equal(nameMatchesQuery("Suối Đắk Nông", "Gia Nghĩa - tỉnh Đăk Nông"), false);
+  });
+});
+
+describe("isAbroad: places the Vietnam-only lookup must not guess", () => {
+  it("knows the countries races were held in, and not Vietnamese names that look alike", () => {
+    // "Siem Reap, Cambodia" was placed in Hà Nội, "Luang Prabang - Unitel, Lào" in Lào Cai.
+    for (const venue of ["Siem Reap, Cambodia", "Angkor Wat - Metfone, Campuchia", "Luang Prabang - Unitel, Lào", "Xiêm Riệp, Cam-pu-chia"]) assert.ok(isAbroad({ venue, city: null }), venue);
+    for (const venue of ["Sa Pa, Lào Cai", "Cù Lao Chàm", "Cửa khẩu Lao Bảo, Quảng Trị", "Lao Cai"]) assert.ok(!isAbroad({ venue, city: null }), venue);
   });
 });
