@@ -3,7 +3,7 @@
   "slug": "hcmc-skyrun-2025",
   "name": "HCMC SKYRUN 2025",
   "types": [
-    "trail_run"
+    "stair_run"
   ],
   "date": "2025-10-26",
   "endDate": null,
@@ -15,7 +15,14 @@
     "skyrun-sports"
   ],
   "edition": 7,
-  "courses": [],
+  "courses": [
+    {
+      "label": "51 floors",
+      "meters": null,
+      "type": "stair_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Tòa nhà Bitexco Financial Tower",
     "city": "TP. Hồ Chí Minh"
@@ -152,10 +159,10 @@
   "overrides": {
     "types": {
       "value": [
-        "trail_run"
+        "stair_run"
       ],
-      "reason": "inferred from race name/price-tier text (skyrun); no source states an explicit type",
-      "at": "2026-09-26T13:21:53.036Z"
+      "reason": "report: \"leo 51 tầng tòa nhà Bitexco ... với 1.055 bậc thang\"; https://thanhnien.vn/runner-khiem-thi-chinh-phuc-toa-nha-51-tang-185251106224130555.htm",
+      "at": "2026-12-25T09:41:30.247Z"
     },
     "organizerId": {
       "value": "sporting-republic",
@@ -181,6 +188,18 @@
       "value": 7,
       "reason": "venue from https://thanhnien.vn/runner-khiem-thi-chinh-phuc-toa-nha-51-tang-185251106224130555.htm ; '7th edition' on the finisher medal in the seller's race-kit picture https://pix.actiup.net/2025/09/25/1758770241680133/racekit-hcmcskyrun.jpg",
       "at": "2026-12-25T08:52:33.493Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "51 floors",
+          "meters": null,
+          "type": "stair_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "report: \"leo 51 tầng tòa nhà Bitexco ... với 1.055 bậc thang\"; https://thanhnien.vn/runner-khiem-thi-chinh-phuc-toa-nha-51-tang-185251106224130555.htm",
+      "at": "2026-12-25T09:41:30.247Z"
     }
   },
   "sources": [
@@ -237,5 +256,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:52:33.493Z"
+  "updatedAt": "2026-12-25T09:41:30.247Z"
 }

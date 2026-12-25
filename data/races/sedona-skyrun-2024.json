@@ -3,7 +3,7 @@
   "slug": "sedona-skyrun-2024",
   "name": "SEDONA SKYRUN 2024",
   "types": [
-    "city_trail"
+    "stair_run"
   ],
   "date": "2024-09-08",
   "endDate": null,
@@ -12,7 +12,14 @@
   "organizerId": "sedona-suites-ho-chi-minh-city",
   "organizer": "Sedona Suites Ho Chi Minh City",
   "edition": 1,
-  "courses": [],
+  "courses": [
+    {
+      "label": "42 floors",
+      "meters": null,
+      "type": "stair_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Sedona Suites, Saigon Centre, 67 Lê Lợi, phường Bến Nghé, quận 1, TP. HCM",
     "city": null
@@ -149,6 +156,16 @@
     "sourceUrl": "https://athkatsu.com/sports-events/18966",
     "confidence": "low"
   },
+  "winners": [
+    {
+      "distance": "42 floors",
+      "division": "men",
+      "name": "Shoki Yajima",
+      "time": "0:05:22",
+      "nationality": "Japan",
+      "sourceUrl": "https://athkatsu.com/sports-events/18966"
+    }
+  ],
   "weather": {
     "date": "2024-09-08",
     "fromHour": 5,
@@ -165,10 +182,10 @@
   "overrides": {
     "types": {
       "value": [
-        "city_trail"
+        "stair_run"
       ],
-      "reason": "a stair race up a 42-floor tower, not a trail race",
-      "at": "2026-12-25T07:43:33.702Z"
+      "reason": "race report: 1,075 steps, 42 floors; https://athkatsu.com/sports-events/18966/",
+      "at": "2026-12-25T09:41:30.247Z"
     },
     "weather": {
       "value": {
@@ -185,6 +202,18 @@
       },
       "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
       "at": "2026-12-25T07:43:33.702Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "42 floors",
+          "meters": null,
+          "type": "stair_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "race report: 1,075 steps, 42 floors; https://athkatsu.com/sports-events/18966/",
+      "at": "2026-12-25T09:41:30.247Z"
     }
   },
   "sources": [
@@ -228,7 +257,7 @@
       "site": "athkatsu-com",
       "role": "reference",
       "url": "https://athkatsu.com/sports-events/18966",
-      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastCheckedAt": "2026-12-25T09:41:30.247Z",
       "lastChangedAt": "2026-12-25T07:43:33.702Z",
       "extracted": {
         "facts": {
@@ -238,12 +267,21 @@
           "participants": {
             "count": 300
           },
-          "note": "winner's own race report (2024-09-09): first edition, course 1075 steps / 42 floors / 195m, just under 300 entrants, result"
+          "note": "results of a 42-floor stair race, held until the schema had floors (plan 035); the page names the winner in Japanese (矢島昭輝), 優勝 5分22秒",
+          "winners": [
+            {
+              "distance": "42 floors",
+              "division": "men",
+              "name": "Shoki Yajima",
+              "time": "0:05:22",
+              "nationality": "Japan"
+            }
+          ]
         }
       }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:33.702Z"
+  "updatedAt": "2026-12-25T09:41:30.247Z"
 }

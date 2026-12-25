@@ -3,7 +3,7 @@
   "slug": "sedona-skyrun-2025",
   "name": "SEDONA SKYRUN 2025",
   "types": [
-    "city_trail"
+    "stair_run"
   ],
   "date": "2025-08-10",
   "endDate": null,
@@ -12,7 +12,14 @@
   "organizerId": "sedona-suites-ho-chi-minh-city",
   "organizer": "Sedona Suites Ho Chi Minh City",
   "edition": 2,
-  "courses": [],
+  "courses": [
+    {
+      "label": "42 floors",
+      "meters": null,
+      "type": "stair_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Sedona Suites, Saigon Centre, 67 Lê Lợi, phường Bến Nghé, quận 1, TP. HCM",
     "city": null
@@ -150,6 +157,36 @@
     "quote": "Năm nay, SkyRun thu hút gần 300 người tham gia",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42 floors",
+      "division": "men",
+      "name": "Shoki Yajima",
+      "time": "0:05:29",
+      "nationality": "Japan",
+      "sourceUrl": "https://vietnamnet.vn/sedona-skyrun-2025-va-nhung-khoanh-khac-dang-nho-2438942.html",
+      "quote": "anh Shoki Yajima - vận động viên người Nhật Bản, đồng thời là kỷ lục gia của giải năm trước, tiếp tục khẳng định vị thế với thành tích 5 phút 29 giây"
+    },
+    {
+      "distance": "42 floors",
+      "division": "women",
+      "name": "Tsz Yau Li",
+      "time": "0:06:57",
+      "nationality": "Hong Kong",
+      "sourceUrl": "https://vietnamnet.vn/sedona-skyrun-2025-va-nhung-khoanh-khac-dang-nho-2438942.html",
+      "quote": "chị Tsz Yau Li, vận động viên đến từ Hồng Kông (Trung Quốc), đã xuất sắc hoàn thành đường chạy với thành tích 6 phút 57 giây"
+    }
+  ],
+  "courseRecords": [
+    {
+      "distance": "42 floors",
+      "division": "overall",
+      "time": "0:05:22",
+      "holder": null,
+      "year": 2024,
+      "sourceUrl": "https://vir.com.vn/runners-gear-up-as-sedona-skyrun-makes-a-comeback-131560.html"
+    }
+  ],
   "weather": {
     "date": "2025-08-10",
     "fromHour": 5,
@@ -166,10 +203,10 @@
   "overrides": {
     "types": {
       "value": [
-        "city_trail"
+        "stair_run"
       ],
-      "reason": "a stair race up a 42-floor tower, not a trail race",
-      "at": "2026-12-25T07:43:33.702Z"
+      "reason": "report: \"chinh phục 42 tầng của Saigon Centre\"; https://vietnamnet.vn/sedona-skyrun-2025-va-nhung-khoanh-khac-dang-nho-2438942.html",
+      "at": "2026-12-25T09:41:30.247Z"
     },
     "weather": {
       "value": {
@@ -186,6 +223,18 @@
       },
       "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
       "at": "2026-12-25T07:43:33.702Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "42 floors",
+          "meters": null,
+          "type": "stair_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "report: \"chinh phục 42 tầng của Saigon Centre\"; https://vietnamnet.vn/sedona-skyrun-2025-va-nhung-khoanh-khac-dang-nho-2438942.html",
+      "at": "2026-12-25T09:41:30.247Z"
     }
   },
   "sources": [
@@ -229,7 +278,7 @@
       "site": "vietnamnet-vn",
       "role": "reference",
       "url": "https://vietnamnet.vn/sedona-skyrun-2025-va-nhung-khoanh-khac-dang-nho-2438942.html",
-      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastCheckedAt": "2026-12-25T09:41:30.247Z",
       "lastChangedAt": "2026-12-25T07:43:33.702Z",
       "extracted": {
         "facts": {
@@ -239,7 +288,25 @@
             "count": 300,
             "quote": "Năm nay, SkyRun thu hút gần 300 người tham gia"
           },
-          "note": "post-race recap; course label 195m is the same 42-floor Saigon Centre course as the 2024 report names it"
+          "note": "results of a 42-floor stair race, held until the schema had floors (plan 035)",
+          "winners": [
+            {
+              "distance": "42 floors",
+              "division": "men",
+              "name": "Shoki Yajima",
+              "time": "0:05:29",
+              "nationality": "Japan",
+              "quote": "anh Shoki Yajima - vận động viên người Nhật Bản, đồng thời là kỷ lục gia của giải năm trước, tiếp tục khẳng định vị thế với thành tích 5 phút 29 giây"
+            },
+            {
+              "distance": "42 floors",
+              "division": "women",
+              "name": "Tsz Yau Li",
+              "time": "0:06:57",
+              "nationality": "Hong Kong",
+              "quote": "chị Tsz Yau Li, vận động viên đến từ Hồng Kông (Trung Quốc), đã xuất sắc hoàn thành đường chạy với thành tích 6 phút 57 giây"
+            }
+          ]
         }
       }
     },
@@ -247,19 +314,27 @@
       "site": "vir-com-vn",
       "role": "reference",
       "url": "https://vir.com.vn/runners-gear-up-as-sedona-skyrun-makes-a-comeback-131560.html",
-      "lastCheckedAt": "2026-12-25T07:43:33.702Z",
+      "lastCheckedAt": "2026-12-25T09:41:30.247Z",
       "lastChangedAt": "2026-12-25T07:43:33.702Z",
       "extracted": {
         "facts": {
           "name": "SEDONA SKYRUN 2025",
           "date": "2025-08-10",
           "edition": 2,
-          "note": "preview of the held edition: second edition, standing course record"
+          "note": "results of a 42-floor stair race, held until the schema had floors (plan 035)",
+          "courseRecords": [
+            {
+              "distance": "42 floors",
+              "division": "overall",
+              "time": "0:05:22",
+              "year": 2024
+            }
+          ]
         }
       }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T07:43:33.702Z"
+  "updatedAt": "2026-12-25T09:41:30.247Z"
 }
