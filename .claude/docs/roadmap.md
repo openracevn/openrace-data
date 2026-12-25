@@ -66,10 +66,10 @@ A new question goes in this table first. When it gets built, it gets a plan and 
 | Is this race still on, or was it postponed or cancelled? | `status`, `postponedTo`, `statusSource` with a quote | Built (plan 033) |
 | When does registration open or close, and what's the next price step? | `registrationOpens`/`registrationCloses`, `not_open`, `closing_soon` worked out from the close date, next tier | Built (plan 033) |
 | This race is wrong or missing: how do I tell OpenRace? | MCP `report` tool → a public GitHub issue, worked by the update-race sweep | Built (plan 033); waits for its GitHub token |
-| Who won this race, in what time, and what is the course record? | winners per distance (name, time, source), course record | Planned ([plan 034](../plans/034-2026-12-25-past-editions-archive.md)) |
-| How many people finished, and how hard is it? | starters and finishers per edition or distance, cut-off times, elevation gain | Planned (plan 034) |
-| What was the weather like on race day in past years? | weather at the race's point and start hours, from a historical weather service | Planned (plan 034) |
-| What does the winner get? | prize money per distance, as the organizer states it | Planned (plan 034) |
+| Who won this race, in what time, and what is the course record? | winners per distance (name, time, source), course record | Built ([plan 036](../plans/036-2026-12-25-edition-facts-in-api-and-mcp.md); data: plan 034) |
+| How many people finished, and how hard is it? | starters and finishers per edition or distance, cut-off times, elevation gain | Built ([plan 036](../plans/036-2026-12-25-edition-facts-in-api-and-mcp.md); data: plan 034) |
+| What was the weather like on race day in past years? | weather at the race's point and start hours, from a historical weather service | Built ([plan 036](../plans/036-2026-12-25-edition-facts-in-api-and-mcp.md); data: plan 034) |
+| What does the winner get? | prize money per distance, as the organizer states it | Built ([plan 036](../plans/036-2026-12-25-edition-facts-in-api-and-mcp.md); data: plan 034) |
 | Elevation gain and share of races with GPX | `courses[].elevationGain`; GPX files added by hand by the user | Later (GPX is manual, not scraped) |
 
 Old place names ("Nha Trang", "Bình Dương") must keep working after the 2025 merger: people and race names still use them.
