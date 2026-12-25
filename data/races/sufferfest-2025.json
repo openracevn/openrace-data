@@ -7,6 +7,7 @@
   ],
   "date": "2025-03-01",
   "endDate": "2025-03-02",
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "bozo-ventures",
   "organizer": "BOZO VENTURES",
@@ -17,93 +18,97 @@
     "city": null
   },
   "geo": {
-    "lat": 11.6614957,
-    "lng": 108.1335279,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 11.8956162,
+    "lng": 108.4145574,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "68",
-      "ward": null
+      "ward": "24781"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "68",
+      "district": "672",
+      "ward": "24793"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 185.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 298.5,
+        "minutes": 237,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1069.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1393.4,
+        "minutes": 1140,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 489.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 623.1,
+        "minutes": 531,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 132.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 144.4,
+        "minutes": 144,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 45.7,
-        "minutes": null,
-        "method": "straight_line",
-        "near": false
+        "km": 9.5,
+        "minutes": 15,
+        "method": "road",
+        "near": true
       },
       "can-tho": {
-        "km": 313.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 464,
+        "minutes": 367,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1032.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1420.6,
+        "minutes": 1170,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 537.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 719.8,
+        "minutes": 608,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 185.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 310.8,
+        "minutes": 259,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 263.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 335.3,
+        "minutes": 309,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 112.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 200,
+        "minutes": 192,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1271.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1736.6,
+        "minutes": 1375,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1039.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1477.2,
+        "minutes": 1202,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +116,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -144,6 +154,7 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
   "flags": [],
   "overrides": {},
   "sources": [
@@ -195,5 +206,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T07:11:10.278Z"
+  "updatedAt": "2026-12-25T09:03:11.858Z"
 }

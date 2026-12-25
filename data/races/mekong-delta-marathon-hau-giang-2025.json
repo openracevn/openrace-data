@@ -7,6 +7,7 @@
   ],
   "date": "2025-07-05",
   "endDate": "2025-07-06",
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
@@ -19,7 +20,7 @@
   "geo": {
     "lat": 9.7736561,
     "lng": 105.4575636,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "92",
@@ -33,32 +34,32 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 215.2,
-        "minutes": 168,
+        "km": 214.8,
+        "minutes": 169,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1650.1,
-        "minutes": 1283,
+        "km": 1651.1,
+        "minutes": 1290,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 1064.8,
-        "minutes": 809,
+        "km": 1064.6,
+        "minutes": 813,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 624.3,
-        "minutes": 460,
+        "km": 619.5,
+        "minutes": 475,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 507.9,
-        "minutes": 388,
+        "km": 507.5,
+        "minutes": 390,
         "method": "road",
         "near": false
       },
@@ -69,44 +70,44 @@
         "near": false
       },
       "hai-phong": {
-        "km": 1684.2,
-        "minutes": 1310,
+        "km": 1678.3,
+        "minutes": 1319,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 1147.5,
-        "minutes": 883,
+        "km": 1147.8,
+        "minutes": 889,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 307.3,
-        "minutes": 252,
+        "km": 296.7,
+        "minutes": 247,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 830.1,
-        "minutes": 623,
+        "km": 807.8,
+        "minutes": 643,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 560.9,
-        "minutes": 421,
+        "km": 560.6,
+        "minutes": 425,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1958.6,
-        "minutes": 1519,
+        "km": 1989.2,
+        "minutes": 1524,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1733.9,
-        "minutes": 1343,
+        "km": 1734.9,
+        "minutes": 1352,
         "method": "road",
         "near": false
       }
@@ -115,6 +116,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +134,7 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
   "flags": [],
   "overrides": {
     "types": {
@@ -171,5 +178,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:03:11.858Z"
 }

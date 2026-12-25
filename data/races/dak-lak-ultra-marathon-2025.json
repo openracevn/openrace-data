@@ -7,6 +7,7 @@
   ],
   "date": "2025-05-24",
   "endDate": "2025-05-25",
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "4miles",
   "organizer": "4 Miles & Vietnam Backyard Ultra",
@@ -20,96 +21,96 @@
     "city": null
   },
   "geo": {
-    "lat": 12.7095356,
-    "lng": 108.04832,
-    "source": "nominatim",
-    "precision": "venue",
+    "lat": 12.6668723,
+    "lng": 108.1199878,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "66",
-      "ward": "24133"
+      "ward": "24121"
     },
     "legacy": {
       "province": "66",
       "district": "643",
-      "ward": "24136"
+      "ward": "24166"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 362.6,
-        "minutes": 269,
+        "km": 365.5,
+        "minutes": 273,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1268,
-        "minutes": 1032,
+        "km": 1275.4,
+        "minutes": 1044,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 513,
-        "minutes": 430,
+        "km": 518.5,
+        "minutes": 436,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 184.8,
-        "minutes": 174,
+        "km": 189.8,
+        "minutes": 180,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 184.4,
-        "minutes": 185,
+        "km": 176.9,
+        "minutes": 176,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 521.8,
-        "minutes": 396,
+        "km": 524.7,
+        "minutes": 402,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1302.1,
-        "minutes": 1059,
+        "km": 1302.6,
+        "minutes": 1073,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 595.7,
-        "minutes": 505,
+        "km": 601.8,
+        "minutes": 512,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 413.7,
-        "minutes": 332,
+        "km": 416.6,
+        "minutes": 339,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 259,
-        "minutes": 247,
+        "km": 261,
+        "minutes": 250,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 6.3,
-        "minutes": 9,
+        "km": 9.2,
+        "minutes": 10,
         "method": "road",
         "near": true
       },
       "sa-pa": {
-        "km": 1576.5,
-        "minutes": 1268,
+        "km": 1618.6,
+        "minutes": 1279,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1351.8,
-        "minutes": 1092,
+        "km": 1359.2,
+        "minutes": 1106,
         "method": "road",
         "near": false
       }
@@ -118,6 +119,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -187,5 +193,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.702Z"
+  "updatedAt": "2026-12-25T09:03:11.858Z"
 }
