@@ -47,7 +47,102 @@
     "venue": "METROPOLE THỦ THIÊM",
     "city": null
   },
-  "geo": null,
+  "geo": {
+    "lat": 10.7775,
+    "lng": 106.712432,
+    "source": "nominatim",
+    "precision": "venue",
+    "current": {
+      "province": "79",
+      "ward": "27094"
+    },
+    "legacy": {
+      "province": "79",
+      "district": "769",
+      "ward": "27118"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 3.4,
+        "minutes": 6,
+        "method": "road",
+        "near": true
+      },
+      "ha-noi": {
+        "km": 1494.5,
+        "minutes": 1132,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 861.2,
+        "minutes": 650,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 411.8,
+        "minutes": 295,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 295.4,
+        "minutes": 224,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 172.3,
+        "minutes": 137,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 1528.6,
+        "minutes": 1159,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 943.9,
+        "minutes": 724,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 94.8,
+        "minutes": 87,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 617.7,
+        "minutes": 458,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 357.2,
+        "minutes": 262,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 1803,
+        "minutes": 1368,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 1578.3,
+        "minutes": 1192,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
   "prices": [
     {
       "distance": null,
@@ -186,6 +281,11 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -530,5 +630,5 @@
   ],
   "confidence": "conflicting",
   "createdAt": "2026-09-27T08:06:39.781Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T08:10:16.106Z"
 }
