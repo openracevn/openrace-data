@@ -28,6 +28,8 @@ They go in an `add` op's `fields`, on the page that states them (`attachTo` for 
 - `cutoffs`: the distance's total time limit in minutes, not a checkpoint's.
 - `prizes`: money only, as printed. No vouchers, medals or products.
 - `startTime`: the earliest stated start, `HH:MM` Vietnam time. It isn't a race field; the weather script uses it.
+- One page that contradicts itself (two time limits for the same distance): leave the value out and log it.
+- Two pages that disagree (a time one second apart, two spellings that aren't the same person): stage **both**, each on its own `add`. The merge then raises a flag. Never keep one and drop the other.
 - Weather is **not** a worker's job: `npm run weather` stages it for the whole batch.
 
 `flush --dry-run` refuses an entry it can't store and says why. An `add` whose `url` is already a source of the race replaces what that page said, so it is refused when it would drop a fact: repeat the earlier ones (read the race file).
@@ -43,9 +45,15 @@ Only winners and record holders are named. No other runner's name or time goes i
 3. Newspapers: post-race recaps.
 4. Timing companies' public result pages. Save the page under `.agent-read/<unit>/pages/` (git ignores it). A full result list never goes into a bundle.
 
-Before the first read of a site, check its `robots.txt` (save it) and its terms if they are easy to find. If they forbid automated reading of that page, skip the site and log why. One request at a time per site, at least 2 seconds apart. A login, a CAPTCHA, a 403 or a rate limit is a no: leave the site alone for the rest of the batch.
+Before the first read of a site, check its `robots.txt` (save it) and its terms if they are easy to find. If they forbid automated reading of that page, skip the site and log why. **You are Claude, whatever tool or user agent fetches the page:** a `robots.txt` that disallows the page for `*`, or for any Anthropic name (`ClaudeBot`, `Claude-User`, `Claude-SearchBot`, `Claude-Web`, `anthropic-ai`), forbids it. That covers the Wayback copy of the page too. One request at a time per site, at least 2 seconds apart. A login, a CAPTCHA, a 403 or a rate limit is a no: leave the site alone for the rest of the batch.
 
-A page that only fills in with JavaScript: look for the data request it makes and read that if it is public and robots.txt allows it. Otherwise log it as `needs a browser` in `attempts.json` with the URL.
+A page that only fills in with JavaScript: look for the data request it makes and read that if it is public and robots.txt allows it. Otherwise read it in Chrome (the owner allowed it for plan 034 on 2026-12-25):
+
+- Load the core `mcp__claude-in-chrome__*` tools with one ToolSearch call. Open **your own** tab (`tabs_create_mcp`), use only that one, close it when done. Other workers and the owner use the same browser: never touch another tab, never resize the window.
+- Read only: no login, no form beyond a public results search or filter, no download, no accepting terms, no CAPTCHA.
+- Save the page's text to `.agent-read/<unit>/pages/<name>.txt` with the URL and time on the first line, so the value can be checked later.
+- The rules above still hold: a site whose `robots.txt` or a block forbids us is not read in Chrome either.
+- After 2-3 failed browser calls, stop and log it as `needs a browser` in `attempts.json`.
 
 ## Editions
 

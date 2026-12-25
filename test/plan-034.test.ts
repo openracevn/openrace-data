@@ -61,6 +61,8 @@ describe("past-edition facts (plan 034)", () => {
     const split = mergeArchive([b, c]);
     assert.equal(split.fields.winners!.length, 1);
     assert.match(split.flags[0]!, /winners-conflict: 42km men: b .*2:29:34; c .*2:30:00/);
+    // The first source gives no time: the two that disagree are still flagged (Đà Nẵng 2016).
+    assert.match(mergeArchive([a, b, c]).flags[0]!, /winners-conflict/);
     assert.deepEqual(mergeArchive([{ ...a, facts: factsOf({}) }]), { fields: {}, flags: [] });
     assert.ok(!samePerson("Phạm Thị Hồng Lệ", "Hoàng Thị Ngọc Hoa"));
   });
@@ -89,6 +91,19 @@ describe("past-edition facts (plan 034)", () => {
     assert.ok(!("prizes" in race));
     assert.match(result.rejected.find((r) => r.unit === "b")!.reason, /drop its participants, turnout/);
     assert.match(result.rejected.find((r) => r.unit === "c")!.reason, /winners\[0\]/);
+  });
+
+  it("takes a result page of a site with a recipe only for a race that is over, ranked as the site's own", async () => {
+    const at = (unit: string, race: string, name: string, date: string) =>
+      parseBundle(JSON.stringify({ unit, summary: "s", ops: [{ op: "add", attachTo: race, url: "https://vm.vnexpress.net/bang-xep-hang", reason: "leaderboard", fields: { name, date, winners: [win()] } }] }));
+    const race = JSON.parse(readFileSync("data/races/vnexpress-marathon-ha-noi-2026.json", "utf8"));
+    const bundles = [at("a", race.slug, race.name, race.date)];
+    const over = await planBatch(local, bundles, loadSites(), "2026-12-25T00:00:00.000Z", null);
+    assert.deepEqual(over.rejected, []);
+    const file = JSON.parse(Object.entries(over.plan.files).find(([p]) => p.includes("vnexpress-marathon-ha-noi-2026"))![1]!);
+    assert.equal(file.sources.find((s: { url: string }) => s.url.includes("bang-xep-hang")).role, "official");
+    const before = await planBatch(local, bundles, loadSites(), "2026-11-01T00:00:00.000Z", null);
+    assert.match(before.rejected[0]!.reason, /read automatically/);
   });
 
   it("sums up the weather over the race's hours, and skips races it can't place", () => {

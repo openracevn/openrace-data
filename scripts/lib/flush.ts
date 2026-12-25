@@ -11,7 +11,7 @@ import { fileURLToPath } from "node:url";
 import { archiveProblems } from "./archive-facts.ts";
 import { normalizeDistance } from "./extraction.ts";
 import { CANONICAL_FIELDS, INDEX_PATH, IndexSchema, RACES_DIR, RaceSchema, upgradeRace, type CanonicalField } from "./schema.ts";
-import { isWaybackUrl, siteForUrl, siteKeyForUrl, type SitesConfig } from "./sites.ts";
+import { isWaybackUrl, roleOf, siteForUrl, siteKeyForUrl, type SitesConfig } from "./sites.ts";
 import { canonicalSourceUrl } from "./slug.ts";
 import type { Bundle, Op } from "./staging.ts";
 import { manualGeo } from "./geocode.ts";
@@ -42,7 +42,10 @@ async function planOp(store: RaceStore, op: Op, config: SitesConfig, now: string
   if (op.op === "add") {
     const reference = canonicalSourceUrl(op.url);
     const site = siteForUrl(config, reference);
-    if (site && site.recipe !== "none" && !isWaybackUrl(reference)) {
+    // Recipes read a race's own page, not its result list, and a race that is over is never
+    // re-read: a result page on such a site can be attached to one by hand (plan 034).
+    const automatic = site !== null && site !== undefined && site.recipe !== "none" && !isWaybackUrl(reference);
+    if (automatic && !(op.attachTo && (await isOver(store, op.attachTo, now)))) {
       throw new Error(`${reference} is on ${site.key}, which is read automatically; use npm run check -- --race <url>`);
     }
     const problems = archiveProblems(op.fields, normalizeDistance);
@@ -62,7 +65,8 @@ async function planOp(store: RaceStore, op: Op, config: SitesConfig, now: string
     const input: SyncInput = {
       url: reference,
       site: siteKeyForUrl(config, reference),
-      role: "reference",
+      // The organizer's or seller's own page keeps its rank: its result list beats the press.
+      role: automatic ? roleOf(site) : "reference",
       extracted: { facts: { ...facts, note: op.reason } },
       checkedAt: now,
       ...(matchId && { matchId }),
@@ -78,6 +82,12 @@ async function planOp(store: RaceStore, op: Op, config: SitesConfig, now: string
   return planSync(store, [{ ...input, url: canonicalSourceUrl(input.url) }], config, now);
 }
 
+async function isOver(store: RaceStore, race: string, now: string): Promise<boolean> {
+  const index = IndexSchema.parse(JSON.parse((await store.read(INDEX_PATH)) ?? "[]"));
+  const entry = index.find((e) => e.id === race || e.slug === race);
+  return entry !== undefined && (entry.endDate ?? entry.date) < now.slice(0, 10);
+}
+
 /**
  * An add replaces what the same page said before. Staging winners from an article that
  * already gave the race its participant count would drop the count, so the new facts must
@@ -90,7 +100,7 @@ async function refuseLosingFacts(store: RaceStore, index: readonly { id: string;
     if (text === null) continue;
     const race = RaceSchema.parse(upgradeRace(JSON.parse(text)));
     for (const source of race.sources) {
-      if (source.url !== url || source.role !== "reference") continue;
+      if (source.url !== url) continue;
       const before = (source.extracted as { facts?: Record<string, unknown> }).facts ?? {};
       const empty = (v: unknown) => v === null || v === undefined || (Array.isArray(v) && v.length === 0);
       const lost = Object.keys(before).filter((k) => k !== "note" && !empty(before[k]) && !Object.hasOwn(fields, k));

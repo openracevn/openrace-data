@@ -222,7 +222,8 @@ export function mergeArchive(sources: readonly { site: string; url: string; fact
       let best = stated[0]!.entry;
       for (const { entry } of stated.slice(1)) if (!rule.differ(best, entry) && rule.full(entry) > rule.full(best)) best = entry;
       out.push(best);
-      if (stated.some(({ entry }) => rule.differ(stated[0]!.entry, entry))) {
+      // Every pair: a first source without a time agrees with two that disagree on it.
+      if (stated.some(({ entry: a }, i) => stated.slice(i + 1).some(({ entry: b }) => rule.differ(a, b)))) {
         flags.push(`${list}-conflict: ${key}: ${stated.map(({ site, entry }) => `${site} ${rule.say(entry)}`).join("; ")}`);
       }
     }
