@@ -8,7 +8,7 @@ Day-to-day tasks live in [status.md](status.md); how things are built lives in [
 
 **The trustworthy source for races in Vietnam.** People (and other systems) use OpenRace because its data is correct, complete and current, and because they can see why they can trust it.
 
-**Focus on data, not people.** OpenRace is about races, not runners, organizers or users.
+**Focus on data, not people.** OpenRace is about races, not runners, organizers or users. A race's winners are part of its record (change log, 2026-12-25); every other runner is not.
 
 ## How we earn trust (principles no plan may weaken)
 
@@ -66,6 +66,10 @@ A new question goes in this table first. When it gets built, it gets a plan and 
 | Is this race still on, or was it postponed or cancelled? | `status`, `postponedTo`, `statusSource` with a quote | Built (plan 033) |
 | When does registration open or close, and what's the next price step? | `registrationOpens`/`registrationCloses`, `not_open`, `closing_soon` worked out from the close date, next tier | Built (plan 033) |
 | This race is wrong or missing: how do I tell OpenRace? | MCP `report` tool → a public GitHub issue, worked by the update-race sweep | Built (plan 033); waits for its GitHub token |
+| Who won this race, in what time, and what is the course record? | winners per distance (name, time, source), course record | Planned ([plan 034](../plans/034-2026-12-25-past-editions-archive.md)) |
+| How many people finished, and how hard is it? | starters and finishers per edition or distance, cut-off times, elevation gain | Planned (plan 034) |
+| What was the weather like on race day in past years? | weather at the race's point and start hours, from a historical weather service | Planned (plan 034) |
+| What does the winner get? | prize money per distance, as the organizer states it | Planned (plan 034) |
 | Elevation gain and share of races with GPX | `courses[].elevationGain`; GPX files added by hand by the user | Later (GPX is manual, not scraped) |
 
 Old place names ("Nha Trang", "Bình Dương") must keep working after the 2025 merger: people and race names still use them.
@@ -84,13 +88,14 @@ Old place names ("Nha Trang", "Bình Dương") must keep working after the 2025 
 - **Scraping GPX files.** GPX is added by hand by the user, later.
 - **User accounts and social features** (profiles, reviews, comments).
 - **Races outside Vietnam**, except an edition abroad of a Vietnamese organizer's series (e.g. Viettel Marathon in Cambodia and Laos), which stays with its series (change log, 2026-11-19).
-- **Race results and timing** (finish times, rankings, live tracking). An aggregate participant count per edition, with a source link, is in scope (change log, 2026-09-28); finisher-only counts, runner rankings and per-runner data are not.
-- **Anything about or for people rather than races:** paid listings or sponsored ranking, organizers editing their own races (their site is a source; corrections are our overrides), personal data about runners.
+- **Full results and live timing** (every runner's time, rankings, live tracking). In scope, each with a source link: a participant count per edition (change log, 2026-09-28), and since 2026-12-25 the winners and their times per distance, and finisher counts in their own field, never as `participants`.
+- **Anything about or for people rather than races:** paid listings or sponsored ranking, organizers editing their own races (their site is a source; corrections are our overrides), personal data about runners, except a winner's name, time and nationality as published.
 
 ## Change log
 
 Deliberate changes of direction, newest first.
 
+- **2026-12-25 (plan 034):** Past races are recorded as fully as public sources allow: winners and their times per distance, starters and finishers, course records, cut-off times, prize money and race-day weather, next to the participant count. This narrows two non-goals ("race results and timing", "personal data about runners") and the 2026-09-28 line that kept finisher counts out. `participants` keeps its meaning: a finisher count never fills it. Still out: every other runner's name or time, rankings, live tracking, and names from children's races. Reason (the user): collect as much about a race as we can. Confirmed by the user.
 - **2026-12-22 (openrace-site plan 001):** The website gains an editorial layer: guides, destination pages, race introductions and landing pages, written in Sanity (repo `openrace-site`, on `finisher.perxel.com` until it takes over `openrace.perxel.com`). Race facts still come from the API only; Sanity holds race names, dates and places as read-only copies so an editor can link to a race, and is never a source. Confirmed by the user.
 - **2026-12-20 (plan 033):** Two changes, both confirmed by the user. (1) A `sold_out` registration status is kept only when a source states it outright. Slots, capacity and sold-out counts stay a non-goal, sold out is never inferred, and `closing_soon` is worked out from the close date, not stored. (2) The MCP gets a `report` tool that opens public issues on `openracevn/openrace-data`, so the repo is now linked from what MCP returns (this narrows "we don't point anyone to it"). Principle 6 holds: the update-race sweep works through open reports, and the user doesn't triage them.
 - **2026-11-19 (plan 031):** An edition held abroad stays in when it belongs to a Vietnamese organizer's series: `viettel-marathon-angkor-wat-metfone-2024` (Cambodia) and `viettel-marathon-luang-prabang-unitel-2024` (Laos) are kept and filled like any race. Other races outside Vietnam stay a non-goal. Reason (the user): keep them. Confirmed by the user.
