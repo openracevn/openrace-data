@@ -348,51 +348,98 @@ Still open:
 
 | Race | Date | No participants | No courses | Status |
 | --- | --- | --- | --- | --- |
-| `soho-jingle-run-2026` | 2026-12-19 | ✗ |  | to do |
-| `tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc` | 2026-12-19 | ✗ |  | to do |
-| `nha-trang-night-run-sanest-sanvinest-bkh-2026` | 2026-12-12 | ✗ |  | to do |
-| `carlympic-family-run-2026` | 2026-12-06 | ✗ |  | to do |
-| `run-for-the-heart-2026` | 2026-12-06 |  |  | to do |
-| `dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai` | 2026-11-29 | ✗ |  | to do |
-| `giai-chay-bao-ve-moi-truong` | 2026-11-29 | ✗ |  | to do |
-| `vung-tau-city-trail` | 2026-11-29 | ✗ |  | to do |
-| `2026-international-run-for-a-green-da-lat` | 2026-11-22 | ✗ |  | to do |
-| `quang-truc-half-marathon-2026-noi-nhip-bien-cuong` | 2026-11-14 |  |  | to do |
-| `salonpas-run-2026` | 2026-11-07 | ✗ |  | to do |
-| `giai-chay-hong-pink-run-2026` | 2026-11-01 | ✗ |  | to do |
-| `lao-cai-marathon-2026-dong-chay-bien-cuong` | 2026-10-18 | ✗ |  | to do |
-| `global-gate-halong-esg-marathon-2026` | 2026-10-11 | ✗ |  | to do |
-| `gemadept-run-hai-phong-city-2026` | 2026-10-10 | ✗ |  | to do |
-| `mini-game-kun-fun-run-dong-thap-2026` | 2026-10-09 | ✗ | ✗ | to do |
-| `the-5th-edition-of-the-techcombank-hanoi-international-marathon` | 2026-10-04 | ✗ |  | to do |
-| `test-run-2026-speed-your-pr` | 2026-09-27 | ✗ |  | to do |
-| `aeon-tan-an-tay-ninh-aeon-ekiden-2026-september` | 2026-09-20 | ✗ | ✗ | to do |
-| `hdbank-green-marathon-2026` | 2026-09-19 | ✗ | ✗ | to do |
+| `soho-jingle-run-2026` | 2026-12-19 | ✗ |  | done |
+| `tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc` | 2026-12-19 | ✗ |  | done |
+| `nha-trang-night-run-sanest-sanvinest-bkh-2026` | 2026-12-12 | ✗ |  | done |
+| `carlympic-family-run-2026` | 2026-12-06 | ✗ |  | done |
+| `run-for-the-heart-2026` | 2026-12-06 |  |  | done |
+| `dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai` | 2026-11-29 | ✗ |  | done |
+| `giai-chay-bao-ve-moi-truong` | 2026-11-29 | ✗ |  | done |
+| `vung-tau-city-trail` | 2026-11-29 | ✗ |  | done |
+| `2026-international-run-for-a-green-da-lat` | 2026-11-22 | ✗ |  | done |
+| `quang-truc-half-marathon-2026-noi-nhip-bien-cuong` | 2026-11-14 |  |  | done |
+| `salonpas-run-2026` | 2026-11-07 | ✗ |  | done |
+| `giai-chay-hong-pink-run-2026` | 2026-11-01 | ✗ |  | done |
+| `lao-cai-marathon-2026-dong-chay-bien-cuong` | 2026-10-18 | ✗ |  | done |
+| `global-gate-halong-esg-marathon-2026` | 2026-10-11 | ✗ |  | done |
+| `gemadept-run-hai-phong-city-2026` | 2026-10-10 | ✗ |  | done |
+| `mini-game-kun-fun-run-dong-thap-2026` | 2026-10-09 | ✗ | ✗ | done |
+| `the-5th-edition-of-the-techcombank-hanoi-international-marathon` | 2026-10-04 | ✗ |  | done |
+| `test-run-2026-speed-your-pr` | 2026-09-27 | ✗ |  | done |
+| `aeon-tan-an-tay-ninh-aeon-ekiden-2026-september` | 2026-09-20 | ✗ | ✗ | done |
+| `hdbank-green-marathon-2026` | 2026-09-19 | ✗ | ✗ | done |
+
+### Batch 9 review (2026-12-25)
+
+Data commit `714cfb0`. 20 single races, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Courses | 17 | 19 |
+| Edition number | 8 | 11 |
+| Participants | 2 | 8 |
+| Winners | 0 | 3 |
+| Starters per distance | 0 | 1 |
+| Cut-offs | 0 | 8 |
+| Prizes | 0 | 3 |
+| Weather | 0 | 12 |
+
+Checks (batches 9 and 10 together): every winner entry found on its saved page; 20 random values read against their pages, nine of them in pictures, none wrong.
+
+Still open:
+- Global Gate Hạ Long 2026: rules and ticket page list a 42km (6.5 h limit), three post-race reports list only 21, 10 and 3km. The 42km course is kept; its cut-off is not stored. The venue text has no ward, so no weather.
+- Run For The Heart 2026: the 2,000 stored before counted children's hearts treated; now 6,000 (the conflict flag stays).
+- Quảng Trực 2026: Báo Lâm Đồng names first finishers but says the ranking waits for a timing check, left out.
+- Đà Lạt "Run for a Green Đà Lạt": only pre-race pages. Salonpas Run and AEON Tân An: nothing found.
+- Techcombank Hà Nội and Gemadept Hải Phòng 2026: no page read names the start venue, so no weather.
+- Trà Cổ and Soho Jingle Run: too recent for the weather archive.
 
 ## Batch 10
 
 | Race | Date | No participants | No courses | Status |
 | --- | --- | --- | --- | --- |
-| `hue-amazing-marathon-2026` | 2026-08-30 | ✗ | ✗ | to do |
-| `aqua-warriors-hue-2026` | 2026-08-29 | ✗ | ✗ | to do |
-| `hoi-an-heritage-half-marathon-2026` | 2026-08-29 | ✗ | ✗ | to do |
-| `viet-nam-toi-do-my-vietnam-2026` | 2026-08-21 | ✗ | ✗ | to do |
-| `yen-tu-ultra-trail-2026` | 2026-08-21 | ✗ | ✗ | to do |
-| `dak-lak-ultra-vietnam-backyard-2026` | 2026-08-14 | ✗ |  | to do |
-| `sedona-sky-run-2026` | 2026-08-09 | ✗ | ✗ | to do |
-| `quang-tri-amazing-marathon-2026` | 2026-08-02 | ✗ | ✗ | to do |
-| `vpbank-ho-chi-minh-city-music-half-marathon` | 2026-08-02 | ✗ | ✗ | to do |
-| `aqua-warriors-quang-tri-2026` | 2026-08-01 | ✗ | ✗ | to do |
-| `danang-mountain-trail-2026` | 2026-07-25 | ✗ | ✗ | to do |
-| `giai-marathon-nghe-an-2026-cua-lo-bien-xanh-vay-goi` | 2026-07-24 | ✗ | ✗ | to do |
-| `aeon-hue-hue-aeon-ekiden-2026-july` | 2026-07-19 | ✗ | ✗ | to do |
-| `nha-trang-city-trail-2026` | 2026-07-18 | ✗ | ✗ | to do |
-| `mekong-delta-cross-country-marathon-2026` | 2026-07-05 | ✗ | ✗ | to do |
-| `giai-chay-bao-xay-dung-running-2026-vung-buoc-kien-tao-tuong-lai` | 2026-06-28 | ✗ | ✗ | to do |
-| `phu-thuan-open-trail-running-race-2026` | 2026-06-27 | ✗ | ✗ | to do |
-| `seastar-nha-trang-bay-2026` | 2026-06-26 | ✗ | ✗ | to do |
-| `skechers-friendship-walk-and-run-2026` | 2026-06-26 | ✗ | ✗ | to do |
-| `aeon-hai-phong-hai-phong-aeon-ekiden-2026-june` | 2026-06-21 | ✗ | ✗ | to do |
+| `hue-amazing-marathon-2026` | 2026-08-30 | ✗ | ✗ | done |
+| `aqua-warriors-hue-2026` | 2026-08-29 | ✗ | ✗ | done |
+| `hoi-an-heritage-half-marathon-2026` | 2026-08-29 | ✗ | ✗ | done |
+| `viet-nam-toi-do-my-vietnam-2026` | 2026-08-21 | ✗ | ✗ | done |
+| `yen-tu-ultra-trail-2026` | 2026-08-21 | ✗ | ✗ | done |
+| `dak-lak-ultra-vietnam-backyard-2026` | 2026-08-14 | ✗ |  | done |
+| `sedona-sky-run-2026` | 2026-08-09 | ✗ | ✗ | done |
+| `quang-tri-amazing-marathon-2026` | 2026-08-02 | ✗ | ✗ | done |
+| `vpbank-ho-chi-minh-city-music-half-marathon` | 2026-08-02 | ✗ | ✗ | done |
+| `aqua-warriors-quang-tri-2026` | 2026-08-01 | ✗ | ✗ | done |
+| `danang-mountain-trail-2026` | 2026-07-25 | ✗ | ✗ | done |
+| `giai-marathon-nghe-an-2026-cua-lo-bien-xanh-vay-goi` | 2026-07-24 | ✗ | ✗ | done |
+| `aeon-hue-hue-aeon-ekiden-2026-july` | 2026-07-19 | ✗ | ✗ | done |
+| `nha-trang-city-trail-2026` | 2026-07-18 | ✗ | ✗ | done |
+| `mekong-delta-cross-country-marathon-2026` | 2026-07-05 | ✗ | ✗ | done |
+| `giai-chay-bao-xay-dung-running-2026-vung-buoc-kien-tao-tuong-lai` | 2026-06-28 | ✗ | ✗ | done |
+| `phu-thuan-open-trail-running-race-2026` | 2026-06-27 | ✗ | ✗ | done |
+| `seastar-nha-trang-bay-2026` | 2026-06-26 | ✗ | ✗ | done |
+| `skechers-friendship-walk-and-run-2026` | 2026-06-26 | ✗ | ✗ | done |
+| `aeon-hai-phong-hai-phong-aeon-ekiden-2026-june` | 2026-06-21 | ✗ | ✗ | done |
+
+### Batch 10 review (2026-12-25)
+
+Data commit `bdb40ce`. 20 single races (3 already filled as series members), before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Courses | 3 | 17 |
+| Edition number | 1 | 5 |
+| Participants | 3 | 11 |
+| Winners | 1 | 7 |
+| Cut-offs | 1 | 9 |
+| Prizes | 0 | 4 |
+| Weather | 3 | 18 |
+
+Still open:
+- Yên Tử Ultra Trail 2026: date changed to 4-6/9 (Báo Pháp luật, race day); the ticket page still says 21-23/8 (flagged). No weather: the page doesn't say which distance ran on which of the first two days.
+- Aqua Warriors Huế 2026: women's Olympic winner left out, the page lists the first three without an order. No venue.
+- Đắk Lắk Backyard Ultra 2026: ticket picture and record name different places; nothing stored.
+- Đà Nẵng Mountain Trail 2026: ticket text says 11-12/7, its price picture 25-26/7 (as stored); no report that it was held.
+- SeaStar Nha Trang 2026: raced on 27 and 28/6, the stored first day is 26/6: main day and weather to correct with batch 11.
+- Not added: My Vietnam 2025 leg in Đà Nẵng, SeaStar 2025.
 
 ## Batch 11
 

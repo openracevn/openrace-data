@@ -198,3 +198,34 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 26 of 27 past races that were held have a count. Not found:
 
 - thap-sang-song-han-2026
+
+## 2026-12-25: plan 034 batch 9
+
+8 of 20 past races that were held have a count. Not found:
+
+- 2026-international-run-for-a-green-da-lat
+- aeon-tan-an-tay-ninh-aeon-ekiden-2026-september
+- carlympic-family-run-2026
+- giai-chay-bao-ve-moi-truong
+- giai-chay-hong-pink-run-2026
+- hdbank-green-marathon-2026
+- lao-cai-marathon-2026-dong-chay-bien-cuong
+- mini-game-kun-fun-run-dong-thap-2026
+- salonpas-run-2026
+- soho-jingle-run-2026
+- test-run-2026-speed-your-pr
+- vung-tau-city-trail
+
+## 2026-12-25: plan 034 batch 10
+
+11 of 20 past races that were held have a count. Not found:
+
+- aeon-hai-phong-hai-phong-aeon-ekiden-2026-june
+- aeon-hue-hue-aeon-ekiden-2026-july
+- aqua-warriors-quang-tri-2026
+- dak-lak-ultra-vietnam-backyard-2026
+- danang-mountain-trail-2026
+- hoi-an-heritage-half-marathon-2026
+- mekong-delta-cross-country-marathon-2026
+- phu-thuan-open-trail-running-race-2026
+- viet-nam-toi-do-my-vietnam-2026
