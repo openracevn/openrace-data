@@ -20,7 +20,7 @@
   "geo": {
     "lat": 10.7311388,
     "lng": 106.7351885,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "ward",
     "current": {
       "province": "79",
@@ -41,19 +41,19 @@
       },
       "ha-noi": {
         "km": 1501.8,
-        "minutes": 1143,
+        "minutes": 1145,
         "method": "road",
         "near": false
       },
       "da-nang": {
         "km": 868.5,
-        "minutes": 659,
+        "minutes": 662,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 412.4,
-        "minutes": 299,
+        "km": 408,
+        "minutes": 312,
         "method": "road",
         "near": false
       },
@@ -64,50 +64,50 @@
         "near": false
       },
       "can-tho": {
-        "km": 169.4,
-        "minutes": 134,
+        "km": 169.3,
+        "minutes": 136,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1535.9,
-        "minutes": 1168,
+        "km": 1528.9,
+        "minutes": 1175,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 951.2,
-        "minutes": 733,
+        "km": 951.8,
+        "minutes": 738,
         "method": "road",
         "near": false
       },
       "vung-tau": {
         "km": 95.5,
-        "minutes": 92,
+        "minutes": 91,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 618.3,
-        "minutes": 461,
+        "km": 596.3,
+        "minutes": 480,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
         "km": 364.5,
-        "minutes": 271,
+        "minutes": 274,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1809.4,
-        "minutes": 1376,
+        "km": 1839.9,
+        "minutes": 1380,
         "method": "road",
         "near": false
       },
       "ha-long": {
         "km": 1585.6,
-        "minutes": 1201,
+        "minutes": 1207,
         "method": "road",
         "near": false
       }
@@ -116,6 +116,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -173,5 +178,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:36:37.343Z"
+  "updatedAt": "2026-12-25T08:38:44.701Z"
 }

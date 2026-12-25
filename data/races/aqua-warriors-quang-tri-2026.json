@@ -7,6 +7,7 @@
   ],
   "date": "2026-08-01",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "bolt-event",
   "organizer": "BOLT EVENT",
@@ -19,7 +20,7 @@
   "geo": {
     "lat": 17.4655336,
     "lng": 106.6441253,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "44",
@@ -33,80 +34,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1048,
-        "minutes": 789,
+        "km": 1043.4,
+        "minutes": 783,
         "method": "road",
         "near": false
       },
       "ha-noi": {
         "km": 494.7,
-        "minutes": 401,
+        "minutes": 404,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 270.8,
-        "minutes": 218,
+        "km": 270.7,
+        "minutes": 217,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 774.6,
-        "minutes": 605,
+        "km": 773.2,
+        "minutes": 608,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 902,
-        "minutes": 723,
+        "km": 886.6,
+        "minutes": 727,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1158.9,
-        "minutes": 908,
+        "km": 1154.8,
+        "minutes": 904,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 528.9,
-        "minutes": 428,
+        "km": 521.9,
+        "minutes": 434,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 168.6,
-        "minutes": 135,
+        "km": 168.4,
+        "minutes": 132,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1139,
-        "minutes": 871,
+        "km": 1134.4,
+        "minutes": 865,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 582.6,
+        "km": 580.8,
         "minutes": 445,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 779.3,
-        "minutes": 642,
+        "km": 779.2,
+        "minutes": 641,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 803.3,
-        "minutes": 637,
+        "km": 837.9,
+        "minutes": 639,
         "method": "road",
         "near": false
       },
       "ha-long": {
         "km": 578.5,
-        "minutes": 461,
+        "minutes": 466,
         "method": "road",
         "near": false
       }
@@ -115,6 +116,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +134,7 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
   "flags": [],
   "overrides": {},
   "sources": [
@@ -162,5 +169,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T06:49:38.787Z"
+  "updatedAt": "2026-12-25T08:38:44.701Z"
 }

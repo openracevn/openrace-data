@@ -7,6 +7,7 @@
   ],
   "date": "2026-09-27",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
@@ -30,10 +31,10 @@
     "city": null
   },
   "geo": {
-    "lat": 10.7887654,
-    "lng": 106.7551053,
-    "source": "nominatim",
-    "precision": "ward",
+    "lat": 10.799767,
+    "lng": 106.7753638,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "79",
       "ward": "27097"
@@ -41,85 +42,85 @@
     "legacy": {
       "province": "79",
       "district": "769",
-      "ward": "27091"
+      "ward": "27097"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 8.7,
-        "minutes": 10,
+        "km": 12.5,
+        "minutes": 15,
         "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1497.4,
-        "minutes": 1135,
+        "km": 1492.4,
+        "minutes": 1140,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 864.1,
-        "minutes": 652,
+        "km": 859.1,
+        "minutes": 656,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 406.8,
-        "minutes": 290,
+        "km": 400.7,
+        "minutes": 305,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 290.4,
-        "minutes": 218,
+        "km": 288.7,
+        "minutes": 220,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 178,
-        "minutes": 140,
+        "km": 180.8,
+        "minutes": 146,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1531.6,
-        "minutes": 1162,
+        "km": 1519.6,
+        "minutes": 1169,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 946.8,
-        "minutes": 727,
+        "km": 942.4,
+        "minutes": 732,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 89.8,
-        "minutes": 81,
+        "km": 88.2,
+        "minutes": 84,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 612.6,
-        "minutes": 453,
+        "km": 589,
+        "minutes": 473,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 360.2,
-        "minutes": 264,
+        "km": 355.1,
+        "minutes": 268,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1806,
-        "minutes": 1371,
+        "km": 1830.5,
+        "minutes": 1374,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1581.3,
-        "minutes": 1194,
+        "km": 1576.2,
+        "minutes": 1201,
         "method": "road",
         "near": false
       }
@@ -151,6 +152,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -164,6 +170,7 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
   "flags": [],
   "overrides": {},
   "sources": [
@@ -240,5 +247,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-25T04:03:37.715Z"
+  "updatedAt": "2026-12-25T08:38:44.701Z"
 }

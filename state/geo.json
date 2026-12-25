@@ -2554,7 +2554,7 @@
     "geo": {
       "lat": 17.4655336,
       "lng": 106.6441253,
-      "source": "nominatim",
+      "source": "manual",
       "precision": "venue",
       "current": {
         "province": "44",
@@ -2568,87 +2568,189 @@
       "access": "road",
       "fromPlaces": {
         "hcmc": {
-          "km": 1048,
-          "minutes": 789,
+          "km": 1043.4,
+          "minutes": 783,
           "method": "road",
           "near": false
         },
         "ha-noi": {
           "km": 494.7,
-          "minutes": 401,
+          "minutes": 404,
           "method": "road",
           "near": false
         },
         "da-nang": {
-          "km": 270.8,
-          "minutes": 218,
+          "km": 270.7,
+          "minutes": 217,
           "method": "road",
           "near": false
         },
         "nha-trang": {
-          "km": 774.6,
-          "minutes": 605,
+          "km": 773.2,
+          "minutes": 608,
           "method": "road",
           "near": false
         },
         "da-lat": {
-          "km": 902,
-          "minutes": 723,
+          "km": 886.6,
+          "minutes": 727,
           "method": "road",
           "near": false
         },
         "can-tho": {
-          "km": 1158.9,
-          "minutes": 908,
+          "km": 1154.8,
+          "minutes": 904,
           "method": "road",
           "near": false
         },
         "hai-phong": {
-          "km": 528.9,
-          "minutes": 428,
+          "km": 521.9,
+          "minutes": 434,
           "method": "road",
           "near": false
         },
         "hue": {
-          "km": 168.6,
-          "minutes": 135,
+          "km": 168.4,
+          "minutes": 132,
           "method": "road",
           "near": false
         },
         "vung-tau": {
-          "km": 1139,
-          "minutes": 871,
+          "km": 1134.4,
+          "minutes": 865,
           "method": "road",
           "near": false
         },
         "quy-nhon": {
-          "km": 582.6,
+          "km": 580.8,
           "minutes": 445,
           "method": "road",
           "near": false
         },
         "buon-ma-thuot": {
-          "km": 779.3,
-          "minutes": 642,
+          "km": 779.2,
+          "minutes": 641,
           "method": "road",
           "near": false
         },
         "sa-pa": {
-          "km": 803.3,
-          "minutes": 637,
+          "km": 837.9,
+          "minutes": 639,
           "method": "road",
           "near": false
         },
         "ha-long": {
           "km": 578.5,
-          "minutes": 461,
+          "minutes": 466,
           "method": "road",
           "near": false
         }
       }
     },
-    "query": "Bãi biển Bảo Ninh, phường Đồng Hới, Tỉnh Quảng Trị",
-    "at": "2026-09-24T06:33:52.928Z"
+    "query": "Bãi biển Bảo Ninh",
+    "at": "2026-12-25T08:38:43.913Z",
+    "note": "nominatim lookup by name, checked by hand"
+  },
+  "bai bien bao ninh phuong dong hoi tinh quang tri | dong hoi": {
+    "geo": {
+      "lat": 17.4655336,
+      "lng": 106.6441253,
+      "source": "manual",
+      "precision": "venue",
+      "current": {
+        "province": "44",
+        "ward": "18880"
+      },
+      "legacy": {
+        "province": "44",
+        "district": "450",
+        "ward": "18889"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 1043.4,
+          "minutes": 783,
+          "method": "road",
+          "near": false
+        },
+        "ha-noi": {
+          "km": 494.7,
+          "minutes": 404,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 270.7,
+          "minutes": 217,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 773.2,
+          "minutes": 608,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 886.6,
+          "minutes": 727,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 1154.8,
+          "minutes": 904,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 521.9,
+          "minutes": 434,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 168.4,
+          "minutes": 132,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 1134.4,
+          "minutes": 865,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 580.8,
+          "minutes": 445,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 779.2,
+          "minutes": 641,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 837.9,
+          "minutes": 639,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 578.5,
+          "minutes": 466,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Bãi biển Bảo Ninh",
+    "at": "2026-12-25T08:38:43.913Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "bai bien cua dai thanh pho hoi an quang nam | ": {
     "geo": {
@@ -6517,6 +6619,107 @@
     "query": "Biển Hồ, Pleiku, Gia Lai",
     "at": "2026-11-19T09:59:42.418Z"
   },
+  "cong uy ban nhan dan xa quang truc tinh lam dong | lam dong": {
+    "geo": {
+      "lat": 12.1702736,
+      "lng": 107.3168561,
+      "source": "manual",
+      "precision": "ward",
+      "current": {
+        "province": "68",
+        "ward": "24736"
+      },
+      "legacy": {
+        "province": "67",
+        "district": "667",
+        "ward": "24736"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 258.1,
+          "minutes": 238,
+          "method": "road",
+          "near": false
+        },
+        "ha-noi": {
+          "km": 1382.3,
+          "minutes": 1133,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 625.5,
+          "minutes": 524,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 312.7,
+          "minutes": 316,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 222.2,
+          "minutes": 221,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 417.3,
+          "minutes": 368,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 1409.5,
+          "minutes": 1162,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 708.7,
+          "minutes": 600,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 349.1,
+          "minutes": 321,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 383.9,
+          "minutes": 386,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 121.5,
+          "minutes": 136,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 1725.5,
+          "minutes": 1367,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 1466.1,
+          "minutes": 1194,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Xã Quảng Trực, Lâm Đồng",
+    "at": "2026-12-25T08:38:28.883Z",
+    "note": "nominatim lookup by name, checked by hand"
+  },
   "cong vien 30 4 le duan quan 1 | tp hcm": {
     "geo": {
       "lat": 10.77132,
@@ -8523,10 +8726,10 @@
   },
   "cong vien soho the global city p binh trung tp ho chi minh | ": {
     "geo": {
-      "lat": 10.7887654,
-      "lng": 106.7551053,
-      "source": "nominatim",
-      "precision": "ward",
+      "lat": 10.799767,
+      "lng": 106.7753638,
+      "source": "manual",
+      "precision": "venue",
       "current": {
         "province": "79",
         "ward": "27097"
@@ -8534,92 +8737,194 @@
       "legacy": {
         "province": "79",
         "district": "769",
-        "ward": "27091"
+        "ward": "27097"
       },
       "access": "road",
       "fromPlaces": {
         "hcmc": {
-          "km": 8.7,
-          "minutes": 10,
+          "km": 12.5,
+          "minutes": 15,
           "method": "road",
           "near": true
         },
         "ha-noi": {
-          "km": 1497.4,
-          "minutes": 1135,
+          "km": 1492.4,
+          "minutes": 1140,
           "method": "road",
           "near": false
         },
         "da-nang": {
-          "km": 864.1,
-          "minutes": 652,
+          "km": 859.1,
+          "minutes": 656,
           "method": "road",
           "near": false
         },
         "nha-trang": {
-          "km": 406.8,
-          "minutes": 290,
+          "km": 400.7,
+          "minutes": 305,
           "method": "road",
           "near": false
         },
         "da-lat": {
-          "km": 290.4,
-          "minutes": 218,
+          "km": 288.7,
+          "minutes": 220,
           "method": "road",
           "near": false
         },
         "can-tho": {
-          "km": 178,
-          "minutes": 140,
+          "km": 180.8,
+          "minutes": 146,
           "method": "road",
           "near": false
         },
         "hai-phong": {
-          "km": 1531.6,
-          "minutes": 1162,
+          "km": 1519.6,
+          "minutes": 1169,
           "method": "road",
           "near": false
         },
         "hue": {
-          "km": 946.8,
-          "minutes": 727,
+          "km": 942.4,
+          "minutes": 732,
           "method": "road",
           "near": false
         },
         "vung-tau": {
-          "km": 89.8,
-          "minutes": 81,
+          "km": 88.2,
+          "minutes": 84,
           "method": "road",
           "near": false
         },
         "quy-nhon": {
-          "km": 612.6,
-          "minutes": 453,
+          "km": 589,
+          "minutes": 473,
           "method": "road",
           "near": false
         },
         "buon-ma-thuot": {
-          "km": 360.2,
-          "minutes": 264,
+          "km": 355.1,
+          "minutes": 268,
           "method": "road",
           "near": false
         },
         "sa-pa": {
-          "km": 1806,
-          "minutes": 1371,
+          "km": 1830.5,
+          "minutes": 1374,
           "method": "road",
           "near": false
         },
         "ha-long": {
-          "km": 1581.3,
-          "minutes": 1194,
+          "km": 1576.2,
+          "minutes": 1201,
           "method": "road",
           "near": false
         }
       }
     },
-    "query": "P. Bình Trưng, TP. Hồ Chí Minh",
-    "at": "2026-09-24T06:46:51.189Z"
+    "query": "The Global City - Soho Art Avenue",
+    "at": "2026-12-25T08:38:30.890Z",
+    "note": "nominatim lookup by name, checked by hand"
+  },
+  "cong vien soho the global city p binh trung tp ho chi minh | tp hcm": {
+    "geo": {
+      "lat": 10.799767,
+      "lng": 106.7753638,
+      "source": "manual",
+      "precision": "venue",
+      "current": {
+        "province": "79",
+        "ward": "27097"
+      },
+      "legacy": {
+        "province": "79",
+        "district": "769",
+        "ward": "27097"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 12.5,
+          "minutes": 15,
+          "method": "road",
+          "near": true
+        },
+        "ha-noi": {
+          "km": 1492.4,
+          "minutes": 1140,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 859.1,
+          "minutes": 656,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 400.7,
+          "minutes": 305,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 288.7,
+          "minutes": 220,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 180.8,
+          "minutes": 146,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 1519.6,
+          "minutes": 1169,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 942.4,
+          "minutes": 732,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 88.2,
+          "minutes": 84,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 589,
+          "minutes": 473,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 355.1,
+          "minutes": 268,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 1830.5,
+          "minutes": 1374,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 1576.2,
+          "minutes": 1201,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "The Global City - Soho Art Avenue",
+    "at": "2026-12-25T08:38:30.890Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "cong vien song hau phuong cai khe thanh pho can tho | ": {
     "geo": {
@@ -12309,7 +12614,7 @@
     "geo": {
       "lat": 21.0420805,
       "lng": 106.7178343,
-      "source": "nominatim",
+      "source": "manual",
       "precision": "ward",
       "current": {
         "province": "22",
@@ -12323,74 +12628,74 @@
       "access": "road",
       "fromPlaces": {
         "hcmc": {
-          "km": 1539.3,
-          "minutes": 1161,
+          "km": 1539.2,
+          "minutes": 1173,
           "method": "road",
           "near": false
         },
         "ha-noi": {
-          "km": 123.2,
-          "minutes": 88,
+          "km": 123.5,
+          "minutes": 92,
           "method": "road",
           "near": false
         },
         "da-nang": {
-          "km": 816.8,
-          "minutes": 649,
+          "km": 818.1,
+          "minutes": 661,
           "method": "road",
           "near": false
         },
         "nha-trang": {
           "km": 1320.6,
-          "minutes": 1036,
+          "minutes": 1051,
           "method": "road",
           "near": false
         },
         "da-lat": {
-          "km": 1448,
-          "minutes": 1154,
+          "km": 1434,
+          "minutes": 1170,
           "method": "road",
           "near": false
         },
         "can-tho": {
-          "km": 1650.2,
-          "minutes": 1281,
+          "km": 1650.6,
+          "minutes": 1294,
           "method": "road",
           "near": false
         },
         "hai-phong": {
           "km": 27.2,
-          "minutes": 30,
+          "minutes": 31,
           "method": "road",
           "near": true
         },
         "hue": {
-          "km": 714.6,
-          "minutes": 566,
+          "km": 715.8,
+          "minutes": 576,
           "method": "road",
           "near": false
         },
         "vung-tau": {
-          "km": 1630.3,
-          "minutes": 1243,
+          "km": 1630.2,
+          "minutes": 1256,
           "method": "road",
           "near": false
         },
         "quy-nhon": {
-          "km": 1128.6,
-          "minutes": 876,
+          "km": 1128.1,
+          "minutes": 888,
           "method": "road",
           "near": false
         },
         "buon-ma-thuot": {
-          "km": 1325.3,
-          "minutes": 1073,
+          "km": 1326.6,
+          "minutes": 1085,
           "method": "road",
           "near": false
         },
         "sa-pa": {
-          "km": 423.3,
-          "minutes": 332,
+          "km": 399.6,
+          "minutes": 337,
           "method": "road",
           "near": false
         },
@@ -12402,14 +12707,15 @@
         }
       }
     },
-    "query": "Yên Tử, Quảng Ninh",
-    "at": "2026-09-24T06:37:08.907Z"
+    "query": "Phường Yên Tử, Quảng Ninh",
+    "at": "2026-12-25T08:38:40.906Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "di san van hoa the gioi yen tu tinh quang ninh | quang ninh": {
     "geo": {
       "lat": 21.0420805,
       "lng": 106.7178343,
-      "source": "nominatim",
+      "source": "manual",
       "precision": "ward",
       "current": {
         "province": "22",
@@ -12423,74 +12729,74 @@
       "access": "road",
       "fromPlaces": {
         "hcmc": {
-          "km": 1539.3,
-          "minutes": 1161,
+          "km": 1539.2,
+          "minutes": 1173,
           "method": "road",
           "near": false
         },
         "ha-noi": {
-          "km": 123.2,
-          "minutes": 88,
+          "km": 123.5,
+          "minutes": 92,
           "method": "road",
           "near": false
         },
         "da-nang": {
-          "km": 816.8,
-          "minutes": 649,
+          "km": 818.1,
+          "minutes": 661,
           "method": "road",
           "near": false
         },
         "nha-trang": {
           "km": 1320.6,
-          "minutes": 1036,
+          "minutes": 1051,
           "method": "road",
           "near": false
         },
         "da-lat": {
-          "km": 1448,
-          "minutes": 1154,
+          "km": 1434,
+          "minutes": 1170,
           "method": "road",
           "near": false
         },
         "can-tho": {
-          "km": 1650.2,
-          "minutes": 1281,
+          "km": 1650.6,
+          "minutes": 1294,
           "method": "road",
           "near": false
         },
         "hai-phong": {
           "km": 27.2,
-          "minutes": 30,
+          "minutes": 31,
           "method": "road",
           "near": true
         },
         "hue": {
-          "km": 714.6,
-          "minutes": 566,
+          "km": 715.8,
+          "minutes": 576,
           "method": "road",
           "near": false
         },
         "vung-tau": {
-          "km": 1630.3,
-          "minutes": 1243,
+          "km": 1630.2,
+          "minutes": 1256,
           "method": "road",
           "near": false
         },
         "quy-nhon": {
-          "km": 1128.6,
-          "minutes": 876,
+          "km": 1128.1,
+          "minutes": 888,
           "method": "road",
           "near": false
         },
         "buon-ma-thuot": {
-          "km": 1325.3,
-          "minutes": 1073,
+          "km": 1326.6,
+          "minutes": 1085,
           "method": "road",
           "near": false
         },
         "sa-pa": {
-          "km": 423.3,
-          "minutes": 332,
+          "km": 399.6,
+          "minutes": 337,
           "method": "road",
           "near": false
         },
@@ -12502,8 +12808,9 @@
         }
       }
     },
-    "query": "Yên Tử, Quảng Ninh",
-    "at": "2026-09-24T06:37:08.907Z"
+    "query": "Phường Yên Tử, Quảng Ninh",
+    "at": "2026-12-25T08:38:40.906Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "di san van hoa the gioi yen tu tinh quang ninh | uong bi": {
     "geo": {
@@ -13302,6 +13609,107 @@
     "query": "Đức Trọng, Lâm Đồng",
     "at": "2026-09-24T06:38:15.133Z"
   },
+  "duong ho hoang kiem canh cong vien bach dang phuong phu loi tp can tho | can tho": {
+    "geo": {
+      "lat": 9.6010957,
+      "lng": 105.9725753,
+      "source": "manual",
+      "precision": "venue",
+      "current": {
+        "province": "92",
+        "ward": "31510"
+      },
+      "legacy": {
+        "province": "94",
+        "district": "941",
+        "ward": "31522"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 197.4,
+          "minutes": 170,
+          "method": "road",
+          "near": false
+        },
+        "ha-noi": {
+          "km": 1662.6,
+          "minutes": 1300,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 1047.2,
+          "minutes": 814,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 602.2,
+          "minutes": 476,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 490.1,
+          "minutes": 391,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 61.4,
+          "minutes": 48,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 1689.8,
+          "minutes": 1329,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 1130.4,
+          "minutes": 890,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 279.3,
+          "minutes": 248,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 790.4,
+          "minutes": 644,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 543.2,
+          "minutes": 426,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 2000.7,
+          "minutes": 1534,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 1746.4,
+          "minutes": 1361,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Công viên Bạch Đằng, Phú Lợi, Cần Thơ",
+    "at": "2026-12-25T08:38:34.931Z",
+    "note": "nominatim lookup by name, checked by hand"
+  },
   "duong le duan | hue": {
     "geo": {
       "lat": 16.465503,
@@ -13402,6 +13810,208 @@
     "query": "Phu Văn Lâu, Huế",
     "at": "2026-12-25T08:21:07.865Z",
     "note": "the pavilion on Lê Duẩn street, where the race starts"
+  },
+  "duong le duan canh ky dai gan nghenh luong dinh | hue": {
+    "geo": {
+      "lat": 16.4663524,
+      "lng": 107.5802757,
+      "source": "manual",
+      "precision": "venue",
+      "current": {
+        "province": "46",
+        "ward": "19753"
+      },
+      "legacy": {
+        "province": "46",
+        "district": "475",
+        "ward": "19768"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 944.4,
+          "minutes": 729,
+          "method": "road",
+          "near": false
+        },
+        "ha-noi": {
+          "km": 667.2,
+          "minutes": 532,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 97.3,
+          "minutes": 87,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 599.8,
+          "minutes": 477,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 713.2,
+          "minutes": 596,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 1103.6,
+          "minutes": 858,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 694.4,
+          "minutes": 562,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 1.3,
+          "minutes": 1,
+          "method": "road",
+          "near": true
+        },
+        "vung-tau": {
+          "km": 979,
+          "minutes": 786,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 407.3,
+          "minutes": 314,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 605.8,
+          "minutes": 511,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 1010.4,
+          "minutes": 767,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 751,
+          "minutes": 594,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Kỳ Đài Huế",
+    "at": "2026-12-25T08:38:32.898Z",
+    "note": "nominatim lookup by name, checked by hand"
+  },
+  "duong le duan phuong sai gon | tp ho chi minh": {
+    "geo": {
+      "lat": 10.7842046,
+      "lng": 106.7020747,
+      "source": "manual",
+      "precision": "ward",
+      "current": {
+        "province": "79",
+        "ward": "26740"
+      },
+      "legacy": {
+        "province": "79",
+        "district": "760",
+        "ward": "26740"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 2.5,
+          "minutes": 4,
+          "method": "road",
+          "near": true
+        },
+        "ha-noi": {
+          "km": 1493.1,
+          "minutes": 1134,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 859.8,
+          "minutes": 651,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 408.9,
+          "minutes": 312,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 296.9,
+          "minutes": 226,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 171.2,
+          "minutes": 139,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 1520.3,
+          "minutes": 1164,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 943.1,
+          "minutes": 727,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 96.3,
+          "minutes": 90,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 597.2,
+          "minutes": 479,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 355.9,
+          "minutes": 263,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 1831.2,
+          "minutes": 1369,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 1576.9,
+          "minutes": 1196,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Lê Duẩn, Phường Sài Gòn",
+    "at": "2026-12-25T08:38:33.900Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "duong ly thuong kiet phuong cao lanh tinh dong thap phia truoc cong vien van mieu | ": {
     "geo": {
@@ -18384,6 +18994,107 @@
     "query": "Hồ Xuân Hương, Đà Lạt",
     "at": "2026-12-25T08:10:07.390Z",
     "note": "the lake"
+  },
+  "hoa bac phuong hai van | da nang": {
+    "geo": {
+      "lat": 16.1298646,
+      "lng": 108.0501295,
+      "source": "manual",
+      "precision": "ward",
+      "current": {
+        "province": "48",
+        "ward": "20194"
+      },
+      "legacy": {
+        "province": "48",
+        "district": "490",
+        "ward": "20194"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 868.4,
+          "minutes": 665,
+          "method": "road",
+          "near": false
+        },
+        "ha-noi": {
+          "km": 762.9,
+          "minutes": 617,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 26,
+          "minutes": 28,
+          "method": "road",
+          "near": true
+        },
+        "nha-trang": {
+          "km": 523.8,
+          "minutes": 414,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 637.2,
+          "minutes": 533,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 1027.6,
+          "minutes": 795,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 790.1,
+          "minutes": 646,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 89.3,
+          "minutes": 84,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 903,
+          "minutes": 722,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 331.4,
+          "minutes": 251,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 529.8,
+          "minutes": 447,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 1106.1,
+          "minutes": 852,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 846.7,
+          "minutes": 679,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Hòa Bắc, Đà Nẵng",
+    "at": "2026-12-25T08:38:37.902Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "hoi an tp da nang | ": {
     "geo": {
@@ -23648,7 +24359,7 @@
     "geo": {
       "lat": 10.7311388,
       "lng": 106.7351885,
-      "source": "nominatim",
+      "source": "manual",
       "precision": "ward",
       "current": {
         "province": "79",
@@ -23669,19 +24380,19 @@
         },
         "ha-noi": {
           "km": 1501.8,
-          "minutes": 1143,
+          "minutes": 1145,
           "method": "road",
           "near": false
         },
         "da-nang": {
           "km": 868.5,
-          "minutes": 659,
+          "minutes": 662,
           "method": "road",
           "near": false
         },
         "nha-trang": {
-          "km": 412.4,
-          "minutes": 299,
+          "km": 408,
+          "minutes": 312,
           "method": "road",
           "near": false
         },
@@ -23692,57 +24403,159 @@
           "near": false
         },
         "can-tho": {
-          "km": 169.4,
-          "minutes": 134,
+          "km": 169.3,
+          "minutes": 136,
           "method": "road",
           "near": false
         },
         "hai-phong": {
-          "km": 1535.9,
-          "minutes": 1168,
+          "km": 1528.9,
+          "minutes": 1175,
           "method": "road",
           "near": false
         },
         "hue": {
-          "km": 951.2,
-          "minutes": 733,
+          "km": 951.8,
+          "minutes": 738,
           "method": "road",
           "near": false
         },
         "vung-tau": {
           "km": 95.5,
-          "minutes": 92,
+          "minutes": 91,
           "method": "road",
           "near": false
         },
         "quy-nhon": {
-          "km": 618.3,
-          "minutes": 461,
+          "km": 596.3,
+          "minutes": 480,
           "method": "road",
           "near": false
         },
         "buon-ma-thuot": {
           "km": 364.5,
-          "minutes": 271,
+          "minutes": 274,
           "method": "road",
           "near": false
         },
         "sa-pa": {
-          "km": 1809.4,
-          "minutes": 1376,
+          "km": 1839.9,
+          "minutes": 1380,
           "method": "road",
           "near": false
         },
         "ha-long": {
           "km": 1585.6,
-          "minutes": 1201,
+          "minutes": 1207,
           "method": "road",
           "near": false
         }
       }
     },
-    "query": "Khu tổ hợp Mũi Đèn Đỏ, Phường Phú Thuận, Thành phố Hồ Chí Minh",
-    "at": "2026-11-19T10:35:44.351Z"
+    "query": "Phường Phú Thuận",
+    "at": "2026-12-25T08:38:41.907Z",
+    "note": "nominatim lookup by name, checked by hand"
+  },
+  "khu to hop mui den do phuong phu thuan thanh pho ho chi minh | tp hcm": {
+    "geo": {
+      "lat": 10.7311388,
+      "lng": 106.7351885,
+      "source": "manual",
+      "precision": "ward",
+      "current": {
+        "province": "79",
+        "ward": "27484"
+      },
+      "legacy": {
+        "province": "79",
+        "district": "778",
+        "ward": "27484"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 8.4,
+          "minutes": 11,
+          "method": "road",
+          "near": true
+        },
+        "ha-noi": {
+          "km": 1501.8,
+          "minutes": 1145,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 868.5,
+          "minutes": 662,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 408,
+          "minutes": 312,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 296,
+          "minutes": 227,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 169.3,
+          "minutes": 136,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 1528.9,
+          "minutes": 1175,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 951.8,
+          "minutes": 738,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 95.5,
+          "minutes": 91,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 596.3,
+          "minutes": 480,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 364.5,
+          "minutes": 274,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 1839.9,
+          "minutes": 1380,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 1585.6,
+          "minutes": 1207,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Phường Phú Thuận",
+    "at": "2026-12-25T08:38:41.907Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "khu vuc cnc lang hoa lac | ": {
     "geo": {
@@ -26739,6 +27552,107 @@
     "query": "Nha Trang",
     "at": "2026-09-24T06:55:53.839Z",
     "note": "geocoded point outside the wards; used the place's centre"
+  },
+  "nha hat do vega city phia bac nha trang | nha trang": {
+    "geo": {
+      "lat": 12.2987042,
+      "lng": 109.2365529,
+      "source": "manual",
+      "precision": "ward",
+      "current": {
+        "province": "56",
+        "ward": "22333"
+      },
+      "legacy": {
+        "province": "56",
+        "district": "568",
+        "ward": "22327"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 399.6,
+          "minutes": 318,
+          "method": "road",
+          "near": false
+        },
+        "ha-noi": {
+          "km": 1267.5,
+          "minutes": 1008,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 497.2,
+          "minutes": 399,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 11.8,
+          "minutes": 14,
+          "method": "road",
+          "near": true
+        },
+        "da-lat": {
+          "km": 143.9,
+          "minutes": 140,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 565.1,
+          "minutes": 448,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 1294.7,
+          "minutes": 1037,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 594,
+          "minutes": 476,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 395.6,
+          "minutes": 328,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 209.5,
+          "minutes": 177,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 187.1,
+          "minutes": 179,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 1610.7,
+          "minutes": 1243,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 1351.4,
+          "minutes": 1070,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Bãi Tiên, Phường Bắc Nha Trang",
+    "at": "2026-12-25T08:38:35.974Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "nha trang | ": {
     "geo": {
@@ -29821,7 +30735,7 @@
     "geo": {
       "lat": 10.348189,
       "lng": 107.0753349,
-      "source": "nominatim",
+      "source": "manual",
       "precision": "ward",
       "current": {
         "province": "79",
@@ -29835,50 +30749,50 @@
       "access": "road",
       "fromPlaces": {
         "hcmc": {
-          "km": 96.2,
-          "minutes": 93,
+          "km": 97.7,
+          "minutes": 91,
           "method": "road",
           "near": false
         },
         "ha-noi": {
-          "km": 1584.9,
-          "minutes": 1217,
+          "km": 1586.3,
+          "minutes": 1219,
           "method": "road",
           "near": false
         },
         "da-nang": {
-          "km": 901.6,
-          "minutes": 689,
+          "km": 883.1,
+          "minutes": 712,
           "method": "road",
           "near": false
         },
         "nha-trang": {
-          "km": 407.9,
-          "minutes": 305,
+          "km": 407,
+          "minutes": 322,
           "method": "road",
           "near": false
         },
         "da-lat": {
-          "km": 328.8,
-          "minutes": 245,
+          "km": 311.9,
+          "minutes": 253,
           "method": "road",
           "near": false
         },
         "can-tho": {
-          "km": 261.7,
-          "minutes": 221,
+          "km": 251.7,
+          "minutes": 215,
           "method": "road",
           "near": false
         },
         "hai-phong": {
-          "km": 1619,
-          "minutes": 1244,
+          "km": 1613.5,
+          "minutes": 1249,
           "method": "road",
           "near": false
         },
         "hue": {
-          "km": 998.8,
-          "minutes": 764,
+          "km": 979.8,
+          "minutes": 789,
           "method": "road",
           "near": false
         },
@@ -29889,33 +30803,135 @@
           "near": true
         },
         "quy-nhon": {
-          "km": 613.8,
-          "minutes": 468,
+          "km": 595.3,
+          "minutes": 490,
           "method": "road",
           "near": false
         },
         "buon-ma-thuot": {
           "km": 414.1,
-          "minutes": 323,
+          "minutes": 327,
           "method": "road",
           "near": false
         },
         "sa-pa": {
-          "km": 1893.4,
-          "minutes": 1453,
+          "km": 1924.4,
+          "minutes": 1454,
           "method": "road",
           "near": false
         },
         "ha-long": {
-          "km": 1668.7,
-          "minutes": 1277,
+          "km": 1670.1,
+          "minutes": 1281,
           "method": "road",
           "near": false
         }
       }
     },
-    "query": "Phường Vũng Tàu - Thành phố Hồ Chí Minh",
-    "at": "2026-09-24T06:33:56.536Z"
+    "query": "Phường Vũng Tàu",
+    "at": "2026-12-25T08:38:42.912Z",
+    "note": "nominatim lookup by name, checked by hand"
+  },
+  "phuong vung tau thanh pho ho chi minh | vung tau": {
+    "geo": {
+      "lat": 10.348189,
+      "lng": 107.0753349,
+      "source": "manual",
+      "precision": "ward",
+      "current": {
+        "province": "79",
+        "ward": "26506"
+      },
+      "legacy": {
+        "province": "77",
+        "district": "747",
+        "ward": "26506"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 97.7,
+          "minutes": 91,
+          "method": "road",
+          "near": false
+        },
+        "ha-noi": {
+          "km": 1586.3,
+          "minutes": 1219,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 883.1,
+          "minutes": 712,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 407,
+          "minutes": 322,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 311.9,
+          "minutes": 253,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 251.7,
+          "minutes": 215,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 1613.5,
+          "minutes": 1249,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 979.8,
+          "minutes": 789,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 1.7,
+          "minutes": 3,
+          "method": "road",
+          "near": true
+        },
+        "quy-nhon": {
+          "km": 595.3,
+          "minutes": 490,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 414.1,
+          "minutes": 327,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 1924.4,
+          "minutes": 1454,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 1670.1,
+          "minutes": 1281,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Phường Vũng Tàu",
+    "at": "2026-12-25T08:38:42.912Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "quan 7 tp hcm | ": {
     "geo": {
@@ -31319,6 +32335,107 @@
     "query": "Quảng trường Bình Minh, Cửa Lò, Nghệ An, Nghệ An",
     "at": "2026-09-29T07:47:19.296Z"
   },
+  "quang truong binh minh phuong cua lo | nghe an": {
+    "geo": {
+      "lat": 18.7979381,
+      "lng": 105.7304068,
+      "source": "manual",
+      "precision": "venue",
+      "current": {
+        "province": "40",
+        "ward": "16732"
+      },
+      "legacy": {
+        "province": "40",
+        "district": "412",
+        "ward": "16732"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 1218.3,
+          "minutes": 919,
+          "method": "road",
+          "near": false
+        },
+        "ha-noi": {
+          "km": 287.5,
+          "minutes": 232,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 493.8,
+          "minutes": 403,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 996.3,
+          "minutes": 793,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 1109.7,
+          "minutes": 912,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 1329.7,
+          "minutes": 1040,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 314.7,
+          "minutes": 261,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 391.5,
+          "minutes": 318,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 1309.3,
+          "minutes": 1002,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 803.8,
+          "minutes": 630,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 1002.3,
+          "minutes": 827,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 630.7,
+          "minutes": 467,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 371.3,
+          "minutes": 294,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Quảng trường Bình Minh, Cửa Lò",
+    "at": "2026-12-25T08:38:36.904Z",
+    "note": "nominatim lookup by name, checked by hand"
+  },
   "quang truong cong vien song hau tp can tho | ": {
     "geo": {
       "lat": 10.034,
@@ -32309,6 +33426,107 @@
     "query": "Tây Ninh",
     "at": "2026-09-24T06:47:48.256Z"
   },
+  "quang truong kinh bac trung tam trien lam quoc gia vinhomes global gate dong anh | ha noi": {
+    "geo": {
+      "lat": 21.0858196,
+      "lng": 105.8622146,
+      "source": "manual",
+      "precision": "venue",
+      "current": {
+        "province": "01",
+        "ward": "00454"
+      },
+      "legacy": {
+        "province": "01",
+        "district": "017",
+        "ward": "00523"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 1506.5,
+          "minutes": 1156,
+          "method": "road",
+          "near": false
+        },
+        "ha-noi": {
+          "km": 13.3,
+          "minutes": 16,
+          "method": "road",
+          "near": true
+        },
+        "da-nang": {
+          "km": 785.3,
+          "minutes": 643,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 1287.9,
+          "minutes": 1034,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 1401.3,
+          "minutes": 1153,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 1617.9,
+          "minutes": 1277,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 119.5,
+          "minutes": 89,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 683.1,
+          "minutes": 558,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 1597.5,
+          "minutes": 1239,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 1095.4,
+          "minutes": 871,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 1293.9,
+          "minutes": 1067,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 307.7,
+          "minutes": 248,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 164.2,
+          "minutes": 119,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Trung tâm Triển lãm Việt Nam, Đông Anh",
+    "at": "2026-12-25T08:38:38.941Z",
+    "note": "nominatim lookup by name, checked by hand"
+  },
   "quang truong lam son | thanh hoa": {
     "geo": {
       "lat": 19.9781573,
@@ -33116,97 +34334,102 @@
     "geo": {
       "lat": 22.4877525,
       "lng": 103.9787232,
-      "source": "nominatim",
-      "precision": "province",
+      "source": "manual",
+      "precision": "ward",
       "current": {
         "province": "15",
-        "ward": null
+        "ward": "02647"
       },
-      "legacy": null,
+      "legacy": {
+        "province": "10",
+        "district": "080",
+        "ward": "02647"
+      },
       "access": "road",
       "fromPlaces": {
         "hcmc": {
-          "km": 1334.4,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1809.2,
+          "minutes": 1349,
+          "method": "road",
           "near": false
         },
         "ha-noi": {
-          "km": 252.5,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 322.8,
+          "minutes": 235,
+          "method": "road",
           "near": false
         },
         "da-nang": {
-          "km": 842.1,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1088,
+          "minutes": 837,
+          "method": "road",
           "near": false
         },
         "nha-trang": {
-          "km": 1266.6,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1590.5,
+          "minutes": 1227,
+          "method": "road",
           "near": false
         },
         "da-lat": {
-          "km": 1264.7,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1703.9,
+          "minutes": 1346,
+          "method": "road",
           "near": false
         },
         "can-tho": {
-          "km": 1398.1,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1920.5,
+          "minutes": 1470,
+          "method": "road",
           "near": false
         },
         "hai-phong": {
-          "km": 334.3,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 432.2,
+          "minutes": 311,
+          "method": "road",
           "near": false
         },
         "hue": {
-          "km": 769.4,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 985.7,
+          "minutes": 751,
+          "method": "road",
           "near": false
         },
         "vung-tau": {
-          "km": 1390,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1900.1,
+          "minutes": 1432,
+          "method": "road",
           "near": false
         },
         "quy-nhon": {
-          "km": 1115.6,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1398,
+          "minutes": 1064,
+          "method": "road",
           "near": false
         },
         "buon-ma-thuot": {
-          "km": 1173.5,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1596.5,
+          "minutes": 1260,
+          "method": "road",
           "near": false
         },
         "sa-pa": {
-          "km": 21.8,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 32.9,
+          "minutes": 26,
+          "method": "road",
           "near": false
         },
         "ha-long": {
-          "km": 363,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 476.8,
+          "minutes": 341,
+          "method": "road",
           "near": false
         }
       }
     },
-    "query": "phường Lào Cai, tỉnh Lào Cai",
-    "at": "2026-09-26T12:46:16.587Z"
+    "query": "Phường Lào Cai",
+    "at": "2026-12-25T08:38:27.933Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "quang truong trung tam van hoa kinh bac | bac ninh": {
     "geo": {
@@ -34108,99 +35331,205 @@
   },
   "sa vi tra co phuong mong cai 1 quang ninh | quang ninh": {
     "geo": {
-      "lat": 20.9562629,
-      "lng": 107.0763212,
-      "source": "nominatim",
-      "precision": "province",
+      "lat": 21.4915743,
+      "lng": 108.0669245,
+      "source": "manual",
+      "precision": "venue",
       "current": {
         "province": "22",
-        "ward": null
+        "ward": "06712"
       },
-      "legacy": null,
+      "legacy": {
+        "province": "22",
+        "district": "194",
+        "ward": "06721"
+      },
       "access": "road",
       "fromPlaces": {
         "hcmc": {
-          "km": 1133.1,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1720.2,
+          "minutes": 1294,
+          "method": "road",
           "near": false
         },
         "ha-noi": {
-          "km": 127.3,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 302.6,
+          "minutes": 209,
+          "method": "road",
           "near": false
         },
         "da-nang": {
-          "km": 557.7,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 999,
+          "minutes": 782,
+          "method": "road",
           "near": false
         },
         "nha-trang": {
-          "km": 995.3,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1501.5,
+          "minutes": 1172,
+          "method": "road",
           "near": false
         },
         "da-lat": {
-          "km": 1013,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1615,
+          "minutes": 1291,
+          "method": "road",
           "near": false
         },
         "can-tho": {
-          "km": 1222.3,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1831.6,
+          "minutes": 1415,
+          "method": "road",
           "near": false
         },
         "hai-phong": {
-          "km": 42.2,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 197,
+          "minutes": 141,
+          "method": "road",
           "near": false
         },
         "hue": {
-          "km": 502.5,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 896.8,
+          "minutes": 696,
+          "method": "road",
           "near": false
         },
         "vung-tau": {
-          "km": 1179.8,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1811.1,
+          "minutes": 1377,
+          "method": "road",
           "near": false
         },
         "quy-nhon": {
-          "km": 830.2,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1309.1,
+          "minutes": 1009,
+          "method": "road",
           "near": false
         },
         "buon-ma-thuot": {
-          "km": 927.4,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 1507.5,
+          "minutes": 1205,
+          "method": "road",
           "near": false
         },
         "sa-pa": {
-          "km": 367.6,
-          "minutes": null,
-          "method": "straight_line",
+          "km": 610.9,
+          "minutes": 457,
+          "method": "road",
           "near": false
         },
         "ha-long": {
-          "km": 0.6,
-          "minutes": null,
-          "method": "straight_line",
-          "near": true
+          "km": 148.4,
+          "minutes": 114,
+          "method": "road",
+          "near": false
         }
       }
     },
-    "query": "Quảng Ninh",
-    "at": "2026-11-01T21:51:03.985Z"
+    "query": "Công viên Sa Vĩ, Móng Cái 1",
+    "at": "2026-12-25T08:38:27.322Z",
+    "note": "nominatim lookup by name, checked by hand"
+  },
+  "sailing club nha trang | nha trang": {
+    "geo": {
+      "lat": 12.2339656,
+      "lng": 109.1978692,
+      "source": "manual",
+      "precision": "venue",
+      "current": {
+        "province": "56",
+        "ward": "22366"
+      },
+      "legacy": {
+        "province": "56",
+        "district": "568",
+        "ward": "22363"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 408.5,
+          "minutes": 308,
+          "method": "road",
+          "near": false
+        },
+        "ha-noi": {
+          "km": 1273.2,
+          "minutes": 1010,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 502.9,
+          "minutes": 401,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 1.3,
+          "minutes": 2,
+          "method": "road",
+          "near": true
+        },
+        "da-lat": {
+          "km": 137.4,
+          "minutes": 132,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 574,
+          "minutes": 438,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 1300.4,
+          "minutes": 1040,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 599.6,
+          "minutes": 478,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 404.5,
+          "minutes": 318,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 215.1,
+          "minutes": 180,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 192.8,
+          "minutes": 182,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 1616.4,
+          "minutes": 1245,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 1357,
+          "minutes": 1072,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Sailing Club, Nha Trang",
+    "at": "2026-12-25T08:38:39.988Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "san m2 khu do thi sala phuong an khanh thanh pho ho chi minh | ": {
     "geo": {
@@ -42097,9 +43426,9 @@
   },
   "trung tam trien lam quoc gia vinhomes global gate dong anh ha noi | ": {
     "geo": {
-      "lat": 21.0952325,
-      "lng": 105.8581859,
-      "source": "nominatim",
+      "lat": 21.0858196,
+      "lng": 105.8622146,
+      "source": "manual",
       "precision": "venue",
       "current": {
         "province": "01",
@@ -42108,92 +43437,93 @@
       "legacy": {
         "province": "01",
         "district": "017",
-        "ward": "00511"
+        "ward": "00523"
       },
       "access": "road",
       "fromPlaces": {
         "hcmc": {
           "km": 1506.5,
-          "minutes": 1148,
+          "minutes": 1156,
           "method": "road",
           "near": false
         },
         "ha-noi": {
-          "km": 12,
-          "minutes": 14,
+          "km": 13.3,
+          "minutes": 16,
           "method": "road",
           "near": true
         },
         "da-nang": {
-          "km": 784,
-          "minutes": 636,
+          "km": 785.3,
+          "minutes": 643,
           "method": "road",
           "near": false
         },
         "nha-trang": {
-          "km": 1287.8,
-          "minutes": 1022,
+          "km": 1287.9,
+          "minutes": 1034,
           "method": "road",
           "near": false
         },
         "da-lat": {
-          "km": 1415.2,
-          "minutes": 1141,
+          "km": 1401.3,
+          "minutes": 1153,
           "method": "road",
           "near": false
         },
         "can-tho": {
-          "km": 1617.4,
-          "minutes": 1267,
+          "km": 1617.9,
+          "minutes": 1277,
           "method": "road",
           "near": false
         },
         "hai-phong": {
-          "km": 106.2,
-          "minutes": 82,
+          "km": 119.5,
+          "minutes": 89,
           "method": "road",
           "near": false
         },
         "hue": {
-          "km": 681.8,
-          "minutes": 553,
+          "km": 683.1,
+          "minutes": 558,
           "method": "road",
           "near": false
         },
         "vung-tau": {
           "km": 1597.5,
-          "minutes": 1229,
+          "minutes": 1239,
           "method": "road",
           "near": false
         },
         "quy-nhon": {
-          "km": 1095.8,
-          "minutes": 862,
+          "km": 1095.4,
+          "minutes": 871,
           "method": "road",
           "near": false
         },
         "buon-ma-thuot": {
-          "km": 1292.5,
-          "minutes": 1060,
+          "km": 1293.9,
+          "minutes": 1067,
           "method": "road",
           "near": false
         },
         "sa-pa": {
-          "km": 307.2,
-          "minutes": 245,
+          "km": 307.7,
+          "minutes": 248,
           "method": "road",
           "near": false
         },
         "ha-long": {
-          "km": 162.9,
-          "minutes": 114,
+          "km": 164.2,
+          "minutes": 119,
           "method": "road",
           "near": false
         }
       }
     },
-    "query": "Vinhomes Global Gate, Đông Anh, Hà Nội",
-    "at": "2026-09-24T06:45:24.866Z"
+    "query": "Trung tâm Triển lãm Việt Nam, Đông Anh",
+    "at": "2026-12-25T08:38:38.941Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "trung tam trien lam quoc te wtc expo b11 duong hung vuong phuong hoa phu thanh pho thu dau mot binh duong | ": {
     "geo": {
@@ -42394,6 +43724,107 @@
     },
     "query": "Đông Anh, Hà Nội",
     "at": "2026-09-24T06:45:07.362Z"
+  },
+  "trung tam trien lam viet nam vec dong anh | ha noi": {
+    "geo": {
+      "lat": 21.0858196,
+      "lng": 105.8622146,
+      "source": "manual",
+      "precision": "venue",
+      "current": {
+        "province": "01",
+        "ward": "00454"
+      },
+      "legacy": {
+        "province": "01",
+        "district": "017",
+        "ward": "00523"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 1506.5,
+          "minutes": 1156,
+          "method": "road",
+          "near": false
+        },
+        "ha-noi": {
+          "km": 13.3,
+          "minutes": 16,
+          "method": "road",
+          "near": true
+        },
+        "da-nang": {
+          "km": 785.3,
+          "minutes": 643,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 1287.9,
+          "minutes": 1034,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 1401.3,
+          "minutes": 1153,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 1617.9,
+          "minutes": 1277,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 119.5,
+          "minutes": 89,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 683.1,
+          "minutes": 558,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 1597.5,
+          "minutes": 1239,
+          "method": "road",
+          "near": false
+        },
+        "quy-nhon": {
+          "km": 1095.4,
+          "minutes": 871,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 1293.9,
+          "minutes": 1067,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 307.7,
+          "minutes": 248,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 164.2,
+          "minutes": 119,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Trung tâm Triển lãm Việt Nam, Đông Anh",
+    "at": "2026-12-25T08:38:29.891Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "trung tam van hoa dien anh tinh quang tri 1a hung vuong phuong 5 dong ha quang tri | ": {
     "geo": {
@@ -45987,7 +47418,7 @@
     "geo": {
       "lat": 10.4147541,
       "lng": 106.9714754,
-      "source": "nominatim",
+      "source": "manual",
       "precision": "ward",
       "current": {
         "province": "79",
@@ -46007,81 +47438,183 @@
           "near": false
         },
         "ha-noi": {
-          "km": 1554.5,
-          "minutes": 1211,
+          "km": 1554.4,
+          "minutes": 1216,
           "method": "road",
           "near": false
         },
         "da-nang": {
-          "km": 921.2,
-          "minutes": 728,
+          "km": 921.1,
+          "minutes": 732,
           "method": "road",
           "near": false
         },
         "nha-trang": {
-          "km": 465.1,
-          "minutes": 368,
+          "km": 460.7,
+          "minutes": 382,
           "method": "road",
           "near": false
         },
         "da-lat": {
           "km": 348.7,
-          "minutes": 296,
+          "minutes": 297,
           "method": "road",
           "near": false
         },
         "can-tho": {
           "km": 217.4,
-          "minutes": 199,
+          "minutes": 202,
           "method": "road",
           "near": false
         },
         "hai-phong": {
-          "km": 1588.6,
-          "minutes": 1238,
+          "km": 1581.6,
+          "minutes": 1245,
           "method": "road",
           "near": false
         },
         "hue": {
-          "km": 1003.9,
-          "minutes": 803,
+          "km": 1004.4,
+          "minutes": 808,
           "method": "road",
           "near": false
         },
         "vung-tau": {
-          "km": 148.1,
-          "minutes": 159,
+          "km": 140.5,
+          "minutes": 157,
           "method": "road",
           "near": true
         },
         "quy-nhon": {
-          "km": 671,
-          "minutes": 531,
+          "km": 649,
+          "minutes": 550,
           "method": "road",
           "near": false
         },
         "buon-ma-thuot": {
           "km": 417.2,
-          "minutes": 340,
+          "minutes": 344,
           "method": "road",
           "near": false
         },
         "sa-pa": {
-          "km": 1863,
-          "minutes": 1447,
+          "km": 1892.5,
+          "minutes": 1450,
           "method": "road",
           "near": false
         },
         "ha-long": {
-          "km": 1638.3,
-          "minutes": 1271,
+          "km": 1638.2,
+          "minutes": 1277,
           "method": "road",
           "near": false
         }
       }
     },
-    "query": "Xã Cần Giờ, TP. Hồ Chí Minh",
-    "at": "2026-09-24T06:35:25.707Z"
+    "query": "Xã Cần Giờ",
+    "at": "2026-12-25T08:38:31.898Z",
+    "note": "nominatim lookup by name, checked by hand"
+  },
+  "xa can gio tp ho chi minh | tp hcm": {
+    "geo": {
+      "lat": 10.4147541,
+      "lng": 106.9714754,
+      "source": "manual",
+      "precision": "ward",
+      "current": {
+        "province": "79",
+        "ward": "27664"
+      },
+      "legacy": {
+        "province": "79",
+        "district": "787",
+        "ward": "27664"
+      },
+      "access": "road",
+      "fromPlaces": {
+        "hcmc": {
+          "km": 61.3,
+          "minutes": 81,
+          "method": "road",
+          "near": false
+        },
+        "ha-noi": {
+          "km": 1554.4,
+          "minutes": 1216,
+          "method": "road",
+          "near": false
+        },
+        "da-nang": {
+          "km": 921.1,
+          "minutes": 732,
+          "method": "road",
+          "near": false
+        },
+        "nha-trang": {
+          "km": 460.7,
+          "minutes": 382,
+          "method": "road",
+          "near": false
+        },
+        "da-lat": {
+          "km": 348.7,
+          "minutes": 297,
+          "method": "road",
+          "near": false
+        },
+        "can-tho": {
+          "km": 217.4,
+          "minutes": 202,
+          "method": "road",
+          "near": false
+        },
+        "hai-phong": {
+          "km": 1581.6,
+          "minutes": 1245,
+          "method": "road",
+          "near": false
+        },
+        "hue": {
+          "km": 1004.4,
+          "minutes": 808,
+          "method": "road",
+          "near": false
+        },
+        "vung-tau": {
+          "km": 140.5,
+          "minutes": 157,
+          "method": "road",
+          "near": true
+        },
+        "quy-nhon": {
+          "km": 649,
+          "minutes": 550,
+          "method": "road",
+          "near": false
+        },
+        "buon-ma-thuot": {
+          "km": 417.2,
+          "minutes": 344,
+          "method": "road",
+          "near": false
+        },
+        "sa-pa": {
+          "km": 1892.5,
+          "minutes": 1450,
+          "method": "road",
+          "near": false
+        },
+        "ha-long": {
+          "km": 1638.2,
+          "minutes": 1277,
+          "method": "road",
+          "near": false
+        }
+      }
+    },
+    "query": "Xã Cần Giờ",
+    "at": "2026-12-25T08:38:31.898Z",
+    "note": "nominatim lookup by name, checked by hand"
   },
   "xa dat mui huyen ngoc hien tinh ca mau | ca mau": {
     "geo": {
