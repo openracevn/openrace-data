@@ -7,110 +7,278 @@
   ],
   "date": "2025-12-27",
   "endDate": "2025-12-28",
+  "mainDate": "2025-12-28",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-mtv-thach-sanh",
   "organizer": "Công ty TNHH MTV Thạch Sanh",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": 347
+    },
+    {
+      "label": "15km",
+      "meters": 15000,
+      "type": "trail_run",
+      "elevationGain": 958
+    },
+    {
+      "label": "30km",
+      "meters": 30000,
+      "type": "trail_run",
+      "elevationGain": 2302
+    },
+    {
+      "label": "60km",
+      "meters": 60000,
+      "type": "trail_run",
+      "elevationGain": 3133
+    }
+  ],
   "location": {
-    "venue": "Khu vực trung tâm (Xuất phát/Về đích, Expo) được đặt tại trung tâm xã Hữu Liên, tỉnh Lạng Sơn.",
-    "city": null
+    "venue": "Trung tâm xã Hữu Liên",
+    "city": "Lạng Sơn"
   },
   "geo": {
-    "lat": 21.8487579,
-    "lng": 106.6140692,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 21.6719973,
+    "lng": 106.3741828,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "20",
-      "ward": null
+      "ward": "06400"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "20",
+      "district": "186",
+      "ward": "06388"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1231.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1600.7,
+        "minutes": 1236,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 120.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 115.3,
+        "minutes": 107,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 665.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 879.5,
+        "minutes": 723,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1103.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1382,
+        "minutes": 1114,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1118.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1495.5,
+        "minutes": 1233,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1316.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1712.1,
+        "minutes": 1357,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 111.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 142.4,
+        "minutes": 141,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 607.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 777.3,
+        "minutes": 638,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1280,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1691.6,
+        "minutes": 1318,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 939.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1189.6,
+        "minutes": 950,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 1032.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1388,
+        "minutes": 1147,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 290.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 427.2,
+        "minutes": 323,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 110.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 176.8,
+        "minutes": 145,
+        "method": "road",
         "near": false
       }
     }
   },
-  "prices": [],
+  "prices": [
+    {
+      "distance": "5km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 712500,
+      "from": "2025-08-25",
+      "to": "2025-10-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "15km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 1472500,
+      "from": "2025-08-25",
+      "to": "2025-10-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "30km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 1852500,
+      "from": "2025-08-25",
+      "to": "2025-10-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "60km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 2802500,
+      "from": "2025-08-25",
+      "to": "2025-10-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "5km",
+      "tier": "Standard",
+      "kind": "regular",
+      "audience": null,
+      "price": 750000,
+      "from": "2025-11-01",
+      "to": "2025-11-30",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "15km",
+      "tier": "Standard",
+      "kind": "regular",
+      "audience": null,
+      "price": 1550000,
+      "from": "2025-11-01",
+      "to": "2025-11-30",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "30km",
+      "tier": "Standard",
+      "kind": "regular",
+      "audience": null,
+      "price": 1950000,
+      "from": "2025-11-01",
+      "to": "2025-11-30",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "60km",
+      "tier": "Standard",
+      "kind": "regular",
+      "audience": null,
+      "price": 2950000,
+      "from": "2025-11-01",
+      "to": "2025-11-30",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "5km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 750000,
+      "from": "2025-12-01",
+      "to": "2025-12-10",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "15km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 1550000,
+      "from": "2025-12-01",
+      "to": "2025-12-10",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "30km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 1950000,
+      "from": "2025-12-01",
+      "to": "2025-12-10",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "60km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 2950000,
+      "from": "2025-12-01",
+      "to": "2025-12-10",
+      "inferred": [],
+      "site": "actiup"
+    }
+  ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,6 +292,240 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 600,
+    "sourceUrl": "https://danviet.vn/hon-600-van-dong-vien-tham-gia-giai-chay-ultra-trail-lang-son-2025-dang-cap-quoc-te-tren-nen-di-san-d1390887.html",
+    "quote": "Trong ngày 28/12, đã có trên 600 vận động viên tham gia giải chạy địa hình quốc tế",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://lsgut.com/so-do-duong-chay-luoc-do-do-cao-lang-son-geopark-ultra-trail-2025/"
+    },
+    {
+      "distance": "15km",
+      "minutes": 270,
+      "sourceUrl": "https://lsgut.com/so-do-duong-chay-luoc-do-do-cao-lang-son-geopark-ultra-trail-2025/"
+    },
+    {
+      "distance": "30km",
+      "minutes": 510,
+      "sourceUrl": "https://lsgut.com/so-do-duong-chay-luoc-do-do-cao-lang-son-geopark-ultra-trail-2025/"
+    },
+    {
+      "distance": "60km",
+      "minutes": 960,
+      "sourceUrl": "https://lsgut.com/so-do-duong-chay-luoc-do-do-cao-lang-son-geopark-ultra-trail-2025/"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "60km",
+      "division": "men",
+      "place": 1,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "60km",
+      "division": "men",
+      "place": 2,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "60km",
+      "division": "men",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "60km",
+      "division": "women",
+      "place": 1,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "60km",
+      "division": "women",
+      "place": 2,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "60km",
+      "division": "women",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "30km",
+      "division": "men",
+      "place": 1,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "30km",
+      "division": "men",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "30km",
+      "division": "men",
+      "place": 3,
+      "amount": 800000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "30km",
+      "division": "women",
+      "place": 1,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "30km",
+      "division": "women",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "30km",
+      "division": "women",
+      "place": 3,
+      "amount": 800000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "15km",
+      "division": "men",
+      "place": 1,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "15km",
+      "division": "men",
+      "place": 2,
+      "amount": 800000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "15km",
+      "division": "men",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "15km",
+      "division": "women",
+      "place": 1,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "15km",
+      "division": "women",
+      "place": 2,
+      "amount": 800000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "15km",
+      "division": "women",
+      "place": 3,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 800000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 300000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 800000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 300000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+    }
+  ],
+  "weather": {
+    "date": "2025-12-28",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 14.1,
+    "temperatureMaxC": 19.9,
+    "humidityAvgPercent": 57,
+    "rainMm": 0,
+    "windMaxKmh": 8.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.6719973&longitude=106.3741828&start_date=2025-12-28&end_date=2025-12-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -132,6 +534,427 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "trail_run",
+          "elevationGain": 347
+        },
+        {
+          "label": "15km",
+          "meters": 15000,
+          "type": "trail_run",
+          "elevationGain": 958
+        },
+        {
+          "label": "30km",
+          "meters": 30000,
+          "type": "trail_run",
+          "elevationGain": 2302
+        },
+        {
+          "label": "60km",
+          "meters": 60000,
+          "type": "trail_run",
+          "elevationGain": 3133
+        }
+      ],
+      "reason": "the organizer's route and elevation page https://lsgut.com/so-do-duong-chay-luoc-do-do-cao-lang-son-geopark-ultra-trail-2025/ (15/10/2025; marked preliminary there)",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "5km",
+          "minutes": 90,
+          "sourceUrl": "https://lsgut.com/so-do-duong-chay-luoc-do-do-cao-lang-son-geopark-ultra-trail-2025/"
+        },
+        {
+          "distance": "15km",
+          "minutes": 270,
+          "sourceUrl": "https://lsgut.com/so-do-duong-chay-luoc-do-do-cao-lang-son-geopark-ultra-trail-2025/"
+        },
+        {
+          "distance": "30km",
+          "minutes": 510,
+          "sourceUrl": "https://lsgut.com/so-do-duong-chay-luoc-do-do-cao-lang-son-geopark-ultra-trail-2025/"
+        },
+        {
+          "distance": "60km",
+          "minutes": 960,
+          "sourceUrl": "https://lsgut.com/so-do-duong-chay-luoc-do-do-cao-lang-son-geopark-ultra-trail-2025/"
+        }
+      ],
+      "reason": "the organizer's route and elevation page https://lsgut.com/so-do-duong-chay-luoc-do-do-cao-lang-son-geopark-ultra-trail-2025/ (15/10/2025; marked preliminary there)",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "prizes": {
+      "value": [
+        {
+          "distance": "60km",
+          "division": "men",
+          "place": 1,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "60km",
+          "division": "men",
+          "place": 2,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "60km",
+          "division": "men",
+          "place": 3,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "60km",
+          "division": "women",
+          "place": 1,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "60km",
+          "division": "women",
+          "place": 2,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "60km",
+          "division": "women",
+          "place": 3,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "30km",
+          "division": "men",
+          "place": 1,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "30km",
+          "division": "men",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "30km",
+          "division": "men",
+          "place": 3,
+          "amount": 800000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "30km",
+          "division": "women",
+          "place": 1,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "30km",
+          "division": "women",
+          "place": 2,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "30km",
+          "division": "women",
+          "place": 3,
+          "amount": 800000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "15km",
+          "division": "men",
+          "place": 1,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "15km",
+          "division": "men",
+          "place": 2,
+          "amount": 800000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "15km",
+          "division": "men",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "15km",
+          "division": "women",
+          "place": 1,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "15km",
+          "division": "women",
+          "place": 2,
+          "amount": 800000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "15km",
+          "division": "women",
+          "place": 3,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 1,
+          "amount": 800000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 2,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 3,
+          "amount": 300000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 1,
+          "amount": 800000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 2,
+          "amount": 500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 3,
+          "amount": 300000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png"
+        }
+      ],
+      "reason": "seller's prize image https://pix.actiup.net/2025/11/06/1762419058181501/Cơ-cấu-giải-thưởng.png",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "prices": {
+      "value": [
+        {
+          "distance": "5km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 712500,
+          "from": "2025-08-25",
+          "to": "2025-10-31",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "15km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 1472500,
+          "from": "2025-08-25",
+          "to": "2025-10-31",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "30km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 1852500,
+          "from": "2025-08-25",
+          "to": "2025-10-31",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "60km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 2802500,
+          "from": "2025-08-25",
+          "to": "2025-10-31",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "5km",
+          "tier": "Standard",
+          "kind": "regular",
+          "audience": null,
+          "price": 750000,
+          "from": "2025-11-01",
+          "to": "2025-11-30",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "15km",
+          "tier": "Standard",
+          "kind": "regular",
+          "audience": null,
+          "price": 1550000,
+          "from": "2025-11-01",
+          "to": "2025-11-30",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "30km",
+          "tier": "Standard",
+          "kind": "regular",
+          "audience": null,
+          "price": 1950000,
+          "from": "2025-11-01",
+          "to": "2025-11-30",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "60km",
+          "tier": "Standard",
+          "kind": "regular",
+          "audience": null,
+          "price": 2950000,
+          "from": "2025-11-01",
+          "to": "2025-11-30",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "5km",
+          "tier": "Late",
+          "kind": "late",
+          "audience": null,
+          "price": 750000,
+          "from": "2025-12-01",
+          "to": "2025-12-10",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "15km",
+          "tier": "Late",
+          "kind": "late",
+          "audience": null,
+          "price": 1550000,
+          "from": "2025-12-01",
+          "to": "2025-12-10",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "30km",
+          "tier": "Late",
+          "kind": "late",
+          "audience": null,
+          "price": 1950000,
+          "from": "2025-12-01",
+          "to": "2025-12-10",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "60km",
+          "tier": "Late",
+          "kind": "late",
+          "audience": null,
+          "price": 2950000,
+          "from": "2025-12-01",
+          "to": "2025-12-10",
+          "inferred": [],
+          "site": "actiup"
+        }
+      ],
+      "reason": "seller's price image https://pix.actiup.net/2025/11/06/1762415631160105/LSGPUT-(1).jpg",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "mainDate": {
+      "value": "2025-12-28",
+      "reason": "Dân Việt 28/12/2025: raced on 28/12 at xã Hữu Liên https://danviet.vn/hon-600-van-dong-vien-tham-gia-giai-chay-ultra-trail-lang-son-2025-dang-cap-quoc-te-tren-nen-di-san-d1390887.html",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Trung tâm xã Hữu Liên",
+        "city": "Lạng Sơn"
+      },
+      "reason": "Dân Việt 28/12/2025: raced on 28/12 at xã Hữu Liên https://danviet.vn/hon-600-van-dong-vien-tham-gia-giai-chay-ultra-trail-lang-son-2025-dang-cap-quoc-te-tren-nen-di-san-d1390887.html",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-12-28",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 14.1,
+        "temperatureMaxC": 19.9,
+        "humidityAvgPercent": 57,
+        "rainMm": 0,
+        "windMaxKmh": 8.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.6719973&longitude=106.3741828&start_date=2025-12-28&end_date=2025-12-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
     }
   },
   "sources": [
@@ -163,9 +986,27 @@
           "name": "Công ty TNHH MTV Thạch Sanh"
         }
       }
+    },
+    {
+      "site": "danviet-vn",
+      "role": "reference",
+      "url": "https://danviet.vn/hon-600-van-dong-vien-tham-gia-giai-chay-ultra-trail-lang-son-2025-dang-cap-quoc-te-tren-nen-di-san-d1390887.html",
+      "lastCheckedAt": "2026-12-25T08:51:26.717Z",
+      "lastChangedAt": "2026-12-25T08:51:26.717Z",
+      "extracted": {
+        "facts": {
+          "name": "Lang Son Geopark Ultra Trail 2025",
+          "date": "2025-12-28",
+          "participants": {
+            "count": 600,
+            "quote": "Trong ngày 28/12, đã có trên 600 vận động viên tham gia giải chạy địa hình quốc tế"
+          },
+          "note": "post-race report, Dân Việt 28/12/2025"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

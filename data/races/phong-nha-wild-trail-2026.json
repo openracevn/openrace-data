@@ -7,106 +7,138 @@
   ],
   "date": "2026-05-28",
   "endDate": "2026-05-31",
+  "mainDate": "2026-05-30",
   "seriesId": null,
   "organizerId": "cong-ty-co-phan-phong-nha-wild",
   "organizer": "CÔNG TY CỔ PHẨN PHONG NHA WILD",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": 22
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": 237
+    },
+    {
+      "label": "20km",
+      "meters": 20000,
+      "type": "trail_run",
+      "elevationGain": 697
+    },
+    {
+      "label": "50km",
+      "meters": 50000,
+      "type": "trail_run",
+      "elevationGain": 2150
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "trail_run",
+      "elevationGain": 3514
+    }
+  ],
   "location": {
-    "venue": "Vườn Quốc Gia Phong Nha - Kẻ Bàng, tỉnh Quảng Trị",
-    "city": null
+    "venue": "Tượng đài Thanh niên Xung phong, xã Phong Nha",
+    "city": "Quảng Trị"
   },
   "geo": {
-    "lat": 17.5552645,
-    "lng": 106.1123041,
-    "source": "nominatim",
-    "precision": "venue",
+    "lat": 17.6165443,
+    "lng": 106.295637,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "44",
-      "ward": "19147"
+      "ward": "19138"
     },
     "legacy": {
       "province": "44",
       "district": "455",
-      "ward": "19147"
+      "ward": "19165"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1102.3,
-        "minutes": 840,
+        "km": 1079,
+        "minutes": 815,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 506.5,
-        "minutes": 420,
+        "km": 483.3,
+        "minutes": 399,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 338.9,
-        "minutes": 276,
+        "km": 315.7,
+        "minutes": 257,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 842.7,
-        "minutes": 663,
+        "km": 818.3,
+        "minutes": 648,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 970.2,
-        "minutes": 781,
+        "km": 931.7,
+        "minutes": 767,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1213.2,
-        "minutes": 959,
+        "km": 1190.3,
+        "minutes": 936,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 540.6,
-        "minutes": 447,
+        "km": 510.5,
+        "minutes": 429,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 236.7,
-        "minutes": 194,
+        "km": 213.5,
+        "minutes": 172,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1193.2,
-        "minutes": 922,
+        "km": 1169.9,
+        "minutes": 898,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 650.7,
-        "minutes": 503,
+        "km": 625.8,
+        "minutes": 484,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 847.5,
-        "minutes": 700,
+        "km": 824.2,
+        "minutes": 681,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 815,
-        "minutes": 656,
+        "km": 826.5,
+        "minutes": 634,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 590.3,
-        "minutes": 479,
+        "km": 567.1,
+        "minutes": 461,
         "method": "road",
         "near": false
       }
@@ -115,6 +147,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +165,71 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 1500,
+    "sourceUrl": "https://svhttdl.quangtri.gov.vn/chi-tiet/-/view-article/1/1647938638254/1780215972318",
+    "quote": "Tham gia giải lần này thu hút hơn 1.500 vận động viên chuyên nghiệp và phong trào",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "50km",
+      "division": "men",
+      "name": "Hoàng Văn Hơn",
+      "time": "7:17:35",
+      "nationality": null,
+      "sourceUrl": "https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202605/giai-chay-dia-hinh-phong-nha-wild-trail-2026-cac-runner-dak-lak-toa-sang-tren-cung-duong-di-san-f1c7ff2",
+      "quote": "Ở cự ly 50km, Hoàng Văn Hơn tiếp tục khẳng định bản lĩnh và sức bền đáng nể khi xuất sắc vô địch với thành tích 7 giờ 17 phút 35 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Hoàng",
+      "time": "1:18:09",
+      "nationality": null,
+      "sourceUrl": "https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202605/giai-chay-dia-hinh-phong-nha-wild-trail-2026-cac-runner-dak-lak-toa-sang-tren-cung-duong-di-san-f1c7ff2",
+      "quote": "runner Nguyễn Hoàng khi anh chạm đích đầu tiên ở nội dung 10km với thành tích 1 giờ 18 phút 09 giây"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "5km",
+      "minutes": 180,
+      "sourceUrl": "https://pix.actiup.net/2025/11/22/1763779802186641/5.png"
+    },
+    {
+      "distance": "10km",
+      "minutes": 300,
+      "sourceUrl": "https://pix.actiup.net/2025/11/22/1763779793711918/10.png"
+    },
+    {
+      "distance": "20km",
+      "minutes": 480,
+      "sourceUrl": "https://pix.actiup.net/2025/11/22/1763779786096808/20.png"
+    },
+    {
+      "distance": "50km",
+      "minutes": 1080,
+      "sourceUrl": "https://pix.actiup.net/2025/11/22/1763779776998735/50.png"
+    },
+    {
+      "distance": "70km",
+      "minutes": 1200,
+      "sourceUrl": "https://pix.actiup.net/2025/11/22/1763779757120938/70.png"
+    }
+  ],
+  "weather": {
+    "date": "2026-05-30",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 26.4,
+    "temperatureMaxC": 33.1,
+    "humidityAvgPercent": 77,
+    "rainMm": 4,
+    "windMaxKmh": 11.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=17.6165443&longitude=106.295637&start_date=2026-05-30&end_date=2026-05-30&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +238,102 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "trail_run",
+          "elevationGain": 22
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "trail_run",
+          "elevationGain": 237
+        },
+        {
+          "label": "20km",
+          "meters": 20000,
+          "type": "trail_run",
+          "elevationGain": 697
+        },
+        {
+          "label": "50km",
+          "meters": 50000,
+          "type": "trail_run",
+          "elevationGain": 2150
+        },
+        {
+          "label": "70km",
+          "meters": 70000,
+          "type": "trail_run",
+          "elevationGain": 3514
+        }
+      ],
+      "reason": "climb and time limit from the organizer's route maps on the ActiUp page (https://pix.actiup.net/2025/11/22/…/5.png, 10.png, 20.png, 50.png, 70.png); main day from https://baoquangtri.vn/the-thao/202605/tong-ket-trao-thuong-giai-chay-dia-hinh-phong-nha-wild-trail-2026-6433d65/: 'Chính thức khởi tranh từ sáng 30/5'; venue from the same route maps (start/finish pin)",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "5km",
+          "minutes": 180,
+          "sourceUrl": "https://pix.actiup.net/2025/11/22/1763779802186641/5.png"
+        },
+        {
+          "distance": "10km",
+          "minutes": 300,
+          "sourceUrl": "https://pix.actiup.net/2025/11/22/1763779793711918/10.png"
+        },
+        {
+          "distance": "20km",
+          "minutes": 480,
+          "sourceUrl": "https://pix.actiup.net/2025/11/22/1763779786096808/20.png"
+        },
+        {
+          "distance": "50km",
+          "minutes": 1080,
+          "sourceUrl": "https://pix.actiup.net/2025/11/22/1763779776998735/50.png"
+        },
+        {
+          "distance": "70km",
+          "minutes": 1200,
+          "sourceUrl": "https://pix.actiup.net/2025/11/22/1763779757120938/70.png"
+        }
+      ],
+      "reason": "climb and time limit from the organizer's route maps on the ActiUp page (https://pix.actiup.net/2025/11/22/…/5.png, 10.png, 20.png, 50.png, 70.png); main day from https://baoquangtri.vn/the-thao/202605/tong-ket-trao-thuong-giai-chay-dia-hinh-phong-nha-wild-trail-2026-6433d65/: 'Chính thức khởi tranh từ sáng 30/5'; venue from the same route maps (start/finish pin)",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "mainDate": {
+      "value": "2026-05-30",
+      "reason": "climb and time limit from the organizer's route maps on the ActiUp page (https://pix.actiup.net/2025/11/22/…/5.png, 10.png, 20.png, 50.png, 70.png); main day from https://baoquangtri.vn/the-thao/202605/tong-ket-trao-thuong-giai-chay-dia-hinh-phong-nha-wild-trail-2026-6433d65/: 'Chính thức khởi tranh từ sáng 30/5'; venue from the same route maps (start/finish pin)",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Tượng đài Thanh niên Xung phong, xã Phong Nha",
+        "city": "Quảng Trị"
+      },
+      "reason": "climb and time limit from the organizer's route maps on the ActiUp page (https://pix.actiup.net/2025/11/22/…/5.png, 10.png, 20.png, 50.png, 70.png); main day from https://baoquangtri.vn/the-thao/202605/tong-ket-trao-thuong-giai-chay-dia-hinh-phong-nha-wild-trail-2026-6433d65/: 'Chính thức khởi tranh từ sáng 30/5'; venue from the same route maps (start/finish pin)",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-05-30",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 26.4,
+        "temperatureMaxC": 33.1,
+        "humidityAvgPercent": 77,
+        "rainMm": 4,
+        "windMaxKmh": 11.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=17.6165443&longitude=106.295637&start_date=2026-05-30&end_date=2026-05-30&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
     }
   },
   "sources": [
@@ -167,9 +365,57 @@
           "name": "CÔNG TY CỔ PHẨN PHONG NHA WILD"
         }
       }
+    },
+    {
+      "site": "svhttdl-quangtri-gov-vn",
+      "role": "reference",
+      "url": "https://svhttdl.quangtri.gov.vn/chi-tiet/-/view-article/1/1647938638254/1780215972318",
+      "lastCheckedAt": "2026-12-25T08:51:26.717Z",
+      "lastChangedAt": "2026-12-25T08:51:26.717Z",
+      "extracted": {
+        "facts": {
+          "name": "Phong Nha Wild Trail 2026",
+          "date": "2026-05-30",
+          "participants": {
+            "count": 1500,
+            "quote": "Tham gia giải lần này thu hút hơn 1.500 vận động viên chuyên nghiệp và phong trào"
+          },
+          "note": "closing report, Quảng Trị culture and sports department"
+        }
+      }
+    },
+    {
+      "site": "baodaklak-vn",
+      "role": "reference",
+      "url": "https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202605/giai-chay-dia-hinh-phong-nha-wild-trail-2026-cac-runner-dak-lak-toa-sang-tren-cung-duong-di-san-f1c7ff2",
+      "lastCheckedAt": "2026-12-25T08:51:26.717Z",
+      "lastChangedAt": "2026-12-25T08:51:26.717Z",
+      "extracted": {
+        "facts": {
+          "name": "Phong Nha Wild Trail 2026",
+          "date": "2026-05-30",
+          "winners": [
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Hoàng",
+              "time": "1:18:09",
+              "quote": "runner Nguyễn Hoàng khi anh chạm đích đầu tiên ở nội dung 10km với thành tích 1 giờ 18 phút 09 giây"
+            },
+            {
+              "distance": "50km",
+              "division": "men",
+              "name": "Hoàng Văn Hơn",
+              "time": "7:17:35",
+              "quote": "Ở cự ly 50km, Hoàng Văn Hơn tiếp tục khẳng định bản lĩnh và sức bền đáng nể khi xuất sắc vô địch với thành tích 7 giờ 17 phút 35 giây"
+            }
+          ],
+          "note": "post-race report, Báo Đắk Lắk"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

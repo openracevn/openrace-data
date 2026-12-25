@@ -7,106 +7,138 @@
   ],
   "date": "2026-05-02",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "thanh-an-media",
   "organizer": "Thanh An Media",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "800m",
+      "meters": 800,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Vinh, Tỉnh Nghệ An",
-    "city": null
+    "venue": "Quảng trường Hồ Chí Minh, phường Trường Vinh",
+    "city": "Nghệ An"
   },
   "geo": {
-    "lat": 18.7358406,
-    "lng": 105.6906101,
-    "source": "nominatim",
-    "precision": "venue",
+    "lat": 18.6595616,
+    "lng": 105.6970309,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "40",
-      "ward": "16702"
+      "ward": "16690"
     },
     "legacy": {
       "province": "40",
       "district": "412",
-      "ward": "17914"
+      "ward": "16693"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1209.8,
-        "minutes": 910,
+        "km": 1210.9,
+        "minutes": 909,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 291.9,
-        "minutes": 232,
+        "km": 299.5,
+        "minutes": 241,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 483.9,
-        "minutes": 394,
+        "km": 474.5,
+        "minutes": 386,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 987.7,
-        "minutes": 780,
+        "km": 977,
+        "minutes": 776,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1115.1,
-        "minutes": 899,
+        "km": 1090.5,
+        "minutes": 895,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1320.7,
-        "minutes": 1029,
+        "km": 1322.3,
+        "minutes": 1030,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 326.1,
-        "minutes": 259,
+        "km": 326.7,
+        "minutes": 271,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 381.7,
-        "minutes": 311,
+        "km": 372.3,
+        "minutes": 301,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1300.8,
-        "minutes": 991,
+        "km": 1301.9,
+        "minutes": 992,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 795.7,
-        "minutes": 620,
+        "km": 784.6,
+        "minutes": 613,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 992.4,
-        "minutes": 818,
+        "km": 983,
+        "minutes": 810,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 600.5,
-        "minutes": 468,
+        "km": 642.7,
+        "minutes": 476,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 375.8,
-        "minutes": 292,
+        "km": 383.4,
+        "minutes": 303,
         "method": "road",
         "near": false
       }
@@ -115,6 +147,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,8 +165,107 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 3000,
+    "sourceUrl": "https://cand.com.vn/the-thao/le-van-huong-vo-dich-42km-tai-giai-chay-hanh-trinh-theo-chan-bac--vi-an-ninh-to-quoc-2026-i804179",
+    "quote": "Sáng 2/5, tại Nghệ An, hơn 3.000 vận động viên tham gia giải chạy",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Lê Văn Hương",
+      "time": "5:30:17",
+      "nationality": null,
+      "sourceUrl": "https://cand.com.vn/the-thao/le-van-huong-vo-dich-42km-tai-giai-chay-hanh-trinh-theo-chan-bac--vi-an-ninh-to-quoc-2026-i804179",
+      "quote": "vận động viên Lê Văn Hương của chủ nhà Nghệ An xuất sắc cán đích đầu tiên với thành tích 5 giờ 30 phút 17 giây"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Nguyễn Thị Mỹ Hiền",
+      "time": "6:11:39",
+      "nationality": null,
+      "sourceUrl": "https://cand.com.vn/the-thao/le-van-huong-vo-dich-42km-tai-giai-chay-hanh-trinh-theo-chan-bac--vi-an-ninh-to-quoc-2026-i804179",
+      "quote": "Ở nội dung 42km nữ, Nguyễn Thị Mỹ Hiền giành chiến thắng với thành tích 6 giờ 11 phút 39 giây"
+    }
+  ],
+  "weather": {
+    "date": "2026-05-02",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 22.1,
+    "temperatureMaxC": 27.9,
+    "humidityAvgPercent": 90,
+    "rainMm": 0,
+    "windMaxKmh": 5.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=18.6595616&longitude=105.6970309&start_date=2026-05-02&end_date=2026-05-02&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "800m",
+          "meters": 800,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "post-race report https://baonghean.vn/hon-3-000-van-dong-vien-tham-gia-giai-chay-hanh-trinh-theo-chan-bac-vi-an-ninh-to-quoc-o-nghe-an-10335205.html",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường Hồ Chí Minh, phường Trường Vinh",
+        "city": "Nghệ An"
+      },
+      "reason": "post-race report https://baonghean.vn/hon-3-000-van-dong-vien-tham-gia-giai-chay-hanh-trinh-theo-chan-bac-vi-an-ninh-to-quoc-o-nghe-an-10335205.html",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-05-02",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 22.1,
+        "temperatureMaxC": 27.9,
+        "humidityAvgPercent": 90,
+        "rainMm": 0,
+        "windMaxKmh": 5.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=18.6595616&longitude=105.6970309&start_date=2026-05-02&end_date=2026-05-02&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -158,9 +294,43 @@
           "name": "Thanh An Media"
         }
       }
+    },
+    {
+      "site": "cand-com-vn",
+      "role": "reference",
+      "url": "https://cand.com.vn/the-thao/le-van-huong-vo-dich-42km-tai-giai-chay-hanh-trinh-theo-chan-bac--vi-an-ninh-to-quoc-2026-i804179",
+      "lastCheckedAt": "2026-12-25T08:51:26.717Z",
+      "lastChangedAt": "2026-12-25T08:51:26.717Z",
+      "extracted": {
+        "facts": {
+          "name": "Hành trình theo chân Bác – Vì An ninh Tổ quốc 2026",
+          "date": "2026-05-02",
+          "participants": {
+            "count": 3000,
+            "quote": "Sáng 2/5, tại Nghệ An, hơn 3.000 vận động viên tham gia giải chạy"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Lê Văn Hương",
+              "time": "5:30:17",
+              "quote": "vận động viên Lê Văn Hương của chủ nhà Nghệ An xuất sắc cán đích đầu tiên với thành tích 5 giờ 30 phút 17 giây"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nguyễn Thị Mỹ Hiền",
+              "time": "6:11:39",
+              "quote": "Ở nội dung 42km nữ, Nguyễn Thị Mỹ Hiền giành chiến thắng với thành tích 6 giờ 11 phút 39 giây"
+            }
+          ],
+          "note": "post-race report, CAND 3/5"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T06:49:38.787Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

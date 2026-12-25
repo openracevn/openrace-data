@@ -3,23 +3,37 @@
   "slug": "vietnam-ultra-run-beyond-limits-2025",
   "name": "VIETNAM ULTRA RUN - BEYOND LIMITS 2025",
   "types": [
-    "other"
+    "road_run"
   ],
   "date": "2025-12-19",
   "endDate": "2025-12-21",
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-dau-tu-thuong-mai-dich-vu-unique",
   "organizer": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE",
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "60km",
+      "meters": 60000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "100km",
+      "meters": 100000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Khu Đô Thị Vạn Phúc City - Thành Phố Thủ Đức - TP HCM",
-    "city": null
+    "venue": "Đường số 18, Khu đô thị Vạn Phúc, Quốc lộ 13, phường Hiệp Bình",
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
-    "lat": 10.8459813,
-    "lng": 106.7103503,
-    "source": "nominatim",
+    "lat": 10.8445703,
+    "lng": 106.7066421,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "79",
@@ -33,88 +47,226 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 10.5,
-        "minutes": 12,
+        "km": 10.2,
+        "minutes": 13,
         "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1486.3,
-        "minutes": 1124,
+        "km": 1486.8,
+        "minutes": 1130,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 853,
-        "minutes": 642,
+        "km": 853.6,
+        "minutes": 646,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 418.4,
-        "minutes": 302,
+        "km": 413.7,
+        "minutes": 317,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 289.4,
-        "minutes": 223,
+        "km": 289.9,
+        "minutes": 226,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 178.9,
-        "minutes": 145,
+        "km": 178.8,
+        "minutes": 147,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1520.5,
-        "minutes": 1151,
+        "km": 1514,
+        "minutes": 1159,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 935.7,
-        "minutes": 716,
+        "km": 936.8,
+        "minutes": 722,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 101.5,
-        "minutes": 93,
+        "km": 101.2,
+        "minutes": 96,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 624.3,
-        "minutes": 465,
+        "km": 602,
+        "minutes": 485,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 349.1,
-        "minutes": 254,
+        "km": 349.6,
+        "minutes": 258,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1794.9,
-        "minutes": 1360,
+        "km": 1824.9,
+        "minutes": 1364,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1570.2,
-        "minutes": 1184,
+        "km": 1570.7,
+        "minutes": 1191,
         "method": "road",
         "near": false
       }
     }
   },
-  "prices": [],
+  "prices": [
+    {
+      "distance": "60km",
+      "tier": "Flash Sale",
+      "kind": "other",
+      "audience": null,
+      "price": 1290000,
+      "from": "2025-04-28",
+      "to": "2025-04-30",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "100km",
+      "tier": "Flash Sale",
+      "kind": "other",
+      "audience": null,
+      "price": 2090000,
+      "from": "2025-04-28",
+      "to": "2025-04-30",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "60km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 1600000,
+      "from": "2025-04-30",
+      "to": "2025-08-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "100km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 2500000,
+      "from": "2025-04-30",
+      "to": "2025-08-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "60km",
+      "tier": "Standard",
+      "kind": "regular",
+      "audience": null,
+      "price": 1900000,
+      "from": "2025-09-01",
+      "to": "2025-11-15",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "100km",
+      "tier": "Standard",
+      "kind": "regular",
+      "audience": null,
+      "price": 2990000,
+      "from": "2025-09-01",
+      "to": "2025-11-15",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "60km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 2250000,
+      "from": "2025-11-16",
+      "to": "2025-12-15",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "100km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 3550000,
+      "from": "2025-11-16",
+      "to": "2025-12-15",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "60km",
+      "tier": "Team Relay Flash Sale",
+      "kind": "group",
+      "audience": null,
+      "price": 2290000,
+      "from": "2025-04-28",
+      "to": "2025-04-30",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "60km",
+      "tier": "Team Relay Early Bird",
+      "kind": "group",
+      "audience": null,
+      "price": 2750000,
+      "from": "2025-04-30",
+      "to": "2025-08-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "60km",
+      "tier": "Team Relay Standard",
+      "kind": "group",
+      "audience": null,
+      "price": 3290000,
+      "from": "2025-09-01",
+      "to": "2025-11-15",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "60km",
+      "tier": "Team Relay Late",
+      "kind": "group",
+      "audience": null,
+      "price": 3900000,
+      "from": "2025-11-16",
+      "to": "2025-12-15",
+      "inferred": [],
+      "site": "actiup"
+    }
+  ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,8 +280,242 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "cutoffs": [
+    {
+      "distance": "60km",
+      "minutes": 540,
+      "sourceUrl": "https://unique-static.hcm04.vstorage.vngcloud.vn/vietnamultrarun/quy-dinh-dieu-le-viet-nam-ultra-run-2025-693bda300d9a7.pdf"
+    },
+    {
+      "distance": "100km",
+      "minutes": 960,
+      "sourceUrl": "https://unique-static.hcm04.vstorage.vngcloud.vn/vietnamultrarun/quy-dinh-dieu-le-viet-nam-ultra-run-2025-693bda300d9a7.pdf"
+    }
+  ],
+  "weather": {
+    "date": "2025-12-19",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.2,
+    "temperatureMaxC": 29.7,
+    "humidityAvgPercent": 74,
+    "rainMm": 0,
+    "windMaxKmh": 7.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8445703&longitude=106.7066421&start_date=2025-12-19&end_date=2025-12-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "edition": {
+      "value": 3,
+      "reason": "the organizer's rules PDF: third running https://unique-static.hcm04.vstorage.vngcloud.vn/vietnamultrarun/quy-dinh-dieu-le-viet-nam-ultra-run-2025-693bda300d9a7.pdf",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "60km",
+          "meters": 60000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "100km",
+          "meters": 100000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "the organizer's rules PDF (cut-offs) https://unique-static.hcm04.vstorage.vngcloud.vn/vietnamultrarun/quy-dinh-dieu-le-viet-nam-ultra-run-2025-693bda300d9a7.pdf; road loop in Vạn Phúc City on the course map images. The 24h event is not a distance and is left out",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "types": {
+      "value": [
+        "road_run"
+      ],
+      "reason": "the organizer's rules PDF (cut-offs) https://unique-static.hcm04.vstorage.vngcloud.vn/vietnamultrarun/quy-dinh-dieu-le-viet-nam-ultra-run-2025-693bda300d9a7.pdf; road loop in Vạn Phúc City on the course map images. The 24h event is not a distance and is left out",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "60km",
+          "minutes": 540,
+          "sourceUrl": "https://unique-static.hcm04.vstorage.vngcloud.vn/vietnamultrarun/quy-dinh-dieu-le-viet-nam-ultra-run-2025-693bda300d9a7.pdf"
+        },
+        {
+          "distance": "100km",
+          "minutes": 960,
+          "sourceUrl": "https://unique-static.hcm04.vstorage.vngcloud.vn/vietnamultrarun/quy-dinh-dieu-le-viet-nam-ultra-run-2025-693bda300d9a7.pdf"
+        }
+      ],
+      "reason": "the organizer's rules PDF (cut-offs) https://unique-static.hcm04.vstorage.vngcloud.vn/vietnamultrarun/quy-dinh-dieu-le-viet-nam-ultra-run-2025-693bda300d9a7.pdf; road loop in Vạn Phúc City on the course map images. The 24h event is not a distance and is left out",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đường số 18, Khu đô thị Vạn Phúc, Quốc lộ 13, phường Hiệp Bình",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "seller's schedule image https://pix.actiup.net/2025/12/10/1765348219288998/lichtrinh@4x-100.jpg",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "prices": {
+      "value": [
+        {
+          "distance": "60km",
+          "tier": "Flash Sale",
+          "kind": "other",
+          "audience": null,
+          "price": 1290000,
+          "from": "2025-04-28",
+          "to": "2025-04-30",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "100km",
+          "tier": "Flash Sale",
+          "kind": "other",
+          "audience": null,
+          "price": 2090000,
+          "from": "2025-04-28",
+          "to": "2025-04-30",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "60km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 1600000,
+          "from": "2025-04-30",
+          "to": "2025-08-31",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "100km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 2500000,
+          "from": "2025-04-30",
+          "to": "2025-08-31",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "60km",
+          "tier": "Standard",
+          "kind": "regular",
+          "audience": null,
+          "price": 1900000,
+          "from": "2025-09-01",
+          "to": "2025-11-15",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "100km",
+          "tier": "Standard",
+          "kind": "regular",
+          "audience": null,
+          "price": 2990000,
+          "from": "2025-09-01",
+          "to": "2025-11-15",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "60km",
+          "tier": "Late",
+          "kind": "late",
+          "audience": null,
+          "price": 2250000,
+          "from": "2025-11-16",
+          "to": "2025-12-15",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "100km",
+          "tier": "Late",
+          "kind": "late",
+          "audience": null,
+          "price": 3550000,
+          "from": "2025-11-16",
+          "to": "2025-12-15",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "60km",
+          "tier": "Team Relay Flash Sale",
+          "kind": "group",
+          "audience": null,
+          "price": 2290000,
+          "from": "2025-04-28",
+          "to": "2025-04-30",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "60km",
+          "tier": "Team Relay Early Bird",
+          "kind": "group",
+          "audience": null,
+          "price": 2750000,
+          "from": "2025-04-30",
+          "to": "2025-08-31",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "60km",
+          "tier": "Team Relay Standard",
+          "kind": "group",
+          "audience": null,
+          "price": 3290000,
+          "from": "2025-09-01",
+          "to": "2025-11-15",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "60km",
+          "tier": "Team Relay Late",
+          "kind": "group",
+          "audience": null,
+          "price": 3900000,
+          "from": "2025-11-16",
+          "to": "2025-12-15",
+          "inferred": [],
+          "site": "actiup"
+        }
+      ],
+      "reason": "seller's price image https://pix.actiup.net/2025/06/24/1750761423116436/PRICE.jpg (the 24h price is left out: not a distance)",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-12-19",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.2,
+        "temperatureMaxC": 29.7,
+        "humidityAvgPercent": 74,
+        "rainMm": 0,
+        "windMaxKmh": 7.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8445703&longitude=106.7066421&start_date=2025-12-19&end_date=2025-12-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -163,5 +549,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T06:49:38.787Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

@@ -7,19 +7,63 @@
   ],
   "date": "2026-04-03",
   "endDate": "2026-04-05",
+  "mainDate": "2026-04-04",
   "seriesId": null,
   "organizerId": "race-jungle",
   "organizer": "Race Jungle",
-  "edition": null,
-  "courses": [],
+  "edition": 7,
+  "courses": [
+    {
+      "label": "6km",
+      "meters": 6000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "12km",
+      "meters": 12000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "25km",
+      "meters": 25000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "55km",
+      "meters": 55000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Mèo Vạc, Tuyên Quang, Việt Nam",
-    "city": null
+    "venue": "Sân vận động Mèo Vạc",
+    "city": "Tuyên Quang"
   },
   "geo": {
     "lat": 23.1633187,
     "lng": 105.410444,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "ward",
     "current": {
       "province": "08",
@@ -33,80 +77,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1869.4,
-        "minutes": 1419,
+        "km": 1869.7,
+        "minutes": 1424,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 374.9,
-        "minutes": 285,
+        "km": 375.4,
+        "minutes": 286,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 1146.9,
-        "minutes": 907,
+        "km": 1148.5,
+        "minutes": 911,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1650.7,
-        "minutes": 1293,
+        "km": 1651,
+        "minutes": 1302,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1778.2,
-        "minutes": 1412,
+        "km": 1764.4,
+        "minutes": 1421,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1980.3,
-        "minutes": 1538,
+        "km": 1981,
+        "minutes": 1545,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 465.4,
-        "minutes": 352,
+        "km": 483.3,
+        "minutes": 357,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 1044.7,
-        "minutes": 824,
+        "km": 1046.2,
+        "minutes": 826,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1960.4,
-        "minutes": 1500,
+        "km": 1960.6,
+        "minutes": 1506,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 1458.7,
-        "minutes": 1133,
+        "km": 1458.5,
+        "minutes": 1138,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 1655.5,
-        "minutes": 1330,
+        "km": 1657,
+        "minutes": 1335,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 380.2,
-        "minutes": 273,
+        "km": 379.5,
+        "minutes": 272,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 494.5,
-        "minutes": 354,
+        "km": 483.5,
+        "minutes": 358,
         "method": "road",
         "near": false
       }
@@ -115,6 +159,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,7 +177,169 @@
       "foundOn": "actiup.net"
     }
   ],
-  "flags": [],
+  "participants": null,
+  "winners": [
+    {
+      "distance": "70km",
+      "division": "men",
+      "name": "Vàng A Tung",
+      "time": "9:44:43",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1778834/tung-anh-win-ultra-trail-ha-giang-2026-marathon-events-follow-in-mountainous-province.html",
+      "quote": "Vàng A Tung and Nguyễn Thị Ngọc Anh won the longest distance of the seventh Ultra Trail Hà Giang 2026"
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "name": "Nguyễn Thị Ngọc Anh",
+      "time": "11:20:51",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1778834/tung-anh-win-ultra-trail-ha-giang-2026-marathon-events-follow-in-mountainous-province.html",
+      "quote": "Vàng A Tung and Nguyễn Thị Ngọc Anh won the longest distance of the seventh Ultra Trail Hà Giang 2026"
+    },
+    {
+      "distance": "55km",
+      "division": "men",
+      "name": "Lý A Sông",
+      "time": "8:22:03",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1778834/tung-anh-win-ultra-trail-ha-giang-2026-marathon-events-follow-in-mountainous-province.html",
+      "quote": "Lý A Sông (8:22.03) and Phùng Thị Trang (9:53.58) were winners of the men's and women's 55km classes."
+    },
+    {
+      "distance": "55km",
+      "division": "women",
+      "name": "Phùng Thị Trang",
+      "time": "9:53:58",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1778834/tung-anh-win-ultra-trail-ha-giang-2026-marathon-events-follow-in-mountainous-province.html",
+      "quote": "Lý A Sông (8:22.03) and Phùng Thị Trang (9:53.58) were winners of the men's and women's 55km classes."
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Nguyễn Xuân Tứ",
+      "time": "6:26:21",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1778834/tung-anh-win-ultra-trail-ha-giang-2026-marathon-events-follow-in-mountainous-province.html",
+      "quote": "Nguyễn Xuân Tứ (6:26.21) and Phưong Thị Hồng Nhung (7:16.29) topped the podiums of the men's and women's 42km."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phương Thị Hồng Nhung",
+      "time": "7:16:29",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1778834/tung-anh-win-ultra-trail-ha-giang-2026-marathon-events-follow-in-mountainous-province.html",
+      "quote": "Nguyễn Xuân Tứ (6:26.21) and Phưong Thị Hồng Nhung (7:16.29) topped the podiums of the men's and women's 42km."
+    },
+    {
+      "distance": "25km",
+      "division": "men",
+      "name": "Sừng Go Hừ",
+      "time": "3:08:44",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1778834/tung-anh-win-ultra-trail-ha-giang-2026-marathon-events-follow-in-mountainous-province.html",
+      "quote": "Sừng Go Hừ (3:08.44) and Nguyễn Thị Trà Giang (3:55.42) triumphed the men's and women's 25km."
+    },
+    {
+      "distance": "25km",
+      "division": "women",
+      "name": "Nguyễn Thị Trà Giang",
+      "time": "3:55:42",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1778834/tung-anh-win-ultra-trail-ha-giang-2026-marathon-events-follow-in-mountainous-province.html",
+      "quote": "Sừng Go Hừ (3:08.44) and Nguyễn Thị Trà Giang (3:55.42) triumphed the men's and women's 25km."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Trần Tư Pháp",
+      "time": "1:19:24",
+      "nationality": null,
+      "sourceUrl": "https://ovietnam.vietnamnews.vn/phap-defends-ha-giang-marathon-title-in-style-post401456.html",
+      "quote": "Trần Tư Pháp left all his rivals in his dust to successfully defend his top position in the Hà Giang Discovery Marathon 2026"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Vương Thị Tính",
+      "time": "2:00:59",
+      "nationality": null,
+      "sourceUrl": "https://ovietnam.vietnamnews.vn/phap-defends-ha-giang-marathon-title-in-style-post401456.html",
+      "quote": "In the women's 21km, Vương Thị Tính was the best runner finishing first in a time of 2:00.59."
+    },
+    {
+      "distance": "12km",
+      "division": "men",
+      "name": "Cao Dâu Đại",
+      "time": "0:50:02",
+      "nationality": null,
+      "sourceUrl": "https://ovietnam.vietnamnews.vn/phap-defends-ha-giang-marathon-title-in-style-post401456.html",
+      "quote": "The winner of the men's 12km was Cao Dâu Đại who crossed the finish line after 50.02min while Nguyễn Thị Thắm took the women's podium, clocking 1:02.41."
+    },
+    {
+      "distance": "12km",
+      "division": "women",
+      "name": "Nguyễn Thị Thắm",
+      "time": "1:02:41",
+      "nationality": null,
+      "sourceUrl": "https://ovietnam.vietnamnews.vn/phap-defends-ha-giang-marathon-title-in-style-post401456.html",
+      "quote": "The winner of the men's 12km was Cao Dâu Đại who crossed the finish line after 50.02min while Nguyễn Thị Thắm took the women's podium, clocking 1:02.41."
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "6km",
+      "minutes": 120,
+      "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+    },
+    {
+      "distance": "12km",
+      "minutes": 180,
+      "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+    },
+    {
+      "distance": "21km",
+      "minutes": 270,
+      "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+    },
+    {
+      "distance": "25km",
+      "minutes": 600,
+      "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+    },
+    {
+      "distance": "42km",
+      "minutes": 720,
+      "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+    },
+    {
+      "distance": "55km",
+      "minutes": 1200,
+      "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+    },
+    {
+      "distance": "70km",
+      "minutes": 1440,
+      "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+    }
+  ],
+  "weather": {
+    "date": "2026-04-04",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 16.4,
+    "temperatureMaxC": 25.1,
+    "humidityAvgPercent": 70,
+    "rainMm": 0,
+    "windMaxKmh": 12.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=23.1633187&longitude=105.410444&start_date=2026-04-04&end_date=2026-04-04&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "sources disagree on race day: actiup 2026-04-03..2026-04-05, vietnamnews-vn 2026-04-04, ovietnam-vietnamnews-vn 2026-04-05"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -136,6 +347,129 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "6km",
+          "meters": 6000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "12km",
+          "meters": 12000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "25km",
+          "meters": 25000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "55km",
+          "meters": 55000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "70km",
+          "meters": 70000,
+          "type": "trail_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses and edition from https://vietnamnews.vn/sports/1778502/ha-giang-ultra-trail-and-marathon-running-in-nature-s-beauty.html ('In the seventh edition ... four trail courses of 25km, 42km, 55km and 70km ... three hill-road routes of 6km, 12km and 21km'); time limits and start venue from the ActiUp race page rules and schedule (https://actiup.net/vi/event/ha-giang-discovery-marathon-2026); main day 4 April is the ultra day with the longest distances",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "6km",
+          "minutes": 120,
+          "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+        },
+        {
+          "distance": "12km",
+          "minutes": 180,
+          "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+        },
+        {
+          "distance": "21km",
+          "minutes": 270,
+          "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+        },
+        {
+          "distance": "25km",
+          "minutes": 600,
+          "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+        },
+        {
+          "distance": "42km",
+          "minutes": 720,
+          "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+        },
+        {
+          "distance": "55km",
+          "minutes": 1200,
+          "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+        },
+        {
+          "distance": "70km",
+          "minutes": 1440,
+          "sourceUrl": "https://actiup.net/vi/event/ha-giang-discovery-marathon-2026"
+        }
+      ],
+      "reason": "courses and edition from https://vietnamnews.vn/sports/1778502/ha-giang-ultra-trail-and-marathon-running-in-nature-s-beauty.html ('In the seventh edition ... four trail courses of 25km, 42km, 55km and 70km ... three hill-road routes of 6km, 12km and 21km'); time limits and start venue from the ActiUp race page rules and schedule (https://actiup.net/vi/event/ha-giang-discovery-marathon-2026); main day 4 April is the ultra day with the longest distances",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "edition": {
+      "value": 7,
+      "reason": "courses and edition from https://vietnamnews.vn/sports/1778502/ha-giang-ultra-trail-and-marathon-running-in-nature-s-beauty.html ('In the seventh edition ... four trail courses of 25km, 42km, 55km and 70km ... three hill-road routes of 6km, 12km and 21km'); time limits and start venue from the ActiUp race page rules and schedule (https://actiup.net/vi/event/ha-giang-discovery-marathon-2026); main day 4 April is the ultra day with the longest distances",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "mainDate": {
+      "value": "2026-04-04",
+      "reason": "courses and edition from https://vietnamnews.vn/sports/1778502/ha-giang-ultra-trail-and-marathon-running-in-nature-s-beauty.html ('In the seventh edition ... four trail courses of 25km, 42km, 55km and 70km ... three hill-road routes of 6km, 12km and 21km'); time limits and start venue from the ActiUp race page rules and schedule (https://actiup.net/vi/event/ha-giang-discovery-marathon-2026); main day 4 April is the ultra day with the longest distances",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Sân vận động Mèo Vạc",
+        "city": "Tuyên Quang"
+      },
+      "reason": "courses and edition from https://vietnamnews.vn/sports/1778502/ha-giang-ultra-trail-and-marathon-running-in-nature-s-beauty.html ('In the seventh edition ... four trail courses of 25km, 42km, 55km and 70km ... three hill-road routes of 6km, 12km and 21km'); time limits and start venue from the ActiUp race page rules and schedule (https://actiup.net/vi/event/ha-giang-discovery-marathon-2026); main day 4 April is the ultra day with the longest distances",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-04-04",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 16.4,
+        "temperatureMaxC": 25.1,
+        "humidityAvgPercent": 70,
+        "rainMm": 0,
+        "windMaxKmh": 12.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=23.1633187&longitude=105.410444&start_date=2026-04-04&end_date=2026-04-04&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
     }
   },
   "sources": [
@@ -167,9 +501,125 @@
           "name": "Race Jungle"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1778834/tung-anh-win-ultra-trail-ha-giang-2026-marathon-events-follow-in-mountainous-province.html",
+      "lastCheckedAt": "2026-12-25T08:51:26.717Z",
+      "lastChangedAt": "2026-12-25T08:51:26.717Z",
+      "extracted": {
+        "facts": {
+          "name": "HÀ GIANG DISCOVERY MARATHON/ULTRA TRAIL HÀ GIANG 2026",
+          "date": "2026-04-04",
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Vàng A Tung",
+              "time": "9:44:43",
+              "quote": "Vàng A Tung and Nguyễn Thị Ngọc Anh won the longest distance of the seventh Ultra Trail Hà Giang 2026"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Nguyễn Thị Ngọc Anh",
+              "time": "11:20:51",
+              "quote": "Vàng A Tung and Nguyễn Thị Ngọc Anh won the longest distance of the seventh Ultra Trail Hà Giang 2026"
+            },
+            {
+              "distance": "55km",
+              "division": "men",
+              "name": "Lý A Sông",
+              "time": "8:22:03",
+              "quote": "Lý A Sông (8:22.03) and Phùng Thị Trang (9:53.58) were winners of the men's and women's 55km classes."
+            },
+            {
+              "distance": "55km",
+              "division": "women",
+              "name": "Phùng Thị Trang",
+              "time": "9:53:58",
+              "quote": "Lý A Sông (8:22.03) and Phùng Thị Trang (9:53.58) were winners of the men's and women's 55km classes."
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Nguyễn Xuân Tứ",
+              "time": "6:26:21",
+              "quote": "Nguyễn Xuân Tứ (6:26.21) and Phưong Thị Hồng Nhung (7:16.29) topped the podiums of the men's and women's 42km."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phương Thị Hồng Nhung",
+              "time": "7:16:29",
+              "quote": "Nguyễn Xuân Tứ (6:26.21) and Phưong Thị Hồng Nhung (7:16.29) topped the podiums of the men's and women's 42km."
+            },
+            {
+              "distance": "25km",
+              "division": "men",
+              "name": "Sừng Go Hừ",
+              "time": "3:08:44",
+              "quote": "Sừng Go Hừ (3:08.44) and Nguyễn Thị Trà Giang (3:55.42) triumphed the men's and women's 25km."
+            },
+            {
+              "distance": "25km",
+              "division": "women",
+              "name": "Nguyễn Thị Trà Giang",
+              "time": "3:55:42",
+              "quote": "Sừng Go Hừ (3:08.44) and Nguyễn Thị Trà Giang (3:55.42) triumphed the men's and women's 25km."
+            }
+          ],
+          "note": "post-race report, Việt Nam News (ultra day, 4 April)"
+        }
+      }
+    },
+    {
+      "site": "ovietnam-vietnamnews-vn",
+      "role": "reference",
+      "url": "https://ovietnam.vietnamnews.vn/phap-defends-ha-giang-marathon-title-in-style-post401456.html",
+      "lastCheckedAt": "2026-12-25T08:51:26.717Z",
+      "lastChangedAt": "2026-12-25T08:51:26.717Z",
+      "extracted": {
+        "facts": {
+          "name": "HÀ GIANG DISCOVERY MARATHON/ULTRA TRAIL HÀ GIANG 2026",
+          "date": "2026-04-05",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Trần Tư Pháp",
+              "time": "1:19:24",
+              "quote": "Trần Tư Pháp left all his rivals in his dust to successfully defend his top position in the Hà Giang Discovery Marathon 2026"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Vương Thị Tính",
+              "time": "2:00:59",
+              "quote": "In the women's 21km, Vương Thị Tính was the best runner finishing first in a time of 2:00.59."
+            },
+            {
+              "distance": "12km",
+              "division": "men",
+              "name": "Cao Dâu Đại",
+              "time": "0:50:02",
+              "quote": "The winner of the men's 12km was Cao Dâu Đại who crossed the finish line after 50.02min while Nguyễn Thị Thắm took the women's podium, clocking 1:02.41."
+            },
+            {
+              "distance": "12km",
+              "division": "women",
+              "name": "Nguyễn Thị Thắm",
+              "time": "1:02:41",
+              "quote": "The winner of the men's 12km was Cao Dâu Đại who crossed the finish line after 50.02min while Nguyễn Thị Thắm took the women's podium, clocking 1:02.41."
+            }
+          ],
+          "note": "post-race report, Việt Nam News (road day, 5 April)"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "conflicting",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

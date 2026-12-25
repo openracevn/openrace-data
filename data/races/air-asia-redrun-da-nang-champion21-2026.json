@@ -7,19 +7,39 @@
   ],
   "date": "2026-04-26",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "cong-ty-dha-viet-nam",
   "organizer": "Công ty DHA Việt Nam",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Công viên Biển Đông, Đà Nẵng",
-    "city": null
+    "venue": "Công viên Biển Đông",
+    "city": "Đà Nẵng"
   },
   "geo": {
     "lat": 16.0683513,
     "lng": 108.2459339,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "48",
@@ -34,13 +54,13 @@
     "fromPlaces": {
       "hcmc": {
         "km": 863.3,
-        "minutes": 652,
+        "minutes": 655,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 771.1,
-        "minutes": 615,
+        "km": 772.9,
+        "minutes": 621,
         "method": "road",
         "near": false
       },
@@ -52,43 +72,43 @@
       },
       "nha-trang": {
         "km": 505.8,
-        "minutes": 399,
+        "minutes": 403,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 633.3,
-        "minutes": 518,
+        "km": 619.2,
+        "minutes": 522,
         "method": "road",
         "near": false
       },
       "can-tho": {
         "km": 1022.5,
-        "minutes": 779,
+        "minutes": 784,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 805.2,
-        "minutes": 642,
+        "km": 800.1,
+        "minutes": 651,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 98.8,
-        "minutes": 88,
+        "km": 99.4,
+        "minutes": 89,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 904.7,
-        "minutes": 691,
+        "km": 885,
+        "minutes": 712,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 313.8,
-        "minutes": 239,
+        "km": 313.3,
+        "minutes": 240,
         "method": "road",
         "near": false
       },
@@ -99,14 +119,14 @@
         "near": false
       },
       "sa-pa": {
-        "km": 1079.6,
-        "minutes": 851,
+        "km": 1116.1,
+        "minutes": 856,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 854.9,
-        "minutes": 675,
+        "km": 856.8,
+        "minutes": 683,
         "method": "road",
         "near": false
       }
@@ -115,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,8 +153,131 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 8000,
+    "sourceUrl": "https://daibieunhandan.vn/gan-8-000-van-dong-vien-chay-huong-ung-ngay-so-huu-tri-tue-the-gioi-10415019.html",
+    "quote": "Gần 8.000 vận động viên trong nước và quốc tế, tranh tài ở các cự ly 5km, 10km và 21km",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Trịnh Minh Tâm",
+      "time": "1:14:02",
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/gan-8-000-van-dong-vien-chay-huong-ung-ngay-so-huu-tri-tue-the-gioi-10415019.html",
+      "quote": "Trịnh Minh Tâm giành giải Nhất nam với thành tích 1 giờ 14 phút 02 giây; vận động viên Lê Thị Lam giành giải Nhất nữ với thành tích 1 giờ 21 phút 54 giây"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lê Thị Lam",
+      "time": "1:21:54",
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/gan-8-000-van-dong-vien-chay-huong-ung-ngay-so-huu-tri-tue-the-gioi-10415019.html",
+      "quote": "Trịnh Minh Tâm giành giải Nhất nam với thành tích 1 giờ 14 phút 02 giây; vận động viên Lê Thị Lam giành giải Nhất nữ với thành tích 1 giờ 21 phút 54 giây"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Trần Bá Cường",
+      "time": "0:33:29",
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/gan-8-000-van-dong-vien-chay-huong-ung-ngay-so-huu-tri-tue-the-gioi-10415019.html",
+      "quote": "Trần Bá Cường với thành tích 33 phút 29 giây và vận động viên Bùi Thị Ngân với thành tích 38 phút 23 giây lần lượt giành giải Nhất nam và nữ"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Bùi Thị Ngân",
+      "time": "0:38:23",
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/gan-8-000-van-dong-vien-chay-huong-ung-ngay-so-huu-tri-tue-the-gioi-10415019.html",
+      "quote": "Trần Bá Cường với thành tích 33 phút 29 giây và vận động viên Bùi Thị Ngân với thành tích 38 phút 23 giây lần lượt giành giải Nhất nam và nữ"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Mai Quý Phong",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/gan-8-000-van-dong-vien-chay-huong-ung-ngay-so-huu-tri-tue-the-gioi-10415019.html",
+      "quote": "Ở cự ly 5km, giải Nhất thuộc về các vận động viên Mai Quý Phong (nam) và Lê Thị Tuyết (nữ)"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Lê Thị Tuyết",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://daibieunhandan.vn/gan-8-000-van-dong-vien-chay-huong-ung-ngay-so-huu-tri-tue-the-gioi-10415019.html",
+      "quote": "Ở cự ly 5km, giải Nhất thuộc về các vận động viên Mai Quý Phong (nam) và Lê Thị Tuyết (nữ)"
+    }
+  ],
+  "weather": {
+    "date": "2026-04-26",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.9,
+    "temperatureMaxC": 29.7,
+    "humidityAvgPercent": 77,
+    "rainMm": 0.1,
+    "windMaxKmh": 7.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2026-04-26&end_date=2026-04-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "post-race report https://daibieunhandan.vn/gan-8-000-van-dong-vien-chay-huong-ung-ngay-so-huu-tri-tue-the-gioi-10415019.html",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên Biển Đông",
+        "city": "Đà Nẵng"
+      },
+      "reason": "post-race report https://daibieunhandan.vn/gan-8-000-van-dong-vien-chay-huong-ung-ngay-so-huu-tri-tue-the-gioi-10415019.html",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-04-26",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.9,
+        "temperatureMaxC": 29.7,
+        "humidityAvgPercent": 77,
+        "rainMm": 0.1,
+        "windMaxKmh": 7.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2026-04-26&end_date=2026-04-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -158,9 +306,69 @@
           "name": "Công ty DHA Việt Nam"
         }
       }
+    },
+    {
+      "site": "daibieunhandan-vn",
+      "role": "reference",
+      "url": "https://daibieunhandan.vn/gan-8-000-van-dong-vien-chay-huong-ung-ngay-so-huu-tri-tue-the-gioi-10415019.html",
+      "lastCheckedAt": "2026-12-25T08:51:26.717Z",
+      "lastChangedAt": "2026-12-25T08:51:26.717Z",
+      "extracted": {
+        "facts": {
+          "name": "AirAsia RedRun Đà Nẵng 2026 - Quán quân 21",
+          "date": "2026-04-26",
+          "participants": {
+            "count": 8000,
+            "quote": "Gần 8.000 vận động viên trong nước và quốc tế, tranh tài ở các cự ly 5km, 10km và 21km"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Trịnh Minh Tâm",
+              "time": "1:14:02",
+              "quote": "Trịnh Minh Tâm giành giải Nhất nam với thành tích 1 giờ 14 phút 02 giây; vận động viên Lê Thị Lam giành giải Nhất nữ với thành tích 1 giờ 21 phút 54 giây"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lê Thị Lam",
+              "time": "1:21:54",
+              "quote": "Trịnh Minh Tâm giành giải Nhất nam với thành tích 1 giờ 14 phút 02 giây; vận động viên Lê Thị Lam giành giải Nhất nữ với thành tích 1 giờ 21 phút 54 giây"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Trần Bá Cường",
+              "time": "0:33:29",
+              "quote": "Trần Bá Cường với thành tích 33 phút 29 giây và vận động viên Bùi Thị Ngân với thành tích 38 phút 23 giây lần lượt giành giải Nhất nam và nữ"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Bùi Thị Ngân",
+              "time": "0:38:23",
+              "quote": "Trần Bá Cường với thành tích 33 phút 29 giây và vận động viên Bùi Thị Ngân với thành tích 38 phút 23 giây lần lượt giành giải Nhất nam và nữ"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Mai Quý Phong",
+              "quote": "Ở cự ly 5km, giải Nhất thuộc về các vận động viên Mai Quý Phong (nam) và Lê Thị Tuyết (nữ)"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Lê Thị Tuyết",
+              "quote": "Ở cự ly 5km, giải Nhất thuộc về các vận động viên Mai Quý Phong (nam) và Lê Thị Tuyết (nữ)"
+            }
+          ],
+          "note": "post-race report, Đại biểu Nhân dân 26/4"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T06:49:38.787Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

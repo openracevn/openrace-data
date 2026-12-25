@@ -6,8 +6,8 @@
     "road_run"
   ],
   "date": "2026-03-20",
-  "endDate": null,
-  "mainDate": null,
+  "endDate": "2026-03-22",
+  "mainDate": "2026-03-22",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-dau-tu-tin-nhan",
   "organizer": "Sở Văn hóa, Thể thao và Du lịch tỉnh Đắk Lắk - Hội Chạy bộ tỉnh Đắk Lắk - Công ty TNHH Đầu tư Tín Nhân.",
@@ -16,10 +16,29 @@
     "hoi-chay-bo-tinh-dak-lak"
   ],
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "3km",
+      "meters": 3000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Đường Võ Nguyên Giáp, Phường Tân Lập, tỉnh Đắk Lắk",
-    "city": null
+    "city": "Đắk Lắk"
   },
   "geo": {
     "lat": 12.6655255,
@@ -117,7 +136,74 @@
       }
     }
   },
-  "prices": [],
+  "prices": [
+    {
+      "distance": "3km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 180000,
+      "from": "2026-01-16",
+      "to": "2026-01-25",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "5km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 190000,
+      "from": "2026-01-16",
+      "to": "2026-01-25",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "10km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 200000,
+      "from": "2026-01-16",
+      "to": "2026-01-25",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "3km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 200000,
+      "from": "2026-01-26",
+      "to": "2026-02-16",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "5km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 210000,
+      "from": "2026-01-26",
+      "to": "2026-02-16",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "10km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 220000,
+      "from": "2026-01-26",
+      "to": "2026-02-16",
+      "inferred": [],
+      "site": "actiup"
+    }
+  ],
   "currency": "VND",
   "registrationStatus": "closed",
   "registrationOpens": null,
@@ -139,6 +225,18 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2026-03-22",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 19.4,
+    "temperatureMaxC": 27.4,
+    "humidityAvgPercent": 76,
+    "rainMm": 0,
+    "windMaxKmh": 19.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.6655255&longitude=108.0765958&start_date=2026-03-22&end_date=2026-03-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -160,6 +258,136 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Sở Văn hóa, Thể thao và Du lịch tỉnh Đắk Lắk - Hội Chạy bộ tỉnh Đắk Lắk - Công ty TNHH Đầu tư Tín Nhân.\" packed several bodies into one entity; primary organizer cong-ty-tnhh-dau-tu-tin-nhan, co-organizers so-van-hoa-the-thao-va-du-lich-tinh-dak-lak, hoi-chay-bo-tinh-dak-lak",
       "at": "2026-09-28T12:41:20.733Z"
+    },
+    "endDate": {
+      "value": "2026-03-22",
+      "reason": "seller page https://actiup.net/vi/event/giai-chay-viet-da-dak-lak-2026: \"Ngày 22/03/2026 Từ 03h00 đến 8h00: Thi đấu các nội dung\", race kit on 21/3",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "mainDate": {
+      "value": "2026-03-22",
+      "reason": "seller page https://actiup.net/vi/event/giai-chay-viet-da-dak-lak-2026: \"Ngày 22/03/2026 Từ 03h00 đến 8h00: Thi đấu các nội dung\", race kit on 21/3",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "3km",
+          "meters": 3000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller's race page https://actiup.net/vi/event/giai-chay-viet-da-dak-lak-2026 (price list) and its banner https://pix.actiup.net/2026/01/15/1768466088102661/1440-x-600.png",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "prices": {
+      "value": [
+        {
+          "distance": "3km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 180000,
+          "from": "2026-01-16",
+          "to": "2026-01-25",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "5km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 190000,
+          "from": "2026-01-16",
+          "to": "2026-01-25",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "10km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 200000,
+          "from": "2026-01-16",
+          "to": "2026-01-25",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "3km",
+          "tier": "Regular",
+          "kind": "regular",
+          "audience": null,
+          "price": 200000,
+          "from": "2026-01-26",
+          "to": "2026-02-16",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "5km",
+          "tier": "Regular",
+          "kind": "regular",
+          "audience": null,
+          "price": 210000,
+          "from": "2026-01-26",
+          "to": "2026-02-16",
+          "inferred": [],
+          "site": "actiup"
+        },
+        {
+          "distance": "10km",
+          "tier": "Regular",
+          "kind": "regular",
+          "audience": null,
+          "price": 220000,
+          "from": "2026-01-26",
+          "to": "2026-02-16",
+          "inferred": [],
+          "site": "actiup"
+        }
+      ],
+      "reason": "price list in the text of the seller's race page https://actiup.net/vi/event/giai-chay-viet-da-dak-lak-2026",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đường Võ Nguyên Giáp, Phường Tân Lập, tỉnh Đắk Lắk",
+        "city": "Đắk Lắk"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-03-22",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 19.4,
+        "temperatureMaxC": 27.4,
+        "humidityAvgPercent": 76,
+        "rainMm": 0,
+        "windMaxKmh": 19.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.6655255&longitude=108.0765958&start_date=2026-03-22&end_date=2026-03-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
     }
   },
   "sources": [
@@ -194,5 +422,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:50:16.534Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

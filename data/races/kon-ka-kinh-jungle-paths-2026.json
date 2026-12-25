@@ -7,19 +7,45 @@
   ],
   "date": "2026-03-22",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-fleur-de-lys-hospitality",
   "organizer": "Công ty TNHH Fleur de Lys Hospitality",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": 347
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "trail_run",
+      "elevationGain": 705
+    },
+    {
+      "label": "35km",
+      "meters": 35000,
+      "type": "trail_run",
+      "elevationGain": 1758
+    },
+    {
+      "label": "55km",
+      "meters": 55000,
+      "type": "trail_run",
+      "elevationGain": 2617
+    }
+  ],
   "location": {
-    "venue": "Vườn Quốc Gia Kon Ka Kinh, Gia Lai, Việt Nam",
-    "city": null
+    "venue": "Vườn Quốc gia Kon Ka Kinh",
+    "city": "Gia Lai"
   },
   "geo": {
     "lat": 14.3259547,
     "lng": 108.378611,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "52",
@@ -34,13 +60,13 @@
     "fromPlaces": {
       "hcmc": {
         "km": 691.1,
-        "minutes": 641,
+        "minutes": 644,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1101.8,
-        "minutes": 958,
+        "km": 1103.7,
+        "minutes": 965,
         "method": "road",
         "near": false
       },
@@ -51,38 +77,38 @@
         "near": false
       },
       "nha-trang": {
-        "km": 363.6,
-        "minutes": 413,
+        "km": 363.5,
+        "minutes": 417,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 491,
-        "minutes": 531,
+        "km": 477,
+        "minutes": 536,
         "method": "road",
         "near": false
       },
       "can-tho": {
         "km": 850.3,
-        "minutes": 769,
+        "minutes": 774,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1136,
-        "minutes": 985,
+        "km": 1130.9,
+        "minutes": 995,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 429.6,
-        "minutes": 431,
+        "km": 430.1,
+        "minutes": 433,
         "method": "road",
         "near": false
       },
       "vung-tau": {
         "km": 740.1,
-        "minutes": 705,
+        "minutes": 710,
         "method": "road",
         "near": false
       },
@@ -99,14 +125,14 @@
         "near": false
       },
       "sa-pa": {
-        "km": 1410.4,
-        "minutes": 1194,
+        "km": 1446.9,
+        "minutes": 1200,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1185.7,
-        "minutes": 1018,
+        "km": 1187.5,
+        "minutes": 1027,
         "method": "road",
         "near": false
       }
@@ -115,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -138,6 +169,19 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "weather": {
+    "date": "2026-03-22",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 12.3,
+    "temperatureMaxC": 21.6,
+    "humidityAvgPercent": 71,
+    "rainMm": 0,
+    "windMaxKmh": 9.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=14.3259547&longitude=108.378611&start_date=2026-03-22&end_date=2026-03-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -146,6 +190,60 @@
       ],
       "reason": "inferred from race name/price-tier text (jungle path); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "trail_run",
+          "elevationGain": 347
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "trail_run",
+          "elevationGain": 705
+        },
+        {
+          "label": "35km",
+          "meters": 35000,
+          "type": "trail_run",
+          "elevationGain": 1758
+        },
+        {
+          "label": "55km",
+          "meters": 55000,
+          "type": "trail_run",
+          "elevationGain": 2617
+        }
+      ],
+      "reason": "climb from the organizer's route maps on the ActiUp page (https://pix.actiup.net/2025/12/18/…/ROUTEMAP-KKK-10KM, 21KM, 35KM, 55KM.jpg)",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Vườn Quốc gia Kon Ka Kinh",
+        "city": "Gia Lai"
+      },
+      "reason": "climb from the organizer's route maps on the ActiUp page (https://pix.actiup.net/2025/12/18/…/ROUTEMAP-KKK-10KM, 21KM, 35KM, 55KM.jpg)",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-03-22",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 12.3,
+        "temperatureMaxC": 21.6,
+        "humidityAvgPercent": 71,
+        "rainMm": 0,
+        "windMaxKmh": 9.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=14.3259547&longitude=108.378611&start_date=2026-03-22&end_date=2026-03-22&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
     }
   },
   "sources": [
@@ -188,5 +286,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

@@ -7,104 +7,139 @@
   ],
   "date": "2026-04-04",
   "endDate": "2026-04-05",
-  "mainDate": null,
+  "mainDate": "2026-04-05",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-thuong-mai-dich-vu-dao-tao-ki-nang-lif-up-academy",
   "organizer": "CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ ĐÀO TẠO KĨ NĂNG LIF UP ACADEMY",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "3km",
+      "meters": 3000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Quảng trường biển Sầm Sơn - Thanh Hóa",
-    "city": null
+    "venue": "Quảng trường biển Sầm Sơn",
+    "city": "Thanh Hóa"
   },
   "geo": {
-    "lat": 19.9781573,
-    "lng": 105.4816107,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 19.7439948,
+    "lng": 105.9067049,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "38",
-      "ward": null
+      "ward": "16531"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "38",
+      "district": "382",
+      "ward": "14830"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1031.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1337.5,
+        "minutes": 1010,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 123,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 170.5,
+        "minutes": 144,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 523.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 616.3,
+        "minutes": 498,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 947.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1118.9,
+        "minutes": 888,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 948,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1232.3,
+        "minutes": 1008,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1106.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1448.9,
+        "minutes": 1132,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 158.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 197.7,
+        "minutes": 174,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 449.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 514.1,
+        "minutes": 413,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1084.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1428.5,
+        "minutes": 1093,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 796.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 926.4,
+        "minutes": 725,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 857.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1124.9,
+        "minutes": 922,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 312.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 515.1,
+        "minutes": 383,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 198.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 254.4,
+        "minutes": 206,
+        "method": "road",
         "near": false
       }
     }
@@ -112,6 +147,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -120,6 +160,164 @@
   ],
   "links": [],
   "participants": null,
+  "prizes": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 2,
+      "amount": 7500000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 2,
+      "amount": 7500000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 2,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 2,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+    }
+  ],
+  "weather": {
+    "date": "2026-04-05",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.4,
+    "temperatureMaxC": 28.4,
+    "humidityAvgPercent": 90,
+    "rainMm": 0,
+    "windMaxKmh": 10.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=19.7439948&longitude=105.9067049&start_date=2026-04-05&end_date=2026-04-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -128,6 +326,221 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "3km",
+          "meters": 3000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses and venue from the ActiUp race page (https://actiup.net/vi/event/via-life-run-marathon-sam-son-bien-xanh-2026); open prizes (age groups left out) from the organizer's table https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp on https://irace.vn/su-kien/via-life-run-marathon-sam-son-bien-xanh-2026/; race day from https://irace.vn/su-kien/via-life-run-marathon-sam-son-bien-xanh-2026/: 'Thời gian : 05/04/2026'",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "prizes": {
+      "value": [
+        {
+          "distance": "42km",
+          "division": "men",
+          "place": 1,
+          "amount": 10000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "42km",
+          "division": "men",
+          "place": 2,
+          "amount": 7500000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "42km",
+          "division": "men",
+          "place": 3,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "42km",
+          "division": "women",
+          "place": 1,
+          "amount": 10000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "42km",
+          "division": "women",
+          "place": 2,
+          "amount": 7500000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "42km",
+          "division": "women",
+          "place": 3,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "21km",
+          "division": "men",
+          "place": 1,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "21km",
+          "division": "men",
+          "place": 2,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "21km",
+          "division": "men",
+          "place": 3,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "21km",
+          "division": "women",
+          "place": 1,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "21km",
+          "division": "women",
+          "place": 2,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "21km",
+          "division": "women",
+          "place": 3,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 1,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 2,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 3,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 1,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 2,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 3,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp"
+        }
+      ],
+      "reason": "courses and venue from the ActiUp race page (https://actiup.net/vi/event/via-life-run-marathon-sam-son-bien-xanh-2026); open prizes (age groups left out) from the organizer's table https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp on https://irace.vn/su-kien/via-life-run-marathon-sam-son-bien-xanh-2026/; race day from https://irace.vn/su-kien/via-life-run-marathon-sam-son-bien-xanh-2026/: 'Thời gian : 05/04/2026'",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "mainDate": {
+      "value": "2026-04-05",
+      "reason": "courses and venue from the ActiUp race page (https://actiup.net/vi/event/via-life-run-marathon-sam-son-bien-xanh-2026); open prizes (age groups left out) from the organizer's table https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp on https://irace.vn/su-kien/via-life-run-marathon-sam-son-bien-xanh-2026/; race day from https://irace.vn/su-kien/via-life-run-marathon-sam-son-bien-xanh-2026/: 'Thời gian : 05/04/2026'",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường biển Sầm Sơn",
+        "city": "Thanh Hóa"
+      },
+      "reason": "courses and venue from the ActiUp race page (https://actiup.net/vi/event/via-life-run-marathon-sam-son-bien-xanh-2026); open prizes (age groups left out) from the organizer's table https://irace.vn/wp-content/uploads/2026/01/giai-thuong.webp on https://irace.vn/su-kien/via-life-run-marathon-sam-son-bien-xanh-2026/; race day from https://irace.vn/su-kien/via-life-run-marathon-sam-son-bien-xanh-2026/: 'Thời gian : 05/04/2026'",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-04-05",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.4,
+        "temperatureMaxC": 28.4,
+        "humidityAvgPercent": 90,
+        "rainMm": 0,
+        "windMaxKmh": 10.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=19.7439948&longitude=105.9067049&start_date=2026-04-05&end_date=2026-04-05&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
     }
   },
   "sources": [
@@ -158,5 +571,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:36:37.343Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

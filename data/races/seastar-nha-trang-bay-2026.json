@@ -7,7 +7,7 @@
   ],
   "date": "2026-06-26",
   "endDate": "2026-06-28",
-  "mainDate": null,
+  "mainDate": "2026-06-28",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-dv-dl-tm-trung-thang",
   "organizer": "CÔNG TY TNHH DV DL - TM TRUNG THẮNG",
@@ -199,16 +199,16 @@
     }
   ],
   "weather": {
-    "date": "2026-06-26",
+    "date": "2026-06-28",
     "fromHour": 5,
     "toHour": 10,
-    "temperatureMinC": 27.8,
-    "temperatureMaxC": 33.4,
-    "humidityAvgPercent": 70,
+    "temperatureMinC": 27.6,
+    "temperatureMaxC": 34.1,
+    "humidityAvgPercent": 65,
     "rainMm": 0,
-    "windMaxKmh": 7.5,
+    "windMaxKmh": 6.5,
     "service": "Open-Meteo",
-    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2339656&longitude=109.1978692&start_date=2026-06-26&end_date=2026-06-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2339656&longitude=109.1978692&start_date=2026-06-28&end_date=2026-06-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -296,19 +296,24 @@
     },
     "weather": {
       "value": {
-        "date": "2026-06-26",
+        "date": "2026-06-28",
         "fromHour": 5,
         "toHour": 10,
-        "temperatureMinC": 27.8,
-        "temperatureMaxC": 33.4,
-        "humidityAvgPercent": 70,
+        "temperatureMinC": 27.6,
+        "temperatureMaxC": 34.1,
+        "humidityAvgPercent": 65,
         "rainMm": 0,
-        "windMaxKmh": 7.5,
+        "windMaxKmh": 6.5,
         "service": "Open-Meteo",
-        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2339656&longitude=109.1978692&start_date=2026-06-26&end_date=2026-06-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2339656&longitude=109.1978692&start_date=2026-06-28&end_date=2026-06-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
       },
       "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
-      "at": "2026-12-25T08:40:53.597Z"
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "mainDate": {
+      "value": "2026-06-28",
+      "reason": "schedule picture https://pix.actiup.net/2026/05/11/1778488768633306/cot-seastar26.jpg: 500m, 1000m, 2000m on 27/6, 5000m and 10.000m on 28/6; the weather stored was for 26/6",
+      "at": "2026-12-25T08:51:26.717Z"
     }
   },
   "sources": [
@@ -364,5 +369,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:40:53.597Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

@@ -7,19 +7,45 @@
   ],
   "date": "2026-05-23",
   "endDate": "2026-05-24",
+  "mainDate": "2026-05-24",
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "30km",
+      "meters": 30000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Công viên Sáng Tạo, Phường An Khánh, TP. Hồ Chí Minh",
-    "city": null
+    "venue": "Công viên Sáng Tạo, phường An Khánh",
+    "city": "Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.7850885,
     "lng": 106.7293654,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "ward",
     "current": {
       "province": "79",
@@ -33,80 +59,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 6.3,
+        "km": 6,
         "minutes": 9,
         "method": "road",
         "near": true
       },
       "ha-noi": {
         "km": 1495.1,
-        "minutes": 1133,
+        "minutes": 1137,
         "method": "road",
         "near": false
       },
       "da-nang": {
         "km": 861.8,
-        "minutes": 650,
+        "minutes": 654,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 408.9,
-        "minutes": 292,
+        "km": 405.6,
+        "minutes": 308,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 292.5,
-        "minutes": 221,
+        "km": 293.5,
+        "minutes": 223,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 174.4,
-        "minutes": 140,
+        "km": 174.1,
+        "minutes": 141,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1529.2,
-        "minutes": 1160,
+        "km": 1522.3,
+        "minutes": 1166,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 944.5,
-        "minutes": 725,
+        "km": 945.1,
+        "minutes": 730,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 91.9,
-        "minutes": 84,
+        "km": 93,
+        "minutes": 87,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 614.8,
-        "minutes": 455,
+        "km": 593.8,
+        "minutes": 476,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 357.8,
-        "minutes": 262,
+        "km": 357.9,
+        "minutes": 265,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1803.6,
-        "minutes": 1369,
+        "km": 1833.2,
+        "minutes": 1372,
         "method": "road",
         "near": false
       },
       "ha-long": {
         "km": 1578.9,
-        "minutes": 1193,
+        "minutes": 1199,
         "method": "road",
         "near": false
       }
@@ -115,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -133,6 +164,19 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "weather": {
+    "date": "2026-05-24",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 27.5,
+    "temperatureMaxC": 32.1,
+    "humidityAvgPercent": 80,
+    "rainMm": 0.3,
+    "windMaxKmh": 5.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7850885&longitude=106.7293654&start_date=2026-05-24&end_date=2026-05-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -141,6 +185,65 @@
       ],
       "reason": "inferred from race name/price-tier text (run); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "30km",
+          "meters": 30000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses and venue from the ActiUp race page (https://actiup.net/vi/event/rang-ham-mat-smile-run-2026); race day from the organizer's agenda image https://pix.actiup.net/2026/05/08/1778226234321278/Ticket---Agenda-RHM26.jpg: 'RACE DAY 24.5.2026'",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "mainDate": {
+      "value": "2026-05-24",
+      "reason": "courses and venue from the ActiUp race page (https://actiup.net/vi/event/rang-ham-mat-smile-run-2026); race day from the organizer's agenda image https://pix.actiup.net/2026/05/08/1778226234321278/Ticket---Agenda-RHM26.jpg: 'RACE DAY 24.5.2026'",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên Sáng Tạo, phường An Khánh",
+        "city": "Hồ Chí Minh"
+      },
+      "reason": "courses and venue from the ActiUp race page (https://actiup.net/vi/event/rang-ham-mat-smile-run-2026); race day from the organizer's agenda image https://pix.actiup.net/2026/05/08/1778226234321278/Ticket---Agenda-RHM26.jpg: 'RACE DAY 24.5.2026'",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-05-24",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 27.5,
+        "temperatureMaxC": 32.1,
+        "humidityAvgPercent": 80,
+        "rainMm": 0.3,
+        "windMaxKmh": 5.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7850885&longitude=106.7293654&start_date=2026-05-24&end_date=2026-05-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
     }
   },
   "sources": [
@@ -180,5 +283,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

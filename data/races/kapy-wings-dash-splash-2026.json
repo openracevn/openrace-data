@@ -12,15 +12,46 @@
   "organizerId": "the-lakes-race",
   "organizer": "THE LAKES RACE",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "400m",
+      "meters": 400,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "850m",
+      "meters": 850,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "1.7km",
+      "meters": 1700,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "other",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Lakeview Villas - Quận 9 - HCM",
-    "city": null
+    "venue": "Lakeview Villas, Quận 9",
+    "city": "Hồ Chí Minh"
   },
   "geo": {
     "lat": 10.8441678,
     "lng": 106.7791381,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "79",
@@ -41,73 +72,73 @@
       },
       "ha-noi": {
         "km": 1488.3,
-        "minutes": 1132,
+        "minutes": 1134,
         "method": "road",
         "near": false
       },
       "da-nang": {
         "km": 855,
-        "minutes": 648,
+        "minutes": 651,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 408.2,
-        "minutes": 296,
+        "km": 403.8,
+        "minutes": 309,
         "method": "road",
         "near": false
       },
       "da-lat": {
         "km": 281.4,
-        "minutes": 216,
+        "minutes": 218,
         "method": "road",
         "near": false
       },
       "can-tho": {
         "km": 184,
-        "minutes": 148,
+        "minutes": 149,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1522.5,
-        "minutes": 1157,
+        "km": 1515.5,
+        "minutes": 1164,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 937.7,
-        "minutes": 722,
+        "km": 938.3,
+        "minutes": 727,
         "method": "road",
         "near": false
       },
       "vung-tau": {
         "km": 91.2,
-        "minutes": 89,
+        "minutes": 88,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 614.1,
-        "minutes": 458,
+        "km": 592.1,
+        "minutes": 477,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
         "km": 351.1,
-        "minutes": 260,
+        "minutes": 263,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1796,
-        "minutes": 1365,
+        "km": 1826.4,
+        "minutes": 1369,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1572.2,
-        "minutes": 1190,
+        "km": 1572.1,
+        "minutes": 1196,
         "method": "road",
         "near": false
       }
@@ -116,6 +147,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,8 +160,81 @@
   ],
   "links": [],
   "participants": null,
+  "weather": {
+    "date": "2026-03-21",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.5,
+    "temperatureMaxC": 30.2,
+    "humidityAvgPercent": 79,
+    "rainMm": 0,
+    "windMaxKmh": 10.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8441678&longitude=106.7791381&start_date=2026-03-21&end_date=2026-03-21&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "400m",
+          "meters": 400,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "850m",
+          "meters": 850,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "1.7km",
+          "meters": 1700,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "other",
+          "elevationGain": null
+        }
+      ],
+      "reason": "running distances from the organizer's schedule image https://pix.actiup.net/2026/01/23/1769141923370227/schedule-dash-and-plash.png (swim distances left out); venue from the ActiUp page https://actiup.net/vi/event/kapy-wings-dash-splash-2026",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Lakeview Villas, Quận 9",
+        "city": "Hồ Chí Minh"
+      },
+      "reason": "running distances from the organizer's schedule image https://pix.actiup.net/2026/01/23/1769141923370227/schedule-dash-and-plash.png (swim distances left out); venue from the ActiUp page https://actiup.net/vi/event/kapy-wings-dash-splash-2026",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-03-21",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.5,
+        "temperatureMaxC": 30.2,
+        "humidityAvgPercent": 79,
+        "rainMm": 0,
+        "windMaxKmh": 10.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8441678&longitude=106.7791381&start_date=2026-03-21&end_date=2026-03-21&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -153,5 +262,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:36:37.343Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

@@ -7,106 +7,126 @@
   ],
   "date": "2025-12-20",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "great-race-vietnam",
   "organizer": "Great Race Vietnam",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "20km",
+      "meters": 20000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Địa đạo Củ Chi, TP. Hồ Chí Minh",
-    "city": null
+    "venue": "Đền tưởng niệm Bến Dược, Củ Chi",
+    "city": "TP. Hồ Chí Minh"
   },
   "geo": {
-    "lat": 11.0630436,
-    "lng": 106.5291244,
-    "source": "nominatim",
+    "lat": 11.1428114,
+    "lng": 106.4618489,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "79",
-      "ward": "27511"
+      "ward": "27508"
     },
     "legacy": {
       "province": "79",
       "district": "783",
-      "ward": "27514"
+      "ward": "27499"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 43.5,
-        "minutes": 46,
+        "km": 57.6,
+        "minutes": 58,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1465.1,
-        "minutes": 1126,
+        "km": 1453.2,
+        "minutes": 1118,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 831.2,
-        "minutes": 642,
+        "km": 819.2,
+        "minutes": 633,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 453.3,
-        "minutes": 339,
+        "km": 469.9,
+        "minutes": 364,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 313,
-        "minutes": 252,
+        "km": 325.8,
+        "minutes": 264,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 200.4,
-        "minutes": 165,
+        "km": 196,
+        "minutes": 174,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1499.3,
-        "minutes": 1153,
+        "km": 1480.3,
+        "minutes": 1147,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 913.9,
-        "minutes": 717,
+        "km": 902.5,
+        "minutes": 709,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 136.3,
-        "minutes": 131,
+        "km": 157.3,
+        "minutes": 143,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 589.6,
-        "minutes": 499,
+        "km": 577.7,
+        "minutes": 494,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 327.2,
-        "minutes": 254,
+        "km": 315.2,
+        "minutes": 245,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1773.7,
-        "minutes": 1362,
+        "km": 1791.3,
+        "minutes": 1353,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1549,
-        "minutes": 1186,
+        "km": 1537,
+        "minutes": 1180,
         "method": "road",
         "near": false
       }
@@ -115,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +153,19 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "weather": {
+    "date": "2025-12-20",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 22.4,
+    "temperatureMaxC": 31.8,
+    "humidityAvgPercent": 70,
+    "rainMm": 0,
+    "windMaxKmh": 12,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.1428114&longitude=106.4618489&start_date=2025-12-20&end_date=2025-12-20&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +174,54 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "trail_run",
+          "elevationGain": null
+        },
+        {
+          "label": "20km",
+          "meters": 20000,
+          "type": "trail_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller's agenda image https://pix.actiup.net/2025/11/27/1764217980880782/ltsk-Cu-Chi.jpg",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đền tưởng niệm Bến Dược, Củ Chi",
+        "city": "TP. Hồ Chí Minh"
+      },
+      "reason": "seller's agenda image https://pix.actiup.net/2025/11/27/1764217980880782/ltsk-Cu-Chi.jpg",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-12-20",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 22.4,
+        "temperatureMaxC": 31.8,
+        "humidityAvgPercent": 70,
+        "rainMm": 0,
+        "windMaxKmh": 12,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.1428114&longitude=106.4618489&start_date=2025-12-20&end_date=2025-12-20&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
     }
   },
   "sources": [
@@ -170,5 +256,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }

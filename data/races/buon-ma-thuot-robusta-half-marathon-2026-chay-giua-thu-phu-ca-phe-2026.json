@@ -7,6 +7,7 @@
   ],
   "date": "2026-06-21",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-dau-tu-tin-nhan",
   "organizer": "Sở Văn hóa, Thể thao và Du lịch tỉnh Đắk Lắk đơn vị tổ chức | Công ty TNHH Một thành viên Xuất nhập khẩu 2-9 Đắk Lắk đơn vị đồng tổ chức | Công ty TNHH Đầu Tư Tín Nhân đơn vị vận hành giải chạy",
@@ -15,15 +16,34 @@
     "cong-ty-tnhh-mtv-xuat-nhap-khau-2-9-dak-lak"
   ],
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Quảng trường 10/3 - phường Buôn Ma Thuột - tỉnh Đắk Lắk",
-    "city": null
+    "venue": "Quảng trường 10/3, phường Buôn Ma Thuột",
+    "city": "Đắk Lắk"
   },
   "geo": {
     "lat": 12.6859636,
     "lng": 108.0511424,
-    "source": "nominatim",
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "66",
@@ -38,13 +58,13 @@
     "fromPlaces": {
       "hcmc": {
         "km": 359.2,
-        "minutes": 263,
+        "minutes": 266,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1268.4,
-        "minutes": 1032,
+        "km": 1270.3,
+        "minutes": 1038,
         "method": "road",
         "near": false
       },
@@ -55,8 +75,8 @@
         "near": false
       },
       "nha-trang": {
-        "km": 185.7,
-        "minutes": 171,
+        "km": 188.8,
+        "minutes": 178,
         "method": "road",
         "near": false
       },
@@ -68,31 +88,31 @@
       },
       "can-tho": {
         "km": 518.4,
-        "minutes": 391,
+        "minutes": 396,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1302.6,
-        "minutes": 1059,
+        "km": 1297.5,
+        "minutes": 1068,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 596.1,
-        "minutes": 504,
+        "km": 596.7,
+        "minutes": 506,
         "method": "road",
         "near": false
       },
       "vung-tau": {
         "km": 410.3,
-        "minutes": 327,
+        "minutes": 332,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
         "km": 260,
-        "minutes": 244,
+        "minutes": 248,
         "method": "road",
         "near": false
       },
@@ -103,14 +123,14 @@
         "near": true
       },
       "sa-pa": {
-        "km": 1577,
-        "minutes": 1268,
+        "km": 1613.5,
+        "minutes": 1273,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1352.3,
-        "minutes": 1091,
+        "km": 1354.1,
+        "minutes": 1100,
         "method": "road",
         "near": false
       }
@@ -119,6 +139,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -132,7 +157,80 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202606/soi-noi-giai-chay-buon-ma-thuot-robusta-half-marathon-vtv8-2026-9e22c6f",
+    "quote": "gần 5.000 vận động viên đã chính thức bước vào tranh tài",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Trịnh Minh Tâm",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202606/soi-noi-giai-chay-buon-ma-thuot-robusta-half-marathon-vtv8-2026-9e22c6f",
+      "quote": "ở nội dung nam, các vận động viên Dương Thuận, Phạm Ngọc Phan, Trịnh Minh Tâm lần lượt về Nhất ở các cự ly 5km, 10km và 21km."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lê Thị Hà",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202606/soi-noi-giai-chay-buon-ma-thuot-robusta-half-marathon-vtv8-2026-9e22c6f",
+      "quote": "Kết thúc giải, ở nội dung 5km, 10km và 21km nữ, giải Nhất lần lượt thuộc về các vận động viên Niê Nguyệt, Nguyễn Thị Ngọc Lan, Lê Thị Hà."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Phạm Ngọc Phan",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202606/soi-noi-giai-chay-buon-ma-thuot-robusta-half-marathon-vtv8-2026-9e22c6f",
+      "quote": "ở nội dung nam, các vận động viên Dương Thuận, Phạm Ngọc Phan, Trịnh Minh Tâm lần lượt về Nhất ở các cự ly 5km, 10km và 21km."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Thị Ngọc Lan",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202606/soi-noi-giai-chay-buon-ma-thuot-robusta-half-marathon-vtv8-2026-9e22c6f",
+      "quote": "Kết thúc giải, ở nội dung 5km, 10km và 21km nữ, giải Nhất lần lượt thuộc về các vận động viên Niê Nguyệt, Nguyễn Thị Ngọc Lan, Lê Thị Hà."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Dương Thuận",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202606/soi-noi-giai-chay-buon-ma-thuot-robusta-half-marathon-vtv8-2026-9e22c6f",
+      "quote": "ở nội dung nam, các vận động viên Dương Thuận, Phạm Ngọc Phan, Trịnh Minh Tâm lần lượt về Nhất ở các cự ly 5km, 10km và 21km."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Niê Nguyệt",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202606/soi-noi-giai-chay-buon-ma-thuot-robusta-half-marathon-vtv8-2026-9e22c6f",
+      "quote": "Kết thúc giải, ở nội dung 5km, 10km và 21km nữ, giải Nhất lần lượt thuộc về các vận động viên Niê Nguyệt, Nguyễn Thị Ngọc Lan, Lê Thị Hà."
+    }
+  ],
+  "weather": {
+    "date": "2026-06-21",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 22.4,
+    "temperatureMaxC": 28.5,
+    "humidityAvgPercent": 84,
+    "rainMm": 0.4,
+    "windMaxKmh": 7.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.6859636&longitude=108.0511424&start_date=2026-06-21&end_date=2026-06-21&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -154,6 +252,54 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Sở Văn hóa, Thể thao và Du lịch tỉnh Đắk Lắk đơn vị tổ chức | Công ty TNHH Một thành viên Xuất nhập khẩu 2-9 Đắk Lắk đơn vị đồng tổ chức | Công ty TNHH Đầu Tư Tín Nhân đơn vị vận hành giải chạy\" packed several bodies into one entity; primary organizer cong-ty-tnhh-dau-tu-tin-nhan, co-organizers so-van-hoa-the-thao-va-du-lich-tinh-dak-lak, cong-ty-tnhh-mtv-xuat-nhap-khau-2-9-dak-lak",
       "at": "2026-09-28T12:41:20.685Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "courses from the ActiUp race page (https://actiup.net/vi/event/buon-ma-thuot-robusta-half-marathon-2026-chay-giua-thu-phu-ca-phe: 'ba cự ly 5km, 10km và 21km'); start venue from https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202606/soi-noi-giai-chay-buon-ma-thuot-robusta-half-marathon-vtv8-2026-9e22c6f/: 'tại Quảng trường 10/3 (phường Buôn Ma Thuột)'",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Quảng trường 10/3, phường Buôn Ma Thuột",
+        "city": "Đắk Lắk"
+      },
+      "reason": "courses from the ActiUp race page (https://actiup.net/vi/event/buon-ma-thuot-robusta-half-marathon-2026-chay-giua-thu-phu-ca-phe: 'ba cự ly 5km, 10km và 21km'); start venue from https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202606/soi-noi-giai-chay-buon-ma-thuot-robusta-half-marathon-vtv8-2026-9e22c6f/: 'tại Quảng trường 10/3 (phường Buôn Ma Thuột)'",
+      "at": "2026-12-25T08:51:26.717Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-06-21",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 22.4,
+        "temperatureMaxC": 28.5,
+        "humidityAvgPercent": 84,
+        "rainMm": 0.4,
+        "windMaxKmh": 7.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.6859636&longitude=108.0511424&start_date=2026-06-21&end_date=2026-06-21&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:51:26.717Z"
     }
   },
   "sources": [
@@ -184,9 +330,65 @@
           "name": "Sở Văn hóa, Thể thao và Du lịch tỉnh Đắk Lắk đơn vị tổ chức | Công ty TNHH Một thành viên Xuất nhập khẩu 2-9 Đắk Lắk đơn vị đồng tổ chức | Công ty TNHH Đầu Tư Tín Nhân đơn vị vận hành giải chạy"
         }
       }
+    },
+    {
+      "site": "baodaklak-vn",
+      "role": "reference",
+      "url": "https://baodaklak.vn/van-hoa-xa-hoi/the-thao/202606/soi-noi-giai-chay-buon-ma-thuot-robusta-half-marathon-vtv8-2026-9e22c6f",
+      "lastCheckedAt": "2026-12-25T08:51:26.717Z",
+      "lastChangedAt": "2026-12-25T08:51:26.717Z",
+      "extracted": {
+        "facts": {
+          "name": "Buôn Ma Thuột Robusta Half Marathon VTV8 2026",
+          "date": "2026-06-21",
+          "participants": {
+            "count": 5000,
+            "quote": "gần 5.000 vận động viên đã chính thức bước vào tranh tài"
+          },
+          "winners": [
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Niê Nguyệt",
+              "quote": "Kết thúc giải, ở nội dung 5km, 10km và 21km nữ, giải Nhất lần lượt thuộc về các vận động viên Niê Nguyệt, Nguyễn Thị Ngọc Lan, Lê Thị Hà."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Thị Ngọc Lan",
+              "quote": "Kết thúc giải, ở nội dung 5km, 10km và 21km nữ, giải Nhất lần lượt thuộc về các vận động viên Niê Nguyệt, Nguyễn Thị Ngọc Lan, Lê Thị Hà."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lê Thị Hà",
+              "quote": "Kết thúc giải, ở nội dung 5km, 10km và 21km nữ, giải Nhất lần lượt thuộc về các vận động viên Niê Nguyệt, Nguyễn Thị Ngọc Lan, Lê Thị Hà."
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Dương Thuận",
+              "quote": "ở nội dung nam, các vận động viên Dương Thuận, Phạm Ngọc Phan, Trịnh Minh Tâm lần lượt về Nhất ở các cự ly 5km, 10km và 21km."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Phạm Ngọc Phan",
+              "quote": "ở nội dung nam, các vận động viên Dương Thuận, Phạm Ngọc Phan, Trịnh Minh Tâm lần lượt về Nhất ở các cự ly 5km, 10km và 21km."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Trịnh Minh Tâm",
+              "quote": "ở nội dung nam, các vận động viên Dương Thuận, Phạm Ngọc Phan, Trịnh Minh Tâm lần lượt về Nhất ở các cự ly 5km, 10km và 21km."
+            }
+          ],
+          "note": "post-race report, Báo Đắk Lắk 21/6"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.685Z"
+  "updatedAt": "2026-12-25T08:51:26.717Z"
 }
