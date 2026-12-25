@@ -313,14 +313,36 @@ Still open:
 
 | Series | On record | Missing | No edition number | No participants | No courses | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| `techcombank-ho-chi-minh-city-international-marathon` | 9 | 0 | 0 | 1 | 0 | to do |
-| `thap-sang-song-han` | 2 | 0 | 0 | 1 | 0 | to do |
-| `vnexpress-marathon-nghe-an` | 1 | 0 | 0 | 1 | 0 | to do |
-| `vnexpress-marathon-vung-tau` | 1 | 0 | 0 | 1 | 0 | to do |
-| `vpbank-dat-sen-hong-music-marathon` | 5 | 0 | 0 | 1 | 0 | to do |
-| `hanh-trinh-tiep-suc` | 3 | 0 | 0 | 0 | 0 | to do |
-| `ly-son-cross-island` | 4 | 0 | 0 | 0 | 0 | to do |
-| `viettel-marathon` | 3 | 0 | 0 | 0 | 0 | to do |
+| `techcombank-ho-chi-minh-city-international-marathon` | 9 | 0 | 0 | 1 | 0 | done |
+| `thap-sang-song-han` | 2 | 0 | 0 | 1 | 0 | done |
+| `vnexpress-marathon-nghe-an` | 1 | 0 | 0 | 1 | 0 | done |
+| `vnexpress-marathon-vung-tau` | 1 | 0 | 0 | 1 | 0 | done |
+| `vpbank-dat-sen-hong-music-marathon` | 5 | 0 | 0 | 1 | 0 | done |
+| `hanh-trinh-tiep-suc` | 3 | 0 | 0 | 0 | 0 | done |
+| `ly-son-cross-island` | 4 | 0 | 0 | 0 | 0 | done |
+| `viettel-marathon` | 3 | 0 | 0 | 0 | 0 | done |
+
+### Batch 8 review (2026-12-25)
+
+Data commit `bdff0f1`. Past races of the 8 series, before and after (no edition was missing):
+
+| | Before | After |
+| --- | --- | --- |
+| Past races on record | 27 | 27 |
+| Participants | 24 | 26 |
+| Winners | 2 | 21 |
+| Starters per distance | 0 | 2 |
+| Prizes | 0 | 3 |
+| Weather | 0 | 25 |
+
+Checks: every winner entry found on its saved page; 20 random values read against their pages, none wrong. Several news sources had been given the record's stored start day instead of the race day their page states: corrected before saving, and the brief now forbids it.
+
+Still open:
+- Techcombank Hồ Chí Minh City 2021: the only open page names two women as the marathon winner, left out. marathonhcmc.com refuses Claude but is the series website and an older source on the 2025 and 2026 races.
+- Đất Sen Hồng 2022: 3,200 stored, Báo Đồng Tháp says 3,600; Tuổi Trẻ puts the 42km start in Sa Đéc, the stored venue is Cao Lãnh. 2024 women's 5km winner "Lê Khoa" has one source. 2023 women's 5km name is garbled on the page, left out.
+- Thắp Sáng Sông Hàn 2026: pages only say "thousands".
+- Lý Sơn 2026, women's 5km: two spellings (flagged). 1km winners left out, it is the children's distance.
+- Viettel Marathon: the 2025 Hội An leg was announced; no page says it was held. The two 2024 legs abroad (Luang Prabang, Angkor Wat) have no point and no weather.
 
 ## Batch 9
 

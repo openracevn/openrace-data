@@ -193,4 +193,8 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 
 23 of 23 past races that were held have a count. Not found:
 
+## 2026-12-25: plan 034 batch 8
 
+26 of 27 past races that were held have a count. Not found:
+
+- thap-sang-song-han-2026
