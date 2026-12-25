@@ -32,3 +32,12 @@ Learned in batches 2 and 3:
 - A prize read from a table: put the row's own text in the quote ("Giải nhất 5.000.000"), and save the picture when the table is one.
 - A source's `date` is the day its own page states. Never copy the record's stored dates onto a source to avoid a date flag. When a page gives only the race day of a several-day event, stage that day and add a `set-many` with `mainDate`.
 - When a site answers 429, stop requesting it at once.
+
+## Single races (batches 9 and later)
+
+- Fill the race itself. No new editions, no new series: other years go in the reply with their links. An ekiden's winning team is not a winner entry.
+- **Never stage `geo`.** A new venue is staged as `location` (venue and city) only; list it in the reply with its ward. The main session sets the points: a point entered by hand is served as an exact venue even when it is only the province's centre.
+- **A seller's picture is not a second source.** Schedule, price and prize images on a ticket page (`pix.actiup.net` and the like) belong to that seller: stage what they state with `set-many`, the image URL in `reason` (and in `sourceUrl` where the field has one), not as a `source` or `add`, which would make the race look confirmed twice. `startTime` can't be set this way: give it in the reply.
+- `set-many` on `courses` replaces the whole list: keep every existing course's `type`, and give new ones a type too.
+- A race held on other days than the record says: give both dates, the link and the sentence in the reply. Stage nothing for it.
+- A page seen to be closed by robots.txt after it was fetched: delete the copy and say so. Fetch robots.txt and read it before the page, never in the same command.
