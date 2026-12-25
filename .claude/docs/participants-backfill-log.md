@@ -188,3 +188,9 @@ Stored 9 of 10 (2020 to 2026 plus the Half): every count is a registered or atte
 - tien-phong-marathon-2007
 - tien-phong-marathon-2011
 - tien-phong-marathon-2014
+
+## 2026-12-25: plan 034 batch 7
+
+23 of 23 past races that were held have a count. Not found:
+
+

@@ -273,16 +273,41 @@ Still open:
 
 | Series | On record | Missing | No edition number | No participants | No courses | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| `vnexpress-marathon-can-tho` | 1 | 0 | 0 | 1 | 1 | to do |
-| `vnexpress-marathon-galaxy-run-2` | 1 | 0 | 1 | 1 | 0 | to do |
-| `vnexpress-marathon-hue` | 1 | 0 | 1 | 1 | 0 | to do |
-| `vnexpress-marathon-long-chau` | 1 | 0 | 1 | 1 | 0 | to do |
-| `deep-c-run-royale` | 2 | 0 | 0 | 1 | 0 | to do |
-| `fv-run` | 1 | 0 | 0 | 1 | 0 | to do |
-| `gia-lai-city-trail-giac-mo-dai-ngan` | 4 | 0 | 0 | 1 | 0 | to do |
-| `ironkids-viet-nam-in-ha-long-bay` | 1 | 0 | 1 | 0 | 0 | to do |
-| `pocari-sweat-run-viet-nam` | 6 | 0 | 1 | 0 | 0 | to do |
-| `sunrise-sprint-viet-nam-in-ha-long-bay` | 1 | 0 | 1 | 0 | 0 | to do |
+| `vnexpress-marathon-can-tho` | 1 | 0 | 0 | 1 | 1 | done |
+| `vnexpress-marathon-galaxy-run-2` | 1 | 0 | 1 | 1 | 0 | done |
+| `vnexpress-marathon-hue` | 1 | 0 | 1 | 1 | 0 | done |
+| `vnexpress-marathon-long-chau` | 1 | 0 | 1 | 1 | 0 | done |
+| `deep-c-run-royale` | 2 | 0 | 0 | 1 | 0 | done |
+| `fv-run` | 1 | 0 | 0 | 1 | 0 | done |
+| `gia-lai-city-trail-giac-mo-dai-ngan` | 4 | 0 | 0 | 1 | 0 | done |
+| `ironkids-viet-nam-in-ha-long-bay` | 1 | 0 | 1 | 0 | 0 | done |
+| `pocari-sweat-run-viet-nam` | 6 | 0 | 1 | 0 | 0 | done |
+| `sunrise-sprint-viet-nam-in-ha-long-bay` | 1 | 0 | 1 | 0 | 0 | done |
+
+### Batch 7 review (2026-12-25)
+
+Data commit `28ee0a6`. Past races of the 10 series, before and after:
+
+| | Before | After |
+| --- | --- | --- |
+| Past races on record | 17 | 23 |
+| Edition number | 13 | 20 |
+| Participants | 10 | 23 |
+| Winners | 0 | 17 |
+| Finishers or starters per distance | 0 | 2 |
+| Cut-offs | 0 | 4 |
+| Prizes | 0 | 1 |
+| Weather | 0 | 23 |
+
+Checks: every winner entry found on its saved page; 20 random values read against their pages, none wrong.
+
+Still open:
+- VnExpress Huế: 2020 and 2022-2025 added; no page says what happened in 2021. The 5 and 10km winners of 2022 are on thuathienhue.gov.vn, which did not answer. 2023 5km women's winner left out (under 18).
+- VnExpress Cần Thơ 2025, women's 42km: two times (flagged). Results page that needs a browser: tikpik.vn/events/vnexpress-marathon-can-tho-2026/results/
+- VnExpress Nghệ An: Báo Nghệ An names Quảng trường Hồ Chí Minh as the start; the stored venue is Nhà Văn hóa Lao động.
+- Gia Lai City Trail 2026: two under-18 winners left out. 2025 5km winners are called young, with no age: left out.
+- Pocari Sweat Run: 2021 was not held. 2020 has no stated number. 2024 3km men's winner left out (open from age 6, age unknown). webthethao.vn, which refuses Claude on article pages, is still cited for the 2019 and 2020 counts, from before this plan.
+- Ironkids and Sunrise Sprint Hạ Long: only the 2027 races exist, nothing to fill.
 
 ## Batch 8
 
