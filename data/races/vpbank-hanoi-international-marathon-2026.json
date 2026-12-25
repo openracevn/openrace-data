@@ -194,6 +194,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -207,7 +212,88 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 11000,
+    "sourceUrl": "https://vietnamnews.vn/sports/1802317/le-sets-marathon-record-khoi-defends-title-at-vpim.html",
+    "quote": "The seventh VPIM featured more than 11,000 competitors from 38 countries and regions",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Huỳnh Anh Khôi",
+      "time": "2:31:49",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1802317/le-sets-marathon-record-khoi-defends-title-at-vpim.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "2:47:52",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1802317/le-sets-marathon-record-khoi-defends-title-at-vpim.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Bùi Thị Thu Hà",
+      "time": "1:25:31",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1802317/le-sets-marathon-record-khoi-defends-title-at-vpim.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Trịnh Quốc Lương",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1802317/le-sets-marathon-record-khoi-defends-title-at-vpim.html",
+      "quote": "The winners of the 10km classes were Trịnh Quốc Lương, a former SEA Games medalist, and Ly Ngọc Hà"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Ly Ngọc Hà",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1802317/le-sets-marathon-record-khoi-defends-title-at-vpim.html",
+      "quote": "The winners of the 10km classes were Trịnh Quốc Lương, a former SEA Games medalist, and Ly Ngọc Hà"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Tấn Láo Lở",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1802317/le-sets-marathon-record-khoi-defends-title-at-vpim.html",
+      "quote": "In the 5km, Tấn Láo Lở was the male champion"
+    }
+  ],
+  "courseRecords": [
+    {
+      "distance": "42km",
+      "division": "women",
+      "time": "2:47:52",
+      "holder": "Phạm Thị Hồng Lệ",
+      "year": 2026,
+      "sourceUrl": "https://vietnamnews.vn/sports/1802317/le-sets-marathon-record-khoi-defends-title-at-vpim.html",
+      "quote": "Phạm Thị Hồng Lệ crosses the finish line of the VPIM 2026 on October 18. She sets a new record of the tournament's women's 42km category."
+    }
+  ],
+  "weather": {
+    "date": "2026-10-18",
+    "fromHour": 1,
+    "toHour": 6,
+    "temperatureMinC": 24.8,
+    "temperatureMaxC": 25.8,
+    "humidityAvgPercent": 93,
+    "rainMm": 0,
+    "windMaxKmh": 7.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0288313&longitude=105.8525357&start_date=2026-10-18&end_date=2026-10-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "edition": {
@@ -227,6 +313,22 @@
       "value": "vpbank",
       "reason": "organizer cleanup (plan 013): \"Đơn vị tổ chức: Ngân hàng TMCP Việt Nam Thịnh Vượng (VPBank)\" is a duplicate or role-text variant of vpbank",
       "at": "2026-09-28T12:41:20.864Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-10-18",
+        "fromHour": 1,
+        "toHour": 6,
+        "temperatureMinC": 24.8,
+        "temperatureMaxC": 25.8,
+        "humidityAvgPercent": 93,
+        "rainMm": 0,
+        "windMaxKmh": 7.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0288313&longitude=105.8525357&start_date=2026-10-18&end_date=2026-10-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 1:00-6:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -352,9 +454,90 @@
           "note": "Official vpbankmarathon.com Vietnamese homepage: 'Giải chạy năm nay là mùa giải thứ 7 do VPBank tổ chức' (this year's race is the 7th season VPBank has organized), diễn ra 18/10/2026 — matches the already-tracked date and corroborates the edition-6 claim found for 2025"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1802317/le-sets-marathon-record-khoi-defends-title-at-vpim.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank Hanoi International Marathon 2026",
+          "date": "2026-10-18",
+          "participants": {
+            "count": 11000,
+            "quote": "The seventh VPIM featured more than 11,000 competitors from 38 countries and regions"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi",
+              "time": "2:31:49"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "2:47:52"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Bùi Thị Thu Hà",
+              "time": "1:25:31"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Trịnh Quốc Lương",
+              "quote": "The winners of the 10km classes were Trịnh Quốc Lương, a former SEA Games medalist, and Ly Ngọc Hà"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Ly Ngọc Hà",
+              "quote": "The winners of the 10km classes were Trịnh Quốc Lương, a former SEA Games medalist, and Ly Ngọc Hà"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Tấn Láo Lở",
+              "quote": "In the 5km, Tấn Láo Lở was the male champion"
+            }
+          ],
+          "courseRecords": [
+            {
+              "distance": "42km",
+              "division": "women",
+              "time": "2:47:52",
+              "holder": "Phạm Thị Hồng Lệ",
+              "year": 2026,
+              "quote": "Phạm Thị Hồng Lệ crosses the finish line of the VPIM 2026 on October 18. She sets a new record of the tournament's women's 42km category."
+            }
+          ],
+          "note": "post-race report (Viet Nam News); VTC News disagrees on some times and one name, staged on its own add"
+        }
+      }
+    },
+    {
+      "site": "vov-vn",
+      "role": "reference",
+      "url": "https://vov.vn/the-thao/the-gioi-the-thao/hon-11000-runner-tham-gia-vpim-2026-hong-le-pha-ky-luc-ca-nhan-post1342400.vov",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank Hanoi International Marathon 2026",
+          "date": "2026-10-18",
+          "startTime": "01:30",
+          "note": "post-race report (VOV): start time"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T13:58:50.138Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

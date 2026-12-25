@@ -11,8 +11,39 @@
   "seriesId": "vietnam-trail-marathon",
   "organizerId": "topas-travel",
   "organizer": "Topas Travel",
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "trail_run",
+      "elevationGain": 940
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "trail_run",
+      "elevationGain": 1820
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "trail_run",
+      "elevationGain": 2970
+    }
+  ],
   "location": {
     "venue": "Mộc Châu",
     "city": "Sơn La"
@@ -125,7 +156,104 @@
     "quote": "Vietnam Trail Marathon attracts 4,300 runners",
     "confidence": "medium"
   },
-  "flags": [],
+  "winners": [
+    {
+      "distance": "70km",
+      "division": "men",
+      "name": "Valentin Orange",
+      "time": "7:57:57",
+      "nationality": "France",
+      "sourceUrl": "https://e.vnexpress.net/news/sports/frenchman-crowned-overall-winner-of-vietnam-trail-marathon-4267807.html",
+      "quote": "Valentin Orange outpaced his two contenders to finish first in the men's 70-kilometer race at Vietnam Trail Marathon in seven hours 57 minutes and 57 seconds."
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "name": "Ha Thi Hau",
+      "time": "9:01:45",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://e.vnexpress.net/news/sports/frenchman-crowned-overall-winner-of-vietnam-trail-marathon-4267807.html",
+      "quote": "In the women’s 70-kilometer race, Ha Thi Hau from Vietnam came out tops to cross the finish line in nine hours one minute and 45 seconds."
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Ha Van Nhat",
+      "time": "4:03:29",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://e.vnexpress.net/news/sports/frenchman-crowned-overall-winner-of-vietnam-trail-marathon-4267807.html",
+      "quote": "Vietnamese Ha Van Nhat finished first in four hours three minutes and 29 seconds"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Nathalie Cochet",
+      "time": "5:54:25",
+      "nationality": "France",
+      "sourceUrl": "https://e.vnexpress.net/news/sports/frenchman-crowned-overall-winner-of-vietnam-trail-marathon-4267807.html",
+      "quote": "Nathalie Cochet of France won the distance for women in five hours 54 minutes and 25 seconds."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Robert Knobloch",
+      "time": "2:13:34",
+      "nationality": "Czech Republic",
+      "sourceUrl": "https://e.vnexpress.net/news/sports/frenchman-crowned-overall-winner-of-vietnam-trail-marathon-4267807.html",
+      "quote": "Robert Knobloch from Czech Republic won the men's 21-kilometer category in two hours 13 minutes and 34 seconds"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "McCullagh",
+      "time": "2:26:40",
+      "nationality": "Ireland",
+      "sourceUrl": "https://e.vnexpress.net/news/sports/frenchman-crowned-overall-winner-of-vietnam-trail-marathon-4267807.html",
+      "quote": "a Miss McCullagh from Ireland triumphed in the same race for women in two hours 26 minutes and 40 seconds."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Tran Viet Thanh",
+      "time": "1:21:54",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://e.vnexpress.net/news/sports/frenchman-crowned-overall-winner-of-vietnam-trail-marathon-4267807.html",
+      "quote": "Tran Viet Thanh won the men's 10-kilometer race in one hour 21 minutes and 54 seconds"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Mai Thu Huong",
+      "time": "1:21:03",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://e.vnexpress.net/news/sports/frenchman-crowned-overall-winner-of-vietnam-trail-marathon-4267807.html",
+      "quote": "Mai Thu Huong finished first in the women's category in one hour 21 minutes and three seconds."
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "70km",
+      "starters": null,
+      "finishers": 114,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2021"
+    },
+    {
+      "distance": "42km",
+      "starters": null,
+      "finishers": 496,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2021"
+    },
+    {
+      "distance": "21km",
+      "starters": null,
+      "finishers": 1141,
+      "sourceUrl": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2021"
+    }
+  ],
+  "flags": [
+    "winners-conflict: 70km men: e-vnexpress-net Valentin Orange 7:57:57; vietnamtrailseries-com Valentin Orange; utmb-world Valentin Orange 7:50:57",
+    "sources disagree on race day: english-vov-vn 2021-04-23, my-raceresult-com 2021-04-24, e-vnexpress-net 2021-04-24, vietnamtrailseries-com 2021-04-24, utmb-world 2021-04-24, utmb-world 2021-04-24, utmb-world 2021-04-24"
+  ],
   "overrides": {
     "organizerId": {
       "value": "topas-travel",
@@ -175,9 +303,294 @@
           "note": "VOV (24/04/2021): 'More than 4,300 runners of various nationalities joined in the Vietnam Trail Marathon (VTM) on April 23 as it got underway in Moc Chau'. ITRA lists 24 April 2021 (search result only, page not fetchable); the fetched page's day is used."
         }
       }
+    },
+    {
+      "site": "my-raceresult-com",
+      "role": "reference",
+      "url": "https://my.raceresult.com/154435/results/config",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2021",
+          "date": "2021-04-24",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km",
+            "70km"
+          ],
+          "note": "timing company's event config (contest list); robots.txt does not disallow /results/config"
+        }
+      }
+    },
+    {
+      "site": "e-vnexpress-net",
+      "role": "reference",
+      "url": "https://e.vnexpress.net/news/sports/frenchman-crowned-overall-winner-of-vietnam-trail-marathon-4267807.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2021",
+          "date": "2021-04-24",
+          "types": [
+            "trail_run"
+          ],
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Valentin Orange",
+              "time": "7:57:57",
+              "nationality": "France",
+              "quote": "Valentin Orange outpaced his two contenders to finish first in the men's 70-kilometer race at Vietnam Trail Marathon in seven hours 57 minutes and 57 seconds."
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Ha Thi Hau",
+              "time": "9:01:45",
+              "nationality": "Vietnam",
+              "quote": "In the women’s 70-kilometer race, Ha Thi Hau from Vietnam came out tops to cross the finish line in nine hours one minute and 45 seconds."
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Ha Van Nhat",
+              "time": "4:03:29",
+              "nationality": "Vietnam",
+              "quote": "Vietnamese Ha Van Nhat finished first in four hours three minutes and 29 seconds"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nathalie Cochet",
+              "time": "5:54:25",
+              "nationality": "France",
+              "quote": "Nathalie Cochet of France won the distance for women in five hours 54 minutes and 25 seconds."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Robert Knobloch",
+              "time": "2:13:34",
+              "nationality": "Czech Republic",
+              "quote": "Robert Knobloch from Czech Republic won the men's 21-kilometer category in two hours 13 minutes and 34 seconds"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "McCullagh",
+              "time": "2:26:40",
+              "nationality": "Ireland",
+              "quote": "a Miss McCullagh from Ireland triumphed in the same race for women in two hours 26 minutes and 40 seconds."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Tran Viet Thanh",
+              "time": "1:21:54",
+              "nationality": "Vietnam",
+              "quote": "Tran Viet Thanh won the men's 10-kilometer race in one hour 21 minutes and 54 seconds"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Mai Thu Huong",
+              "time": "1:21:03",
+              "nationality": "Vietnam",
+              "quote": "Mai Thu Huong finished first in the women's category in one hour 21 minutes and three seconds."
+            }
+          ],
+          "note": "VnExpress results report, 24 April 2021"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://vietnamtrailseries.com/almost-4000-runner-race-third-edition-of-vietnam-trail-marathon-2021",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2021",
+          "date": "2021-04-24",
+          "types": [
+            "trail_run"
+          ],
+          "edition": 3,
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Valentin Orange",
+              "nationality": "France",
+              "quote": "the winner was Valentin Orange of France"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Hà Thị Hậu",
+              "nationality": "Vietnam",
+              "quote": "first time ultra runner Hà Thị Hậu of Vietnam took the victory"
+            }
+          ],
+          "note": "organizer recap states third edition"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2021",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2021",
+          "date": "2021-04-24",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "42km"
+          ],
+          "courses": [
+            {
+              "distance": "42km",
+              "elevationGain": 1820
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "42km",
+              "finishers": 496
+            }
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Ha Van Nhat",
+              "time": "4:03:29",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nathalie Cochet",
+              "time": "5:54:25",
+              "nationality": "France"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2021",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2021",
+          "date": "2021-04-24",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "70km"
+          ],
+          "courses": [
+            {
+              "distance": "70km",
+              "elevationGain": 2970
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "70km",
+              "finishers": 114
+            }
+          ],
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Valentin Orange",
+              "time": "7:50:57",
+              "nationality": "France"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Ha Thi Hau",
+              "time": "9:01:45",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2021",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2021",
+          "date": "2021-04-24",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "21km"
+          ],
+          "courses": [
+            {
+              "distance": "21km",
+              "elevationGain": 940
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "21km",
+              "finishers": 1141
+            }
+          ],
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Robert Knobloch",
+              "time": "2:13:34",
+              "nationality": "Czech Republic"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "McCullagh",
+              "time": "2:26:40",
+              "nationality": "Ireland"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "conflicting",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-12-22T16:55:27.661Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

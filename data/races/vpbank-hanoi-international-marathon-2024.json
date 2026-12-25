@@ -141,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -149,12 +154,112 @@
     "quote": "Some 11,000 join VPBank Hanoi International Marathon 2024",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Japhet Rono",
+      "time": "2:35:23",
+      "nationality": "Kenya",
+      "sourceUrl": "https://vietnamnews.vn/sports/1664845/kenyan-rono-muiriuki-win-music-and-light-vpim-2024.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Jane Wanjiru Muiriuki",
+      "time": "3:00:36",
+      "nationality": "Kenya",
+      "sourceUrl": "https://vietnamnews.vn/sports/1664845/kenyan-rono-muiriuki-win-music-and-light-vpim-2024.html",
+      "quote": "Jane Wanjiru Muiriuki left all female rivals behind to take gold medal in a time of 3:00.36."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Benson Oloisunga",
+      "time": "1:11:17",
+      "nationality": "Kenya",
+      "sourceUrl": "https://vietnamnews.vn/sports/1664845/kenyan-rono-muiriuki-win-music-and-light-vpim-2024.html",
+      "quote": "Benson Oloisunga, another Kenyan representative, won the men's class in 1:11.17."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Bùi Thị Thu Hà",
+      "time": "1:21:24",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1664845/kenyan-rono-muiriuki-win-music-and-light-vpim-2024.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lương Đức Phước",
+      "time": "0:33:37",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1664845/kenyan-rono-muiriuki-win-music-and-light-vpim-2024.html",
+      "quote": "Lương Đức Phước won the men's 10km in 33.37min"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Đoàn Thu Hằng",
+      "time": "0:38:27",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1664845/kenyan-rono-muiriuki-win-music-and-light-vpim-2024.html",
+      "quote": "Đoàn Thu Hằng triumphed the women's 10km in 38.27."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Sầm Văn Đời",
+      "time": "0:17:31",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1664845/kenyan-rono-muiriuki-win-music-and-light-vpim-2024.html",
+      "quote": "Sầm Văn Đời topped the men's 5km, in a time of just 17.31"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Bùi Thị Ngân",
+      "time": "0:18:17",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1664845/kenyan-rono-muiriuki-win-music-and-light-vpim-2024.html",
+      "quote": "Bùi Thị Ngân took the women's crown in 18.17."
+    }
+  ],
+  "weather": {
+    "date": "2024-10-13",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 22.8,
+    "temperatureMaxC": 28.7,
+    "humidityAvgPercent": 86,
+    "rainMm": 0.1,
+    "windMaxKmh": 7.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0320773&longitude=105.8515916&start_date=2024-10-13&end_date=2024-10-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
       "value": "vpbank",
       "reason": "organizerId for this year: baophapluat (doanhnhan.baophapluat.vn vpim-2024...78209): 'Giải chạy VPIM 2024 do VPBank phối hợp cùng LynkID và VnExpress Marathon tổ chức'",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-10-13",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 22.8,
+        "temperatureMaxC": 28.7,
+        "humidityAvgPercent": 86,
+        "rainMm": 0.1,
+        "windMaxKmh": 7.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0320773&longitude=105.8515916&start_date=2024-10-13&end_date=2024-10-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -188,9 +293,82 @@
           }
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1664845/kenyan-rono-muiriuki-win-music-and-light-vpim-2024.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank Hanoi International Marathon 2024",
+          "date": "2024-10-13",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Japhet Rono",
+              "time": "2:35:23",
+              "nationality": "Kenya"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Jane Wanjiru Muiriuki",
+              "time": "3:00:36",
+              "nationality": "Kenya",
+              "quote": "Jane Wanjiru Muiriuki left all female rivals behind to take gold medal in a time of 3:00.36."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Benson Oloisunga",
+              "time": "1:11:17",
+              "nationality": "Kenya",
+              "quote": "Benson Oloisunga, another Kenyan representative, won the men's class in 1:11.17."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Bùi Thị Thu Hà",
+              "time": "1:21:24"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lương Đức Phước",
+              "time": "0:33:37",
+              "quote": "Lương Đức Phước won the men's 10km in 33.37min"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "time": "0:38:27",
+              "quote": "Đoàn Thu Hằng triumphed the women's 10km in 38.27."
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Sầm Văn Đời",
+              "time": "0:17:31",
+              "quote": "Sầm Văn Đời topped the men's 5km, in a time of just 17.31"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Bùi Thị Ngân",
+              "time": "0:18:17",
+              "quote": "Bùi Thị Ngân took the women's crown in 18.17."
+            }
+          ],
+          "note": "post-race report (Viet Nam News): winners and times"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-27T02:22:59.760Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

@@ -141,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -148,6 +153,68 @@
     "sourceUrl": "https://danangfantasticity.com/en/tin-tuc/da-nang-chao-don-9017-van-dong-vien-tham-du-manulife-danang-international-marathon-2019",
     "quote": "so với năm 2018 có 7,351 VĐV",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Suzaki Yuuya",
+      "time": "2:32:16",
+      "nationality": "Japan",
+      "sourceUrl": "https://vietnamnews.vn/sports/463628/japanese-and-vietnamese-marathoners-win-da-nang-race.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Pham Thi Hong Le",
+      "time": "3:04:04",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamnews.vn/sports/463628/japanese-and-vietnamese-marathoners-win-da-nang-race.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hiroki Nakajima",
+      "time": "1:24:44",
+      "nationality": "Japan",
+      "sourceUrl": "https://vietnamnews.vn/sports/463628/japanese-and-vietnamese-marathoners-win-da-nang-race.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lo Thi Thanh",
+      "time": "1:13:05",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamnews.vn/sports/463628/japanese-and-vietnamese-marathoners-win-da-nang-race.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Le Duc Tuan",
+      "time": null,
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamnews.vn/sports/463628/japanese-and-vietnamese-marathoners-win-da-nang-race.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyen Thi Huong",
+      "time": null,
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamnews.vn/sports/463628/japanese-and-vietnamese-marathoners-win-da-nang-race.html"
+    }
+  ],
+  "weather": {
+    "date": "2018-08-12",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 28.5,
+    "temperatureMaxC": 31.9,
+    "humidityAvgPercent": 64,
+    "rainMm": 0,
+    "windMaxKmh": 5.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2018-08-12&end_date=2018-08-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -165,6 +232,22 @@
       "value": "pulse-active",
       "reason": "organizerId for this year: danangfantasticity 2018: 'do Pulse Active phối hợp cùng thành phố Đà Nẵng tổ chức'",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2018-08-12",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 28.5,
+        "temperatureMaxC": 31.9,
+        "humidityAvgPercent": 64,
+        "rainMm": 0,
+        "windMaxKmh": 5.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2018-08-12&end_date=2018-08-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -198,9 +281,69 @@
           "note": "Danang Fantasticity: 6th edition (lần thứ VI) on 12/8/2018, 5/10/21/42km"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/463628/japanese-and-vietnamese-marathoners-win-da-nang-race.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Manulife Danang International Marathon 2018",
+          "date": "2018-08-12",
+          "types": [
+            "road_run"
+          ],
+          "edition": 6,
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Suzaki Yuuya",
+              "time": "2:32:16",
+              "nationality": "Japan"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Pham Thi Hong Le",
+              "time": "3:04:04",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hiroki Nakajima",
+              "time": "1:24:44",
+              "nationality": "Japan"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lo Thi Thanh",
+              "time": "1:13:05",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Le Duc Tuan",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyen Thi Huong",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "Vietnam News recap: 6th edition, 7,200 runners (organizer comparison in 2019 says 7,351), winners"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

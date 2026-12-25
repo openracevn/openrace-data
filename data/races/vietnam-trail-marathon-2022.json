@@ -12,7 +12,38 @@
   "organizerId": "topas-travel",
   "organizer": "Topas Travel",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "trail_run",
+      "elevationGain": 850
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "trail_run",
+      "elevationGain": 1900
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "trail_run",
+      "elevationGain": 3000
+    }
+  ],
   "location": {
     "venue": "Mộc Châu",
     "city": "Sơn La"
@@ -112,9 +143,86 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": null,
+  "winners": [
+    {
+      "distance": "70km",
+      "division": "men",
+      "name": "Nguyễn Tiến Hùng",
+      "time": "7:55:28",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/winners-crowned-at-vietnam-trail-marathon-in-harvest-season",
+      "quote": "His total time of the race was 7:55:28."
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "name": "Nguyễn Thị Nhớ Hoài",
+      "time": "11:22:00",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/winners-crowned-at-vietnam-trail-marathon-in-harvest-season",
+      "quote": "The female winner of the 70k was Nguyễn Thị Nhớ Hoài racing for Newborns Vietnam with a total time of 11:22:00."
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Quang Tran",
+      "time": "4:28:38",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2022"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Christine Mitchell",
+      "time": "5:40:13",
+      "nationality": "United Kingdom",
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2022"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Le Trung Duc",
+      "time": "2:07:50",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2022"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Leo Thi Tinh",
+      "time": "2:30:23",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2022"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "70km",
+      "starters": null,
+      "finishers": 88,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2022"
+    },
+    {
+      "distance": "42km",
+      "starters": null,
+      "finishers": 190,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2022"
+    },
+    {
+      "distance": "21km",
+      "starters": null,
+      "finishers": 489,
+      "sourceUrl": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2022"
+    }
+  ],
   "flags": [],
   "overrides": {
     "organizerId": {
@@ -145,9 +253,255 @@
           "note": "Dan Tri International 21/05/2022: runners 'will run up to 70km ... today'; COVID moved the date from blossom season"
         }
       }
+    },
+    {
+      "site": "my-raceresult-com",
+      "role": "reference",
+      "url": "https://my.raceresult.com/176171/results/config",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2022",
+          "date": "2022-05-21",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km",
+            "70km"
+          ],
+          "note": "timing company's event config (contest list)"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20220307id_/https://vietnamtrailseries.com/trail-marathon",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2022",
+          "date": "2022-05-21",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "21km",
+            "42km",
+            "70km"
+          ],
+          "courses": [
+            {
+              "distance": "21km",
+              "elevationGain": 850
+            },
+            {
+              "distance": "42km",
+              "elevationGain": 1900
+            },
+            {
+              "distance": "70km",
+              "elevationGain": 3000
+            }
+          ],
+          "note": "organizer's race page (Wayback) for the 21-05-2022 edition"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://vietnamtrailseries.com/winners-crowned-at-vietnam-trail-marathon-in-harvest-season",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2022",
+          "date": "2022-05-21",
+          "types": [
+            "trail_run"
+          ],
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Nguyễn Tiến Hùng",
+              "time": "7:55:28",
+              "nationality": "Vietnam",
+              "quote": "His total time of the race was 7:55:28."
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Nguyễn Thị Nhớ Hoài",
+              "time": "11:22:00",
+              "nationality": "Vietnam",
+              "quote": "The female winner of the 70k was Nguyễn Thị Nhớ Hoài racing for Newborns Vietnam with a total time of 11:22:00."
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Quang Trần",
+              "nationality": "Vietnam",
+              "quote": "The 42k male champion was Quang Trần from Vietnam"
+            }
+          ],
+          "note": "organizer results recap"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2022",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2022",
+          "date": "2022-05-21",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "42km"
+          ],
+          "courses": [
+            {
+              "distance": "42km",
+              "elevationGain": 1820
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "42km",
+              "finishers": 190
+            }
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Quang Tran",
+              "time": "4:28:38",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Christine Mitchell",
+              "time": "5:40:13",
+              "nationality": "United Kingdom"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2022",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2022",
+          "date": "2022-05-21",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "70km"
+          ],
+          "courses": [
+            {
+              "distance": "70km",
+              "elevationGain": 2970
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "70km",
+              "finishers": 88
+            }
+          ],
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Nguyen Tien Hung",
+              "time": "7:55:28",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Nguyen Thi Nho Hoai",
+              "time": "11:22:00",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2022",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2022",
+          "date": "2022-05-21",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "21km"
+          ],
+          "courses": [
+            {
+              "distance": "21km",
+              "elevationGain": 940
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "21km",
+              "finishers": 489
+            }
+          ],
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Le Trung Duc",
+              "time": "2:07:50",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Leo Thi Tinh",
+              "time": "2:30:23",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

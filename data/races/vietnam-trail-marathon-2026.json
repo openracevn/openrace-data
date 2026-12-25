@@ -12,7 +12,38 @@
   "organizerId": "topas-travel",
   "organizer": "Topas Travel",
   "edition": 8,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": 160
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": 320
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "trail_run",
+      "elevationGain": 1200
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "trail_run",
+      "elevationGain": 2150
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "trail_run",
+      "elevationGain": 2950
+    }
+  ],
   "location": {
     "venue": "Mộc Châu",
     "city": "Sơn La"
@@ -112,20 +143,172 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
     "count": 4000,
-    "sourceUrl": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026/",
+    "sourceUrl": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026",
     "quote": "Over 4000 raced the Trails of Moc Chau at VTM 2026",
     "confidence": "medium"
   },
-  "flags": [],
+  "winners": [
+    {
+      "distance": "70km",
+      "division": "men",
+      "name": "Ricky Sung",
+      "time": "6:40:52",
+      "nationality": "Taiwan",
+      "sourceUrl": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026",
+      "quote": "The winner of the men’s 70km race was Ricky Sung, from Taiwan, in a time of 06:40:52."
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "name": "Dening Lo",
+      "time": "7:26:47",
+      "nationality": "Singapore",
+      "sourceUrl": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026",
+      "quote": "Dening clocked a time of 7:26:47"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Sung A Su",
+      "time": "3:59:22",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2026"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Claire Jacquin",
+      "time": "4:12:20",
+      "nationality": "France",
+      "sourceUrl": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026",
+      "quote": "France’s Claire Jacquin took an emphatic victory, taking the course record by a huge margin, with a time of 4:12:20."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Michal Lesniak",
+      "time": "2:01:02",
+      "nationality": "Poland",
+      "sourceUrl": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026",
+      "quote": "Poland’s Michal Lesniak took a commanding win in the 21km"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Tran Duyen",
+      "time": "2:24:40",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026",
+      "quote": "Tran Duyen, defending 21km champion from 2025 returned in style, taking the win with a dominating title defense in 2:24:40."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "John McDonagh",
+      "time": "0:49:08",
+      "nationality": "Ireland",
+      "sourceUrl": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026",
+      "quote": "The male champion of VTM 10k was John McDonagh, of Ireland."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Hoang Thi Cham",
+      "time": "0:56:06",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026",
+      "quote": "with a win for Hoang Thi Cham in 00:56:06"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "70km",
+      "starters": null,
+      "finishers": 535,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2026"
+    },
+    {
+      "distance": "42km",
+      "starters": null,
+      "finishers": 752,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2026"
+    },
+    {
+      "distance": "21km",
+      "starters": null,
+      "finishers": 1258,
+      "sourceUrl": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2026"
+    }
+  ],
+  "courseRecords": [
+    {
+      "distance": "70km",
+      "division": "women",
+      "time": "7:26:47",
+      "holder": "Dening Lo",
+      "year": 2026,
+      "sourceUrl": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026",
+      "quote": "Dening clocked a time of 7:26:47, beating the previous best time on the current length course"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "time": "4:12:20",
+      "holder": "Claire Jacquin",
+      "year": 2026,
+      "sourceUrl": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026",
+      "quote": "France’s Claire Jacquin took an emphatic victory, taking the course record by a huge margin, with a time of 4:12:20."
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "70km",
+      "minutes": 1110,
+      "sourceUrl": "https://web.archive.org/web/20260117id_/https://vietnamtrailseries.com/trail-marathon/70km-ultra-trail"
+    },
+    {
+      "distance": "42km",
+      "minutes": 840,
+      "sourceUrl": "https://web.archive.org/web/20251112id_/https://vietnamtrailseries.com/trail-marathon/42km-trail-run"
+    },
+    {
+      "distance": "21km",
+      "minutes": 600,
+      "sourceUrl": "https://web.archive.org/web/20251209id_/https://vietnamtrailseries.com/trail-marathon/21km-trail-run"
+    },
+    {
+      "distance": "10km",
+      "minutes": 360,
+      "sourceUrl": "https://web.archive.org/web/20251112id_/https://vietnamtrailseries.com/trail-marathon/10km-trail-run"
+    },
+    {
+      "distance": "5km",
+      "minutes": 240,
+      "sourceUrl": "https://web.archive.org/web/20250620id_/https://vietnamtrailseries.com/trail-marathon/5km-trail-run"
+    }
+  ],
+  "flags": [
+    "winners-conflict: 70km men: vietnamtrailseries-com Ricky Sung 6:40:52; asiatrailmaster-com Ricky Sung 6:40:51; utmb-world Ricky Sung 6:40:52"
+  ],
   "overrides": {
     "organizerId": {
       "value": "topas-travel",
       "reason": "organizerId for this year: vietnamtrailseries.com 'Records fall at Vietnam Trail Marathon 2026' (Topas Vietnam Trail Series race; 'maiden Topas race win'); series page 'VTM is part of Vietnam Trail Series, organised by Topas Travel'",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "seriesId": {
+      "value": "vietnam-trail-marathon",
+      "reason": "organizer results recap (already a source; earlier facts repeated)",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -133,7 +316,7 @@
       "site": "vietnamtrailseries-com",
       "role": "reference",
       "url": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026",
-      "lastCheckedAt": "2026-11-19T09:46:59.225Z",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
       "lastChangedAt": "2026-11-19T09:46:59.225Z",
       "extracted": {
         "facts": {
@@ -145,20 +328,455 @@
           "venue": "Mộc Châu",
           "city": "Sơn La",
           "organizer": "Topas Travel",
-          "seriesId": "vietnam-trail-marathon",
-          "prices": [],
           "edition": 8,
           "participants": {
             "count": 4000,
-            "sourceUrl": "https://vietnamtrailseries.com/records-fall-at-vietnam-trail-marathon-2026/",
             "quote": "Over 4000 raced the Trails of Moc Chau at VTM 2026"
           },
-          "note": "Organizer news: 'Over 4000 raced the Trails of Moc Chau at VTM 2026'; preview page (vietnamtrailseries.com/more-than-4000-to-race-vietnam-trail-marathon-moc-chau/): 'On January 31, 2026 ... returns for its eighth edition ... 5km right up to 70km'"
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Ricky Sung",
+              "time": "6:40:52",
+              "nationality": "Taiwan",
+              "quote": "The winner of the men’s 70km race was Ricky Sung, from Taiwan, in a time of 06:40:52."
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Dening Lo",
+              "time": "7:26:47",
+              "nationality": "Singapore",
+              "quote": "Dening clocked a time of 7:26:47"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Claire Jacquin",
+              "time": "4:12:20",
+              "nationality": "France",
+              "quote": "France’s Claire Jacquin took an emphatic victory, taking the course record by a huge margin, with a time of 4:12:20."
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Sung A Su",
+              "nationality": "Vietnam",
+              "quote": "Sapa’s Sung A Su won the men’s 42km race."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Michal Lesniak",
+              "time": "2:01:02",
+              "nationality": "Poland",
+              "quote": "Poland’s Michal Lesniak took a commanding win in the 21km"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Tran Duyen",
+              "time": "2:24:40",
+              "nationality": "Vietnam",
+              "quote": "Tran Duyen, defending 21km champion from 2025 returned in style, taking the win with a dominating title defense in 2:24:40."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "John McDonagh",
+              "time": "0:49:08",
+              "nationality": "Ireland",
+              "quote": "The male champion of VTM 10k was John McDonagh, of Ireland."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Hoang Thi Cham",
+              "time": "0:56:06",
+              "nationality": "Vietnam",
+              "quote": "with a win for Hoang Thi Cham in 00:56:06"
+            }
+          ],
+          "courseRecords": [
+            {
+              "distance": "70km",
+              "division": "women",
+              "time": "7:26:47",
+              "holder": "Dening Lo",
+              "year": 2026,
+              "quote": "Dening clocked a time of 7:26:47, beating the previous best time on the current length course"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "time": "4:12:20",
+              "holder": "Claire Jacquin",
+              "year": 2026,
+              "quote": "France’s Claire Jacquin took an emphatic victory, taking the course record by a huge margin, with a time of 4:12:20."
+            }
+          ],
+          "note": "organizer results recap (already a source; earlier facts repeated)"
+        }
+      }
+    },
+    {
+      "site": "my-raceresult-com",
+      "role": "reference",
+      "url": "https://my.raceresult.com/338071/results/config",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2026",
+          "date": "2026-01-31",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km",
+            "70km"
+          ],
+          "note": "timing company's event config (contest list)"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20260117id_/https://vietnamtrailseries.com/trail-marathon/70km-ultra-trail",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2026",
+          "date": "2026-01-31",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "70km"
+          ],
+          "courses": [
+            {
+              "distance": "70km",
+              "elevationGain": 2950
+            }
+          ],
+          "cutoffs": [
+            {
+              "distance": "70km",
+              "minutes": 1110
+            }
+          ],
+          "startTime": "05:00",
+          "note": "organizer's distance page (Wayback) for 31/01/2026"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20251112id_/https://vietnamtrailseries.com/trail-marathon/42km-trail-run",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2026",
+          "date": "2026-01-31",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "42km"
+          ],
+          "courses": [
+            {
+              "distance": "42km",
+              "elevationGain": 2150
+            }
+          ],
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 840
+            }
+          ],
+          "note": "organizer's distance page (Wayback) for 31/01/2026"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20251209id_/https://vietnamtrailseries.com/trail-marathon/21km-trail-run",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2026",
+          "date": "2026-01-31",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "21km"
+          ],
+          "courses": [
+            {
+              "distance": "21km",
+              "elevationGain": 1200
+            }
+          ],
+          "cutoffs": [
+            {
+              "distance": "21km",
+              "minutes": 600
+            }
+          ],
+          "note": "organizer's distance page (Wayback) for 31/01/2026"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20251112id_/https://vietnamtrailseries.com/trail-marathon/10km-trail-run",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2026",
+          "date": "2026-01-31",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "10km"
+          ],
+          "courses": [
+            {
+              "distance": "10km",
+              "elevationGain": 320
+            }
+          ],
+          "cutoffs": [
+            {
+              "distance": "10km",
+              "minutes": 360
+            }
+          ],
+          "note": "organizer's distance page (Wayback) for 31/01/2026"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20250620id_/https://vietnamtrailseries.com/trail-marathon/5km-trail-run",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2026",
+          "date": "2026-01-31",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "5km"
+          ],
+          "courses": [
+            {
+              "distance": "5km",
+              "elevationGain": 160
+            }
+          ],
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 240
+            }
+          ],
+          "note": "organizer's distance page (Wayback) for 31/01/2026"
+        }
+      }
+    },
+    {
+      "site": "asiatrailmaster-com",
+      "role": "reference",
+      "url": "http://asiatrailmaster.com/news/2026/2/1/vtm-70",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2026",
+          "date": "2026-01-31",
+          "types": [
+            "trail_run"
+          ],
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Ricky Sung",
+              "time": "6:40:51",
+              "nationality": "Taiwan"
+            }
+          ],
+          "note": "Asia Trail Master recap; winner's time differs by 1s from the organizer's, staged so it flags"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2026",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2026",
+          "date": "2026-01-31",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "42km"
+          ],
+          "courses": [
+            {
+              "distance": "42km",
+              "elevationGain": 2150
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "42km",
+              "finishers": 752
+            }
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Sung A Su",
+              "time": "3:59:22",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Claire Jacquin Porretaz",
+              "time": "4:12:20",
+              "nationality": "France"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2026",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2026",
+          "date": "2026-01-31",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "70km"
+          ],
+          "courses": [
+            {
+              "distance": "70km",
+              "elevationGain": 3100
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "70km",
+              "finishers": 535
+            }
+          ],
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Ricky Sung",
+              "time": "6:40:52",
+              "nationality": "Taiwan"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Dening Lo",
+              "time": "7:26:47",
+              "nationality": "Singapore"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2026",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2026",
+          "date": "2026-01-31",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "21km"
+          ],
+          "courses": [
+            {
+              "distance": "21km",
+              "elevationGain": 1200
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "21km",
+              "finishers": 1258
+            }
+          ],
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Michal Lesniak",
+              "time": "2:01:02",
+              "nationality": "Poland"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Tran Duyen",
+              "time": "2:24:40",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
         }
       }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

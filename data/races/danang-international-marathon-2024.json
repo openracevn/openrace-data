@@ -147,6 +147,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -154,6 +159,36 @@
     "sourceUrl": "https://en.vietnamplus.vn/danang-international-marathon-2024-draws-9000-runners-post283333.vnp",
     "quote": "drawing more than 9,000runners",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Kiptoo Edwin",
+      "time": "2:37:06",
+      "nationality": "Kenya",
+      "sourceUrl": "https://vietnamnews.vn/sports/1652642/kiptoo-edwin-binh-win-danang-international-marathon.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Pham Thi Binh",
+      "time": "3:10:32",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamnews.vn/sports/1652642/kiptoo-edwin-binh-win-danang-international-marathon.html"
+    }
+  ],
+  "weather": {
+    "date": "2024-03-24",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.4,
+    "temperatureMaxC": 28.9,
+    "humidityAvgPercent": 87,
+    "rainMm": 0,
+    "windMaxKmh": 12.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2024-03-24&end_date=2024-03-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -171,6 +206,22 @@
       "value": "pulse-active",
       "reason": "organizerId for this year: vietnamplus 2024: 'Pulse Active, the event organiser'",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-03-24",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.4,
+        "temperatureMaxC": 28.9,
+        "humidityAvgPercent": 87,
+        "rainMm": 0,
+        "windMaxKmh": 12.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2024-03-24&end_date=2024-03-24&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -205,9 +256,42 @@
           "note": "VietnamPlus: 42/21/10/5km on 24 March, 1.5km Ronny Dash on 23 March; 11th edition per Bao Da Nang https://baodanang.vn/giai-marathon-quoc-te-da-nang-lan-thu-11-dien-ra-ngay-24-3-2024-3044887.html"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1652642/kiptoo-edwin-binh-win-danang-international-marathon.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Danang International Marathon 2024",
+          "date": "2024-03-24",
+          "types": [
+            "road_run"
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Kiptoo Edwin",
+              "time": "2:37:06",
+              "nationality": "Kenya"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Pham Thi Binh",
+              "time": "3:10:32",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "Vietnam News recap: 42km winners"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

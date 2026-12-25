@@ -461,6 +461,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -524,13 +529,117 @@
       "foundOn": "ticket.irace.vn"
     }
   ],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 12000,
+    "sourceUrl": "https://vnexpress.net/ket-qua-hanoi-midnight-2026-5150069-tong-thuat.html",
+    "quote": "Mùa giải năm nay quy tụ con số kỷ lục 12.000 VĐV",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Phạm Đức Thọ",
+      "time": "2:28:39",
+      "nationality": null,
+      "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=9&gender=male&offset=0&limit=1"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Vũ Khánh Linh",
+      "time": "2:56:42",
+      "nationality": null,
+      "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=9&gender=female&offset=0&limit=1"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Huỳnh Anh Khôi",
+      "time": "1:12:11",
+      "nationality": null,
+      "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=8&gender=male&offset=0&limit=1"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Đoàn Thu Hằng",
+      "time": "1:23:54",
+      "nationality": null,
+      "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=8&gender=female&offset=0&limit=1"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Đồng Minh Hải",
+      "time": "0:33:01",
+      "nationality": null,
+      "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=6&gender=male&offset=0&limit=1"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Hán Thị Bích Thư",
+      "time": "0:40:36",
+      "nationality": null,
+      "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=6&gender=female&offset=0&limit=1"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Lê Văn Khánh Hưng",
+      "time": "0:16:37",
+      "nationality": null,
+      "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=5&gender=male&offset=0&limit=1"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Trần Hồng Thuý",
+      "time": "0:20:38",
+      "nationality": null,
+      "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=5&gender=female&offset=0&limit=1"
+    }
+  ],
+  "weather": {
+    "date": "2026-11-29",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 16.8,
+    "temperatureMaxC": 22.2,
+    "humidityAvgPercent": 74,
+    "rainMm": 0,
+    "windMaxKmh": 8.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0242336&longitude=105.8410067&start_date=2026-11-29&end_date=2026-11-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 42km men: vnexpress-marathon Phạm Đức Thọ 2:28:39; vnexpress-net Phạm Đức Thọ 2:28:38; vnexpress-net Phạm Đức Thọ 2:28:39",
+    "winners-conflict: 21km men: vnexpress-marathon Huỳnh Anh Khôi 1:12:11; vnexpress-net Huỳnh Anh Khôi 1:12:09",
+    "winners-conflict: 5km men: vnexpress-marathon Lê Văn Khánh Hưng 0:16:37; vnexpress-net Lê Văn Khánh Hưng 0:16:36",
+    "winners-conflict: 5km women: vnexpress-marathon Trần Hồng Thuý 0:20:38; vnexpress-net Trần Hồng Thủy 0:20:48"
+  ],
   "overrides": {
     "edition": {
       "value": 6,
       "reason": "VnExpress article https://vnexpress.net/gia-bib-hanoi-midnight-2026-5124065.html (2026-09-24, organizer's own paper) states: \"Năm nay, VnExpress Marathon Hanoi Midnight bước sang mùa thứ 6\"",
       "at": "2026-10-13T02:12:57.272Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-11-29",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 16.8,
+        "temperatureMaxC": 22.2,
+        "humidityAvgPercent": 74,
+        "rainMm": 0,
+        "windMaxKmh": 8.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0242336&longitude=105.8410067&start_date=2026-11-29&end_date=2026-11-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -1194,9 +1303,187 @@
           "name": "VnExpress Marathon"
         }
       }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/ket-qua-hanoi-midnight-2026-5150069.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Hanoi Midnight 2026",
+          "date": "2026-11-29",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Phạm Đức Thọ",
+              "time": "2:28:38"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Vũ Khánh Linh"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi",
+              "time": "1:12:09"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "time": "1:23:54",
+              "quote": "Đoàn Thu Hằng về nhất 21km nữ với thành tích 1 tiếng 23 phút 54 giây"
+            }
+          ],
+          "note": "results page: winners"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/nha-vo-dich-hanoi-midnight-2026-5150255.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Hanoi Midnight 2026",
+          "date": "2026-11-29",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Phạm Đức Thọ",
+              "time": "2:28:39"
+            }
+          ],
+          "note": "champions article: 42km time as given here"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-net",
+      "role": "reference",
+      "url": "https://vnexpress.net/ket-qua-hanoi-midnight-2026-5150069-tong-thuat.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Hanoi Midnight 2026",
+          "date": "2026-11-29",
+          "participants": {
+            "count": 12000,
+            "quote": "Mùa giải năm nay quy tụ con số kỷ lục 12.000 VĐV"
+          },
+          "winners": [
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Đồng Minh Hải",
+              "time": "0:33:01"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Hán Thị Bích Thư",
+              "time": "0:40:36"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lê Văn Khánh Hưng",
+              "time": "0:16:36"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Trần Hồng Thủy",
+              "time": "0:20:48"
+            }
+          ],
+          "note": "live report: field, 10km and 5km winners"
+        }
+      }
+    },
+    {
+      "site": "vnexpress-marathon",
+      "role": "official",
+      "url": "https://vm.vnexpress.net/bang-xep-hang",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "VnExpress Marathon Hanoi Midnight 2026",
+          "date": "2026-11-29",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Phạm Đức Thọ",
+              "time": "2:28:39",
+              "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=9&gender=male&offset=0&limit=1"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Vũ Khánh Linh",
+              "time": "2:56:42",
+              "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=9&gender=female&offset=0&limit=1"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi",
+              "time": "1:12:11",
+              "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=8&gender=male&offset=0&limit=1"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Đoàn Thu Hằng",
+              "time": "1:23:54",
+              "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=8&gender=female&offset=0&limit=1"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Đồng Minh Hải",
+              "time": "0:33:01",
+              "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=6&gender=male&offset=0&limit=1"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Hán Thị Bích Thư",
+              "time": "0:40:36",
+              "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=6&gender=female&offset=0&limit=1"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Lê Văn Khánh Hưng",
+              "time": "0:16:37",
+              "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=5&gender=male&offset=0&limit=1"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Trần Hồng Thuý",
+              "time": "0:20:38",
+              "sourceUrl": "https://vm.vnexpress.net/bang-xep-hang?race_id=93&range=5&gender=female&offset=0&limit=1"
+            }
+          ],
+          "note": "organizer's public leaderboard, first place per distance and gender"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-25T05:01:22.419Z",
-  "updatedAt": "2026-11-22T21:05:15.116Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

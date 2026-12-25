@@ -147,6 +147,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -154,6 +159,231 @@
     "sourceUrl": "https://www.vietnamplus.vn/hon-7000-van-dong-vien-tranh-tai-o-giai-marathon-quoc-te-tai-da-nang-post1021884.vnp",
     "quote": "Năm 2025, cuộc thi chào đón hơn 7.000 vận động viên tranh tài",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Huynh Anh Khoi",
+      "time": "2:33:55",
+      "nationality": null,
+      "sourceUrl": "https://danangfantasticity.com/en/news/huynh-anh-khoi-and-pham-thi-binh-won-the-42km-distance-at-the-danang-international-marathon-2025"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Pham Thi Binh",
+      "time": "3:01:57",
+      "nationality": null,
+      "sourceUrl": "https://danangfantasticity.com/en/news/huynh-anh-khoi-and-pham-thi-binh-won-the-42km-distance-at-the-danang-international-marathon-2025"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Govendarajoo Vima",
+      "time": "1:12:28",
+      "nationality": "Malaysia",
+      "sourceUrl": "https://vietnamnews.vn/sports/1694407/local-marathoners-dominate-da-nang-international-tournament.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Trieu Thi Binh",
+      "time": "1:19:39",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamnews.vn/sports/1694407/local-marathoners-dominate-da-nang-international-tournament.html"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyen Van Khang",
+      "time": "0:15:15",
+      "nationality": null,
+      "sourceUrl": "https://danangfantasticity.com/en/news/huynh-anh-khoi-and-pham-thi-binh-won-the-42km-distance-at-the-danang-international-marathon-2025"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Ly Mui Sau",
+      "time": "0:17:50",
+      "nationality": null,
+      "sourceUrl": "https://danangfantasticity.com/en/news/huynh-anh-khoi-and-pham-thi-binh-won-the-42km-distance-at-the-danang-international-marathon-2025"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 420,
+      "sourceUrl": "https://web.archive.org/web/20250315235028id_/https://www.rundanang.com/en/rules-regulations"
+    },
+    {
+      "distance": "21km",
+      "minutes": 240,
+      "sourceUrl": "https://web.archive.org/web/20250430231126id_/https://www.rundanang.com/en/half-marathon"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://web.archive.org/web/20240621192541id_/https://www.rundanang.com/en/5km-2"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 1,
+      "amount": 20000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 2,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 3,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 1,
+      "amount": 20000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 2,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 3,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 2,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 3,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 2,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 3,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award"
+    }
+  ],
+  "weather": {
+    "date": "2025-03-23",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 20.5,
+    "temperatureMaxC": 24.8,
+    "humidityAvgPercent": 83,
+    "rainMm": 0,
+    "windMaxKmh": 7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2025-03-23&end_date=2025-03-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -171,6 +401,22 @@
       "value": "pulse-active",
       "reason": "organizerId for this year: baodanang/vietnamplus 2025: 'Sở Văn hóa và Thể thao, Công ty Pulse Active phối hợp tổ chức'",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-03-23",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 20.5,
+        "temperatureMaxC": 24.8,
+        "humidityAvgPercent": 83,
+        "rainMm": 0,
+        "windMaxKmh": 7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2025-03-23&end_date=2025-03-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -205,9 +451,299 @@
           "note": "Bao Da Nang: 12th season, adult races 23/3, 5km not 10km, Ronny Dash 500m and 1.5km"
         }
       }
+    },
+    {
+      "site": "danangfantasticity-com",
+      "role": "reference",
+      "url": "https://danangfantasticity.com/en/news/huynh-anh-khoi-and-pham-thi-binh-won-the-42km-distance-at-the-danang-international-marathon-2025",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Danang International Marathon 2025",
+          "date": "2025-03-23",
+          "types": [
+            "road_run"
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Huynh Anh Khoi",
+              "time": "2:33:55"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Pham Thi Binh",
+              "time": "3:01:57"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyen Van Khang",
+              "time": "0:15:15"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Ly Mui Sau",
+              "time": "0:17:50"
+            }
+          ],
+          "note": "Da Nang tourism portal recap: 42km and 5km winners"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1694407/local-marathoners-dominate-da-nang-international-tournament.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Danang International Marathon 2025",
+          "date": "2025-03-23",
+          "types": [
+            "road_run"
+          ],
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Govendarajoo Vima",
+              "time": "1:12:28",
+              "nationality": "Malaysia"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Trieu Thi Binh",
+              "time": "1:19:39",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "Vietnam News recap: 21km winners"
+        }
+      }
+    },
+    {
+      "site": "rundanang-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20250430235715id_/https://www.rundanang.com/en/award",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Danang International Marathon 2025",
+          "date": "2025-03-23",
+          "types": [
+            "road_run"
+          ],
+          "prizes": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 1,
+              "amount": 20000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 2,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 3,
+              "amount": 6000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 1,
+              "amount": 20000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 2,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 3,
+              "amount": 6000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 1,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 2,
+              "amount": 6000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 3,
+              "amount": 4000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 1,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 2,
+              "amount": 6000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 3,
+              "amount": 4000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 1,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 2,
+              "amount": 1000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 3,
+              "amount": 1000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 1,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 2,
+              "amount": 1000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 3,
+              "amount": 1000000,
+              "currency": "VND"
+            }
+          ],
+          "note": "Organizer's award page, April 2025 (Wayback)"
+        }
+      }
+    },
+    {
+      "site": "rundanang-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20250315235028id_/https://www.rundanang.com/en/rules-regulations",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Danang International Marathon 2025",
+          "date": "2025-03-23",
+          "types": [
+            "road_run"
+          ],
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 420
+            }
+          ],
+          "note": "Organizer's 2025 rules (Wayback): 7 hour limit"
+        }
+      }
+    },
+    {
+      "site": "rundanang-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20250430231126id_/https://www.rundanang.com/en/half-marathon",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Danang International Marathon 2025",
+          "date": "2025-03-23",
+          "types": [
+            "road_run"
+          ],
+          "cutoffs": [
+            {
+              "distance": "21km",
+              "minutes": 240
+            }
+          ],
+          "note": "Organizer's 2025 half marathon page (Wayback)"
+        }
+      }
+    },
+    {
+      "site": "rundanang-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20240621192541id_/https://www.rundanang.com/en/5km-2",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Danang International Marathon 2025",
+          "date": "2025-03-23",
+          "types": [
+            "road_run"
+          ],
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 90
+            }
+          ],
+          "note": "Organizer's 2025 5km page (Wayback)"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

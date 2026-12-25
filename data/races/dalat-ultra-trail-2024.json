@@ -7,14 +7,52 @@
   ],
   "date": "2024-03-15",
   "endDate": "2024-03-17",
+  "mainDate": null,
   "seriesId": "dalat-ultra-trail",
   "organizerId": "vietnam-mtb-series",
   "organizer": "Vietnam MTB Series",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "15km",
+      "meters": 15000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "25km",
+      "meters": 25000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "55km",
+      "meters": 55000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "75km",
+      "meters": 75000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "112km",
+      "meters": 112000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Thung Lũng Tình Yêu, Thành phố Đà Lạt",
-    "city": null
+    "city": "Đà Lạt"
   },
   "geo": {
     "lat": 11.9082632,
@@ -115,6 +153,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -122,6 +165,24 @@
     }
   ],
   "links": [],
+  "participants": {
+    "count": 6000,
+    "sourceUrl": "https://news.tuoitre.vn/6000-runners-conquer-dalat-ultra-trail-2024-in-vietnams-central-highlands-10378827.htm",
+    "quote": "with over 6,000 participants running through Langbiang Mountain",
+    "confidence": "medium"
+  },
+  "weather": {
+    "date": "2024-03-15",
+    "fromHour": 5,
+    "toHour": 16,
+    "temperatureMinC": 13.3,
+    "temperatureMaxC": 28.4,
+    "humidityAvgPercent": 40,
+    "rainMm": 0,
+    "windMaxKmh": 18.3,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9082632&longitude=108.4572089&start_date=2024-03-15&end_date=2024-03-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -130,6 +191,40 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "seriesId": {
+      "value": "dalat-ultra-trail",
+      "reason": "2024 race-day report",
+      "at": "2026-12-25T06:23:44.366Z"
+    },
+    "organizerId": {
+      "value": "vietnam-mtb-series",
+      "reason": "2024 race-day report",
+      "at": "2026-12-25T06:23:44.366Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Thung Lũng Tình Yêu, Thành phố Đà Lạt",
+        "city": "Đà Lạt"
+      },
+      "reason": "city filled in: the venue text names Đà Lạt",
+      "at": "2026-12-25T06:23:44.366Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-03-15",
+        "fromHour": 5,
+        "toHour": 16,
+        "temperatureMinC": 13.3,
+        "temperatureMaxC": 28.4,
+        "humidityAvgPercent": 40,
+        "rainMm": 0,
+        "windMaxKmh": 18.3,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9082632&longitude=108.4572089&start_date=2024-03-15&end_date=2024-03-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-16:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -155,9 +250,39 @@
           "name": "Vietnam MTB Series"
         }
       }
+    },
+    {
+      "site": "news-tuoitre-vn",
+      "role": "reference",
+      "url": "https://news.tuoitre.vn/6000-runners-conquer-dalat-ultra-trail-2024-in-vietnams-central-highlands-10378827.htm",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Dalat Ultra Trail 2024",
+          "date": "2024-03-15",
+          "types": [
+            "trail_run"
+          ],
+          "organizer": "Vietnam MTB Series",
+          "distances": [
+            "5km",
+            "15km",
+            "25km",
+            "55km",
+            "75km",
+            "112km"
+          ],
+          "participants": {
+            "count": 6000,
+            "quote": "with over 6,000 participants running through Langbiang Mountain"
+          },
+          "note": "2024 race-day report"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

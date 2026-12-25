@@ -40,96 +40,100 @@
   ],
   "location": {
     "venue": "Phố đi bộ Hồ Hoàn Kiếm, Hà Nội",
-    "city": null
+    "city": "Hà Nội"
   },
   "geo": {
-    "lat": 21.0283334,
-    "lng": 105.854041,
+    "lat": 21.0288313,
+    "lng": 105.8525357,
     "source": "nominatim",
-    "precision": "province",
+    "precision": "venue",
     "current": {
       "province": "01",
-      "ward": null
+      "ward": "00070"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "01",
+      "district": "002",
+      "ward": "00070"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1144,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1494.9,
+        "minutes": 1138,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 0.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1.7,
+        "minutes": 2,
+        "method": "road",
         "near": true
       },
       "da-nang": {
-        "km": 606.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 772.5,
+        "minutes": 626,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1040.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1276.3,
+        "minutes": 1012,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1047.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1403.7,
+        "minutes": 1131,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1222.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1605.8,
+        "minutes": 1257,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 89,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 114.9,
+        "minutes": 84,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 539.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 670.2,
+        "minutes": 543,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1195.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1585.9,
+        "minutes": 1219,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 882,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1084.2,
+        "minutes": 852,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 958.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1281,
+        "minutes": 1049,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 253.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 315.4,
+        "minutes": 255,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 127.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 159.5,
+        "minutes": 113,
+        "method": "road",
         "near": false
       }
     }
@@ -270,15 +274,155 @@
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 11000,
+    "sourceUrl": "https://vietnamnews.vn/sports/1594926/san-tinh-win-2023-vpbank-hanoi-international-marathon.html",
+    "quote": "Around 11,000 runners took part in the Hanoi International Marathon (VPIM 2023) on October 8 in Hà Nội.",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Phạm Tiến Sản",
+      "time": "2:36:58",
+      "nationality": null,
+      "sourceUrl": "https://en.sggp.org.vn/national-marathoner-pham-tien-san-again-wins-mens-42-kilometer-race-post105533.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Lèo Thị Tình",
+      "time": "3:04:53",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1594926/san-tinh-win-2023-vpbank-hanoi-international-marathon.html",
+      "quote": "On the women's side, pro runner Lèo Thị Tình had no worthy rival in the full marathon category. She won in a time of 3:04.53."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Hà Văn Nhật",
+      "time": "1:15:24",
+      "nationality": null,
+      "sourceUrl": "https://en.sggp.org.vn/national-marathoner-pham-tien-san-again-wins-mens-42-kilometer-race-post105533.html",
+      "quote": "Ha Van Nhat from the Northern Province of Thanh Hoa ran a distance of 21 km in one hour 15 minutes 24 seconds"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Huế",
+      "time": "1:18:44",
+      "nationality": null,
+      "sourceUrl": "https://en.sggp.org.vn/national-marathoner-pham-tien-san-again-wins-mens-42-kilometer-race-post105533.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lê Văn Thao",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1594926/san-tinh-win-2023-vpbank-hanoi-international-marathon.html",
+      "quote": "Lê Văn Thao and Khuất Phương Anh, champions of the men's and women's 10km"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Khuất Phương Anh",
+      "time": "0:40:27",
+      "nationality": null,
+      "sourceUrl": "https://en.sggp.org.vn/national-marathoner-pham-tien-san-again-wins-mens-42-kilometer-race-post105533.html",
+      "quote": "the female winner was Khuat Phuong Anh with a time of 40 minutes 27 seconds"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Trần Lê Hoàng",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1594926/san-tinh-win-2023-vpbank-hanoi-international-marathon.html",
+      "quote": "Trần Lê Hoàng and Nguyễn Thị Thành who crossed the finish lines of the men's and wonen's 5km categories"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Thị Thành",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1594926/san-tinh-win-2023-vpbank-hanoi-international-marathon.html",
+      "quote": "Trần Lê Hoàng and Nguyễn Thị Thành who crossed the finish lines of the men's and wonen's 5km categories"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 390,
+      "sourceUrl": "http://web.archive.org/web/20230928170856/https://ticket.irace.vn/vpbank-hanoi-international-marathon"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "http://web.archive.org/web/20230928170856/https://ticket.irace.vn/vpbank-hanoi-international-marathon"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "http://web.archive.org/web/20230928170856/https://ticket.irace.vn/vpbank-hanoi-international-marathon"
+    },
+    {
+      "distance": "5km",
+      "minutes": 60,
+      "sourceUrl": "http://web.archive.org/web/20230928170856/https://ticket.irace.vn/vpbank-hanoi-international-marathon"
+    }
+  ],
+  "weather": {
+    "date": "2023-10-08",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 23.7,
+    "temperatureMaxC": 25.7,
+    "humidityAvgPercent": 67,
+    "rainMm": 0,
+    "windMaxKmh": 14.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0288313&longitude=105.8525357&start_date=2023-10-08&end_date=2023-10-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "organizerId": {
       "value": "vpbank",
       "reason": "organizerId for this year: vpbank.com.vn press release 2023-03-16: 'hoạt động thể thao trọng điểm ... do Ngân hàng TMCP Việt Nam Thịnh Vượng (VPBank) tổ chức'",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Phố đi bộ Hồ Hoàn Kiếm, Hà Nội",
+        "city": "Hà Nội"
+      },
+      "reason": "city filled in: the venue text names Hà Nội; same lakeside start as 2025",
+      "at": "2026-12-25T06:23:44.366Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2023-10-08",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 23.7,
+        "temperatureMaxC": 25.7,
+        "humidityAvgPercent": 67,
+        "rainMm": 0,
+        "windMaxKmh": 14.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0288313&longitude=105.8525357&start_date=2023-10-08&end_date=2023-10-08&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -408,9 +552,120 @@
           "note": "Wayback snapshot of iRace.vn's VPIM ticket page, 2023-09-28 (11 days before the 2023-10-08 race, inside its sale window): confirms venue (phố đi bộ hồ Hoàn Kiếm) and gives the full Early Bird/Standard/Late price table for all 4 distances. Note: the same page's content is unchanged in later 2024 and 2025 crawls (iRace never updated it), so it is NOT used as a source for those years' prices — only for 2023, whose sale window it actually falls within."
         }
       }
+    },
+    {
+      "site": "en-sggp-org-vn",
+      "role": "reference",
+      "url": "https://en.sggp.org.vn/national-marathoner-pham-tien-san-again-wins-mens-42-kilometer-race-post105533.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank Hanoi International Marathon 2023",
+          "date": "2023-10-08",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Phạm Tiến Sản",
+              "time": "2:36:58"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lèo Thị Tình",
+              "time": "3:04:53",
+              "quote": "On the women's side, pro runner Lèo Thị Tình had no worthy rival in the full marathon category. She won in a time of 3:04.53.",
+              "sourceUrl": "https://vietnamnews.vn/sports/1594926/san-tinh-win-2023-vpbank-hanoi-international-marathon.html"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Hà Văn Nhật",
+              "time": "1:15:24",
+              "quote": "Ha Van Nhat from the Northern Province of Thanh Hoa ran a distance of 21 km in one hour 15 minutes 24 seconds"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Huế",
+              "time": "1:18:44"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lê Văn Thao",
+              "quote": "Lê Văn Thao and Khuất Phương Anh, champions of the men's and women's 10km",
+              "sourceUrl": "https://vietnamnews.vn/sports/1594926/san-tinh-win-2023-vpbank-hanoi-international-marathon.html"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Khuất Phương Anh",
+              "time": "0:40:27",
+              "quote": "the female winner was Khuat Phuong Anh with a time of 40 minutes 27 seconds"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Trần Lê Hoàng",
+              "quote": "Trần Lê Hoàng and Nguyễn Thị Thành who crossed the finish lines of the men's and wonen's 5km categories",
+              "sourceUrl": "https://vietnamnews.vn/sports/1594926/san-tinh-win-2023-vpbank-hanoi-international-marathon.html"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Thị Thành",
+              "quote": "Trần Lê Hoàng and Nguyễn Thị Thành who crossed the finish lines of the men's and wonen's 5km categories",
+              "sourceUrl": "https://vietnamnews.vn/sports/1594926/san-tinh-win-2023-vpbank-hanoi-international-marathon.html"
+            }
+          ],
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 390,
+              "sourceUrl": "http://web.archive.org/web/20230928170856/https://ticket.irace.vn/vpbank-hanoi-international-marathon"
+            },
+            {
+              "distance": "21km",
+              "minutes": 210,
+              "sourceUrl": "http://web.archive.org/web/20230928170856/https://ticket.irace.vn/vpbank-hanoi-international-marathon"
+            },
+            {
+              "distance": "10km",
+              "minutes": 120,
+              "sourceUrl": "http://web.archive.org/web/20230928170856/https://ticket.irace.vn/vpbank-hanoi-international-marathon"
+            },
+            {
+              "distance": "5km",
+              "minutes": 60,
+              "sourceUrl": "http://web.archive.org/web/20230928170856/https://ticket.irace.vn/vpbank-hanoi-international-marathon"
+            }
+          ],
+          "note": "post-race report (SGGP), with Viet Nam News for some names and the 2023 sale page for cut-offs"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1594926/san-tinh-win-2023-vpbank-hanoi-international-marathon.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank Hanoi International Marathon 2023",
+          "date": "2023-10-08",
+          "participants": {
+            "count": 11000,
+            "quote": "Around 11,000 runners took part in the Hanoi International Marathon (VPIM 2023) on October 8 in Hà Nội."
+          },
+          "note": "post-race report (Viet Nam News): turnout"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-27T02:22:22.611Z",
-  "updatedAt": "2026-11-19T10:36:37.343Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

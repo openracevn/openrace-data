@@ -7,14 +7,40 @@
   ],
   "date": "2025-11-09",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "trang-an-marathon",
   "organizerId": "vrace-cong-ty-co-phan-vu-media",
   "organizer": "VRace (Công ty Cổ phần Vũ Media)",
-  "edition": null,
-  "courses": [],
+  "edition": 5,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Cố đô Hoa Lư, Trường Yên, Hoa Lư, Ninh Bình",
-    "city": null
+    "city": "Ninh Bình"
   },
   "geo": {
     "lat": 20.2895968,
@@ -115,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +159,98 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 10000,
+    "sourceUrl": "https://en.baoninhbinh.org.vn/over-10000-runners-take-part-in-trang-an-marathon-2025-251110174622124.html",
+    "quote": "with the participation of over 10,000 runners from provinces and cities nationwide and 15 countries worldwide",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hồ Quang Bình",
+      "time": "2:38:38",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1729330/runners-go-the-extra-mile-in-rain-soaked-heritage-marathon.html",
+      "quote": "Hồ Quang Bình and Phạm Thị Mỹ Duyên overcame strong rivals and heavy rain to finished first in the 2025 Tràng An Marathon"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Mỹ Duyên",
+      "time": "3:13:37",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1729330/runners-go-the-extra-mile-in-rain-soaked-heritage-marathon.html",
+      "quote": "Hồ Quang Bình and Phạm Thị Mỹ Duyên overcame strong rivals and heavy rain to finished first in the 2025 Tràng An Marathon"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Lê Văn Thao",
+      "time": "1:16:33",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1729330/runners-go-the-extra-mile-in-rain-soaked-heritage-marathon.html",
+      "quote": "Lê Văn Thao, who ran 1:16.33 in the men's race"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Bùi Thị Bình",
+      "time": "1:33:45",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1729330/runners-go-the-extra-mile-in-rain-soaked-heritage-marathon.html",
+      "quote": "Bùi Thị Bình, who finished in a time of 1:33.45 in the women's"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lại Duy Mạnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1729330/runners-go-the-extra-mile-in-rain-soaked-heritage-marathon.html",
+      "quote": "Lại Duy Mạnh and Lê Thị Thanh Quỳnh were champions of the men's and women's 10km"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Lê Thị Thanh Quỳnh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1729330/runners-go-the-extra-mile-in-rain-soaked-heritage-marathon.html",
+      "quote": "Lại Duy Mạnh and Lê Thị Thanh Quỳnh were champions of the men's and women's 10km"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Đinh Viết Tiếp",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1729330/runners-go-the-extra-mile-in-rain-soaked-heritage-marathon.html",
+      "quote": "Đinh Viết Tiếp and Phan Nguyệt Ánh topped the men's and women's 5km"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Phan Nguyệt Ánh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1729330/runners-go-the-extra-mile-in-rain-soaked-heritage-marathon.html",
+      "quote": "Đinh Viết Tiếp and Phan Nguyệt Ánh topped the men's and women's 5km"
+    }
+  ],
+  "weather": {
+    "date": "2025-11-09",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 22.6,
+    "temperatureMaxC": 25.3,
+    "humidityAvgPercent": 97,
+    "rainMm": 26,
+    "windMaxKmh": 6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.2895968&longitude=105.8891242&start_date=2025-11-09&end_date=2025-11-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +259,30 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Cố đô Hoa Lư, Trường Yên, Hoa Lư, Ninh Bình",
+        "city": "Ninh Bình"
+      },
+      "reason": "city filled in: the venue text names Ninh Bình",
+      "at": "2026-12-25T06:23:44.366Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-11-09",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 22.6,
+        "temperatureMaxC": 25.3,
+        "humidityAvgPercent": 97,
+        "rainMm": 26,
+        "windMaxKmh": 6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.2895968&longitude=105.8891242&start_date=2025-11-09&end_date=2025-11-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -166,9 +313,102 @@
           "name": "VRace (Công ty Cổ phần Vũ Media)"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1729330/runners-go-the-extra-mile-in-rain-soaked-heritage-marathon.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Trang An Marathon 2025",
+          "date": "2025-11-09",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "edition": 5,
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hồ Quang Bình",
+              "quote": "Hồ Quang Bình and Phạm Thị Mỹ Duyên overcame strong rivals and heavy rain to finished first in the 2025 Tràng An Marathon",
+              "time": "2:38:38"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Mỹ Duyên",
+              "quote": "Hồ Quang Bình and Phạm Thị Mỹ Duyên overcame strong rivals and heavy rain to finished first in the 2025 Tràng An Marathon",
+              "time": "3:13:37"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Lê Văn Thao",
+              "quote": "Lê Văn Thao, who ran 1:16.33 in the men's race",
+              "time": "1:16:33"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Bùi Thị Bình",
+              "quote": "Bùi Thị Bình, who finished in a time of 1:33.45 in the women's",
+              "time": "1:33:45"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lại Duy Mạnh",
+              "quote": "Lại Duy Mạnh and Lê Thị Thanh Quỳnh were champions of the men's and women's 10km"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Lê Thị Thanh Quỳnh",
+              "quote": "Lại Duy Mạnh and Lê Thị Thanh Quỳnh were champions of the men's and women's 10km"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Đinh Viết Tiếp",
+              "quote": "Đinh Viết Tiếp and Phan Nguyệt Ánh topped the men's and women's 5km"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Phan Nguyệt Ánh",
+              "quote": "Đinh Viết Tiếp and Phan Nguyệt Ánh topped the men's and women's 5km"
+            }
+          ],
+          "note": "Viet Nam News recap 2025"
+        }
+      }
+    },
+    {
+      "site": "en-baoninhbinh-org-vn",
+      "role": "reference",
+      "url": "https://en.baoninhbinh.org.vn/over-10000-runners-take-part-in-trang-an-marathon-2025-251110174622124.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Trang An Marathon 2025",
+          "date": "2025-11-09",
+          "participants": {
+            "count": 10000,
+            "quote": "with the participation of over 10,000 runners from provinces and cities nationwide and 15 countries worldwide"
+          },
+          "note": "Báo Ninh Bình recap 2025"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

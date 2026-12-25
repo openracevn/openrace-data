@@ -484,6 +484,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -563,6 +568,25 @@
     }
   ],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "10km",
+      "minutes": 480,
+      "sourceUrl": "https://racejungle.com/products/ultra-trail-cao-bang-2026"
+    }
+  ],
+  "weather": {
+    "date": "2026-11-28",
+    "fromHour": 10,
+    "toHour": 21,
+    "temperatureMinC": 12.6,
+    "temperatureMaxC": 25,
+    "humidityAvgPercent": 49,
+    "rainMm": 0,
+    "windMaxKmh": 11.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=22.8542722&longitude=106.7233149&start_date=2026-11-28&end_date=2026-11-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "edition": {
@@ -577,6 +601,22 @@
       },
       "reason": "Same location as the previous edit (5BIB: Cao Bằng; venue Bản Giốc), re-applied now that its geocode entry is in state/geo.json so the point is derived. The previous edit was planned before that entry was committed.",
       "at": "2026-09-29T07:55:47.979Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-11-28",
+        "fromHour": 10,
+        "toHour": 21,
+        "temperatureMinC": 12.6,
+        "temperatureMaxC": 25,
+        "humidityAvgPercent": 49,
+        "rainMm": 0,
+        "windMaxKmh": 11.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=22.8542722&longitude=106.7233149&start_date=2026-11-28&end_date=2026-11-28&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 10:00-21:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -1033,9 +1073,30 @@
           "name": "Race Jungle"
         }
       }
+    },
+    {
+      "site": "racejungle-com",
+      "role": "reference",
+      "url": "https://racejungle.com/products/ultra-trail-cao-bang-2026",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Ultra Trail Cao Bang 2026",
+          "date": "2026-11-27",
+          "startTime": "10:00",
+          "cutoffs": [
+            {
+              "distance": "10km",
+              "minutes": 480
+            }
+          ],
+          "note": "organizer's 2026 page: first start and 10km time limit (other limits conflict on the same page, left out)"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-19T10:21:17.005Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

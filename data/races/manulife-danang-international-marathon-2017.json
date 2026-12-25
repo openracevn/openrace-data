@@ -141,9 +141,212 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://english.vov.vn/en/sports/5000-runners-participate-in-fifth-da-nang-intl-marathon-355980.vov",
+    "quote": "More than 5,000 athletes, both professional and amateur, from 44 countries and territories, participated in the Da Nang International Marathon 2017",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Izawa Satoshi",
+      "time": "2:39:53",
+      "nationality": "Japan",
+      "sourceUrl": "https://vietnamnews.vn/sports/381504/satoshi-cardona-win-da-nang-marathon.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Lany Cardona",
+      "time": "3:27:23",
+      "nationality": "Philippines",
+      "sourceUrl": "https://vietnamnews.vn/sports/381504/satoshi-cardona-win-da-nang-marathon.html",
+      "quote": "Lany Cardona of the Philippines won the women’s 42km title with a time of 3:27.23."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Julien Davanne",
+      "time": "1:14:10",
+      "nationality": "France",
+      "sourceUrl": "https://vietnamnews.vn/sports/381504/satoshi-cardona-win-da-nang-marathon.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Huong Nguyen",
+      "time": null,
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamnews.vn/sports/381504/satoshi-cardona-win-da-nang-marathon.html"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 1,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 2,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 1,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 2,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 2,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 2,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html"
+    }
+  ],
+  "weather": {
+    "date": "2017-08-06",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 26.7,
+    "temperatureMaxC": 30.9,
+    "humidityAvgPercent": 83,
+    "rainMm": 0,
+    "windMaxKmh": 5.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2017-08-06&end_date=2017-08-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "edition": {
@@ -160,6 +363,22 @@
       "value": "pulse-active",
       "reason": "organizerId for this year: sggp.vn 2017: 'UBND TP Đà Nẵng phối hợp với Sở VH&TT và Công ty Pulse Active tổ chức'; vnexpress 2017: 'Pulse Active, đơn vị tổ chức'",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2017-08-06",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 26.7,
+        "temperatureMaxC": 30.9,
+        "humidityAvgPercent": 83,
+        "rainMm": 0,
+        "windMaxKmh": 5.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2017-08-06&end_date=2017-08-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -188,9 +407,240 @@
           "note": "VnExpress: held 6/8 at Bien Dong Park, 42/21/10 plus 5km; 5th edition per SGGP https://thethao.sggp.org.vn/soi-dong-cuoc-thi-marathon-quoc-te-da-nang-2017-post443698.html"
         }
       }
+    },
+    {
+      "site": "english-vov-vn",
+      "role": "reference",
+      "url": "https://english.vov.vn/en/sports/5000-runners-participate-in-fifth-da-nang-intl-marathon-355980.vov",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Manulife Danang International Marathon 2017",
+          "date": "2017-08-06",
+          "types": [
+            "road_run"
+          ],
+          "participants": {
+            "count": 5000,
+            "quote": "More than 5,000 athletes, both professional and amateur, from 44 countries and territories, participated in the Da Nang International Marathon 2017"
+          },
+          "note": "VOV: more than 5,000 athletes"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/381504/satoshi-cardona-win-da-nang-marathon.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Manulife Danang International Marathon 2017",
+          "date": "2017-08-06",
+          "types": [
+            "road_run"
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Izawa Satoshi",
+              "time": "2:39:53",
+              "nationality": "Japan"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Lany Cardona",
+              "time": "3:27:23",
+              "nationality": "Philippines",
+              "quote": "Lany Cardona of the Philippines won the women’s 42km title with a time of 3:27.23."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Julien Davanne",
+              "time": "1:14:10",
+              "nationality": "France"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Huong Nguyen",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "Vietnam News recap: winners"
+        }
+      }
+    },
+    {
+      "site": "rundanang-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20170926174746id_/http://www.rundanang.com/danang-marathon-prizes.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Manulife Danang International Marathon 2017",
+          "date": "2017-08-06",
+          "types": [
+            "road_run"
+          ],
+          "prizes": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 1,
+              "amount": 6000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 2,
+              "amount": 4000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 3,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 1,
+              "amount": 6000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 2,
+              "amount": 4000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 3,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 1,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 1,
+              "amount": 5000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 1,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 2,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 3,
+              "amount": 1000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 1,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 2,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 3,
+              "amount": 1000000,
+              "currency": "VND"
+            }
+          ],
+          "note": "Organizer's 2017 prizes page (Wayback)"
+        }
+      }
+    },
+    {
+      "site": "rundanang-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20170926190925id_/http://www.rundanang.com/danang-marathon-rules-regulations.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Manulife Danang International Marathon 2017",
+          "date": "2017-08-06",
+          "types": [
+            "road_run"
+          ],
+          "startTime": "04:00",
+          "note": "Organizer's 2017 rules page (Wayback): start 04:00"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

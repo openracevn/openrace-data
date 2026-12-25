@@ -29,13 +29,13 @@
       "label": "42km",
       "meters": 42195,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 1870
     },
     {
       "label": "70km",
       "meters": 70000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 3030
     }
   ],
   "location": {
@@ -137,6 +137,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -145,6 +150,54 @@
     "quote": "More than 3,000 athletes from 42 countries and territories competed in the 2020 Vietnam Trail Marathon",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "70km",
+      "division": "men",
+      "name": "Quang Tran",
+      "time": "7:06:56",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2020"
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "name": "Nguyen Thi Duong",
+      "time": "10:33:12",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2020"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Markus Gnirck",
+      "time": "4:27:28",
+      "nationality": "Germany",
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2020"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Vanja Cnops",
+      "time": "4:56:37",
+      "nationality": "Belgium",
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2020"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "70km",
+      "starters": null,
+      "finishers": 143,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2020"
+    },
+    {
+      "distance": "42km",
+      "starters": null,
+      "finishers": 614,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2020"
+    }
+  ],
   "flags": [],
   "overrides": {
     "organizerId": {
@@ -187,9 +240,105 @@
           "note": "VietnamNet: 'More than 3,000 athletes from 42 countries and territories competed in the 2020 VTM ... on January 11'; 'second edition, ranging from 10km to 70km'; 21km, 42km, 70km named"
         }
       }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2020",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2020",
+          "date": "2020-01-11",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "42km"
+          ],
+          "courses": [
+            {
+              "distance": "42km",
+              "elevationGain": 1870
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "42km",
+              "finishers": 614
+            }
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Markus Gnirck",
+              "time": "4:27:28",
+              "nationality": "Germany"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Vanja Cnops",
+              "time": "4:56:37",
+              "nationality": "Belgium"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2020",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2020",
+          "date": "2020-01-11",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "70km"
+          ],
+          "courses": [
+            {
+              "distance": "70km",
+              "elevationGain": 3030
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "70km",
+              "finishers": 143
+            }
+          ],
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Quang Tran",
+              "time": "7:06:56",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Nguyen Thi Duong",
+              "time": "10:33:12",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

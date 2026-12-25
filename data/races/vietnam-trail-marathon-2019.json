@@ -12,7 +12,32 @@
   "organizerId": "topas-travel",
   "organizer": "Topas Travel",
   "edition": 1,
-  "courses": [],
+  "courses": [
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": 250
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "trail_run",
+      "elevationGain": 850
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "trail_run",
+      "elevationGain": 1900
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "trail_run",
+      "elevationGain": 3100
+    }
+  ],
   "location": {
     "venue": "Mộc Châu",
     "city": "Sơn La"
@@ -112,20 +137,89 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
     "count": 1900,
-    "sourceUrl": "https://vietnamtrailseries.com/vietnam-trail-marathon-s-results-1900-runners-conquer-trails-of-beautiful-moc-chau/",
+    "sourceUrl": "https://vietnamtrailseries.com/vietnam-trail-marathon-s-results-1900-runners-conquer-trails-of-beautiful-moc-chau",
     "quote": "almost 1,900 runners from 39 nations",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "70km",
+      "division": "men",
+      "name": "Tran Duy Quang",
+      "time": "7:59:44",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/vietnam-trail-marathon-s-results-1900-runners-conquer-trails-of-beautiful-moc-chau",
+      "quote": "The winner of the male 70km was Tran Duy Quang from Vietnam who finished in a total time of 7:59:44."
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "name": "Jo Meek",
+      "time": "9:37:20",
+      "nationality": "United Kingdom",
+      "sourceUrl": "https://vietnamtrailseries.com/vietnam-trail-marathon-s-results-1900-runners-conquer-trails-of-beautiful-moc-chau",
+      "quote": "The female ultra marathon saw Jo Meek from UK take first place in a total time of 9:37:20."
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Tiger Spearman",
+      "time": "4:26:01",
+      "nationality": "United Kingdom",
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2019"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Vanja Cnops",
+      "time": "5:30:49",
+      "nationality": "Belgium",
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2019"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nông Văn Chuyền",
+      "time": null,
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/vietnam-trail-marathon-s-results-1900-runners-conquer-trails-of-beautiful-moc-chau",
+      "quote": "Nông Văn Chuyền – First 21k Male"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "70km",
+      "starters": null,
+      "finishers": 131,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2019"
+    },
+    {
+      "distance": "42km",
+      "starters": null,
+      "finishers": 369,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2019"
+    }
+  ],
   "flags": [],
   "overrides": {
     "organizerId": {
       "value": "topas-travel",
       "reason": "organizerId for this year: vietnamtrailseries.com results 2019: 'third race in the Vietnam Trail Series by Topas'",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "seriesId": {
+      "value": "vietnam-trail-marathon",
+      "reason": "organizer results recap (already a source; earlier facts repeated)",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -133,7 +227,7 @@
       "site": "vietnamtrailseries-com",
       "role": "reference",
       "url": "https://vietnamtrailseries.com/vietnam-trail-marathon-s-results-1900-runners-conquer-trails-of-beautiful-moc-chau",
-      "lastCheckedAt": "2026-11-19T09:46:59.225Z",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
       "lastChangedAt": "2026-11-19T09:46:59.225Z",
       "extracted": {
         "facts": {
@@ -145,20 +239,249 @@
           "venue": "Mộc Châu",
           "city": "Sơn La",
           "organizer": "Topas Travel",
-          "seriesId": "vietnam-trail-marathon",
-          "prices": [],
           "edition": 1,
+          "distances": [
+            "10km",
+            "21km",
+            "42km",
+            "70km"
+          ],
           "participants": {
             "count": 1900,
-            "sourceUrl": "https://vietnamtrailseries.com/vietnam-trail-marathon-s-results-1900-runners-conquer-trails-of-beautiful-moc-chau/",
             "quote": "almost 1,900 runners from 39 nations"
           },
-          "note": "Organizer results news 30/01/2019: 'On 19 Jan 2019 almost 1,900 runners from 39 nations ... raced distances up to 70km in the first edition'"
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Tran Duy Quang",
+              "time": "7:59:44",
+              "nationality": "Vietnam",
+              "quote": "The winner of the male 70km was Tran Duy Quang from Vietnam who finished in a total time of 7:59:44."
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Jo Meek",
+              "time": "9:37:20",
+              "nationality": "United Kingdom",
+              "quote": "The female ultra marathon saw Jo Meek from UK take first place in a total time of 9:37:20."
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nông Văn Chuyền",
+              "nationality": "Vietnam",
+              "quote": "Nông Văn Chuyền – First 21k Male"
+            }
+          ],
+          "note": "organizer results recap (already a source; earlier facts repeated)"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20190518052150id_/https://vietnamtrailseries.com/trail-marathon/about-vtm/70km-ultra-marathon",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2019",
+          "date": "2019-01-19",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "70km"
+          ],
+          "courses": [
+            {
+              "distance": "70km",
+              "elevationGain": 3100
+            }
+          ],
+          "startTime": "04:00",
+          "note": "organizer's 2019 distance page (Wayback; prints race date 19 January 2019)"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20190518020839id_/https://vietnamtrailseries.com/trail-marathon/about-vtm/42km-full-marathon",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2019",
+          "date": "2019-01-19",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "42km"
+          ],
+          "courses": [
+            {
+              "distance": "42km",
+              "elevationGain": 1900
+            }
+          ],
+          "note": "organizer's 2019 distance page (Wayback; prints race date 19 January 2019)"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20190518155538id_/https://vietnamtrailseries.com/trail-marathon/about-vtm/21km-half-marathon",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2019",
+          "date": "2019-01-19",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "21km"
+          ],
+          "courses": [
+            {
+              "distance": "21km",
+              "elevationGain": 850
+            }
+          ],
+          "note": "organizer's 2019 distance page (Wayback; prints race date 19 January 2019)"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20190517202117id_/https://vietnamtrailseries.com/trail-marathon/about-vtm/10km-mountain-run",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2019",
+          "date": "2019-01-19",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "10km"
+          ],
+          "courses": [
+            {
+              "distance": "10km",
+              "elevationGain": 250
+            }
+          ],
+          "note": "organizer's 2019 distance page (Wayback; prints race date 19 January 2019)"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2019",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2019",
+          "date": "2019-01-19",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "42km"
+          ],
+          "courses": [
+            {
+              "distance": "42km",
+              "elevationGain": 1580
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "42km",
+              "finishers": 369
+            }
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Tiger Spearman",
+              "time": "4:26:01",
+              "nationality": "United Kingdom"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Vanja Cnops",
+              "time": "5:30:49",
+              "nationality": "Belgium"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2019",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2019",
+          "date": "2019-01-19",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "70km"
+          ],
+          "courses": [
+            {
+              "distance": "70km",
+              "elevationGain": 2750
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "70km",
+              "finishers": 131
+            }
+          ],
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Quang Tran",
+              "time": "7:59:44",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Jo Meek",
+              "time": "9:37:20",
+              "nationality": "United Kingdom"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
         }
       }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

@@ -7,14 +7,40 @@
   ],
   "date": "2024-11-10",
   "endDate": null,
+  "mainDate": null,
   "seriesId": "trang-an-marathon",
   "organizerId": "vrace-cong-ty-co-phan-vu-media",
   "organizer": "VRace (Công ty Cổ phần Vũ Media)",
-  "edition": null,
-  "courses": [],
+  "edition": 4,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Cố đô Hoa Lư, Trường Yên, Hoa Lư, Ninh Bình",
-    "city": null
+    "city": "Ninh Bình"
   },
   "geo": {
     "lat": 20.2895968,
@@ -115,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,7 +159,56 @@
       "foundOn": "actiup.net"
     }
   ],
-  "flags": [],
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://vietnamnews.vn/sports/1666675/japanese-kento-wins-tra-ng-an-marathon-setting-new-course-record.html",
+    "quote": "This year about 5,000 runners took part in the annual Tràng An Marathon",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Kabashima Kento",
+      "time": "2:38:22",
+      "nationality": "Japan",
+      "sourceUrl": "https://vietnamnews.vn/sports/1666675/japanese-kento-wins-tra-ng-an-marathon-setting-new-course-record.html",
+      "quote": "Kabashima Kento won and set new course record in the fourth Tràng An Marathon"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Nguyễn Thị Trà Giang",
+      "time": "3:01:41",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1666675/japanese-kento-wins-tra-ng-an-marathon-setting-new-course-record.html",
+      "quote": "Nguyễn Thị Trà Giang topped the podium clocking 3:01.41"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Trình Đình An",
+      "time": "1:16:13",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1666675/japanese-kento-wins-tra-ng-an-marathon-setting-new-course-record.html",
+      "quote": "Trình Đình An the male winner after he raced in 1:16.13"
+    }
+  ],
+  "weather": {
+    "date": "2024-11-10",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 17.6,
+    "temperatureMaxC": 26.1,
+    "humidityAvgPercent": 82,
+    "rainMm": 0,
+    "windMaxKmh": 12.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.2895968&longitude=105.8891242&start_date=2024-11-10&end_date=2024-11-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 42km men: vietnamnews-vn Kabashima Kento 2:38:22; 24h-com-vn Kabashima Kento 2:38:08"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -136,6 +216,30 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Cố đô Hoa Lư, Trường Yên, Hoa Lư, Ninh Bình",
+        "city": "Ninh Bình"
+      },
+      "reason": "city filled in: the venue text names Ninh Bình",
+      "at": "2026-12-25T06:23:44.366Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-11-10",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 17.6,
+        "temperatureMaxC": 26.1,
+        "humidityAvgPercent": 82,
+        "rainMm": 0,
+        "windMaxKmh": 12.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.2895968&longitude=105.8891242&start_date=2024-11-10&end_date=2024-11-10&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -165,9 +269,96 @@
           "name": "VRace (Công ty Cổ phần Vũ Media)"
         }
       }
+    },
+    {
+      "site": "dulichninhbinh-com-vn",
+      "role": "reference",
+      "url": "https://dulichninhbinh.com.vn/item/2633",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Trang An Marathon 2024",
+          "date": "2024-11-10",
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "edition": 4,
+          "note": "Ninh Bình tourism site: 4th time"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1666675/japanese-kento-wins-tra-ng-an-marathon-setting-new-course-record.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Trang An Marathon 2024",
+          "date": "2024-11-10",
+          "participants": {
+            "count": 5000,
+            "quote": "This year about 5,000 runners took part in the annual Tràng An Marathon"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Kabashima Kento",
+              "quote": "Kabashima Kento won and set new course record in the fourth Tràng An Marathon",
+              "time": "2:38:22",
+              "nationality": "Japan"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nguyễn Thị Trà Giang",
+              "quote": "Nguyễn Thị Trà Giang topped the podium clocking 3:01.41",
+              "time": "3:01:41"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Trình Đình An",
+              "quote": "Trình Đình An the male winner after he raced in 1:16.13",
+              "time": "1:16:13"
+            }
+          ],
+          "note": "Viet Nam News recap 2024"
+        }
+      }
+    },
+    {
+      "site": "24h-com-vn",
+      "role": "reference",
+      "url": "https://24h.com.vn/the-thao/tra-giang-vo-dich-trang-an-marathon-nguyen-duong-dang-quang-75km-lamdong-trail-c101a1617628.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Trang An Marathon 2024",
+          "date": "2024-11-10",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Kabashima Kento",
+              "quote": "chân chạy Nhật Bản Kabashima Kento đã về nhất với thời gian 2 giờ 38 phút 8 giây",
+              "time": "2:38:08",
+              "nationality": "Japan"
+            }
+          ],
+          "note": "24h recap 2024 (another time for the men's winner)"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

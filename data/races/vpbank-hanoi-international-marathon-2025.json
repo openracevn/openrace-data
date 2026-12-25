@@ -141,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -148,6 +153,90 @@
     "sourceUrl": "https://vpbankmarathon.com/vi/mua-giai-2025",
     "quote": "11.000",
     "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Huỳnh Anh Khôi",
+      "time": "2:25:15",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1728197/khoi-and-le-dash-to-victory-in-hanoi-marathon-showdown.html"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "2:53:57",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1728197/khoi-and-le-dash-to-victory-in-hanoi-marathon-showdown.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Makino Saeki",
+      "time": "1:13:02",
+      "nationality": "Japan",
+      "sourceUrl": "https://vietnamnews.vn/sports/1728197/khoi-and-le-dash-to-victory-in-hanoi-marathon-showdown.html",
+      "quote": "Makino Saeki from Japan won the men's category (1:13.02)"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Khánh Ly",
+      "time": "1:25:07",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamnews.vn/sports/1728197/khoi-and-le-dash-to-victory-in-hanoi-marathon-showdown.html",
+      "quote": "Vietnamese Nguyễn Khánh Ly claimed the women's title (1:25.07)."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lò Bảo Tân",
+      "time": "0:36:02",
+      "nationality": null,
+      "sourceUrl": "http://vietnammarathon.com/vpbank-hanoi-international-marathon-2025-an-tuong-huynh-anh-khoi/",
+      "quote": "Lò Bảo Tân (36:02) và Trần Thị Hồng (42:52) vô địch cự ly 10km"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Trần Thị Hồng",
+      "time": "0:42:52",
+      "nationality": null,
+      "sourceUrl": "http://vietnammarathon.com/vpbank-hanoi-international-marathon-2025-an-tuong-huynh-anh-khoi/",
+      "quote": "Lò Bảo Tân (36:02) và Trần Thị Hồng (42:52) vô địch cự ly 10km"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Văn Khang",
+      "time": "0:15:43",
+      "nationality": null,
+      "sourceUrl": "http://vietnammarathon.com/vpbank-hanoi-international-marathon-2025-an-tuong-huynh-anh-khoi/",
+      "quote": "Nguyễn Văn Khang (15:43) và Phạm Thị Bạn (20:13) vô địch cự ly 5km"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Phạm Thị Bạn",
+      "time": "0:20:13",
+      "nationality": null,
+      "sourceUrl": "http://vietnammarathon.com/vpbank-hanoi-international-marathon-2025-an-tuong-huynh-anh-khoi/",
+      "quote": "Nguyễn Văn Khang (15:43) và Phạm Thị Bạn (20:13) vô địch cự ly 5km"
+    }
+  ],
+  "weather": {
+    "date": "2025-10-26",
+    "fromHour": 1,
+    "toHour": 6,
+    "temperatureMinC": 21.2,
+    "temperatureMaxC": 21.7,
+    "humidityAvgPercent": 81,
+    "rainMm": 0,
+    "windMaxKmh": 11.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0288313&longitude=105.8525357&start_date=2025-10-26&end_date=2025-10-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
   },
   "flags": [],
   "overrides": {
@@ -160,6 +249,22 @@
       "value": "vpbank",
       "reason": "organizerId for this year: theleader.vn: 'Là giải chạy thứ 18 VPBank tổ chức' (VPIM 2025)",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2025-10-26",
+        "fromHour": 1,
+        "toHour": 6,
+        "temperatureMinC": 21.2,
+        "temperatureMaxC": 21.7,
+        "humidityAvgPercent": 81,
+        "rainMm": 0,
+        "windMaxKmh": 11.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0288313&longitude=105.8525357&start_date=2025-10-26&end_date=2025-10-26&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 1:00-6:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -219,9 +324,100 @@
           "note": "Báo Thanh Niên (via vietnam.vn), 2025-10-26: confirms race day and states 'this year's race, the 6th edition organized by VPBank' — corroborates official site's own 'mùa giải thứ 7' claim for 2026"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1728197/khoi-and-le-dash-to-victory-in-hanoi-marathon-showdown.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank Hanoi International Marathon 2025",
+          "date": "2025-10-26",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi",
+              "time": "2:25:15"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "2:53:57"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Makino Saeki",
+              "time": "1:13:02",
+              "nationality": "Japan",
+              "quote": "Makino Saeki from Japan won the men's category (1:13.02)"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Khánh Ly",
+              "time": "1:25:07",
+              "nationality": "Vietnam",
+              "quote": "Vietnamese Nguyễn Khánh Ly claimed the women's title (1:25.07)."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lò Bảo Tân",
+              "time": "0:36:02",
+              "quote": "Lò Bảo Tân (36:02) và Trần Thị Hồng (42:52) vô địch cự ly 10km",
+              "sourceUrl": "http://vietnammarathon.com/vpbank-hanoi-international-marathon-2025-an-tuong-huynh-anh-khoi/"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Trần Thị Hồng",
+              "time": "0:42:52",
+              "quote": "Lò Bảo Tân (36:02) và Trần Thị Hồng (42:52) vô địch cự ly 10km",
+              "sourceUrl": "http://vietnammarathon.com/vpbank-hanoi-international-marathon-2025-an-tuong-huynh-anh-khoi/"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Văn Khang",
+              "time": "0:15:43",
+              "quote": "Nguyễn Văn Khang (15:43) và Phạm Thị Bạn (20:13) vô địch cự ly 5km",
+              "sourceUrl": "http://vietnammarathon.com/vpbank-hanoi-international-marathon-2025-an-tuong-huynh-anh-khoi/"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Phạm Thị Bạn",
+              "time": "0:20:13",
+              "quote": "Nguyễn Văn Khang (15:43) và Phạm Thị Bạn (20:13) vô địch cự ly 5km",
+              "sourceUrl": "http://vietnammarathon.com/vpbank-hanoi-international-marathon-2025-an-tuong-huynh-anh-khoi/"
+            }
+          ],
+          "note": "post-race report (Viet Nam News); 10km and 5km from vietnammarathon.com"
+        }
+      }
+    },
+    {
+      "site": "thanhnien-vn",
+      "role": "reference",
+      "url": "https://thanhnien.vn/vpbank-hanoi-international-marathon-2025-giai-chay-lan-toa-tinh-than-song-khoe-song-thinh-vuong-18525102613183008.htm",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank Hanoi International Marathon 2025",
+          "date": "2025-10-26",
+          "startTime": "01:30",
+          "note": "post-race report (Thanh Niên): start time"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-27T02:23:40.614Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

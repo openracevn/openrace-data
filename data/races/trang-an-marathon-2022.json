@@ -1,0 +1,240 @@
+{
+  "id": "4af263bb-7143-4181-ade2-cc49c3ca7209",
+  "slug": "trang-an-marathon-2022",
+  "name": "Trang An Marathon 2022",
+  "types": [
+    "road_run"
+  ],
+  "date": "2022-11-13",
+  "endDate": null,
+  "mainDate": null,
+  "seriesId": "trang-an-marathon",
+  "organizerId": null,
+  "organizer": null,
+  "edition": 2,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
+  "location": {
+    "venue": "Trang An, Ninh Bình",
+    "city": "Ninh Bình"
+  },
+  "geo": {
+    "lat": 20.2508226,
+    "lng": 105.9266234,
+    "source": "nominatim",
+    "precision": "venue",
+    "current": {
+      "province": "37",
+      "ward": "14329"
+    },
+    "legacy": {
+      "province": "37",
+      "district": "374",
+      "ward": "14347"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 1403,
+        "minutes": 1068,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 98.4,
+        "minutes": 80,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 681.8,
+        "minutes": 556,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 1184.3,
+        "minutes": 946,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 1297.7,
+        "minutes": 1065,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 1514.3,
+        "minutes": 1189,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 124.1,
+        "minutes": 107,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 579.5,
+        "minutes": 470,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 1493.9,
+        "minutes": 1151,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 991.9,
+        "minutes": 783,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 1190.3,
+        "minutes": 979,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 407.8,
+        "minutes": 327,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 180.7,
+        "minutes": 140,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
+  "prices": [],
+  "currency": "VND",
+  "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
+  "registrations": [],
+  "links": [],
+  "participants": null,
+  "weather": {
+    "date": "2022-11-13",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 21.5,
+    "temperatureMaxC": 26.6,
+    "humidityAvgPercent": 88,
+    "rainMm": 0.6,
+    "windMaxKmh": 6.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.2508226&longitude=105.9266234&start_date=2022-11-13&end_date=2022-11-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [],
+  "overrides": {
+    "seriesId": {
+      "value": "trang-an-marathon",
+      "reason": "SportStats results listing, Trang An, Ninh Bình, Sunday 13 Nov 2022",
+      "at": "2026-12-25T06:23:44.366Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Trang An, Ninh Bình",
+        "city": "Ninh Bình"
+      },
+      "reason": "city filled in: the venue text names Ninh Bình",
+      "at": "2026-12-25T06:23:44.366Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2022-11-13",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 21.5,
+        "temperatureMaxC": 26.6,
+        "humidityAvgPercent": 88,
+        "rainMm": 0.6,
+        "windMaxKmh": 6.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.2508226&longitude=105.9266234&start_date=2022-11-13&end_date=2022-11-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
+    }
+  },
+  "sources": [
+    {
+      "site": "sportstats-one",
+      "role": "reference",
+      "url": "https://sportstats.one/event/trang-an-marathon",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Trang An Marathon 2022",
+          "date": "2022-11-13",
+          "types": [
+            "road_run"
+          ],
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km"
+          ],
+          "venue": "Trang An, Ninh Bình",
+          "note": "SportStats results listing, Trang An, Ninh Bình, Sunday 13 Nov 2022"
+        }
+      }
+    },
+    {
+      "site": "vietmarathoners-com",
+      "role": "reference",
+      "url": "https://vietmarathoners.com/cac-giai-chay-cuoi-nam-2022",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Trang An Marathon 2022",
+          "date": "2022-11-13",
+          "edition": 2,
+          "note": "race calendar states the 2nd edition (it gives 12/11/2022 08:00-21:00 as time; results are dated 13/11)"
+        }
+      }
+    }
+  ],
+  "confidence": "multi-sourced",
+  "createdAt": "2026-12-25T06:23:44.366Z",
+  "updatedAt": "2026-12-25T06:23:44.366Z"
+}

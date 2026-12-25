@@ -7,11 +7,49 @@
   ],
   "date": "2026-03-27",
   "endDate": "2026-03-29",
+  "mainDate": null,
   "seriesId": "dalat-ultra-trail",
   "organizerId": "vietnam-mtb-series",
   "organizer": "Vietnam MTB Series",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "15km",
+      "meters": 15000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "50km",
+      "meters": 50000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "75km",
+      "meters": 75000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "100km",
+      "meters": 100000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Thung Lũng Tình Yêu | 3, 5, 7 đường Mai Anh Đào, Phường Lâm Viên - Đà Lạt, tỉnh Lâm Đồng",
     "city": null
@@ -111,6 +149,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,6 +167,41 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": {
+    "count": 5400,
+    "sourceUrl": "https://tuoitre.vn/giai-chay-bang-rung-lang-biang-mang-den-da-lat-hon-12-000-khach-giua-mua-vang-20260328094913538.htm",
+    "quote": "Giải chạy thu hút hơn 5.400 vận động viên đến Đà Lạt",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "100km",
+      "division": "overall",
+      "name": "Nguyễn Phương Hiếu",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://tuoitre.vn/giai-chay-bang-rung-lang-biang-mang-den-da-lat-hon-12-000-khach-giua-mua-vang-20260328094913538.htm",
+      "quote": "Vận động viên Nguyễn Phương Hiếu về đích đầu tiên ở cự ly 100km"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Jơ Ngõh Ya Diệp",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://sggp.org.vn/nhung-chien-binh-giua-rung-gia-lang-biang-post845445.html",
+      "quote": "Jơ Ngõh Ya Diệp, vận động viên nam vô địch cự ly 21km"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Thùy Dương",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://sggp.org.vn/nhung-chien-binh-giua-rung-gia-lang-biang-post845445.html",
+      "quote": "Về nhất nữ ở cự ly 21km là Nguyễn Thị Thùy Dương"
+    }
+  ],
   "flags": [],
   "overrides": {
     "types": {
@@ -132,6 +210,16 @@
       ],
       "reason": "inferred from race name/price-tier text (trail); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "seriesId": {
+      "value": "dalat-ultra-trail",
+      "reason": "2026 recap: 21km winners",
+      "at": "2026-12-25T06:23:44.366Z"
+    },
+    "organizerId": {
+      "value": "vietnam-mtb-series",
+      "reason": "2026 recap: 21km winners",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -163,9 +251,79 @@
           "name": "Vietnam MTB Series"
         }
       }
+    },
+    {
+      "site": "tuoitre-vn",
+      "role": "reference",
+      "url": "https://tuoitre.vn/giai-chay-bang-rung-lang-biang-mang-den-da-lat-hon-12-000-khach-giua-mua-vang-20260328094913538.htm",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Dalat Ultra Trail 2026",
+          "date": "2026-03-27",
+          "types": [
+            "trail_run"
+          ],
+          "organizer": "Vietnam MTB Series",
+          "distances": [
+            "5km",
+            "15km",
+            "21km",
+            "50km",
+            "75km",
+            "100km"
+          ],
+          "participants": {
+            "count": 5400,
+            "quote": "Giải chạy thu hút hơn 5.400 vận động viên đến Đà Lạt"
+          },
+          "winners": [
+            {
+              "distance": "100km",
+              "division": "overall",
+              "name": "Nguyễn Phương Hiếu",
+              "quote": "Vận động viên Nguyễn Phương Hiếu về đích đầu tiên ở cự ly 100km"
+            }
+          ],
+          "note": "2026 race report"
+        }
+      }
+    },
+    {
+      "site": "sggp-org-vn",
+      "role": "reference",
+      "url": "https://sggp.org.vn/nhung-chien-binh-giua-rung-gia-lang-biang-post845445.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Dalat Ultra Trail 2026",
+          "date": "2026-03-27",
+          "types": [
+            "trail_run"
+          ],
+          "organizer": "Vietnam MTB Series",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Jơ Ngõh Ya Diệp",
+              "quote": "Jơ Ngõh Ya Diệp, vận động viên nam vô địch cự ly 21km"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Thùy Dương",
+              "quote": "Về nhất nữ ở cự ly 21km là Nguyễn Thị Thùy Dương"
+            }
+          ],
+          "note": "2026 recap: 21km winners"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

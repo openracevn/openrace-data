@@ -11,8 +11,14 @@
   "seriesId": "danang-international-marathon",
   "organizerId": "pulse-active",
   "organizer": null,
-  "edition": null,
+  "edition": 4,
   "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
     {
       "label": "10km",
       "meters": 10000,
@@ -135,10 +141,88 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
-  "participants": null,
-  "flags": [],
+  "participants": {
+    "count": 4500,
+    "sourceUrl": "https://vietnamnet.vn/en/japanese-sweep-titles-in-da-nang-marathon-E161781.html",
+    "quote": "with the participation of over 4,500 runners",
+    "confidence": "high"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Masuda Kentaro",
+      "time": "2:40:03",
+      "nationality": "Japan",
+      "sourceUrl": "https://baodanang.vn/cuoc-thi-marathon-quoc-te-da-nang-2016-tao-hieu-ung-xa-hoi-lon-3263625.html",
+      "quote": "Ở nội dung marathon (42km) dành cho nam, với thời gian 2 giờ 40 phút 03 giây, VĐV Masuda Kentaro (Nhật Bản) xứng đáng giành ngôi thứ nhất."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Otsuka Kyoko",
+      "time": "3:44:30",
+      "nationality": "Japan",
+      "sourceUrl": "https://web.archive.org/web/20161114133557id_/http://rundanang.com/danang-marathon-result2016.html"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Le Lam",
+      "time": "1:28:36",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://web.archive.org/web/20161114133557id_/http://rundanang.com/danang-marathon-result2016.html"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lin Ashley",
+      "time": "1:31:06",
+      "nationality": "United States",
+      "sourceUrl": "https://web.archive.org/web/20161114133557id_/http://rundanang.com/danang-marathon-result2016.html"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Sesemann Philip",
+      "time": "0:30:46",
+      "nationality": "United Kingdom",
+      "sourceUrl": "https://web.archive.org/web/20161114133557id_/http://rundanang.com/danang-marathon-result2016.html"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Mai Loan",
+      "time": "0:42:10",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://web.archive.org/web/20161114133557id_/http://rundanang.com/danang-marathon-result2016.html"
+    }
+  ],
+  "weather": {
+    "date": "2016-08-06",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 26.7,
+    "temperatureMaxC": 29.9,
+    "humidityAvgPercent": 85,
+    "rainMm": 0,
+    "windMaxKmh": 3.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2016-08-06&end_date=2016-08-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "winners-conflict: 42km men: baodanang-vn Masuda Kentaro 2:40:03; rundanang-com Masuda Kentaro 2:57:53",
+    "winners-conflict: 42km women: baodanang-vn Otsuka Kyoko; rundanang-com Otsuka Kyoko 3:44:30; vietnamnet-vn Otsuka Kyoko 3:36:40",
+    "winners-conflict: 10km men: baodanang-vn Sesemann Philip; rundanang-com Sesemann Philip 0:30:46; vietnamnet-vn Seseman Philip 0:31:10",
+    "winners-conflict: 10km women: baodanang-vn Mai Thi Loan; rundanang-com Mai Loan 0:42:10; vietnamnet-vn Mai Thi Loan 0:41:41"
+  ],
   "overrides": {
     "seriesId": {
       "value": "danang-international-marathon",
@@ -149,6 +233,22 @@
       "value": "pulse-active",
       "reason": "organizerId for this year: baodanang.vn 2016: 'những nhà tổ chức là Sở Văn hóa - Thể thao Đà Nẵng và Công ty Pulse Active'",
       "at": "2026-11-19T10:11:32.982Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2016-08-06",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 26.7,
+        "temperatureMaxC": 29.9,
+        "humidityAvgPercent": 85,
+        "rainMm": 0,
+        "windMaxKmh": 3.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.0683513&longitude=108.2459339&start_date=2016-08-06&end_date=2016-08-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T06:23:44.366Z"
     }
   },
   "sources": [
@@ -156,7 +256,7 @@
       "site": "baodanang-vn",
       "role": "reference",
       "url": "https://baodanang.vn/cuoc-thi-marathon-quoc-te-da-nang-2016-tao-hieu-ung-xa-hoi-lon-3263625.html",
-      "lastCheckedAt": "2026-11-19T09:46:59.225Z",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
       "lastChangedAt": "2026-11-19T09:46:59.225Z",
       "extracted": {
         "facts": {
@@ -165,19 +265,206 @@
           "types": [
             "road_run"
           ],
+          "venue": "Công viên Biển Đông (East Sea Park)",
+          "city": "Đà Nẵng",
           "distances": [
             "42km",
             "21km",
-            "10km"
+            "10km",
+            "5km"
           ],
-          "venue": "Công viên Biển Đông (East Sea Park)",
-          "city": "Đà Nẵng",
-          "note": "Bao Da Nang: 5 and 6 Aug 2016 (race results 42/21/10km; Family Fun Day 5/8)"
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Masuda Kentaro",
+              "time": "2:40:03",
+              "nationality": "Japan",
+              "quote": "Ở nội dung marathon (42km) dành cho nam, với thời gian 2 giờ 40 phút 03 giây, VĐV Masuda Kentaro (Nhật Bản) xứng đáng giành ngôi thứ nhất."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Otsuka Kyoko",
+              "nationality": "Japan"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Le Tan Lam",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lin Ashley",
+              "nationality": "United States"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Sesemann Philip",
+              "nationality": "United Kingdom"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Mai Thi Loan",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "Bao Da Nang results article (already a source): 5km charity distance and winners"
+        }
+      }
+    },
+    {
+      "site": "rundanang-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20161114133557id_/http://rundanang.com/danang-marathon-result2016.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Manulife Danang International Marathon 2016",
+          "date": "2016-08-06",
+          "types": [
+            "road_run"
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Masuda Kentaro",
+              "time": "2:57:53",
+              "nationality": "Japan"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Otsuka Kyoko",
+              "time": "3:44:30",
+              "nationality": "Japan"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Le Lam",
+              "time": "1:28:36",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lin Ashley",
+              "time": "1:31:06",
+              "nationality": "United States"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Sesemann Philip",
+              "time": "0:30:46",
+              "nationality": "United Kingdom"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Mai Loan",
+              "time": "0:42:10",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "Organizer's Result 2016 table (Wayback); times differ from the newspapers"
+        }
+      }
+    },
+    {
+      "site": "vietnamnet-vn",
+      "role": "reference",
+      "url": "https://vietnamnet.vn/en/japanese-sweep-titles-in-da-nang-marathon-E161781.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Manulife Danang International Marathon 2016",
+          "date": "2016-08-06",
+          "types": [
+            "road_run"
+          ],
+          "edition": 4,
+          "participants": {
+            "count": 4500,
+            "quote": "with the participation of over 4,500 runners"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Otsuka Kyoko",
+              "time": "3:36:40",
+              "nationality": "Japan"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Seseman Philip",
+              "time": "0:31:10",
+              "nationality": "United Kingdom"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Mai Thi Loan",
+              "time": "0:41:41",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "VietNamNet recap: 4th edition, over 4,500 runners, times differ from the organizer"
+        }
+      }
+    },
+    {
+      "site": "en-qdnd-vn",
+      "role": "reference",
+      "url": "https://en.qdnd.vn/culture-sports/culture/int-l-marathon-dashes-along-da-nang-s-beach-472342",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Manulife Danang International Marathon 2016",
+          "date": "2016-08-06",
+          "types": [
+            "road_run"
+          ],
+          "edition": 4,
+          "participants": {
+            "count": 4000,
+            "quote": "Around 4,000 runners from 35 countries worldwide participated in the fourth Da Nang International Marathon"
+          },
+          "note": "QDND English: 4th edition, around 4,000 runners (disagrees with 4,500)"
+        }
+      }
+    },
+    {
+      "site": "rundanang-com",
+      "role": "reference",
+      "url": "https://web.archive.org/web/20160326174137id_/http://www.rundanang.com/danang-marathon-rules-regulations.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Manulife Danang International Marathon 2016",
+          "date": "2016-08-06",
+          "types": [
+            "road_run"
+          ],
+          "startTime": "04:00",
+          "note": "Organizer's 2016 rules page (Wayback): start 04:00"
         }
       }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

@@ -29,19 +29,19 @@
       "label": "21km",
       "meters": 21097,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 940
     },
     {
       "label": "42km",
       "meters": 42195,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 1900
     },
     {
       "label": "70km",
       "meters": 70000,
       "type": "trail_run",
-      "elevationGain": null
+      "elevationGain": 3000
     }
   ],
   "location": {
@@ -143,6 +143,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -151,6 +156,69 @@
     "quote": "nearly 3,500 runners from 32 countries and territories",
     "confidence": "medium"
   },
+  "winners": [
+    {
+      "distance": "70km",
+      "division": "men",
+      "name": "Manuel Aliprandi",
+      "time": "8:08:09",
+      "nationality": "Italy",
+      "sourceUrl": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2023"
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "name": "Vu Thi Lan Huong",
+      "time": null,
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/vietnam-wins-big-at-vietnam-trail-marathon",
+      "quote": "The female winner of 70km champion was Vu Thi Lan Huong."
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Quang Tran",
+      "time": "3:43:32",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2023"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Thai Thi Hong",
+      "time": null,
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/more-than-4000-to-race-vietnam-trail-marathon-moc-chau"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Nguyen Si Hieu",
+      "time": "1:53:42",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2023"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "70km",
+      "starters": null,
+      "finishers": 264,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2023"
+    },
+    {
+      "distance": "42km",
+      "starters": null,
+      "finishers": 623,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2023"
+    },
+    {
+      "distance": "21km",
+      "starters": null,
+      "finishers": 1106,
+      "sourceUrl": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2023"
+    }
+  ],
   "flags": [],
   "overrides": {
     "organizerId": {
@@ -193,9 +261,189 @@
           "note": "Nhan Dan 07/01/2023: opened January 7, 'nearly 3,500 runners'; 5km, 10km, 21km, 42km, 70km"
         }
       }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://vietnamtrailseries.com/vietnam-wins-big-at-vietnam-trail-marathon",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2023",
+          "date": "2023-01-07",
+          "types": [
+            "trail_run"
+          ],
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Manuel Aliprandi",
+              "quote": "The winner of the men’s 70km race was Manuel Aliprandi."
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Vu Thi Lan Huong",
+              "nationality": "Vietnam",
+              "quote": "The female winner of 70km champion was Vu Thi Lan Huong."
+            }
+          ],
+          "note": "organizer results recap"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://vietnamtrailseries.com/more-than-4000-to-race-vietnam-trail-marathon-moc-chau",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2023",
+          "date": "2023-01-07",
+          "types": [
+            "trail_run"
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Thai Thi Hong",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "organizer's 2026 preview states who won the 2023 42km women's race"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2023",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2023",
+          "date": "2023-01-07",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "42km"
+          ],
+          "courses": [
+            {
+              "distance": "42km",
+              "elevationGain": 1900
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "42km",
+              "finishers": 623
+            }
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Quang Tran",
+              "time": "3:43:32",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2023",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2023",
+          "date": "2023-01-07",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "70km"
+          ],
+          "courses": [
+            {
+              "distance": "70km",
+              "elevationGain": 3000
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "70km",
+              "finishers": 264
+            }
+          ],
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Manuel Aliprandi",
+              "time": "8:08:09",
+              "nationality": "Italy"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2023",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2023",
+          "date": "2023-01-07",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "21km"
+          ],
+          "courses": [
+            {
+              "distance": "21km",
+              "elevationGain": 940
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "21km",
+              "finishers": 1106
+            }
+          ],
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Nguyen Si Hieu",
+              "time": "1:53:42",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }

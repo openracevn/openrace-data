@@ -11,8 +11,39 @@
   "seriesId": "vietnam-trail-marathon",
   "organizerId": "topas-travel",
   "organizer": "Topas Travel",
-  "edition": null,
-  "courses": [],
+  "edition": 6,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "trail_run",
+      "elevationGain": 940
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "trail_run",
+      "elevationGain": 1820
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "trail_run",
+      "elevationGain": 3000
+    }
+  ],
   "location": {
     "venue": "Mộc Châu",
     "city": "Sơn La"
@@ -112,6 +143,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [],
   "links": [],
   "participants": {
@@ -120,7 +156,123 @@
     "quote": "Over 4,000 runners from 40 countries and territories raced from 5km to 70km",
     "confidence": "medium"
   },
-  "flags": [],
+  "winners": [
+    {
+      "distance": "70km",
+      "division": "men",
+      "name": "Valentin Orange",
+      "time": "7:01:40",
+      "nationality": "France",
+      "sourceUrl": "https://vietnamtrailseries.com/vtm-course-records-broken-in-double-french-victory-at-vtm",
+      "quote": "The winner of the men’s 70km race was Valentin Orange, from France with a course record time of 07:01:40."
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "name": "Leslie Nowicki",
+      "time": "8:25:16",
+      "nationality": "France",
+      "sourceUrl": "https://vietnamtrailseries.com/vtm-course-records-broken-in-double-french-victory-at-vtm",
+      "quote": "The women’s champion was Leslie Nowicki of France, who also broke the course record. She clocked the time of 8:25:16"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Trịnh Nam Hải",
+      "time": "4:46:05",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/vtm-course-records-broken-in-double-french-victory-at-vtm",
+      "quote": "The 42k men’s race was won by Trịnh Nam Hải from Việt Nam with the total time of 04:46:05."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Nguyễn Thị Ngọc Anh",
+      "time": "5:26:16",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/vtm-course-records-broken-in-double-french-victory-at-vtm",
+      "quote": "The female 42k champion was Nguyễn Thị Ngọc Anh with the total time of just 05:26:16"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Rustam Bzhekshiev",
+      "time": "2:05:54",
+      "nationality": "Russia",
+      "sourceUrl": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2024"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Lẻo Thị Tình",
+      "time": "2:28:35",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/vtm-course-records-broken-in-double-french-victory-at-vtm"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Hồ Minh Tứ",
+      "time": "0:49:34",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/vtm-course-records-broken-in-double-french-victory-at-vtm",
+      "quote": "The male champion of VTM 10k was Hồ Minh Tứ, Việt Nam, with just 00:49:34."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Thị Ánh Tuyết",
+      "time": "0:57:03",
+      "nationality": "Vietnam",
+      "sourceUrl": "https://vietnamtrailseries.com/vtm-course-records-broken-in-double-french-victory-at-vtm",
+      "quote": "first place went to Nguyễn Thị Ánh Tuyết, 00:57:03"
+    }
+  ],
+  "turnout": [
+    {
+      "distance": "70km",
+      "starters": null,
+      "finishers": 284,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2024"
+    },
+    {
+      "distance": "42km",
+      "starters": null,
+      "finishers": 800,
+      "sourceUrl": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2024"
+    },
+    {
+      "distance": "21km",
+      "starters": null,
+      "finishers": 1391,
+      "sourceUrl": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2024"
+    }
+  ],
+  "courseRecords": [
+    {
+      "distance": "70km",
+      "division": "men",
+      "time": "7:01:40",
+      "holder": "Valentin Orange",
+      "year": 2024,
+      "sourceUrl": "https://vietnamtrailseries.com/vtm-course-records-broken-in-double-french-victory-at-vtm",
+      "quote": "Valentin Orange, from France with a course record time of 07:01:40."
+    },
+    {
+      "distance": "70km",
+      "division": "women",
+      "time": "8:25:16",
+      "holder": "Leslie Nowicki",
+      "year": 2024,
+      "sourceUrl": "https://vietnamtrailseries.com/vtm-course-records-broken-in-double-french-victory-at-vtm",
+      "quote": "Leslie Nowicki of France, who also broke the course record. She clocked the time of 8:25:16"
+    }
+  ],
+  "flags": [
+    "winners-conflict: 42km men: vietnamtrailseries-com Trịnh Nam Hải 4:46:05; utmb-world Trinh Hai 4:46:02",
+    "winners-conflict: 42km women: vietnamtrailseries-com Nguyễn Thị Ngọc Anh 5:26:16; utmb-world Nguyen Thi Ngoc Anh 5:26:15",
+    "winners-conflict: 21km women: vietnamtrailseries-com Lẻo Thị Tình 2:28:35; utmb-world Leo Thi Tinh 2:28:34"
+  ],
   "overrides": {
     "organizerId": {
       "value": "topas-travel",
@@ -155,9 +307,271 @@
           "note": "Nhan Dan 21/01/2024: 'Over 4,000 runners from 40 countries and territories raced from 5km to 70km ... opened on January 20'"
         }
       }
+    },
+    {
+      "site": "en-baosonla-org-vn",
+      "role": "reference",
+      "url": "https://en.baosonla.org.vn/du-lich/moc-chau-district-hosts-2024-vietnam-trail-marathon-BPQhVU5Ig.html",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2024",
+          "date": "2024-01-20",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "5km",
+            "10km",
+            "21km",
+            "42km",
+            "70km"
+          ],
+          "edition": 6,
+          "note": "Son La newspaper recap: distances and 6th edition"
+        }
+      }
+    },
+    {
+      "site": "vietnamtrailseries-com",
+      "role": "reference",
+      "url": "https://vietnamtrailseries.com/vtm-course-records-broken-in-double-french-victory-at-vtm",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2024",
+          "date": "2024-01-20",
+          "types": [
+            "trail_run"
+          ],
+          "edition": 6,
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Valentin Orange",
+              "time": "7:01:40",
+              "nationality": "France",
+              "quote": "The winner of the men’s 70km race was Valentin Orange, from France with a course record time of 07:01:40."
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Leslie Nowicki",
+              "time": "8:25:16",
+              "nationality": "France",
+              "quote": "The women’s champion was Leslie Nowicki of France, who also broke the course record. She clocked the time of 8:25:16"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Trịnh Nam Hải",
+              "time": "4:46:05",
+              "nationality": "Vietnam",
+              "quote": "The 42k men’s race was won by Trịnh Nam Hải from Việt Nam with the total time of 04:46:05."
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nguyễn Thị Ngọc Anh",
+              "time": "5:26:16",
+              "nationality": "Vietnam",
+              "quote": "The female 42k champion was Nguyễn Thị Ngọc Anh with the total time of just 05:26:16"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Lẻo Thị Tình",
+              "time": "2:28:35",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Hồ Minh Tứ",
+              "time": "0:49:34",
+              "nationality": "Vietnam",
+              "quote": "The male champion of VTM 10k was Hồ Minh Tứ, Việt Nam, with just 00:49:34."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Thị Ánh Tuyết",
+              "time": "0:57:03",
+              "nationality": "Vietnam",
+              "quote": "first place went to Nguyễn Thị Ánh Tuyết, 00:57:03"
+            }
+          ],
+          "courseRecords": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "time": "7:01:40",
+              "holder": "Valentin Orange",
+              "year": 2024,
+              "quote": "Valentin Orange, from France with a course record time of 07:01:40."
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "time": "8:25:16",
+              "holder": "Leslie Nowicki",
+              "year": 2024,
+              "quote": "Leslie Nowicki of France, who also broke the course record. She clocked the time of 8:25:16"
+            }
+          ],
+          "note": "organizer results recap ('This 6th edition')"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16207.vietnamtrailmarathon42km.2024",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2024",
+          "date": "2024-01-20",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "42km"
+          ],
+          "courses": [
+            {
+              "distance": "42km",
+              "elevationGain": 1820
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "42km",
+              "finishers": 800
+            }
+          ],
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Trinh Hai",
+              "time": "4:46:02",
+              "nationality": "Vietnam"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Nguyen Thi Ngoc Anh",
+              "time": "5:26:15",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/16209.vietnamtrailmarathonultra70km.2024",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2024",
+          "date": "2024-01-20",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "70km"
+          ],
+          "courses": [
+            {
+              "distance": "70km",
+              "elevationGain": 3000
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "70km",
+              "finishers": 284
+            }
+          ],
+          "winners": [
+            {
+              "distance": "70km",
+              "division": "men",
+              "name": "Valentin Orange",
+              "time": "7:01:40",
+              "nationality": "France"
+            },
+            {
+              "distance": "70km",
+              "division": "women",
+              "name": "Leslie Nowicki",
+              "time": "8:25:16",
+              "nationality": "France"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
+    },
+    {
+      "site": "utmb-world",
+      "role": "reference",
+      "url": "https://utmb.world/utmb-index/races/26611.vietnamtrailmarathon21km.2024",
+      "lastCheckedAt": "2026-12-25T06:23:44.366Z",
+      "lastChangedAt": "2026-12-25T06:23:44.366Z",
+      "extracted": {
+        "facts": {
+          "name": "Vietnam Trail Marathon 2024",
+          "date": "2024-01-20",
+          "types": [
+            "trail_run"
+          ],
+          "distances": [
+            "21km"
+          ],
+          "courses": [
+            {
+              "distance": "21km",
+              "elevationGain": 940
+            }
+          ],
+          "turnout": [
+            {
+              "distance": "21km",
+              "finishers": 1391
+            }
+          ],
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Rustam Bzhekshiev",
+              "time": "2:05:54",
+              "nationality": "Russia"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Leo Thi Tinh",
+              "time": "2:28:34",
+              "nationality": "Vietnam"
+            }
+          ],
+          "note": "UTMB Index result page: elevation gain, finishers, first man and woman"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-11-19T10:11:32.982Z"
+  "updatedAt": "2026-12-25T06:23:44.366Z"
 }
