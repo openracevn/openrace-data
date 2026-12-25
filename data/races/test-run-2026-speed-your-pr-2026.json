@@ -28,7 +28,7 @@
   ],
   "location": {
     "venue": "Công viên SOHO - The Global City, P. Bình Trưng, TP. Hồ Chí Minh",
-    "city": null
+    "city": "TP.HCM"
   },
   "geo": {
     "lat": 10.799767,
@@ -171,8 +171,57 @@
     }
   ],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://drive.google.com/file/d/1Dh60Sea18SQdwY_JniUpKPp5qxNw2cZM/view"
+    },
+    {
+      "distance": "5km",
+      "minutes": 60,
+      "sourceUrl": "https://drive.google.com/file/d/1Dh60Sea18SQdwY_JniUpKPp5qxNw2cZM/view"
+    }
+  ],
+  "weather": {
+    "date": "2026-09-27",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.1,
+    "temperatureMaxC": 30.4,
+    "humidityAvgPercent": 86,
+    "rainMm": 0.1,
+    "windMaxKmh": 9.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.799767&longitude=106.7753638&start_date=2026-09-27&end_date=2026-09-27&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "location": {
+      "value": {
+        "venue": "Công viên SOHO - The Global City, P. Bình Trưng, TP. Hồ Chí Minh",
+        "city": "TP.HCM"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-09-27",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.1,
+        "temperatureMaxC": 30.4,
+        "humidityAvgPercent": 86,
+        "rainMm": 0.1,
+        "windMaxKmh": 9.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.799767&longitude=106.7753638&start_date=2026-09-27&end_date=2026-09-27&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:39:43.867Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -243,9 +292,34 @@
         },
         "readBy": "agent"
       }
+    },
+    {
+      "site": "drive-google-com",
+      "role": "reference",
+      "url": "https://drive.google.com/file/d/1Dh60Sea18SQdwY_JniUpKPp5qxNw2cZM/view",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "TEST RUN 2026 - SPEED YOUR PR",
+          "date": "2026-09-27",
+          "startTime": "05:00",
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 60
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            }
+          ],
+          "note": "organizer rules document: start time and cut-offs"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:38:44.701Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

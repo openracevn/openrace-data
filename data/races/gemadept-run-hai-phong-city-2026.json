@@ -7,6 +7,7 @@
   ],
   "date": "2026-10-10",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "gemadept",
   "organizer": "GEMADEPT",
@@ -169,10 +170,19 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
       "url": "https://actiup.net/vi/event/gemadept-run-hai-phong-city-2026"
+    },
+    {
+      "site": "actiup",
+      "url": "https://pix.actiup.net/2026/09/08/1788841249826029/6.-AGENDA_GHP.jpg"
     }
   ],
   "links": [
@@ -180,6 +190,24 @@
       "url": "https://drive.google.com/file/d/1NQHHmMrVXz4Dt2musrbYeEQg-M7dxUNF/view",
       "kind": "rules",
       "foundOn": "actiup.net"
+    }
+  ],
+  "participants": {
+    "count": 1500,
+    "sourceUrl": "https://nguoiquansat.vn/gemadept-run-2026-moi-buoc-chay-mot-tuong-lai-323986.html",
+    "quote": "Sau chặng mở màn tại Hải Phòng ngày 10/10/2026 với hơn 1.500 vận động viên ở hai cự ly 5KM và 10KM",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://drive.google.com/file/d/1NQHHmMrVXz4Dt2musrbYeEQg-M7dxUNF/view"
+    },
+    {
+      "distance": "5km",
+      "minutes": 105,
+      "sourceUrl": "https://drive.google.com/file/d/1NQHHmMrVXz4Dt2musrbYeEQg-M7dxUNF/view"
     }
   ],
   "flags": [],
@@ -280,9 +308,66 @@
         },
         "readBy": "agent"
       }
+    },
+    {
+      "site": "nguoiquansat-vn",
+      "role": "reference",
+      "url": "https://nguoiquansat.vn/gemadept-run-2026-moi-buoc-chay-mot-tuong-lai-323986.html",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Gemadept Run Hải Phòng 2026",
+          "date": "2026-10-10",
+          "participants": {
+            "count": 1500,
+            "quote": "Sau chặng mở màn tại Hải Phòng ngày 10/10/2026 với hơn 1.500 vận động viên ở hai cự ly 5KM và 10KM"
+          },
+          "note": "post-race report"
+        }
+      }
+    },
+    {
+      "site": "drive-google-com",
+      "role": "reference",
+      "url": "https://drive.google.com/file/d/1NQHHmMrVXz4Dt2musrbYeEQg-M7dxUNF/view",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Gemadept Run Hải Phòng 2026",
+          "date": "2026-10-10",
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 105
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            }
+          ],
+          "note": "organizer rules document: cut-offs"
+        }
+      }
+    },
+    {
+      "site": "actiup",
+      "role": "seller",
+      "url": "https://pix.actiup.net/2026/09/08/1788841249826029/6.-AGENDA_GHP.jpg",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Gemadept Run Hải Phòng 2026",
+          "date": "2026-10-10",
+          "startTime": "05:30",
+          "note": "organizer agenda image on the ticket page"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-25T04:03:37.715Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

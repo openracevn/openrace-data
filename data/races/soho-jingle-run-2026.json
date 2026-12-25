@@ -7,7 +7,7 @@
   ],
   "date": "2026-12-19",
   "endDate": "2026-12-20",
-  "mainDate": null,
+  "mainDate": "2026-12-20",
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
@@ -146,6 +146,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -160,6 +165,32 @@
     }
   ],
   "participants": null,
+  "prizes": [
+    {
+      "distance": "5km",
+      "division": "team",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/12/01/1796110074589338/Prize2--1.12.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "team",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/12/01/1796110074589338/Prize2--1.12.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "team",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/12/01/1796110074589338/Prize2--1.12.jpg"
+    }
+  ],
   "flags": [],
   "overrides": {
     "location": {
@@ -269,6 +300,41 @@
       },
       "reason": "Masterise Homes (developer of The Global City) lists the address as 'Khu đô thị The Global City, Đường Đỗ Xuân Hợp, Phường Bình Trưng, TP. Hồ Chí Minh'; ActiUp states only the venue. Geo point = this race's own stored point for the same venue (state/geo.json key 'khu do thi the global city | ', nominatim, venue precision).",
       "at": "2026-12-07T04:33:17.900Z"
+    },
+    "mainDate": {
+      "value": "2026-12-20",
+      "reason": "organizer's schedule image (https://pix.actiup.net/2026/12/01/1796110043889551/Schedule--1.12.jpg): race on 20/12, 19/12 is race-kit pickup",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "prizes": {
+      "value": [
+        {
+          "distance": "5km",
+          "division": "team",
+          "place": 1,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/12/01/1796110074589338/Prize2--1.12.jpg"
+        },
+        {
+          "distance": "5km",
+          "division": "team",
+          "place": 2,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/12/01/1796110074589338/Prize2--1.12.jpg"
+        },
+        {
+          "distance": "5km",
+          "division": "team",
+          "place": 3,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/12/01/1796110074589338/Prize2--1.12.jpg"
+        }
+      ],
+      "reason": "read from the organizer's pictures on ActiUp: https://pix.actiup.net/2026/12/01/1796110043889551/Schedule--1.12.jpg ; https://pix.actiup.net/2026/12/01/1796110074589338/Prize2--1.12.jpg",
+      "at": "2026-12-25T08:39:43.867Z"
     }
   },
   "sources": [
@@ -363,5 +429,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-11-19T21:01:27.094Z",
-  "updatedAt": "2026-12-10T21:01:32.043Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

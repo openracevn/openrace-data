@@ -7,15 +7,52 @@
   ],
   "date": "2026-09-19",
   "endDate": "2026-09-20",
-  "mainDate": null,
+  "mainDate": "2026-09-20",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-dau-tu-thuong-mai-dich-vu-unique",
   "organizer": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE",
-  "edition": null,
-  "courses": [],
+  "edition": 5,
+  "courses": [
+    {
+      "label": "1.5km",
+      "meters": 1500,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "3km",
+      "meters": 3000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Xã Cần Giờ, TP. Hồ Chí Minh",
-    "city": null
+    "city": "TP.HCM"
   },
   "geo": {
     "lat": 10.4147541,
@@ -150,6 +187,40 @@
     }
   ],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 390,
+      "sourceUrl": "https://drive.google.com/file/d/1xORJsRPp0_1mEy2P9IL9Q3P-__fxEczf/view"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://drive.google.com/file/d/1xORJsRPp0_1mEy2P9IL9Q3P-__fxEczf/view"
+    },
+    {
+      "distance": "10km",
+      "minutes": 135,
+      "sourceUrl": "https://drive.google.com/file/d/1xORJsRPp0_1mEy2P9IL9Q3P-__fxEczf/view"
+    },
+    {
+      "distance": "5km",
+      "minutes": 75,
+      "sourceUrl": "https://drive.google.com/file/d/1xORJsRPp0_1mEy2P9IL9Q3P-__fxEczf/view"
+    }
+  ],
+  "weather": {
+    "date": "2026-09-20",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.2,
+    "temperatureMaxC": 29.2,
+    "humidityAvgPercent": 89,
+    "rainMm": 1.4,
+    "windMaxKmh": 7.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4147541&longitude=106.9714754&start_date=2026-09-20&end_date=2026-09-20&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -158,6 +229,35 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "mainDate": {
+      "value": "2026-09-20",
+      "reason": "organizer agenda (ticket page image): 42/21/10/5 km start on 20/9; 19/9 has kids and relay",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Xã Cần Giờ, TP. Hồ Chí Minh",
+        "city": "TP.HCM"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-09-20",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.2,
+        "temperatureMaxC": 29.2,
+        "humidityAvgPercent": 89,
+        "rainMm": 1.4,
+        "windMaxKmh": 7.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4147541&longitude=106.9714754&start_date=2026-09-20&end_date=2026-09-20&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:39:43.867Z"
     }
   },
   "sources": [
@@ -201,9 +301,65 @@
           "name": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE"
         }
       }
+    },
+    {
+      "site": "drive-google-com",
+      "role": "reference",
+      "url": "https://drive.google.com/file/d/1xORJsRPp0_1mEy2P9IL9Q3P-__fxEczf/view",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI HDBank MARATHON XANH 2026",
+          "date": "2026-09-19",
+          "distances": [
+            "42km",
+            "21km",
+            "10km",
+            "5km",
+            "3km",
+            "1.5km"
+          ],
+          "cutoffs": [
+            {
+              "distance": "42km",
+              "minutes": 390
+            },
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "10km",
+              "minutes": 135
+            },
+            {
+              "distance": "5km",
+              "minutes": 75
+            }
+          ],
+          "note": "organizer rules document (the document states only the year; race days 19-20/9 from the ticket page): distances and cut-offs"
+        }
+      }
+    },
+    {
+      "site": "vnba-org-vn",
+      "role": "reference",
+      "url": "https://vnba.org.vn/vi/hdbank-green-marathon-2026-tro-lai-can-gio-vao-19-20-9-23452.htm",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "GIẢI HDBank MARATHON XANH 2026",
+          "date": "2026-09-19",
+          "edition": 5,
+          "endDate": "2026-09-20",
+          "note": "states the season number"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:38:44.701Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

@@ -332,6 +332,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -346,8 +351,37 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2026-11-01",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.7,
+    "temperatureMaxC": 30.3,
+    "humidityAvgPercent": 86,
+    "rainMm": 0.1,
+    "windMaxKmh": 6.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8046953&longitude=106.6204799&start_date=2026-11-01&end_date=2026-11-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "weather": {
+      "value": {
+        "date": "2026-11-01",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.7,
+        "temperatureMaxC": 30.3,
+        "humidityAvgPercent": 86,
+        "rainMm": 0.1,
+        "windMaxKmh": 6.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.8046953&longitude=106.6204799&start_date=2026-11-01&end_date=2026-11-01&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:39:43.867Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -583,9 +617,24 @@
           }
         ]
       }
+    },
+    {
+      "site": "docs-google-com",
+      "role": "reference",
+      "url": "https://docs.google.com/document/d/17ET73GwSgE0NX4rHLTHMiK4tfTzeYysU/mobilebasic",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải Chạy Hồng – Pink Run 2026",
+          "date": "2026-11-01",
+          "startTime": "05:15",
+          "note": "organizer rules document linked from the ticket page"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-10-12T17:55:59.976Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

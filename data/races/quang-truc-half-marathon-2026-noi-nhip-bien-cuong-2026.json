@@ -14,6 +14,24 @@
   "edition": 1,
   "courses": [
     {
+      "label": "1.5km",
+      "meters": 1500,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
       "label": "21km",
       "meters": 21097,
       "type": "road_run",
@@ -21,97 +39,101 @@
     }
   ],
   "location": {
-    "venue": "Xã Quảng Trực, tỉnh Lâm Đồng",
+    "venue": "Cổng Ủy ban nhân dân xã Quảng Trực, tỉnh Lâm Đồng",
     "city": "Lâm Đồng"
   },
   "geo": {
     "lat": 12.1702736,
     "lng": 107.3168561,
-    "source": "nominatim",
-    "precision": "province",
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "68",
-      "ward": null
+      "ward": "24736"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "67",
+      "district": "667",
+      "ward": "24736"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 169.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 258.1,
+        "minutes": 238,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 997.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1382.3,
+        "minutes": 1133,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 443.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 625.5,
+        "minutes": 524,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 204.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 312.7,
+        "minutes": 316,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 125,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 222.2,
+        "minutes": 221,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 290.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 417.3,
+        "minutes": 368,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 966.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1409.5,
+        "minutes": 1162,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 478.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 708.7,
+        "minutes": 600,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 204.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 349.1,
+        "minutes": 321,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 273.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 383.9,
+        "minutes": 386,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 95.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 121.5,
+        "minutes": 136,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1188.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1725.5,
+        "minutes": 1367,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 976.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1466.1,
+        "minutes": 1194,
+        "method": "road",
         "near": false
       }
     }
@@ -208,6 +230,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -286,8 +313,100 @@
     "quote": "giải chạy cộng đồng quy mô khoảng 1.000 vận động viên.",
     "confidence": "medium"
   },
+  "turnout": [
+    {
+      "distance": "21km",
+      "starters": 187,
+      "finishers": null,
+      "sourceUrl": "https://baolamdong.vn/soi-noi-nhung-chang-dua-chinh-tai-quang-truc-half-marathon-2026-474382.html"
+    },
+    {
+      "distance": "10km",
+      "starters": 75,
+      "finishers": null,
+      "sourceUrl": "https://baolamdong.vn/soi-noi-nhung-chang-dua-chinh-tai-quang-truc-half-marathon-2026-474382.html"
+    },
+    {
+      "distance": "5km",
+      "starters": 365,
+      "finishers": null,
+      "sourceUrl": "https://baolamdong.vn/soi-noi-nhung-chang-dua-chinh-tai-quang-truc-half-marathon-2026-474382.html"
+    }
+  ],
+  "weather": {
+    "date": "2026-11-15",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 21.8,
+    "temperatureMaxC": 28.3,
+    "humidityAvgPercent": 88,
+    "rainMm": 0.2,
+    "windMaxKmh": 8.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.1702736&longitude=107.3168561&start_date=2026-11-15&end_date=2026-11-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "1.5km",
+          "meters": 1500,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "organizer's race-day image (https://pix.actiup.net/2026/10/08/1791446571112246/QT-RACE-DAY.jpg): 15.11.2026, Cổng UBND xã Quảng Trực; Báo Lâm Đồng calls 15/11 the main race day; map point unchanged. Courses 1.5/5/10/21km: https://baolamdong.vn/quang-truc-san-sang-cho-giai-chay-vung-bien-473822.html",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "mainDate": {
+      "value": "2026-11-15",
+      "reason": "organizer's race-day image (https://pix.actiup.net/2026/10/08/1791446571112246/QT-RACE-DAY.jpg): 15.11.2026, Cổng UBND xã Quảng Trực; Báo Lâm Đồng calls 15/11 the main race day; map point unchanged. Courses 1.5/5/10/21km: https://baolamdong.vn/quang-truc-san-sang-cho-giai-chay-vung-bien-473822.html",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Cổng Ủy ban nhân dân xã Quảng Trực, tỉnh Lâm Đồng",
+        "city": "Lâm Đồng"
+      },
+      "reason": "organizer's race-day image (https://pix.actiup.net/2026/10/08/1791446571112246/QT-RACE-DAY.jpg): 15.11.2026, Cổng UBND xã Quảng Trực; Báo Lâm Đồng calls 15/11 the main race day; map point unchanged. Courses 1.5/5/10/21km: https://baolamdong.vn/quang-truc-san-sang-cho-giai-chay-vung-bien-473822.html",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-11-15",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 21.8,
+        "temperatureMaxC": 28.3,
+        "humidityAvgPercent": 88,
+        "rainMm": 0.2,
+        "windMaxKmh": 8.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.1702736&longitude=107.3168561&start_date=2026-11-15&end_date=2026-11-15&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:39:43.867Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -661,9 +780,44 @@
           "name": "Báo Đắk Nông"
         }
       }
+    },
+    {
+      "site": "baolamdong-vn",
+      "role": "reference",
+      "url": "https://baolamdong.vn/soi-noi-nhung-chang-dua-chinh-tai-quang-truc-half-marathon-2026-474382.html",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Quảng Trực Half Marathon 2026 - Nối nhịp biên cương",
+          "date": "2026-11-15",
+          "startTime": "05:00",
+          "turnout": [
+            {
+              "distance": "21km",
+              "starters": 187
+            },
+            {
+              "distance": "10km",
+              "starters": 75
+            },
+            {
+              "distance": "5km",
+              "starters": 365
+            }
+          ],
+          "distances": [
+            "1.5km",
+            "5km",
+            "10km",
+            "21km"
+          ],
+          "note": "race-day report, Báo Lâm Đồng 15/11"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-01T21:51:13.044Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

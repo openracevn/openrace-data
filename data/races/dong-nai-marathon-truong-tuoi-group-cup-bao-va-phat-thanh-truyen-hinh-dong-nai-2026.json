@@ -10,8 +10,8 @@
   "mainDate": null,
   "seriesId": null,
   "organizerId": "vietrace365",
-  "organizer": "VIETRACE365",
-  "edition": 1,
+  "organizer": "VietRace365",
+  "edition": 3,
   "courses": [
     {
       "label": "2km",
@@ -46,7 +46,7 @@
   ],
   "location": {
     "venue": "Quảng trường Phường Bình Phước, Phường Bình Phước, Thành phố Đồng Nai",
-    "city": "Thành phố Đồng Nai"
+    "city": "Đồng Nai"
   },
   "geo": {
     "lat": 11.5374934,
@@ -378,6 +378,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -440,9 +445,355 @@
       "foundOn": "ticket.irace.vn"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 4000,
+    "sourceUrl": "https://baodongnai.com.vn/be-mac-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183304.html",
+    "quote": "thu hút hơn 4.000 vận động viên trong nước và quốc tế tham gia tranh tài",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Hoàng Nguyên Thanh",
+      "time": "2:33:39",
+      "nationality": null,
+      "sourceUrl": "https://baodongnai.com.vn/hoang-nguyen-thanh-va-hoang-thi-ngoc-hoa-tiep-tuc-vo-dich-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183301.html",
+      "quote": "vận động viên Hoàng Nguyên Thanh (số đeo 42177) giành chức vô địch marathon nam cự ly 42km với thành tích 2h33'39"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": "2:58:39",
+      "nationality": null,
+      "sourceUrl": "https://baodongnai.com.vn/hoang-nguyen-thanh-va-hoang-thi-ngoc-hoa-tiep-tuc-vo-dich-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183301.html",
+      "quote": "Hoàng Thị Ngọc Hoa (số đeo 42139) vô địch với thành tích 2h58'39"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Dương Minh Hùng",
+      "time": "1:09:28",
+      "nationality": null,
+      "sourceUrl": "https://baodongnai.com.vn/hoang-nguyen-thanh-va-hoang-thi-ngoc-hoa-tiep-tuc-vo-dich-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183301.html",
+      "quote": "Dương Minh Hùng (số đeo 21391) giành chức vô địch nam với thành tích 1h9'28"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "1:19:56",
+      "nationality": null,
+      "sourceUrl": "https://baodongnai.com.vn/hoang-nguyen-thanh-va-hoang-thi-ngoc-hoa-tiep-tuc-vo-dich-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183301.html",
+      "quote": "Phạm Thị Hồng Lệ (số đeo 21392) xuất sắc về nhất với thành tích 1h19'56"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Bùi Tuấn Tú",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baodongnai.com.vn/be-mac-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183304.html",
+      "quote": "Bùi Tuấn Tú, Nguyễn Thị Ngọc Lan (10km)"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Nguyễn Thị Ngọc Lan",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baodongnai.com.vn/be-mac-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183304.html",
+      "quote": "Bùi Tuấn Tú, Nguyễn Thị Ngọc Lan (10km)"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Khuất Phương Anh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://baodongnai.com.vn/be-mac-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183304.html",
+      "quote": "Ở cự ly 5km, Khuất Phương Anh giành giải nhất nữ"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://actiup.net/vi/event/dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai"
+    },
+    {
+      "distance": "10km",
+      "minutes": 150,
+      "sourceUrl": "https://actiup.net/vi/event/dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai"
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://actiup.net/vi/event/dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai"
+    },
+    {
+      "distance": "42km",
+      "minutes": 390,
+      "sourceUrl": "https://actiup.net/vi/event/dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 1,
+      "amount": 40000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 2,
+      "amount": 14000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 3,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 1,
+      "amount": 40000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 2,
+      "amount": 14000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 3,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 1,
+      "amount": 30000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 2,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 3,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 1,
+      "amount": 30000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 2,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 3,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg"
+    }
+  ],
+  "weather": {
+    "date": "2026-11-29",
+    "fromHour": 3,
+    "toHour": 8,
+    "temperatureMinC": 24.2,
+    "temperatureMaxC": 26.5,
+    "humidityAvgPercent": 93,
+    "rainMm": 0,
+    "windMaxKmh": 7.2,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.5374934&longitude=106.9021465&start_date=2026-11-29&end_date=2026-11-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "edition": {
+      "value": 3,
+      "reason": "Báo Đồng Nai (https://baodongnai.com.vn/hoang-nguyen-thanh-va-hoang-thi-ngoc-hoa-tiep-tuc-vo-dich-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183301.html): 'lần thứ III năm 2026' ; cut-offs from https://actiup.net/vi/event/dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "5km",
+          "minutes": 90,
+          "sourceUrl": "https://actiup.net/vi/event/dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai"
+        },
+        {
+          "distance": "10km",
+          "minutes": 150,
+          "sourceUrl": "https://actiup.net/vi/event/dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai"
+        },
+        {
+          "distance": "21km",
+          "minutes": 210,
+          "sourceUrl": "https://actiup.net/vi/event/dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai"
+        },
+        {
+          "distance": "42km",
+          "minutes": 390,
+          "sourceUrl": "https://actiup.net/vi/event/dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai"
+        }
+      ],
+      "reason": "Báo Đồng Nai (https://baodongnai.com.vn/hoang-nguyen-thanh-va-hoang-thi-ngoc-hoa-tiep-tuc-vo-dich-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183301.html): 'lần thứ III năm 2026' ; cut-offs from https://actiup.net/vi/event/dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-11-29",
+        "fromHour": 3,
+        "toHour": 8,
+        "temperatureMinC": 24.2,
+        "temperatureMaxC": 26.5,
+        "humidityAvgPercent": 93,
+        "rainMm": 0,
+        "windMaxKmh": 7.2,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.5374934&longitude=106.9021465&start_date=2026-11-29&end_date=2026-11-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 3:00-8:59 Vietnam time",
+      "at": "2026-12-25T08:39:43.867Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -881,9 +1232,290 @@
           "name": "VietRace365"
         }
       }
+    },
+    {
+      "site": "baodongnai-com-vn",
+      "role": "reference",
+      "url": "https://baodongnai.com.vn/hoang-nguyen-thanh-va-hoang-thi-ngoc-hoa-tiep-tuc-vo-dich-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183301.html",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Đồng Nai Marathon - Trường Tươi Group Cúp Báo và Phát thanh Truyền hình Đồng Nai",
+          "date": "2026-11-29",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "2:33:39",
+              "quote": "vận động viên Hoàng Nguyên Thanh (số đeo 42177) giành chức vô địch marathon nam cự ly 42km với thành tích 2h33'39"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "2:58:39",
+              "quote": "Hoàng Thị Ngọc Hoa (số đeo 42139) vô địch với thành tích 2h58'39"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Dương Minh Hùng",
+              "time": "1:09:28",
+              "quote": "Dương Minh Hùng (số đeo 21391) giành chức vô địch nam với thành tích 1h9'28"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "time": "1:19:56",
+              "quote": "Phạm Thị Hồng Lệ (số đeo 21392) xuất sắc về nhất với thành tích 1h19'56"
+            }
+          ],
+          "note": "post-race report, Báo Đồng Nai 29/11"
+        }
+      }
+    },
+    {
+      "site": "baodongnai-com-vn",
+      "role": "reference",
+      "url": "https://baodongnai.com.vn/be-mac-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183304.html",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Đồng Nai Marathon - Trường Tươi Group Cúp Báo và Phát thanh Truyền hình Đồng Nai",
+          "date": "2026-11-29",
+          "participants": {
+            "count": 4000,
+            "quote": "thu hút hơn 4.000 vận động viên trong nước và quốc tế tham gia tranh tài"
+          },
+          "winners": [
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Bùi Tuấn Tú",
+              "quote": "Bùi Tuấn Tú, Nguyễn Thị Ngọc Lan (10km)"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Nguyễn Thị Ngọc Lan",
+              "quote": "Bùi Tuấn Tú, Nguyễn Thị Ngọc Lan (10km)"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Khuất Phương Anh",
+              "quote": "Ở cự ly 5km, Khuất Phương Anh giành giải nhất nữ"
+            }
+          ],
+          "note": "closing ceremony report, Báo Đồng Nai 29/11"
+        }
+      }
+    },
+    {
+      "site": "baodongnai-com-vn",
+      "role": "reference",
+      "url": "https://baodongnai.com.vn/runner-hao-huc-truoc-gio-xuat-phat-giai-dong-nai-marathon-truong-tuoi-group-lan-thu-iii-nam-2026-183291.html",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Đồng Nai Marathon - Trường Tươi Group Cúp Báo và Phát thanh Truyền hình Đồng Nai",
+          "date": "2026-11-29",
+          "startTime": "03:30",
+          "note": "race-morning report, Báo Đồng Nai 29/11 (start times)"
+        }
+      }
+    },
+    {
+      "site": "pix-actiup-net",
+      "role": "reference",
+      "url": "https://pix.actiup.net/2026/10/08/1791444265257993/GT-CHUNG-CU%E1%BB%98C.jpg",
+      "lastCheckedAt": "2026-12-25T12:00:00.000Z",
+      "lastChangedAt": "2026-12-25T12:00:00.000Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Đồng Nai Marathon - Trường Tươi Group Cúp Báo và Phát thanh Truyền hình Đồng Nai",
+          "date": "2026-11-29",
+          "note": "overall prize table image on ActiUp (Nam/Nữ)",
+          "prizes": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 1,
+              "amount": 40000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 2,
+              "amount": 14000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "men",
+              "place": 3,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 1,
+              "amount": 40000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 2,
+              "amount": 14000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "place": 3,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 1,
+              "amount": 30000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 2,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "place": 3,
+              "amount": 6000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 1,
+              "amount": 30000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 2,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "place": 3,
+              "amount": 6000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 1,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 1,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 1,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 1,
+              "amount": 10000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 2,
+              "amount": 3000000,
+              "currency": "VND"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "place": 3,
+              "amount": 2000000,
+              "currency": "VND"
+            }
+          ]
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-10-12T17:48:31.011Z",
-  "updatedAt": "2026-11-01T21:51:13.044Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

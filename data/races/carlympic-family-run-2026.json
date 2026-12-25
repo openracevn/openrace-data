@@ -21,100 +21,100 @@
     }
   ],
   "location": {
-    "venue": "Đông Anh - Hà Nội",
+    "venue": "Trung tâm Triển lãm Việt Nam (VEC), Đông Anh",
     "city": "Hà Nội"
   },
   "geo": {
-    "lat": 21.1538329,
-    "lng": 105.8516744,
-    "source": "nominatim",
+    "lat": 21.0858196,
+    "lng": 105.8622146,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "01",
-      "ward": "00475"
+      "ward": "00454"
     },
     "legacy": {
       "province": "01",
       "district": "017",
-      "ward": "00487"
+      "ward": "00523"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1514,
-        "minutes": 1158,
+        "km": 1506.5,
+        "minutes": 1156,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 19.7,
-        "minutes": 23,
+        "km": 13.3,
+        "minutes": 16,
         "method": "road",
         "near": true
       },
       "da-nang": {
-        "km": 792.9,
-        "minutes": 646,
+        "km": 785.3,
+        "minutes": 643,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1295.4,
-        "minutes": 1033,
+        "km": 1287.9,
+        "minutes": 1034,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1422.8,
-        "minutes": 1151,
+        "km": 1401.3,
+        "minutes": 1153,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1624.9,
-        "minutes": 1278,
+        "km": 1617.9,
+        "minutes": 1277,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 125.9,
-        "minutes": 95,
+        "km": 119.5,
+        "minutes": 89,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 690.6,
-        "minutes": 564,
+        "km": 683.1,
+        "minutes": 558,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1605,
-        "minutes": 1241,
+        "km": 1597.5,
+        "minutes": 1239,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 1103.4,
-        "minutes": 872,
+        "km": 1095.4,
+        "minutes": 871,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 1301.4,
-        "minutes": 1070,
+        "km": 1293.9,
+        "minutes": 1067,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 299.5,
-        "minutes": 237,
+        "km": 307.7,
+        "minutes": 248,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 170.5,
-        "minutes": 125,
+        "km": 164.2,
+        "minutes": 119,
         "method": "road",
         "near": false
       }
@@ -135,6 +135,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -199,8 +204,45 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2026-12-06",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 22.8,
+    "temperatureMaxC": 27.4,
+    "humidityAvgPercent": 89,
+    "rainMm": 0,
+    "windMaxKmh": 16.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0858196&longitude=105.8622146&start_date=2026-12-06&end_date=2026-12-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "location": {
+      "value": {
+        "venue": "Trung tâm Triển lãm Việt Nam (VEC), Đông Anh",
+        "city": "Hà Nội"
+      },
+      "reason": "VnExpress 5/12 (https://vnexpress.net/sang-nay-khai-mac-vietnam-mobility-show-2026-5152619.html): Vietnam Mobility Show at VEC, Đông Anh, 5-6/12, with Carlympic Family Run on the morning of 6/12; map point unchanged",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-12-06",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 22.8,
+        "temperatureMaxC": 27.4,
+        "humidityAvgPercent": 89,
+        "rainMm": 0,
+        "windMaxKmh": 16.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0858196&longitude=105.8622146&start_date=2026-12-06&end_date=2026-12-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:39:43.867Z"
+    }
+  },
   "sources": [
     {
       "site": "irace",
@@ -401,5 +443,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-11-14T21:02:30.943Z",
-  "updatedAt": "2026-11-27T21:01:23.528Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

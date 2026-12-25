@@ -10,11 +10,11 @@
   "mainDate": null,
   "seriesId": null,
   "organizerId": "gamuda-land",
-  "organizer": "VuMedia | Ban tổ chức sự kiện",
+  "organizer": "VuMedia",
   "coOrganizerIds": [
     "quy-nhip-tim-viet-nam"
   ],
-  "edition": null,
+  "edition": 12,
   "courses": [
     {
       "label": "2km",
@@ -36,12 +36,12 @@
     }
   ],
   "location": {
-    "venue": "Công viên Yên Sở, phường Yên Sở, TP. Hà Nội",
-    "city": "Hà Nội"
+    "venue": "Công viên Yên Sở, Km 1.5 đường Pháp Vân, phường Yên Sở, Tp.Hà Nội",
+    "city": "Tp.Hà Nội"
   },
   "geo": {
-    "lat": 20.9601591,
-    "lng": 105.8559145,
+    "lat": 20.9636643,
+    "lng": 105.8734248,
     "source": "nominatim",
     "precision": "venue",
     "current": {
@@ -56,80 +56,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1487.2,
-        "minutes": 1131,
+        "km": 1488.9,
+        "minutes": 1133,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 9.8,
-        "minutes": 14,
+        "km": 8.4,
+        "minutes": 12,
         "method": "road",
         "near": true
       },
       "da-nang": {
-        "km": 764.7,
-        "minutes": 619,
+        "km": 767.8,
+        "minutes": 621,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1268.5,
-        "minutes": 1006,
+        "km": 1270.3,
+        "minutes": 1007,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1395.9,
-        "minutes": 1124,
+        "km": 1397.7,
+        "minutes": 1125,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1598.1,
-        "minutes": 1251,
+        "km": 1599.8,
+        "minutes": 1252,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 116.7,
-        "minutes": 89,
+        "km": 113.9,
+        "minutes": 84,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 662.5,
-        "minutes": 537,
+        "km": 665.5,
+        "minutes": 538,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1578.2,
-        "minutes": 1213,
+        "km": 1579.9,
+        "minutes": 1216,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 1076.5,
-        "minutes": 846,
+        "km": 1078.3,
+        "minutes": 847,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 1273.3,
-        "minutes": 1043,
+        "km": 1276.3,
+        "minutes": 1044,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 321.5,
-        "minutes": 261,
+        "km": 320.7,
+        "minutes": 257,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 161.3,
-        "minutes": 118,
+        "km": 158.5,
+        "minutes": 113,
         "method": "road",
         "near": false
       }
@@ -260,6 +260,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -333,12 +338,43 @@
     }
   ],
   "participants": {
-    "count": 2000,
-    "sourceUrl": "https://actiup.net/vi/event/run-for-the-heart-2026",
-    "quote": "gần 2.000 trái tim nhỏ bé",
+    "count": 6000,
+    "sourceUrl": "https://tienphong.vn/vinasoy-dong-hanh-cung-6000-buoc-chan-vi-nhung-trai-tim-tre-tho-post1900811.tpo",
+    "quote": "Khép lại Run For The Heart 2026, 6.000 vận động viên đã cùng tạo nên một hành trình sẻ chia",
     "confidence": "medium"
   },
-  "flags": [],
+  "cutoffs": [
+    {
+      "distance": "10km",
+      "minutes": 150,
+      "sourceUrl": "https://pix.actiup.net/2026/11/09/1794191230440386/L%E1%BB%8Bch-tr%C3%ACnh-s%E1%BB%B1-ki%E1%BB%87n-Race-day.png"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://pix.actiup.net/2026/11/09/1794191230440386/L%E1%BB%8Bch-tr%C3%ACnh-s%E1%BB%B1-ki%E1%BB%87n-Race-day.png"
+    },
+    {
+      "distance": "2km",
+      "minutes": 45,
+      "sourceUrl": "https://pix.actiup.net/2026/11/09/1794191230440386/L%E1%BB%8Bch-tr%C3%ACnh-s%E1%BB%B1-ki%E1%BB%87n-Race-day.png"
+    }
+  ],
+  "weather": {
+    "date": "2026-12-06",
+    "fromHour": 6,
+    "toHour": 11,
+    "temperatureMinC": 22.9,
+    "temperatureMaxC": 28.6,
+    "humidityAvgPercent": 85,
+    "rainMm": 0,
+    "windMaxKmh": 15.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9636643&longitude=105.8734248&start_date=2026-12-06&end_date=2026-12-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "participants-conflict: sources state 2000, 6000 participants"
+  ],
   "overrides": {
     "organizerId": {
       "value": "gamuda-land",
@@ -351,6 +387,37 @@
       ],
       "reason": "organizer cleanup (plan 013): \"Gamuda Land Việt Nam phối hợp cùng Nhịp Tim Việt Nam\" packed several bodies into one entity; primary organizer gamuda-land, co-organizers quy-nhip-tim-viet-nam",
       "at": "2026-09-28T12:41:20.787Z"
+    },
+    "edition": {
+      "value": 12,
+      "reason": "Tiền Phong (https://tienphong.vn/vinasoy-dong-hanh-cung-6000-buoc-chan-vi-nhung-trai-tim-tre-tho-post1900811.tpo): 'Run For The Heart – Chạy Vì Trái Tim lần thứ 12'",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "participants": {
+      "value": {
+        "count": 6000,
+        "sourceUrl": "https://tienphong.vn/vinasoy-dong-hanh-cung-6000-buoc-chan-vi-nhung-trai-tim-tre-tho-post1900811.tpo",
+        "quote": "Khép lại Run For The Heart 2026, 6.000 vận động viên đã cùng tạo nên một hành trình sẻ chia",
+        "confidence": "medium"
+      },
+      "reason": "ActiUp's 'gần 2.000 trái tim' counts the children's hearts helped since 2013, not runners; post-race reports state 6,000. Location and map point kept as they were.",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-12-06",
+        "fromHour": 6,
+        "toHour": 11,
+        "temperatureMinC": 22.9,
+        "temperatureMaxC": 28.6,
+        "humidityAvgPercent": 85,
+        "rainMm": 0,
+        "windMaxKmh": 15.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9636643&longitude=105.8734248&start_date=2026-12-06&end_date=2026-12-06&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 6:00-11:59 Vietnam time",
+      "at": "2026-12-25T08:39:43.867Z"
     }
   },
   "sources": [
@@ -798,9 +865,56 @@
           "name": "VuMedia"
         }
       }
+    },
+    {
+      "site": "tienphong-vn",
+      "role": "reference",
+      "url": "https://tienphong.vn/vinasoy-dong-hanh-cung-6000-buoc-chan-vi-nhung-trai-tim-tre-tho-post1900811.tpo",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Run For The Heart - Chạy vì trái tim 2026",
+          "date": "2026-12-06",
+          "participants": {
+            "count": 6000,
+            "quote": "Khép lại Run For The Heart 2026, 6.000 vận động viên đã cùng tạo nên một hành trình sẻ chia"
+          },
+          "note": "post-race report, Tiền Phong 7/12"
+        }
+      }
+    },
+    {
+      "site": "pix-actiup-net",
+      "role": "reference",
+      "url": "https://pix.actiup.net/2026/11/09/1794191230440386/L%E1%BB%8Bch-tr%C3%ACnh-s%E1%BB%B1-ki%E1%BB%87n-Race-day.png",
+      "lastCheckedAt": "2026-12-25T12:00:00.000Z",
+      "lastChangedAt": "2026-12-25T12:00:00.000Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Run For The Heart - Chạy vì trái tim 2026",
+          "date": "2026-12-06",
+          "note": "organizer's race-day schedule image on ActiUp",
+          "startTime": "06:00",
+          "cutoffs": [
+            {
+              "distance": "10km",
+              "minutes": 150
+            },
+            {
+              "distance": "5km",
+              "minutes": 90
+            },
+            {
+              "distance": "2km",
+              "minutes": 45
+            }
+          ]
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-27T21:02:14.108Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

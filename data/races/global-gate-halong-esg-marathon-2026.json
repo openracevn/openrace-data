@@ -11,7 +11,7 @@
   "seriesId": null,
   "organizerId": "cong-ty-dha-viet-nam",
   "organizer": "Công ty DHA Việt Nam",
-  "edition": null,
+  "edition": 1,
   "courses": [
     {
       "label": "3km",
@@ -314,6 +314,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -391,7 +396,29 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 15000,
+    "sourceUrl": "https://vov.vn/the-thao/the-gioi-the-thao/15000-van-dong-vien-chay-giua-ky-quan-ha-long-post1340449.vov",
+    "quote": "15.000 vận động viên vừa tham gia Giải chạy Global Gate Hạ Long ESG++ Marathon 2026",
+    "confidence": "medium"
+  },
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://drive.google.com/file/d/12KRxjkDPbyCZwQzsQKDyEaXQ7W7JC-AI/view"
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://drive.google.com/file/d/12KRxjkDPbyCZwQzsQKDyEaXQ7W7JC-AI/view"
+    },
+    {
+      "distance": "3km",
+      "minutes": 90,
+      "sourceUrl": "https://drive.google.com/file/d/12KRxjkDPbyCZwQzsQKDyEaXQ7W7JC-AI/view"
+    }
+  ],
   "flags": [],
   "overrides": {
     "date": {
@@ -673,9 +700,75 @@
         ],
         "readBy": "agent"
       }
+    },
+    {
+      "site": "vov-vn",
+      "role": "reference",
+      "url": "https://vov.vn/the-thao/the-gioi-the-thao/15000-van-dong-vien-chay-giua-ky-quan-ha-long-post1340449.vov",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Global Gate Halong ESG++ Marathon 2026",
+          "date": "2026-10-11",
+          "participants": {
+            "count": 15000,
+            "quote": "15.000 vận động viên vừa tham gia Giải chạy Global Gate Hạ Long ESG++ Marathon 2026"
+          },
+          "distances": [
+            "21km",
+            "10km",
+            "3km"
+          ],
+          "note": "post-race report"
+        }
+      }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1801900/global-gate-ha-long-esg-marathon-sets-viet-nam-record-with-run-for-net-zero-message.html",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Global Gate Halong ESG++ Marathon 2026",
+          "date": "2026-10-11",
+          "edition": 1,
+          "note": "post-race report: inaugural edition"
+        }
+      }
+    },
+    {
+      "site": "drive-google-com",
+      "role": "reference",
+      "url": "https://drive.google.com/file/d/12KRxjkDPbyCZwQzsQKDyEaXQ7W7JC-AI/view",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Global Gate Halong ESG++ Marathon 2026",
+          "date": "2026-10-11",
+          "cutoffs": [
+            {
+              "distance": "21km",
+              "minutes": 210
+            },
+            {
+              "distance": "10km",
+              "minutes": 120
+            },
+            {
+              "distance": "3km",
+              "minutes": 90
+            }
+          ],
+          "note": "organizer rules document: cut-offs (42 km left out: post-race reports list no 42 km)"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T13:58:50.138Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

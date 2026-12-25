@@ -12,7 +12,14 @@
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "800m",
+      "meters": 800,
+      "type": null,
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Quảng trường Văn Miếu, Phường Cao Lãnh, Tỉnh Đồng Tháp",
     "city": "Đồng Tháp"
@@ -139,6 +146,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -157,8 +169,37 @@
     }
   ],
   "participants": null,
+  "weather": {
+    "date": "2026-10-09",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.4,
+    "temperatureMaxC": 30.3,
+    "humidityAvgPercent": 82,
+    "rainMm": 0,
+    "windMaxKmh": 13.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4643135&longitude=105.6354223&start_date=2026-10-09&end_date=2026-10-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "weather": {
+      "value": {
+        "date": "2026-10-09",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.4,
+        "temperatureMaxC": 30.3,
+        "humidityAvgPercent": 82,
+        "rainMm": 0,
+        "windMaxKmh": 13.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.4643135&longitude=105.6354223&start_date=2026-10-09&end_date=2026-10-09&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:39:43.867Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -263,9 +304,26 @@
         },
         "readBy": "agent"
       }
+    },
+    {
+      "site": "drive-google-com",
+      "role": "reference",
+      "url": "https://drive.google.com/file/d/13cQYP93BKDDnExMhCivF8ykczu6p8K8n/view",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "KUN FUN RUN ĐỒNG THÁP 2026",
+          "date": "2026-10-10",
+          "distances": [
+            "800m"
+          ],
+          "note": "organizer rules document: distance"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-25T05:01:22.419Z",
-  "updatedAt": "2026-11-16T07:49:52.003Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

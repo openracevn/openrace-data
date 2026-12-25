@@ -10,7 +10,7 @@
   "mainDate": null,
   "seriesId": null,
   "organizerId": "vietrace365",
-  "organizer": "VIETRACE365",
+  "organizer": "VietRace365",
   "edition": 2,
   "courses": [
     {
@@ -33,12 +33,12 @@
     }
   ],
   "location": {
-    "venue": "Quảng trường 2/4, Phường Nha Trang, Tỉnh Khánh Hòa",
+    "venue": "Tỉnh Khánh Hòa",
     "city": "Nha Trang"
   },
   "geo": {
-    "lat": 12.2379502,
-    "lng": 109.1969419,
+    "lat": 12.248482,
+    "lng": 109.1842855,
     "source": "nominatim",
     "precision": "venue",
     "current": {
@@ -48,85 +48,85 @@
     "legacy": {
       "province": "56",
       "district": "568",
-      "ward": "22363"
+      "ward": "22366"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 407.2,
-        "minutes": 296,
+        "km": 412.5,
+        "minutes": 293,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1272.8,
-        "minutes": 1000,
+        "km": 1270.4,
+        "minutes": 998,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 503.3,
-        "minutes": 397,
+        "km": 500.7,
+        "minutes": 394,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1.8,
+        "km": 2.1,
         "minutes": 2,
         "method": "road",
         "near": true
       },
       "da-lat": {
-        "km": 137.9,
-        "minutes": 131,
+        "km": 134.3,
+        "minutes": 127,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 572.7,
-        "minutes": 424,
+        "km": 578.1,
+        "minutes": 422,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1307,
-        "minutes": 1025,
+        "km": 1304.6,
+        "minutes": 1023,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 600.5,
-        "minutes": 472,
+        "km": 596.9,
+        "minutes": 468,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 400.3,
-        "minutes": 304,
+        "km": 405.7,
+        "minutes": 301,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 215.6,
-        "minutes": 176,
+        "km": 213,
+        "minutes": 172,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 190.1,
-        "minutes": 175,
+        "km": 187.5,
+        "minutes": 172,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1580.6,
-        "minutes": 1233,
+        "km": 1578.1,
+        "minutes": 1231,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1356.7,
-        "minutes": 1057,
+        "km": 1354.3,
+        "minutes": 1055,
         "method": "road",
         "near": false
       }
@@ -268,6 +268,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -335,9 +340,63 @@
       "foundOn": "actiup.net"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 5200,
+    "sourceUrl": "https://thanhnien.vn/5200-vdv-trong-nuoc-va-quoc-te-chay-dem-tren-cung-duong-bien-nha-trang-185261213070957448.htm",
+    "quote": "có 5.200 vận động viên (VĐV) tham gia",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Phạm Ngọc Phan",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/5200-vdv-trong-nuoc-va-quoc-te-chay-dem-tren-cung-duong-bien-nha-trang-185261213070957448.htm",
+      "quote": "Ở cự ly 21 km nam, Phạm Ngọc Phan giành giải nhất"
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Thúy Vân",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://thanhnien.vn/5200-vdv-trong-nuoc-va-quoc-te-chay-dem-tren-cung-duong-bien-nha-trang-185261213070957448.htm",
+      "quote": "Ở nội dung 21 km nữ, Nguyễn Thị Thúy Vân về nhất"
+    }
+  ],
+  "weather": {
+    "date": "2026-12-12",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 24.7,
+    "temperatureMaxC": 28.2,
+    "humidityAvgPercent": 90,
+    "rainMm": 1.6,
+    "windMaxKmh": 12.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2379502&longitude=109.1969419&start_date=2026-12-12&end_date=2026-12-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "weather": {
+      "value": {
+        "date": "2026-12-12",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 24.7,
+        "temperatureMaxC": 28.2,
+        "humidityAvgPercent": 90,
+        "rainMm": 1.6,
+        "windMaxKmh": 12.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=12.2379502&longitude=109.1969419&start_date=2026-12-12&end_date=2026-12-12&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:39:43.867Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -683,9 +742,41 @@
           "name": "VietRace365"
         }
       }
+    },
+    {
+      "site": "thanhnien-vn",
+      "role": "reference",
+      "url": "https://thanhnien.vn/5200-vdv-trong-nuoc-va-quoc-te-chay-dem-tren-cung-duong-bien-nha-trang-185261213070957448.htm",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Nha Trang Night Run Sanest, Sanvinest – BKH 2026",
+          "date": "2026-12-12",
+          "participants": {
+            "count": 5200,
+            "quote": "có 5.200 vận động viên (VĐV) tham gia"
+          },
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Phạm Ngọc Phan",
+              "quote": "Ở cự ly 21 km nam, Phạm Ngọc Phan giành giải nhất"
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Thúy Vân",
+              "quote": "Ở nội dung 21 km nữ, Nguyễn Thị Thúy Vân về nhất"
+            }
+          ],
+          "note": "post-race report, Thanh Niên 13/12"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-10-12T17:48:31.011Z",
-  "updatedAt": "2026-11-15T21:04:59.230Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

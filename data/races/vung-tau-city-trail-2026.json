@@ -39,7 +39,7 @@
     }
   ],
   "location": {
-    "venue": "Nhà Truyền Thống Cách Mạng Thành Phố Vũng Tàu",
+    "venue": "Nhà truyền thống cách mạng Vũng Tàu",
     "city": "Vũng Tàu"
   },
   "geo": {
@@ -66,7 +66,7 @@
       },
       "ha-noi": {
         "km": 1585,
-        "minutes": 1217,
+        "minutes": 1220,
         "method": "road",
         "near": false
       },
@@ -89,8 +89,8 @@
         "near": false
       },
       "can-tho": {
-        "km": 261.8,
-        "minutes": 221,
+        "km": 253.2,
+        "minutes": 214,
         "method": "road",
         "near": false
       },
@@ -125,8 +125,8 @@
         "near": false
       },
       "sa-pa": {
-        "km": 1893.5,
-        "minutes": 1453,
+        "km": 1892.8,
+        "minutes": 1452,
         "method": "road",
         "near": false
       },
@@ -274,6 +274,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -342,6 +347,138 @@
     }
   ],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "35km",
+      "minutes": 510,
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789464218994699/Agenda.png"
+    },
+    {
+      "distance": "25km",
+      "minutes": 360,
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789464218994699/Agenda.png"
+    },
+    {
+      "distance": "12km",
+      "minutes": 240,
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789464218994699/Agenda.png"
+    },
+    {
+      "distance": "7km",
+      "minutes": 150,
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789464218994699/Agenda.png"
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "35km",
+      "division": "overall",
+      "place": 1,
+      "amount": 9000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+    },
+    {
+      "distance": "35km",
+      "division": "overall",
+      "place": 2,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+    },
+    {
+      "distance": "35km",
+      "division": "overall",
+      "place": 3,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+    },
+    {
+      "distance": "25km",
+      "division": "overall",
+      "place": 1,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+    },
+    {
+      "distance": "25km",
+      "division": "overall",
+      "place": 2,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+    },
+    {
+      "distance": "25km",
+      "division": "overall",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+    },
+    {
+      "distance": "12km",
+      "division": "overall",
+      "place": 1,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+    },
+    {
+      "distance": "12km",
+      "division": "overall",
+      "place": 2,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+    },
+    {
+      "distance": "12km",
+      "division": "overall",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+    },
+    {
+      "distance": "7km",
+      "division": "overall",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+    },
+    {
+      "distance": "7km",
+      "division": "overall",
+      "place": 2,
+      "amount": 1500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+    },
+    {
+      "distance": "7km",
+      "division": "overall",
+      "place": 3,
+      "amount": 1000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+    }
+  ],
+  "weather": {
+    "date": "2026-11-29",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26.4,
+    "temperatureMaxC": 28.6,
+    "humidityAvgPercent": 82,
+    "rainMm": 0.2,
+    "windMaxKmh": 28.5,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.3479921&longitude=107.0730728&start_date=2026-11-29&end_date=2026-11-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "prices": {
@@ -481,6 +618,150 @@
       ],
       "reason": "Firecrawl misreads the price image twice (rows shifted); checked by eye 2026-09-25",
       "at": "2026-09-23T19:02:41.369Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "35km",
+          "minutes": 510,
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789464218994699/Agenda.png"
+        },
+        {
+          "distance": "25km",
+          "minutes": 360,
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789464218994699/Agenda.png"
+        },
+        {
+          "distance": "12km",
+          "minutes": 240,
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789464218994699/Agenda.png"
+        },
+        {
+          "distance": "7km",
+          "minutes": 150,
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789464218994699/Agenda.png"
+        }
+      ],
+      "reason": "read from the organizer's pictures on ActiUp: https://pix.actiup.net/2026/09/15/1789464218994699/Agenda.png ; https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "prizes": {
+      "value": [
+        {
+          "distance": "35km",
+          "division": "overall",
+          "place": 1,
+          "amount": 9000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+        },
+        {
+          "distance": "35km",
+          "division": "overall",
+          "place": 2,
+          "amount": 6000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+        },
+        {
+          "distance": "35km",
+          "division": "overall",
+          "place": 3,
+          "amount": 4000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+        },
+        {
+          "distance": "25km",
+          "division": "overall",
+          "place": 1,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+        },
+        {
+          "distance": "25km",
+          "division": "overall",
+          "place": 2,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+        },
+        {
+          "distance": "25km",
+          "division": "overall",
+          "place": 3,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+        },
+        {
+          "distance": "12km",
+          "division": "overall",
+          "place": 1,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+        },
+        {
+          "distance": "12km",
+          "division": "overall",
+          "place": 2,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+        },
+        {
+          "distance": "12km",
+          "division": "overall",
+          "place": 3,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+        },
+        {
+          "distance": "7km",
+          "division": "overall",
+          "place": 1,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+        },
+        {
+          "distance": "7km",
+          "division": "overall",
+          "place": 2,
+          "amount": 1500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+        },
+        {
+          "distance": "7km",
+          "division": "overall",
+          "place": 3,
+          "amount": 1000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png"
+        }
+      ],
+      "reason": "read from the organizer's pictures on ActiUp: https://pix.actiup.net/2026/09/15/1789464218994699/Agenda.png ; https://pix.actiup.net/2026/09/15/1789465448572218/Prize.png",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-11-29",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26.4,
+        "temperatureMaxC": 28.6,
+        "humidityAvgPercent": 82,
+        "rainMm": 0.2,
+        "windMaxKmh": 28.5,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.3479921&longitude=107.0730728&start_date=2026-11-29&end_date=2026-11-29&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T08:39:43.867Z"
     }
   },
   "sources": [
@@ -942,5 +1223,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-11-16T07:41:13.830Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

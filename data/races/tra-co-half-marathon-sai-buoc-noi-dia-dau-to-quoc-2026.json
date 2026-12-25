@@ -364,9 +364,23 @@
       "foundOn": "ticket.irace.vn"
     }
   ],
-  "participants": null,
+  "participants": {
+    "count": 2000,
+    "sourceUrl": "https://baoquangninh.vn/2000-van-dong-vien-tham-gia-tra-co-half-marathon-2026-sai-buoc-noi-dia-dau-to-quoc-post3431731.html",
+    "quote": "thu hút 2.000 vận động viên đến từ nhiều tỉnh, thành phố trên cả nước tham gia",
+    "confidence": "medium"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "location": {
+      "value": {
+        "venue": "Sa Vĩ - Trà Cổ - Phường Móng Cái 1, Quảng Ninh",
+        "city": "Quảng Ninh"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:39:43.867Z"
+    }
+  },
   "sources": [
     {
       "site": "irace",
@@ -773,9 +787,27 @@
           "name": "Great Race Solution"
         }
       }
+    },
+    {
+      "site": "baoquangninh-vn",
+      "role": "reference",
+      "url": "https://baoquangninh.vn/2000-van-dong-vien-tham-gia-tra-co-half-marathon-2026-sai-buoc-noi-dia-dau-to-quoc-post3431731.html",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy TRÀ CỔ Half Marathon - Sải Bước Nơi Địa Đầu Tổ Quốc",
+          "date": "2026-12-19",
+          "participants": {
+            "count": 2000,
+            "quote": "thu hút 2.000 vận động viên đến từ nhiều tỉnh, thành phố trên cả nước tham gia"
+          },
+          "note": "post-race report, Báo Quảng Ninh 19/12"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-11-01T21:51:13.044Z",
-  "updatedAt": "2026-12-25T08:38:44.701Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

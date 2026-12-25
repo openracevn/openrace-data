@@ -20,6 +20,12 @@
       "elevationGain": null
     },
     {
+      "label": "10.5km",
+      "meters": 10500,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
       "label": "21km",
       "meters": 21097,
       "type": "road_run",
@@ -279,6 +285,10 @@
     {
       "site": "actiup",
       "url": "https://actiup.net/vi/event/lao-cai-marathon-2026-dong-chay-bien-cuong"
+    },
+    {
+      "site": "actiup",
+      "url": "https://pix.actiup.net/2026/06/05/1780631684182365/Untitled-1-05.png"
     }
   ],
   "links": [
@@ -379,6 +389,35 @@
     }
   ],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 150,
+      "sourceUrl": "https://drive.google.com/file/d/1dT42OM0Jx4Qow1s14eaWdHkJNMWN2qil/view"
+    },
+    {
+      "distance": "10.5km",
+      "minutes": 120,
+      "sourceUrl": "https://drive.google.com/file/d/1dT42OM0Jx4Qow1s14eaWdHkJNMWN2qil/view"
+    },
+    {
+      "distance": "5.5km",
+      "minutes": 90,
+      "sourceUrl": "https://drive.google.com/file/d/1dT42OM0Jx4Qow1s14eaWdHkJNMWN2qil/view"
+    }
+  ],
+  "weather": {
+    "date": "2026-10-18",
+    "fromHour": 4,
+    "toHour": 9,
+    "temperatureMinC": 22.7,
+    "temperatureMaxC": 26.2,
+    "humidityAvgPercent": 92,
+    "rainMm": 1.1,
+    "windMaxKmh": 2.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=22.4877525&longitude=103.9787232&start_date=2026-10-18&end_date=2026-10-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "location": {
@@ -386,13 +425,53 @@
         "venue": "Quảng trường Tráng A Pao, phường Lào Cai, tỉnh Lào Cai",
         "city": "Lào Cai"
       },
-      "reason": "ticket.irace.vn structured data + #personal table gives real venue; ActiUp's own venue field is TBU",
-      "at": "2026-09-26T12:47:05.480Z"
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T08:39:43.867Z"
     },
     "organizerId": {
       "value": "viet-jungle",
       "reason": "organizer cleanup (plan 013): \"Công ty TNHH VIỆT JUNGLE\" is a duplicate or role-text variant of viet-jungle",
       "at": "2026-09-28T12:41:20.750Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5.5km",
+          "meters": 5500,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10.5km",
+          "meters": 10500,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "organizer rules document, agenda and ticket text list 5.5, 10.5 and 21 km; the 10.5 km course was missing",
+      "at": "2026-12-25T08:39:43.867Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2026-10-18",
+        "fromHour": 4,
+        "toHour": 9,
+        "temperatureMinC": 22.7,
+        "temperatureMaxC": 26.2,
+        "humidityAvgPercent": 92,
+        "rainMm": 1.1,
+        "windMaxKmh": 2.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=22.4877525&longitude=103.9787232&start_date=2026-10-18&end_date=2026-10-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 4:00-9:59 Vietnam time",
+      "at": "2026-12-25T08:39:43.867Z"
     }
   },
   "sources": [
@@ -814,9 +893,57 @@
         },
         "readBy": "agent"
       }
+    },
+    {
+      "site": "drive-google-com",
+      "role": "reference",
+      "url": "https://drive.google.com/file/d/1dT42OM0Jx4Qow1s14eaWdHkJNMWN2qil/view",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Lào Cai Marathon 2026 - Dòng Chảy Biên Cương",
+          "date": "2026-10-18",
+          "distances": [
+            "5.5km",
+            "10.5km",
+            "21km"
+          ],
+          "cutoffs": [
+            {
+              "distance": "21km",
+              "minutes": 150
+            },
+            {
+              "distance": "10.5km",
+              "minutes": 120
+            },
+            {
+              "distance": "5.5km",
+              "minutes": 90
+            }
+          ],
+          "note": "organizer rules document: distances and cut-offs"
+        }
+      }
+    },
+    {
+      "site": "actiup",
+      "role": "seller",
+      "url": "https://pix.actiup.net/2026/06/05/1780631684182365/Untitled-1-05.png",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Giải chạy Lào Cai Marathon 2026 - Dòng Chảy Biên Cương",
+          "date": "2026-10-18",
+          "startTime": "04:30",
+          "note": "organizer agenda image on the ticket page"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T08:38:44.701Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }

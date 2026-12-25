@@ -7,6 +7,7 @@
   ],
   "date": "2026-10-04",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "sunrise-events-vietnam",
   "organizer": "Sunrise Events Vietnam",
@@ -215,6 +216,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -290,6 +296,97 @@
       "url": "https://v2.sunriseevents.com.ph/",
       "kind": "other",
       "foundOn": "irace.vn"
+    }
+  ],
+  "participants": {
+    "count": 14500,
+    "sourceUrl": "https://vietnamnews.vn/sports/1801255/khoi-le-claim-titles-at-2026-techcombank-hanoi-international-marathon.html",
+    "quote": "The fifth edition featured more than 14,500 runners from 57 countries and territories",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "42km",
+      "division": "men",
+      "name": "Huỳnh Anh Khôi",
+      "time": "2:29:59",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1801255/khoi-le-claim-titles-at-2026-techcombank-hanoi-international-marathon.html",
+      "quote": "Khôi overcame all of his opponents to finish first in the men's 42km category in a time of 2:29:59."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Phạm Thị Hồng Lệ",
+      "time": "2:50:41",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1801255/khoi-le-claim-titles-at-2026-techcombank-hanoi-international-marathon.html",
+      "quote": "Meanwhile Lệ claimed the women’s title, clocking 2:50:41."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Saeki Makino",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1801255/khoi-le-claim-titles-at-2026-techcombank-hanoi-international-marathon.html",
+      "quote": "Saeki Makino from Japan and Nguyễn Thị Oanh of Việt Nam secured the men's and women's 21km titles, respectively."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Nguyễn Thị Oanh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1801255/khoi-le-claim-titles-at-2026-techcombank-hanoi-international-marathon.html",
+      "quote": "Saeki Makino from Japan and Nguyễn Thị Oanh of Việt Nam secured the men's and women's 21km titles, respectively."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Lương Đức Phước",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1801255/khoi-le-claim-titles-at-2026-techcombank-hanoi-international-marathon.html",
+      "quote": "The winners of the 10km were Lương Đức Phước in the men's class and Hoàng Thị Ngọc Anh in the women's."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Anh",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1801255/khoi-le-claim-titles-at-2026-techcombank-hanoi-international-marathon.html",
+      "quote": "The winners of the 10km were Lương Đức Phước in the men's class and Hoàng Thị Ngọc Anh in the women's."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Nguyễn Văn Khang",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1801255/khoi-le-claim-titles-at-2026-techcombank-hanoi-international-marathon.html",
+      "quote": "Nguyễn Văn Khang and Phạm Thị Bạn won the men's and women's 5km events, respectively."
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Phạm Thị Bạn",
+      "time": null,
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1801255/khoi-le-claim-titles-at-2026-techcombank-hanoi-international-marathon.html",
+      "quote": "Nguyễn Văn Khang and Phạm Thị Bạn won the men's and women's 5km events, respectively."
+    }
+  ],
+  "courseRecords": [
+    {
+      "distance": "42km",
+      "division": "women",
+      "time": "2:50:41",
+      "holder": "Phạm Thị Hồng Lệ",
+      "year": 2026,
+      "sourceUrl": "https://giaoduc.net.vn/ky-luc-marathon-nu-tiep-tuc-duoc-thiet-lap-tai-marathon-quoc-te-ha-noi-techcombank-mua-thu-5-post263169.gd",
+      "quote": "Kỷ lục Marathon nữ của giải thuộc về vận động viên Việt Nam Phạm Thị Hồng Lệ với thành tích 02 giờ 50 phút 41 giây"
     }
   ],
   "flags": [],
@@ -479,9 +576,103 @@
         ],
         "readBy": "agent"
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1801255/khoi-le-claim-titles-at-2026-techcombank-hanoi-international-marathon.html",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Techcombank Hanoi International Marathon 2026",
+          "date": "2026-10-04",
+          "participants": {
+            "count": 14500,
+            "quote": "The fifth edition featured more than 14,500 runners from 57 countries and territories"
+          },
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Huỳnh Anh Khôi",
+              "quote": "Khôi overcame all of his opponents to finish first in the men's 42km category in a time of 2:29:59.",
+              "time": "2:29:59"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Phạm Thị Hồng Lệ",
+              "quote": "Meanwhile Lệ claimed the women’s title, clocking 2:50:41.",
+              "time": "2:50:41"
+            },
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Saeki Makino",
+              "quote": "Saeki Makino from Japan and Nguyễn Thị Oanh of Việt Nam secured the men's and women's 21km titles, respectively."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Nguyễn Thị Oanh",
+              "quote": "Saeki Makino from Japan and Nguyễn Thị Oanh of Việt Nam secured the men's and women's 21km titles, respectively."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Lương Đức Phước",
+              "quote": "The winners of the 10km were Lương Đức Phước in the men's class and Hoàng Thị Ngọc Anh in the women's."
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Anh",
+              "quote": "The winners of the 10km were Lương Đức Phước in the men's class and Hoàng Thị Ngọc Anh in the women's."
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Nguyễn Văn Khang",
+              "quote": "Nguyễn Văn Khang and Phạm Thị Bạn won the men's and women's 5km events, respectively."
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Phạm Thị Bạn",
+              "quote": "Nguyễn Văn Khang and Phạm Thị Bạn won the men's and women's 5km events, respectively."
+            }
+          ],
+          "note": "post-race recap"
+        }
+      }
+    },
+    {
+      "site": "giaoduc-net-vn",
+      "role": "reference",
+      "url": "https://giaoduc.net.vn/ky-luc-marathon-nu-tiep-tuc-duoc-thiet-lap-tai-marathon-quoc-te-ha-noi-techcombank-mua-thu-5-post263169.gd",
+      "lastCheckedAt": "2026-12-25T08:39:43.867Z",
+      "lastChangedAt": "2026-12-25T08:39:43.867Z",
+      "extracted": {
+        "facts": {
+          "name": "Techcombank Hanoi International Marathon 2026",
+          "date": "2026-10-04",
+          "courseRecords": [
+            {
+              "distance": "42km",
+              "division": "women",
+              "time": "2:50:41",
+              "holder": "Phạm Thị Hồng Lệ",
+              "year": 2026,
+              "quote": "Kỷ lục Marathon nữ của giải thuộc về vận động viên Việt Nam Phạm Thị Hồng Lệ với thành tích 02 giờ 50 phút 41 giây"
+            }
+          ],
+          "note": "post-race recap: race record"
+        }
+      }
     }
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-27T07:40:37.298Z"
+  "updatedAt": "2026-12-25T08:39:43.867Z"
 }
