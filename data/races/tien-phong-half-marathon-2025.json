@@ -37,9 +37,9 @@
     "city": "TP Hồ Chí Minh"
   },
   "geo": {
-    "lat": 10.8400549,
-    "lng": 106.7161085,
-    "source": "nominatim",
+    "lat": 10.8445703,
+    "lng": 106.7066421,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "79",
@@ -53,80 +53,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 9,
-        "minutes": 10,
+        "km": 10.2,
+        "minutes": 13,
         "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1486,
-        "minutes": 1123,
+        "km": 1486.8,
+        "minutes": 1130,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 852.7,
-        "minutes": 641,
+        "km": 853.6,
+        "minutes": 646,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 416.9,
-        "minutes": 300,
+        "km": 413.7,
+        "minutes": 317,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 289,
-        "minutes": 221,
+        "km": 289.9,
+        "minutes": 226,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 177.4,
-        "minutes": 143,
+        "km": 178.8,
+        "minutes": 147,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1520.1,
-        "minutes": 1150,
+        "km": 1514,
+        "minutes": 1159,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 935.4,
-        "minutes": 715,
+        "km": 936.8,
+        "minutes": 722,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 100,
-        "minutes": 91,
+        "km": 101.2,
+        "minutes": 96,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 622.8,
-        "minutes": 463,
+        "km": 602,
+        "minutes": 485,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 348.7,
-        "minutes": 253,
+        "km": 349.6,
+        "minutes": 258,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1794.5,
-        "minutes": 1359,
+        "km": 1824.9,
+        "minutes": 1364,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1569.8,
-        "minutes": 1183,
+        "km": 1570.7,
+        "minutes": 1191,
         "method": "road",
         "near": false
       }
@@ -169,6 +169,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -327,5 +332,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-29T04:43:51.791Z"
+  "updatedAt": "2026-12-25T08:50:16.534Z"
 }

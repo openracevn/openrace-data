@@ -7,6 +7,7 @@
   ],
   "date": "2025-12-05",
   "endDate": "2025-12-07",
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-belove-mountain",
   "organizer": "Công ty TNHH Belove Mountain",
@@ -17,93 +18,97 @@
     "city": null
   },
   "geo": {
-    "lat": 21.2276769,
-    "lng": 104.1575944,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 21.3270227,
+    "lng": 104.4930825,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "14",
-      "ward": null
+      "ward": "03868"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "14",
+      "district": "121",
+      "ward": "03869"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1193.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1686.2,
+        "minutes": 1293,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 177.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 216.4,
+        "minutes": 197,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 716.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 965,
+        "minutes": 780,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1134.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1467.6,
+        "minutes": 1171,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1128.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1581,
+        "minutes": 1290,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1256.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1797.6,
+        "minutes": 1414,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 266,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 331.5,
+        "minutes": 282,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 641.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 862.8,
+        "minutes": 695,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1249.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1777.2,
+        "minutes": 1375,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 987.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1275.1,
+        "minutes": 1007,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 1037.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1473.6,
+        "minutes": 1204,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 127.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 301.3,
+        "minutes": 275,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 304.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 376.1,
+        "minutes": 312,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +116,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,6 +134,7 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
   "flags": [],
   "overrides": {
     "types": {
@@ -167,5 +178,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T08:50:16.534Z"
 }
