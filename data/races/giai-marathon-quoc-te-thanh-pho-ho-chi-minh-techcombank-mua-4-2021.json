@@ -156,7 +156,7 @@
   "participants": {
     "count": 13117,
     "sourceUrl": "https://thuonghieucongluan.com.vn/giai-marathon-quoc-te-tphcm-techcombank-mua-4-thu-hut-13-117-van-dong-vien-a131782.html",
-    "quote": "13,117 vận động viên",
+    "quote": "thu hút 13,117 vận động viên đăng ký",
     "confidence": "medium"
   },
   "winners": [
@@ -165,9 +165,18 @@
       "division": "men",
       "name": "Hoàng Nguyên Thanh",
       "time": "2:32:49",
-      "nationality": "Vietnam",
-      "sourceUrl": "https://tienphong.vn/tuyen-thu-quoc-gia-hoang-nguyen-thanh-tu-tin-huong-den-hcv-sea-games-31-post1327404.tpo",
-      "quote": "Hoàng Nguyên Thanh cán đích đầu tiên trên đường chạy giải Marathon Quốc tế TPHCM Techcombank hôm qua với thời gian 2 giờ 32 phút 49 giây"
+      "nationality": null,
+      "sourceUrl": "https://thuonghieucongluan.com.vn/giai-marathon-quoc-te-tphcm-techcombank-mua-4-thu-hut-13-117-van-dong-vien-a131782.html",
+      "quote": "vận động viên Hoàng Nguyên Thanh đã chinh phục cuộc đua trong 02:32:49"
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "name": "Hoàng Thị Ngọc Hoa",
+      "time": "2:55:49",
+      "nationality": null,
+      "sourceUrl": "https://thuonghieucongluan.com.vn/giai-marathon-quoc-te-tphcm-techcombank-mua-4-thu-hut-13-117-van-dong-vien-a131782.html",
+      "quote": "vận động viên Hoàng Thị Ngọc Hoa với thời gian hoàn thành là 02:55:49"
     }
   ],
   "weather": {
@@ -225,7 +234,7 @@
       "site": "thuonghieucongluan-com-vn",
       "role": "reference",
       "url": "https://thuonghieucongluan.com.vn/giai-marathon-quoc-te-tphcm-techcombank-mua-4-thu-hut-13-117-van-dong-vien-a131782.html",
-      "lastCheckedAt": "2026-09-28T14:36:25.648Z",
+      "lastCheckedAt": "2026-12-25T09:33:08.227Z",
       "lastChangedAt": "2026-09-27T08:04:53.237Z",
       "extracted": {
         "facts": {
@@ -244,12 +253,29 @@
           "city": "Ho Chi Minh City",
           "organizer": "Sunrise Events Vietnam",
           "edition": 4,
-          "note": "4th edition ('mùa 4'): originally scheduled Dec 2020, postponed for Covid-19, actually held 2021-04-11 (activities from 04-09), 13,117 athletes, distances 42/21/10/5km",
+          "note": "page read again in Chrome: women's 42km winner and time, 42km start at 04:00, the count is registrations",
           "participants": {
             "count": 13117,
             "sourceUrl": "https://thuonghieucongluan.com.vn/giai-marathon-quoc-te-tphcm-techcombank-mua-4-thu-hut-13-117-van-dong-vien-a131782.html",
-            "quote": "13,117 vận động viên"
-          }
+            "quote": "thu hút 13,117 vận động viên đăng ký"
+          },
+          "startTime": "04:00",
+          "winners": [
+            {
+              "distance": "42km",
+              "division": "men",
+              "name": "Hoàng Nguyên Thanh",
+              "time": "2:32:49",
+              "quote": "vận động viên Hoàng Nguyên Thanh đã chinh phục cuộc đua trong 02:32:49"
+            },
+            {
+              "distance": "42km",
+              "division": "women",
+              "name": "Hoàng Thị Ngọc Hoa",
+              "time": "2:55:49",
+              "quote": "vận động viên Hoàng Thị Ngọc Hoa với thời gian hoàn thành là 02:55:49"
+            }
+          ]
         }
       }
     },
@@ -280,5 +306,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-09-27T08:04:53.237Z",
-  "updatedAt": "2026-12-25T08:26:42.515Z"
+  "updatedAt": "2026-12-25T09:33:08.227Z"
 }
