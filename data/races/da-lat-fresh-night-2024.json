@@ -7,18 +7,44 @@
   ],
   "date": "2024-04-19",
   "endDate": "2024-04-20",
+  "mainDate": "2024-04-20",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-mtv-dao-tao-tu-van-the-thao-domingo",
   "organizer": "CÔNG TY TNHH MTV ĐÀO TẠO - TƯ VẤN - THỂ THAO DOMINGO",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Đà Lạt",
-    "city": null
+    "city": "Đà Lạt"
   },
   "geo": {
-    "lat": 11.9082632,
-    "lng": 108.4572089,
+    "lat": 11.9370479,
+    "lng": 108.4297981,
     "source": "nominatim",
     "precision": "venue",
     "current": {
@@ -28,85 +54,85 @@
     "legacy": {
       "province": "68",
       "district": "672",
-      "ward": "24802"
+      "ward": "24793"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 290.3,
-        "minutes": 222,
+        "km": 299.8,
+        "minutes": 229,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1403.2,
-        "minutes": 1118,
+        "km": 1400.2,
+        "minutes": 1117,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 633.7,
-        "minutes": 515,
+        "km": 630.7,
+        "minutes": 514,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 140,
-        "minutes": 132,
+        "km": 137,
+        "minutes": 130,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 8.4,
-        "minutes": 7,
+        "km": 1.7,
+        "minutes": 3,
         "method": "road",
         "near": true
       },
       "can-tho": {
-        "km": 455.8,
-        "minutes": 350,
+        "km": 465.3,
+        "minutes": 358,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1437.3,
-        "minutes": 1145,
+        "km": 1434.3,
+        "minutes": 1144,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 730.9,
-        "minutes": 590,
+        "km": 727.9,
+        "minutes": 589,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 319.7,
-        "minutes": 237,
+        "km": 329.1,
+        "minutes": 245,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 345.9,
-        "minutes": 294,
+        "km": 342.9,
+        "minutes": 293,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 207,
-        "minutes": 179,
+        "km": 192.5,
+        "minutes": 180,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1711.7,
-        "minutes": 1354,
+        "km": 1708.7,
+        "minutes": 1353,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1487,
-        "minutes": 1178,
+        "km": 1484,
+        "minutes": 1177,
         "method": "road",
         "near": false
       }
@@ -115,6 +141,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,8 +159,521 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 390,
+      "sourceUrl": "https://pix.raceez.com/2024/03/05/content_actiup_2description_vi_20240305135249."
+    },
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://pix.raceez.com/2024/03/05/content_actiup_2description_vi_20240305135249."
+    },
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://pix.raceez.com/2024/03/05/content_actiup_2description_vi_20240305135249."
+    },
+    {
+      "distance": "5km",
+      "minutes": 60,
+      "sourceUrl": "https://pix.raceez.com/2024/03/05/content_actiup_2description_vi_20240305135249."
+    }
+  ],
+  "prizes": [
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 2,
+      "amount": 2500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 1,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 2,
+      "amount": 2500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "place": 3,
+      "amount": 2000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi"
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 1,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173350."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 2,
+      "amount": 3500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173350."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173350."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 1,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173350."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 2,
+      "amount": 3500000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173350."
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "place": 3,
+      "amount": 3000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173350."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 1,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173402."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 2,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173402."
+    },
+    {
+      "distance": "21km",
+      "division": "men",
+      "place": 3,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173402."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 1,
+      "amount": 6000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173402."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 2,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173402."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "place": 3,
+      "amount": 4000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173402."
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173413."
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173413."
+    },
+    {
+      "distance": "42km",
+      "division": "men",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173413."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 1,
+      "amount": 10000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173413."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 2,
+      "amount": 7000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173413."
+    },
+    {
+      "distance": "42km",
+      "division": "women",
+      "place": 3,
+      "amount": 5000000,
+      "currency": "VND",
+      "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173413."
+    }
+  ],
+  "weather": {
+    "date": "2024-04-20",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 16.4,
+    "temperatureMaxC": 26.2,
+    "humidityAvgPercent": 76,
+    "rainMm": 0.1,
+    "windMaxKmh": 6.8,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9370479&longitude=108.4297981&start_date=2024-04-20&end_date=2024-04-20&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Seller's schedule image https://pix.raceez.com/2024/03/05/content_actiup_2description_vi_20240305135249. and prize images (https://pix.raceez.com/2024/04/02/content_actiup_6description_vi and following); venue on the seller's page https://actiup.net/vi/event/da-lat-fresh-night",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "mainDate": {
+      "value": "2024-04-20",
+      "reason": "Seller's schedule image https://pix.raceez.com/2024/03/05/content_actiup_2description_vi_20240305135249. and prize images (https://pix.raceez.com/2024/04/02/content_actiup_6description_vi and following); venue on the seller's page https://actiup.net/vi/event/da-lat-fresh-night",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "42km",
+          "minutes": 390,
+          "sourceUrl": "https://pix.raceez.com/2024/03/05/content_actiup_2description_vi_20240305135249."
+        },
+        {
+          "distance": "21km",
+          "minutes": 210,
+          "sourceUrl": "https://pix.raceez.com/2024/03/05/content_actiup_2description_vi_20240305135249."
+        },
+        {
+          "distance": "10km",
+          "minutes": 120,
+          "sourceUrl": "https://pix.raceez.com/2024/03/05/content_actiup_2description_vi_20240305135249."
+        },
+        {
+          "distance": "5km",
+          "minutes": 60,
+          "sourceUrl": "https://pix.raceez.com/2024/03/05/content_actiup_2description_vi_20240305135249."
+        }
+      ],
+      "reason": "Seller's schedule image https://pix.raceez.com/2024/03/05/content_actiup_2description_vi_20240305135249. and prize images (https://pix.raceez.com/2024/04/02/content_actiup_6description_vi and following); venue on the seller's page https://actiup.net/vi/event/da-lat-fresh-night",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "prizes": {
+      "value": [
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 1,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 2,
+          "amount": 2500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "men",
+          "place": 3,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 1,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 2,
+          "amount": 2500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi"
+        },
+        {
+          "distance": "5km",
+          "division": "women",
+          "place": 3,
+          "amount": 2000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi"
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 1,
+          "amount": 4000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173350."
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 2,
+          "amount": 3500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173350."
+        },
+        {
+          "distance": "10km",
+          "division": "men",
+          "place": 3,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173350."
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 1,
+          "amount": 4000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173350."
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 2,
+          "amount": 3500000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173350."
+        },
+        {
+          "distance": "10km",
+          "division": "women",
+          "place": 3,
+          "amount": 3000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173350."
+        },
+        {
+          "distance": "21km",
+          "division": "men",
+          "place": 1,
+          "amount": 6000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173402."
+        },
+        {
+          "distance": "21km",
+          "division": "men",
+          "place": 2,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173402."
+        },
+        {
+          "distance": "21km",
+          "division": "men",
+          "place": 3,
+          "amount": 4000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173402."
+        },
+        {
+          "distance": "21km",
+          "division": "women",
+          "place": 1,
+          "amount": 6000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173402."
+        },
+        {
+          "distance": "21km",
+          "division": "women",
+          "place": 2,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173402."
+        },
+        {
+          "distance": "21km",
+          "division": "women",
+          "place": 3,
+          "amount": 4000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173402."
+        },
+        {
+          "distance": "42km",
+          "division": "men",
+          "place": 1,
+          "amount": 10000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173413."
+        },
+        {
+          "distance": "42km",
+          "division": "men",
+          "place": 2,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173413."
+        },
+        {
+          "distance": "42km",
+          "division": "men",
+          "place": 3,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173413."
+        },
+        {
+          "distance": "42km",
+          "division": "women",
+          "place": 1,
+          "amount": 10000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173413."
+        },
+        {
+          "distance": "42km",
+          "division": "women",
+          "place": 2,
+          "amount": 7000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173413."
+        },
+        {
+          "distance": "42km",
+          "division": "women",
+          "place": 3,
+          "amount": 5000000,
+          "currency": "VND",
+          "sourceUrl": "https://pix.raceez.com/2024/04/02/content_actiup_6description_vi_20240402173413."
+        }
+      ],
+      "reason": "Seller's schedule image https://pix.raceez.com/2024/03/05/content_actiup_2description_vi_20240305135249. and prize images (https://pix.raceez.com/2024/04/02/content_actiup_6description_vi and following); venue on the seller's page https://actiup.net/vi/event/da-lat-fresh-night",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Đà Lạt",
+        "city": "Đà Lạt"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-04-20",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 16.4,
+        "temperatureMaxC": 26.2,
+        "humidityAvgPercent": 76,
+        "rainMm": 0.1,
+        "windMaxKmh": 6.8,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=11.9370479&longitude=108.4297981&start_date=2024-04-20&end_date=2024-04-20&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:16:54.635Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -162,5 +706,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-24T06:49:38.787Z"
+  "updatedAt": "2026-12-25T09:16:54.635Z"
 }

@@ -12,10 +12,29 @@
   "organizerId": "cong-ty-co-phan-tropiad",
   "organizer": "CÔNG TY CỔ PHẦN TROPIAD",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "50km",
+      "meters": 50000,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "other",
+      "elevationGain": null
+    },
+    {
+      "label": "100km",
+      "meters": 100000,
+      "type": "other",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Nha Trang - Đà Lạt",
-    "city": null
+    "city": "Nha Trang"
   },
   "geo": {
     "lat": 12.2388,
@@ -130,7 +149,40 @@
   "links": [],
   "participants": null,
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "50km",
+          "meters": 50000,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "70km",
+          "meters": 70000,
+          "type": "other",
+          "elevationGain": null
+        },
+        {
+          "label": "100km",
+          "meters": 100000,
+          "type": "other",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Seller's page: walk of 50km, 70km and 100km from Nha Trang to Đà Lạt, 30-31/3/2024; https://actiup.net/vi/event/ultra-walk-nha-trang-da-lat-2024-vuot-deo-khanh-le",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Nha Trang - Đà Lạt",
+        "city": "Nha Trang"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:16:54.635Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -158,5 +210,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:16:24.977Z"
+  "updatedAt": "2026-12-25T09:16:54.635Z"
 }

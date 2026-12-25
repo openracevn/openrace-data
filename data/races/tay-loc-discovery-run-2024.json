@@ -7,19 +7,33 @@
   ],
   "date": "2024-01-21",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "ubnd-phuong-tay-loc",
   "organizer": "UBND Phường Tây Lộc",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "UBND Phường Tây Lộc - 134 Lê Đại Hành, Thành phố Huế, Thừa Thiên Huế",
-    "city": null
+    "venue": "UBND Phường Tây Lộc - 134 Lê Đại Hành",
+    "city": "Huế"
   },
   "geo": {
-    "lat": 16.467257,
-    "lng": 107.583223,
-    "source": "nominatim",
+    "lat": 16.4739384,
+    "lng": 107.5671871,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "46",
@@ -28,85 +42,85 @@
     "legacy": {
       "province": "46",
       "district": "475",
-      "ward": "19768"
+      "ward": "19750"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 944.2,
-        "minutes": 725,
+        "km": 947.7,
+        "minutes": 733,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 666,
-        "minutes": 530,
+        "km": 664.8,
+        "minutes": 531,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 97.1,
-        "minutes": 87,
+        "km": 100.6,
+        "minutes": 91,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 600.9,
-        "minutes": 473,
+        "km": 603.1,
+        "minutes": 482,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 728.3,
-        "minutes": 591,
+        "km": 716.5,
+        "minutes": 601,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1103.4,
-        "minutes": 853,
+        "km": 1106.9,
+        "minutes": 863,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 700.2,
-        "minutes": 557,
+        "km": 692,
+        "minutes": 560,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 1.1,
-        "minutes": 2,
+        "km": 4.6,
+        "minutes": 6,
         "method": "road",
         "near": true
       },
       "vung-tau": {
-        "km": 999.8,
-        "minutes": 765,
+        "km": 982.2,
+        "minutes": 790,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 408.9,
-        "minutes": 313,
+        "km": 410.6,
+        "minutes": 319,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 605.7,
-        "minutes": 510,
+        "km": 609.1,
+        "minutes": 515,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 974.6,
+        "km": 1008,
         "minutes": 766,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 749.9,
-        "minutes": 590,
+        "km": 748.7,
+        "minutes": 593,
         "method": "road",
         "near": false
       }
@@ -115,6 +129,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -128,6 +147,19 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "weather": {
+    "date": "2024-01-21",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 18.4,
+    "temperatureMaxC": 25.3,
+    "humidityAvgPercent": 84,
+    "rainMm": 0,
+    "windMaxKmh": 14.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.4739384&longitude=107.5671871&start_date=2024-01-21&end_date=2024-01-21&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -136,6 +168,53 @@
       ],
       "reason": "inferred from race name/price-tier text (run); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller page: 'giải chạy Tay Loc Discovery Run 2024 lần thứ I', 10Km, 5Km and Kids Run at phường Tây Lộc - Thành phố Huế; schedule image https://pix.raceez.com/2023/12/29/content_actiup_2description_vi",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "edition": {
+      "value": 1,
+      "reason": "seller page: 'giải chạy Tay Loc Discovery Run 2024 lần thứ I', 10Km, 5Km and Kids Run at phường Tây Lộc - Thành phố Huế; schedule image https://pix.raceez.com/2023/12/29/content_actiup_2description_vi",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "location": {
+      "value": {
+        "venue": "UBND Phường Tây Lộc - 134 Lê Đại Hành",
+        "city": "Huế"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-01-21",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 18.4,
+        "temperatureMaxC": 25.3,
+        "humidityAvgPercent": 84,
+        "rainMm": 0,
+        "windMaxKmh": 14.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=16.4739384&longitude=107.5671871&start_date=2024-01-21&end_date=2024-01-21&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:16:54.635Z"
     }
   },
   "sources": [
@@ -169,5 +248,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:16:54.635Z"
 }

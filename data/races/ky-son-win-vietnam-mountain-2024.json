@@ -7,15 +7,40 @@
   ],
   "date": "2024-02-17",
   "endDate": "2024-02-18",
-  "mainDate": null,
+  "mainDate": "2024-02-18",
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-the-thao-win-viet-nam",
   "organizer": "CÔNG TY TNHH THỂ THAO WIN VIỆT NAM",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "42km",
+      "meters": 42195,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "HUYỆN KỲ SƠN, NGHỆ AN",
-    "city": null
+    "city": "Nghệ An"
   },
   "geo": {
     "lat": 19.3951506,
@@ -129,14 +154,117 @@
   ],
   "links": [],
   "participants": null,
+  "cutoffs": [
+    {
+      "distance": "42km",
+      "minutes": 450,
+      "sourceUrl": "https://actiup.net/vi/event/ky-son-win-vietnam-mountain",
+      "quote": "Full Marathon/ (42.195km) – 7h30 giờ sau đợt xuất phát cuối cùng"
+    },
+    {
+      "distance": "21km",
+      "minutes": 270,
+      "sourceUrl": "https://actiup.net/vi/event/ky-son-win-vietnam-mountain",
+      "quote": "Half Marathon (21.1km) – 4h30 giờ sau đợt xuất phát cuối cùng"
+    },
+    {
+      "distance": "10km",
+      "minutes": 140,
+      "sourceUrl": "https://actiup.net/vi/event/ky-son-win-vietnam-mountain",
+      "quote": "10KM – 2h20 giờ sau đợt xuất phát cuối cùng"
+    },
+    {
+      "distance": "5km",
+      "minutes": 60,
+      "sourceUrl": "https://actiup.net/vi/event/ky-son-win-vietnam-mountain",
+      "quote": "5KM – 1 giờ sau khi đợt xuất phát cuối cùng"
+    }
+  ],
+  "weather": {
+    "date": "2024-02-18",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 17.6,
+    "temperatureMaxC": 27.6,
+    "humidityAvgPercent": 86,
+    "rainMm": 0,
+    "windMaxKmh": 7.4,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=19.3951506&longitude=104.1567248&start_date=2024-02-18&end_date=2024-02-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller page rules: 5km, 10km, 21.1km, 42.195km; 'lần đầu tiên tổ chức tại Kỳ Sơn'; schedule image puts the race on 18.2.2024 https://pix.raceez.com/2024/01/03/content_actiup_2description_vi_20240103174243.",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "edition": {
+      "value": 1,
+      "reason": "seller page rules: 5km, 10km, 21.1km, 42.195km; 'lần đầu tiên tổ chức tại Kỳ Sơn'; schedule image puts the race on 18.2.2024 https://pix.raceez.com/2024/01/03/content_actiup_2description_vi_20240103174243.",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "mainDate": {
+      "value": "2024-02-18",
+      "reason": "seller page rules: 5km, 10km, 21.1km, 42.195km; 'lần đầu tiên tổ chức tại Kỳ Sơn'; schedule image puts the race on 18.2.2024 https://pix.raceez.com/2024/01/03/content_actiup_2description_vi_20240103174243.",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "location": {
+      "value": {
+        "venue": "HUYỆN KỲ SƠN, NGHỆ AN",
+        "city": "Nghệ An"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-02-18",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 17.6,
+        "temperatureMaxC": 27.6,
+        "humidityAvgPercent": 86,
+        "rainMm": 0,
+        "windMaxKmh": 7.4,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=19.3951506&longitude=104.1567248&start_date=2024-02-18&end_date=2024-02-18&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:16:54.635Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/ky-son-win-vietnam-mountain",
-      "lastCheckedAt": "2026-09-23T18:32:30.809Z",
+      "lastCheckedAt": "2026-12-25T09:10:53.353Z",
       "lastChangedAt": "2026-09-23T18:32:30.809Z",
       "extracted": {
         "facts": {
@@ -146,7 +274,33 @@
           "venue": "HUYỆN KỲ SƠN, NGHỆ AN",
           "organizer": "CÔNG TY TNHH THỂ THAO WIN VIỆT NAM",
           "registrationStatus": "closed",
-          "fromPrice": 390000
+          "fromPrice": 390000,
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 60,
+              "sourceUrl": "https://actiup.net/vi/event/ky-son-win-vietnam-mountain",
+              "quote": "5KM – 1 giờ sau khi đợt xuất phát cuối cùng"
+            },
+            {
+              "distance": "10km",
+              "minutes": 140,
+              "sourceUrl": "https://actiup.net/vi/event/ky-son-win-vietnam-mountain",
+              "quote": "10KM – 2h20 giờ sau đợt xuất phát cuối cùng"
+            },
+            {
+              "distance": "21km",
+              "minutes": 270,
+              "sourceUrl": "https://actiup.net/vi/event/ky-son-win-vietnam-mountain",
+              "quote": "Half Marathon (21.1km) – 4h30 giờ sau đợt xuất phát cuối cùng"
+            },
+            {
+              "distance": "42km",
+              "minutes": 450,
+              "sourceUrl": "https://actiup.net/vi/event/ky-son-win-vietnam-mountain",
+              "quote": "Full Marathon/ (42.195km) – 7h30 giờ sau đợt xuất phát cuối cùng"
+            }
+          ]
         },
         "links": [],
         "organizer": {
@@ -158,5 +312,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:15:29.069Z"
+  "updatedAt": "2026-12-25T09:16:54.635Z"
 }

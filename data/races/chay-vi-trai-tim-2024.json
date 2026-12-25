@@ -7,19 +7,33 @@
   ],
   "date": "2024-03-23",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "gamuda-land",
   "organizer": "Gamuda Land",
-  "edition": null,
-  "courses": [],
+  "edition": 10,
+  "courses": [
+    {
+      "label": "3km",
+      "meters": 3000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Công viên Yên Sở, Hoàng Mai, Hà Nội",
-    "city": null
+    "venue": "Công viên Yên Sở, Hoàng Mai",
+    "city": "Hà Nội"
   },
   "geo": {
-    "lat": 20.9702018,
-    "lng": 105.8570072,
-    "source": "nominatim",
+    "lat": 20.9701607,
+    "lng": 105.8585796,
+    "source": "manual",
     "precision": "venue",
     "current": {
       "province": "01",
@@ -33,80 +47,80 @@
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 1491.1,
-        "minutes": 1135,
+        "km": 1490.1,
+        "minutes": 1140,
         "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 11.3,
-        "minutes": 16,
+        "km": 8.1,
+        "minutes": 15,
         "method": "road",
         "near": true
       },
       "da-nang": {
-        "km": 768.6,
-        "minutes": 624,
+        "km": 768.9,
+        "minutes": 628,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 1272.4,
-        "minutes": 1010,
+        "km": 1271.4,
+        "minutes": 1019,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 1399.9,
-        "minutes": 1128,
+        "km": 1384.9,
+        "minutes": 1138,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 1602,
-        "minutes": 1255,
+        "km": 1601.5,
+        "minutes": 1262,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 116.2,
-        "minutes": 88,
+        "km": 116,
+        "minutes": 90,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 666.4,
-        "minutes": 541,
+        "km": 666.7,
+        "minutes": 543,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 1582.1,
-        "minutes": 1217,
+        "km": 1581,
+        "minutes": 1223,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 1080.4,
-        "minutes": 850,
+        "km": 1079,
+        "minutes": 855,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 1277.2,
-        "minutes": 1047,
+        "km": 1277.4,
+        "minutes": 1052,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 323.7,
-        "minutes": 263,
+        "km": 321.6,
+        "minutes": 267,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 160.8,
-        "minutes": 117,
+        "km": 160.6,
+        "minutes": 120,
         "method": "road",
         "near": false
       }
@@ -115,6 +129,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -122,6 +141,31 @@
     }
   ],
   "links": [],
+  "participants": null,
+  "cutoffs": [
+    {
+      "distance": "10km",
+      "minutes": 120,
+      "sourceUrl": "https://actiup.net/vi/event/chay-vi-trai-tim-2024"
+    },
+    {
+      "distance": "3km",
+      "minutes": 60,
+      "sourceUrl": "https://actiup.net/vi/event/chay-vi-trai-tim-2024"
+    }
+  ],
+  "weather": {
+    "date": "2024-03-23",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 21.8,
+    "temperatureMaxC": 26.4,
+    "humidityAvgPercent": 91,
+    "rainMm": 0,
+    "windMaxKmh": 17.7,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9701607&longitude=105.8585796&start_date=2024-03-23&end_date=2024-03-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -130,6 +174,53 @@
       ],
       "reason": "inferred from race name/price-tier text (chạy); no source states an explicit type",
       "at": "2026-09-26T13:13:19.350Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "3km",
+          "meters": 3000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller page: 'kỷ niệm lần thứ 10 chương trình được tổ chức', Pro Run 10km and Fun Run 3km at Công viên Yên Sở, Hà Nội",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "edition": {
+      "value": 10,
+      "reason": "seller page: 'kỷ niệm lần thứ 10 chương trình được tổ chức', Pro Run 10km and Fun Run 3km at Công viên Yên Sở, Hà Nội",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên Yên Sở, Hoàng Mai",
+        "city": "Hà Nội"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-03-23",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 21.8,
+        "temperatureMaxC": 26.4,
+        "humidityAvgPercent": 91,
+        "rainMm": 0,
+        "windMaxKmh": 17.7,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.9701607&longitude=105.8585796&start_date=2024-03-23&end_date=2024-03-23&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:16:54.635Z"
     }
   },
   "sources": [
@@ -137,7 +228,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/chay-vi-trai-tim-2024",
-      "lastCheckedAt": "2026-09-23T18:32:27.153Z",
+      "lastCheckedAt": "2026-12-25T09:10:53.351Z",
       "lastChangedAt": "2026-09-23T18:32:27.153Z",
       "extracted": {
         "facts": {
@@ -146,7 +237,19 @@
           "venue": "Công viên Yên Sở, Hoàng Mai, Hà Nội",
           "organizer": "Gamuda Land",
           "registrationStatus": "closed",
-          "fromPrice": 200000
+          "fromPrice": 200000,
+          "cutoffs": [
+            {
+              "distance": "10km",
+              "minutes": 120,
+              "sourceUrl": "https://actiup.net/vi/event/chay-vi-trai-tim-2024"
+            },
+            {
+              "distance": "3km",
+              "minutes": 60,
+              "sourceUrl": "https://actiup.net/vi/event/chay-vi-trai-tim-2024"
+            }
+          ]
         },
         "links": [],
         "organizer": {
@@ -158,5 +261,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:13:19.350Z"
+  "updatedAt": "2026-12-25T09:16:54.635Z"
 }

@@ -7,106 +7,126 @@
   ],
   "date": "2024-03-03",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "vietrace365",
   "organizer": "VIETRACE365",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Trung tâm Văn hóa Thành phố Hòa Bình",
-    "city": null
+    "venue": "Trung tâm Văn hóa Thành phố Hòa Bình",
+    "city": "Hòa Bình"
   },
   "geo": {
-    "lat": 10.9522104,
-    "lng": 106.8092726,
-    "source": "nominatim",
-    "precision": "venue",
+    "lat": 20.8281986,
+    "lng": 105.3448586,
+    "source": "manual",
+    "precision": "ward",
     "current": {
-      "province": "75",
-      "ward": "26041"
+      "province": "25",
+      "ward": "04795"
     },
     "legacy": {
-      "province": "75",
-      "district": "731",
-      "ward": "26011"
+      "province": "17",
+      "district": "148",
+      "ward": "04801"
     },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 27.8,
-        "minutes": 26,
+        "km": 1504.1,
+        "minutes": 1122,
         "method": "road",
-        "near": true
+        "near": false
       },
       "ha-noi": {
-        "km": 1482,
-        "minutes": 1126,
+        "km": 74.3,
+        "minutes": 71,
         "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 826,
-        "minutes": 638,
+        "km": 783,
+        "minutes": 610,
         "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 401.5,
-        "minutes": 298,
+        "km": 1285.5,
+        "minutes": 1000,
         "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 271,
-        "minutes": 208,
+        "km": 1398.9,
+        "minutes": 1120,
         "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 196.2,
-        "minutes": 159,
+        "km": 1615.5,
+        "minutes": 1243,
         "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1516.1,
-        "minutes": 1153,
+        "km": 188.9,
+        "minutes": 153,
         "method": "road",
         "near": false
       },
       "hue": {
-        "km": 908.7,
-        "minutes": 713,
+        "km": 680.7,
+        "minutes": 525,
         "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 95.6,
-        "minutes": 92,
+        "km": 1595.1,
+        "minutes": 1205,
         "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 607.4,
-        "minutes": 460,
+        "km": 1093,
+        "minutes": 837,
         "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 322,
-        "minutes": 250,
+        "km": 1291.5,
+        "minutes": 1034,
         "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1790.5,
-        "minutes": 1362,
+        "km": 333.9,
+        "minutes": 252,
         "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1565.8,
-        "minutes": 1186,
+        "km": 233.5,
+        "minutes": 183,
         "method": "road",
         "near": false
       }
@@ -115,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -132,6 +157,36 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 240,
+      "sourceUrl": "https://actiup.net/vi/event/hoa-binh-marathon-2024"
+    },
+    {
+      "distance": "10km",
+      "minutes": 150,
+      "sourceUrl": "https://actiup.net/vi/event/hoa-binh-marathon-2024"
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://actiup.net/vi/event/hoa-binh-marathon-2024"
+    }
+  ],
+  "weather": {
+    "date": "2024-03-03",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 12.7,
+    "temperatureMaxC": 17.9,
+    "humidityAvgPercent": 80,
+    "rainMm": 0,
+    "windMaxKmh": 10.1,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.8281986&longitude=105.3448586&start_date=2024-03-03&end_date=2024-03-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
   "overrides": {
     "types": {
@@ -140,6 +195,54 @@
       ],
       "reason": "inferred from race name/price-tier text (marathon); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "seller page and TimVe365: 5km, 10km, 21km from Trung tâm văn hóa TP. Hòa Bình",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Trung tâm Văn hóa Thành phố Hòa Bình",
+        "city": "Hòa Bình"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-03-03",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 12.7,
+        "temperatureMaxC": 17.9,
+        "humidityAvgPercent": 80,
+        "rainMm": 0,
+        "windMaxKmh": 10.1,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=20.8281986&longitude=105.3448586&start_date=2024-03-03&end_date=2024-03-03&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:16:54.635Z"
     }
   },
   "sources": [
@@ -147,7 +250,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/hoa-binh-marathon-2024",
-      "lastCheckedAt": "2026-09-23T18:32:36.765Z",
+      "lastCheckedAt": "2026-12-25T09:10:53.352Z",
       "lastChangedAt": "2026-09-23T18:32:36.765Z",
       "extracted": {
         "facts": {
@@ -156,7 +259,24 @@
           "venue": "Trung tâm Văn hóa Thành phố Hòa Bình",
           "organizer": "VIETRACE365",
           "registrationStatus": "closed",
-          "fromPrice": 399000
+          "fromPrice": 399000,
+          "cutoffs": [
+            {
+              "distance": "5km",
+              "minutes": 90,
+              "sourceUrl": "https://actiup.net/vi/event/hoa-binh-marathon-2024"
+            },
+            {
+              "distance": "10km",
+              "minutes": 150,
+              "sourceUrl": "https://actiup.net/vi/event/hoa-binh-marathon-2024"
+            },
+            {
+              "distance": "21km",
+              "minutes": 240,
+              "sourceUrl": "https://actiup.net/vi/event/hoa-binh-marathon-2024"
+            }
+          ]
         },
         "links": [
           {
@@ -173,5 +293,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:16:54.635Z"
 }

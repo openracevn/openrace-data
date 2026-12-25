@@ -7,15 +7,22 @@
   ],
   "date": "2024-05-18",
   "endDate": "2024-05-19",
-  "mainDate": null,
+  "mainDate": "2024-05-19",
   "seriesId": null,
   "organizerId": "cong-ty-co-phan-tropiad",
   "organizer": "CÔNG TY CỔ PHẦN TROPIAD",
   "edition": null,
-  "courses": [],
+  "courses": [
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "other",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Vườn quốc gia Tràm Chim",
-    "city": null
+    "city": "Đồng Tháp"
   },
   "geo": {
     "lat": 10.7298927,
@@ -129,8 +136,62 @@
   ],
   "links": [],
   "participants": null,
+  "weather": {
+    "date": "2024-05-19",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 25.9,
+    "temperatureMaxC": 30.8,
+    "humidityAvgPercent": 90,
+    "rainMm": 0.4,
+    "windMaxKmh": 5.9,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7298927&longitude=105.5001075&start_date=2024-05-19&end_date=2024-05-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
   "flags": [],
-  "overrides": {},
+  "overrides": {
+    "courses": {
+      "value": [
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "other",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Seller's price and schedule images: 10km walk on 19/05/2024 in Tràm Chim National Park, Đồng Tháp (https://pix.raceez.com/2024/04/19/content_actiup_1description_vi ; https://pix.raceez.com/2024/04/19/content_actiup_2description_vi)",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "mainDate": {
+      "value": "2024-05-19",
+      "reason": "Seller's price and schedule images: 10km walk on 19/05/2024 in Tràm Chim National Park, Đồng Tháp (https://pix.raceez.com/2024/04/19/content_actiup_1description_vi ; https://pix.raceez.com/2024/04/19/content_actiup_2description_vi)",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Vườn quốc gia Tràm Chim",
+        "city": "Đồng Tháp"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-05-19",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 25.9,
+        "temperatureMaxC": 30.8,
+        "humidityAvgPercent": 90,
+        "rainMm": 0.4,
+        "windMaxKmh": 5.9,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.7298927&longitude=105.5001075&start_date=2024-05-19&end_date=2024-05-19&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:16:54.635Z"
+    }
+  },
   "sources": [
     {
       "site": "actiup",
@@ -158,5 +219,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-12-25T09:15:29.069Z"
+  "updatedAt": "2026-12-25T09:16:54.635Z"
 }

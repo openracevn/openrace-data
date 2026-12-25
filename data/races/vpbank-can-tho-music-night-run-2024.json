@@ -7,103 +7,127 @@
   ],
   "date": "2024-04-12",
   "endDate": "2024-04-13",
+  "mainDate": "2024-04-13",
   "seriesId": null,
   "organizerId": "nexus-sport-events",
   "organizer": "Nexus Sport Events",
-  "edition": null,
-  "courses": [],
+  "edition": 1,
+  "courses": [
+    {
+      "label": "5km",
+      "meters": 5000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "10km",
+      "meters": 10000,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "21km",
+      "meters": 21097,
+      "type": "road_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
-    "venue": "Cần Thơ",
-    "city": null
+    "venue": "Công viên Sông Hậu",
+    "city": "Cần Thơ"
   },
   "geo": {
-    "lat": 10.0362046,
-    "lng": 105.7872656,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 10.0456493,
+    "lng": 105.7928778,
+    "source": "manual",
+    "precision": "venue",
     "current": {
       "province": "92",
-      "ward": null
+      "ward": "31120"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "92",
+      "district": "916",
+      "ward": "31117"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 128.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 172.4,
+        "minutes": 139,
+        "method": "road",
         "near": false
       },
       "ha-noi": {
-        "km": 1222.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1608.7,
+        "minutes": 1260,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 720.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1022.1,
+        "minutes": 784,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 445.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 577.1,
+        "minutes": 446,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 358.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 465.1,
+        "minutes": 361,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 0.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1.8,
+        "minutes": 3,
+        "method": "road",
         "near": true
       },
       "hai-phong": {
-        "km": 1205.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1635.9,
+        "minutes": 1290,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 740.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1105.4,
+        "minutes": 860,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 146.1,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 254.3,
+        "minutes": 218,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 559.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 765.4,
+        "minutes": 614,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 381.8,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 518.1,
+        "minutes": 395,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1383.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1946.8,
+        "minutes": 1495,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1221.6,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1692.5,
+        "minutes": 1322,
+        "method": "road",
         "near": false
       }
     }
@@ -111,6 +135,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -124,7 +153,100 @@
       "foundOn": "actiup.net"
     }
   ],
-  "flags": [],
+  "participants": {
+    "count": 5000,
+    "sourceUrl": "https://vietnamnews.vn/sports/1653894/athletes-race-win-and-enjoy-music-at-ca-n-tho-music-night-run.html",
+    "quote": "The first VPBank Cần Thơ Music Night Run saw around 5,000 athletes run during the two-day event",
+    "confidence": "medium"
+  },
+  "winners": [
+    {
+      "distance": "21km",
+      "division": "men",
+      "name": "Phạm Ngọc Phan",
+      "time": "1:12:26",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653894/athletes-race-win-and-enjoy-music-at-ca-n-tho-music-night-run.html",
+      "quote": "Phạm Ngọc Phan won the men's half marathon category in the 2024 VP Bank Cần Thơ Music Night Run on April 13."
+    },
+    {
+      "distance": "21km",
+      "division": "women",
+      "name": "Phạm Thị Thúy Hạnh",
+      "time": "1:31:06",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653894/athletes-race-win-and-enjoy-music-at-ca-n-tho-music-night-run.html",
+      "quote": "Hạnh took the women's title after finishing with a time of 1:31.06."
+    },
+    {
+      "distance": "10km",
+      "division": "men",
+      "name": "Nguyễn Duy Sáng",
+      "time": "0:37:35",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653894/athletes-race-win-and-enjoy-music-at-ca-n-tho-music-night-run.html",
+      "quote": "Nguyễn Duy Sáng took the men's podium after running in 37.35min"
+    },
+    {
+      "distance": "10km",
+      "division": "women",
+      "name": "Lê Thị Nhân",
+      "time": "0:44:27",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653894/athletes-race-win-and-enjoy-music-at-ca-n-tho-music-night-run.html",
+      "quote": "Lê Thị Nhân secured the women's one, timing 44.27min."
+    },
+    {
+      "distance": "5km",
+      "division": "men",
+      "name": "Mao Quốc Tiến",
+      "time": "0:16:42",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653894/athletes-race-win-and-enjoy-music-at-ca-n-tho-music-night-run.html",
+      "quote": "The 5km classes saw twins Mao Quốc Tiến and Mao Quốc Tới racing for the first place throughout the race. Tiến beat his sibling in the last seconds to win gold at 16.42min"
+    },
+    {
+      "distance": "5km",
+      "division": "women",
+      "name": "Nguyễn Đặng Yến Huỳnh",
+      "time": "0:21:56",
+      "nationality": null,
+      "sourceUrl": "https://vietnamnews.vn/sports/1653894/athletes-race-win-and-enjoy-music-at-ca-n-tho-music-night-run.html",
+      "quote": "The female winner was Nguyễn Đặng Yến Huỳnh who took 21.56min"
+    }
+  ],
+  "cutoffs": [
+    {
+      "distance": "21km",
+      "minutes": 210,
+      "sourceUrl": "https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111439."
+    },
+    {
+      "distance": "10km",
+      "minutes": 130,
+      "sourceUrl": "https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111432."
+    },
+    {
+      "distance": "5km",
+      "minutes": 90,
+      "sourceUrl": "https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111424."
+    }
+  ],
+  "weather": {
+    "date": "2024-04-13",
+    "fromHour": 5,
+    "toHour": 10,
+    "temperatureMinC": 26.4,
+    "temperatureMaxC": 33.1,
+    "humidityAvgPercent": 72,
+    "rainMm": 0,
+    "windMaxKmh": 15.6,
+    "service": "Open-Meteo",
+    "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.0456493&longitude=105.7928778&start_date=2024-04-13&end_date=2024-04-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+  },
+  "flags": [
+    "participants-conflict: sources state 5000, 7000 participants"
+  ],
   "overrides": {
     "types": {
       "value": [
@@ -132,6 +254,85 @@
       ],
       "reason": "inferred from race name/price-tier text (run); no source states an explicit type",
       "at": "2026-09-26T13:21:53.036Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "Seller's route images (https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111439. ; https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111432. ; https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111424.): start/finish at Công viên Sông Hậu, 13/4/2024, cut-offs; first edition per https://vietnamnews.vn/sports/1653894/athletes-race-win-and-enjoy-music-at-ca-n-tho-music-night-run.html",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "edition": {
+      "value": 1,
+      "reason": "Seller's route images (https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111439. ; https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111432. ; https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111424.): start/finish at Công viên Sông Hậu, 13/4/2024, cut-offs; first edition per https://vietnamnews.vn/sports/1653894/athletes-race-win-and-enjoy-music-at-ca-n-tho-music-night-run.html",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "mainDate": {
+      "value": "2024-04-13",
+      "reason": "Seller's route images (https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111439. ; https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111432. ; https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111424.): start/finish at Công viên Sông Hậu, 13/4/2024, cut-offs; first edition per https://vietnamnews.vn/sports/1653894/athletes-race-win-and-enjoy-music-at-ca-n-tho-music-night-run.html",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "cutoffs": {
+      "value": [
+        {
+          "distance": "21km",
+          "minutes": 210,
+          "sourceUrl": "https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111439."
+        },
+        {
+          "distance": "10km",
+          "minutes": 130,
+          "sourceUrl": "https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111432."
+        },
+        {
+          "distance": "5km",
+          "minutes": 90,
+          "sourceUrl": "https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111424."
+        }
+      ],
+      "reason": "Seller's route images (https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111439. ; https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111432. ; https://pix.raceez.com/2024/03/20/content_actiup_5description_vi_20240320111424.): start/finish at Công viên Sông Hậu, 13/4/2024, cut-offs; first edition per https://vietnamnews.vn/sports/1653894/athletes-race-win-and-enjoy-music-at-ca-n-tho-music-night-run.html",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "location": {
+      "value": {
+        "venue": "Công viên Sông Hậu",
+        "city": "Cần Thơ"
+      },
+      "reason": "start venue and city as the race's page names them",
+      "at": "2026-12-25T09:16:54.635Z"
+    },
+    "weather": {
+      "value": {
+        "date": "2024-04-13",
+        "fromHour": 5,
+        "toHour": 10,
+        "temperatureMinC": 26.4,
+        "temperatureMaxC": 33.1,
+        "humidityAvgPercent": 72,
+        "rainMm": 0,
+        "windMaxKmh": 15.6,
+        "service": "Open-Meteo",
+        "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=10.0456493&longitude=105.7928778&start_date=2024-04-13&end_date=2024-04-13&hourly=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m&timezone=Asia%2FBangkok"
+      },
+      "reason": "Open-Meteo historical weather (model data, CC BY 4.0) at the race's point, 5:00-10:59 Vietnam time",
+      "at": "2026-12-25T09:16:54.635Z"
     }
   },
   "sources": [
@@ -162,9 +363,89 @@
           "name": "Nexus Sport Events"
         }
       }
+    },
+    {
+      "site": "vietnamnews-vn",
+      "role": "reference",
+      "url": "https://vietnamnews.vn/sports/1653894/athletes-race-win-and-enjoy-music-at-ca-n-tho-music-night-run.html",
+      "lastCheckedAt": "2026-12-25T09:16:54.635Z",
+      "lastChangedAt": "2026-12-25T09:16:54.635Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank Can Tho Music Night Run 2024",
+          "date": "2024-04-13",
+          "winners": [
+            {
+              "distance": "21km",
+              "division": "men",
+              "name": "Phạm Ngọc Phan",
+              "time": "1:12:26",
+              "quote": "Phạm Ngọc Phan won the men's half marathon category in the 2024 VP Bank Cần Thơ Music Night Run on April 13."
+            },
+            {
+              "distance": "21km",
+              "division": "women",
+              "name": "Phạm Thị Thúy Hạnh",
+              "time": "1:31:06",
+              "quote": "Hạnh took the women's title after finishing with a time of 1:31.06."
+            },
+            {
+              "distance": "10km",
+              "division": "men",
+              "name": "Nguyễn Duy Sáng",
+              "time": "0:37:35",
+              "quote": "Nguyễn Duy Sáng took the men's podium after running in 37.35min"
+            },
+            {
+              "distance": "10km",
+              "division": "women",
+              "name": "Lê Thị Nhân",
+              "time": "0:44:27",
+              "quote": "Lê Thị Nhân secured the women's one, timing 44.27min."
+            },
+            {
+              "distance": "5km",
+              "division": "men",
+              "name": "Mao Quốc Tiến",
+              "time": "0:16:42",
+              "quote": "The 5km classes saw twins Mao Quốc Tiến and Mao Quốc Tới racing for the first place throughout the race. Tiến beat his sibling in the last seconds to win gold at 16.42min"
+            },
+            {
+              "distance": "5km",
+              "division": "women",
+              "name": "Nguyễn Đặng Yến Huỳnh",
+              "time": "0:21:56",
+              "quote": "The female winner was Nguyễn Đặng Yến Huỳnh who took 21.56min"
+            }
+          ],
+          "participants": {
+            "count": 5000,
+            "quote": "The first VPBank Cần Thơ Music Night Run saw around 5,000 athletes run during the two-day event"
+          },
+          "note": "Vietnam News report of the 13/4/2024 race"
+        }
+      }
+    },
+    {
+      "site": "news-tuoitre-vn",
+      "role": "reference",
+      "url": "https://news.tuoitre.vn/apology-issued-for-unsafe-traffic-management-at-nighttime-running-event-in-vietnams-mekong-delta-10379354.htm",
+      "lastCheckedAt": "2026-12-25T09:16:54.635Z",
+      "lastChangedAt": "2026-12-25T09:16:54.635Z",
+      "extracted": {
+        "facts": {
+          "name": "VPBank Can Tho Music Night Run 2024",
+          "date": "2024-04-13",
+          "participants": {
+            "count": 7000,
+            "quote": "More than 7,000 participants joined the race’s three main categories, including 5km, 10km, and 21km, alongside a 1.1km route for children."
+          },
+          "note": "Tuoi Tre News post-race article, 15/4/2024"
+        }
+      }
     }
   ],
-  "confidence": "single-sourced",
+  "confidence": "multi-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:16:54.635Z"
 }
