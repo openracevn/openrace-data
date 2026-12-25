@@ -63,6 +63,13 @@ async function planOp(store: RaceStore, op: Op, config: SitesConfig, now: string
     // Links a page can't state as a fact: applied as overrides on the race the add lands on
     // (plan 032; they used to be dropped silently and needed a follow-up set-many).
     const facts = Object.fromEntries(Object.entries(op.fields).filter(([k]) => !ADD_OVERRIDES.has(k)));
+    // A source's own link loses what follows its "?" (canonicalSourceUrl), which on result sites
+    // is what names the race: its entries keep the full link.
+    if (new URL(op.url).search) {
+      for (const list of ARCHIVE_LISTS) if (Array.isArray(facts[list])) facts[list] = facts[list].map((e: Record<string, unknown>) => ({ ...e, sourceUrl: e.sourceUrl ?? op.url }));
+      const people = facts.participants as Record<string, unknown> | null | undefined;
+      if (people) facts.participants = { ...people, sourceUrl: people.sourceUrl ?? op.url };
+    }
     const linked = Object.entries(op.fields).filter(([k]) => ADD_OVERRIDES.has(k));
     const input: SyncInput = {
       url: reference,

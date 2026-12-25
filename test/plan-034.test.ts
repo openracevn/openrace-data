@@ -157,6 +157,16 @@ describe("facts that would be lost when saving", () => {
   });
 });
 
+describe("a result page whose link needs what follows its ?", () => {
+  it("keeps the full link on every entry", async () => {
+    const url = "https://statistik.example.org/r?event=9";
+    const ops = [{ op: "add", attachTo: "cat-tien-jungle-paths-2024", url, reason: "results", fields: { name: "CAT TIEN JUNGLE PATHS 2024", date: "2024-12-15", winners: [win({ distance: "10km" })] } }];
+    const { plan } = await planBatch(local, [parseBundle(JSON.stringify({ unit: "t", summary: "s", ops }))], loadSites(), "2026-12-25T00:00:00.000Z", null);
+    const race = JSON.parse(Object.entries(plan.files).find(([p]) => p.includes("cat-tien-jungle-paths-2024"))![1]!);
+    assert.equal(race.winners.find((w: { distance: string }) => w.distance === "10km").sourceUrl, url);
+  });
+});
+
 describe("files read from GitHub", () => {
   it("are loaded once per commit, and a failed load is tried again", async () => {
     const calls: string[] = [];
