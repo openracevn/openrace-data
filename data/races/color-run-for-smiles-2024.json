@@ -7,6 +7,7 @@
   ],
   "date": "2024-11-17",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "vnpr",
   "organizer": "Trung Tâm Văn Hóa - Thể Thao Quận 7 - Mạng Lưới Quan Hệ Công Chúng Việt Nam (VNPR) - Đơn vị triển khai thiện nguyện: Operation Smile",
@@ -21,93 +22,97 @@
     "city": null
   },
   "geo": {
-    "lat": 10.7737261,
-    "lng": 106.7166008,
-    "source": "nominatim",
-    "precision": "province",
+    "lat": 10.7291854,
+    "lng": 106.7195474,
+    "source": "manual",
+    "precision": "ward",
     "current": {
       "province": "79",
-      "ward": null
+      "ward": "27487"
     },
-    "legacy": null,
+    "legacy": {
+      "province": "79",
+      "district": "778",
+      "ward": "27487"
+    },
     "access": "road",
     "fromPlaces": {
       "hcmc": {
-        "km": 2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 8.1,
+        "minutes": 9,
+        "method": "road",
         "near": true
       },
       "ha-noi": {
-        "km": 1144,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1500.9,
+        "minutes": 1144,
+        "method": "road",
         "near": false
       },
       "da-nang": {
-        "km": 610.2,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 867.6,
+        "minutes": 661,
+        "method": "road",
         "near": false
       },
       "nha-trang": {
-        "km": 315.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 408.8,
+        "minutes": 312,
+        "method": "road",
         "near": false
       },
       "da-lat": {
-        "km": 228.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 296.8,
+        "minutes": 226,
+        "method": "road",
         "near": false
       },
       "can-tho": {
-        "km": 130.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 167.2,
+        "minutes": 132,
+        "method": "road",
         "near": false
       },
       "hai-phong": {
-        "km": 1119.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1528.1,
+        "minutes": 1173,
+        "method": "road",
         "near": false
       },
       "hue": {
-        "km": 639.7,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 950.9,
+        "minutes": 737,
+        "method": "road",
         "near": false
       },
       "vung-tau": {
-        "km": 62.3,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 96.3,
+        "minutes": 90,
+        "method": "road",
         "near": false
       },
       "quy-nhon": {
-        "km": 430.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 597.1,
+        "minutes": 479,
+        "method": "road",
         "near": false
       },
       "buon-ma-thuot": {
-        "km": 254.9,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 363.7,
+        "minutes": 272,
+        "method": "road",
         "near": false
       },
       "sa-pa": {
-        "km": 1321.5,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1839,
+        "minutes": 1379,
+        "method": "road",
         "near": false
       },
       "ha-long": {
-        "km": 1132.4,
-        "minutes": null,
-        "method": "straight_line",
+        "km": 1584.7,
+        "minutes": 1206,
+        "method": "road",
         "near": false
       }
     }
@@ -115,6 +120,11 @@
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -177,5 +187,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-28T12:41:20.691Z"
+  "updatedAt": "2026-12-25T09:06:47.146Z"
 }

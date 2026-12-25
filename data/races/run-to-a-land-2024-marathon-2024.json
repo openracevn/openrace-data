@@ -7,6 +7,7 @@
   ],
   "date": "2024-11-17",
   "endDate": null,
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "gamuda-land",
   "organizer": "Gamuda Land",
@@ -16,10 +17,110 @@
     "venue": "Lô 1, G9, K5, Phường Hoà Phú, Thành phố mới Bình Dương - Artisan Park",
     "city": null
   },
-  "geo": null,
+  "geo": {
+    "lat": 11.0564524,
+    "lng": 106.682031,
+    "source": "manual",
+    "precision": "ward",
+    "current": {
+      "province": "79",
+      "ward": "25760"
+    },
+    "legacy": {
+      "province": "74",
+      "district": "718",
+      "ward": "25760"
+    },
+    "access": "road",
+    "fromPlaces": {
+      "hcmc": {
+        "km": 39.9,
+        "minutes": 37,
+        "method": "road",
+        "near": false
+      },
+      "ha-noi": {
+        "km": 1456.5,
+        "minutes": 1115,
+        "method": "road",
+        "near": false
+      },
+      "da-nang": {
+        "km": 807,
+        "minutes": 630,
+        "method": "road",
+        "near": false
+      },
+      "nha-trang": {
+        "km": 421.7,
+        "minutes": 341,
+        "method": "road",
+        "near": false
+      },
+      "da-lat": {
+        "km": 295.5,
+        "minutes": 237,
+        "method": "road",
+        "near": false
+      },
+      "can-tho": {
+        "km": 200.9,
+        "minutes": 168,
+        "method": "road",
+        "near": false
+      },
+      "hai-phong": {
+        "km": 1483.7,
+        "minutes": 1145,
+        "method": "road",
+        "near": false
+      },
+      "hue": {
+        "km": 890.3,
+        "minutes": 706,
+        "method": "road",
+        "near": false
+      },
+      "vung-tau": {
+        "km": 130.9,
+        "minutes": 120,
+        "method": "road",
+        "near": false
+      },
+      "quy-nhon": {
+        "km": 565.5,
+        "minutes": 491,
+        "method": "road",
+        "near": false
+      },
+      "buon-ma-thuot": {
+        "km": 303.1,
+        "minutes": 242,
+        "method": "road",
+        "near": false
+      },
+      "sa-pa": {
+        "km": 1794.6,
+        "minutes": 1350,
+        "method": "road",
+        "near": false
+      },
+      "ha-long": {
+        "km": 1540.3,
+        "minutes": 1177,
+        "method": "road",
+        "near": false
+      }
+    }
+  },
   "prices": [],
   "currency": "VND",
   "registrationStatus": "closed",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -38,6 +139,7 @@
       "foundOn": "actiup.net"
     }
   ],
+  "participants": null,
   "flags": [],
   "overrides": {
     "types": {
@@ -84,5 +186,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-09-23T18:32:39.566Z",
-  "updatedAt": "2026-09-26T13:21:53.036Z"
+  "updatedAt": "2026-12-25T09:06:47.146Z"
 }
