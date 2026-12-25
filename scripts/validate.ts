@@ -4,6 +4,7 @@
  * parse and are in canonical formatting.
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { impossibleTimes } from "./lib/archive-facts.ts";
 import { NOT_DUPLICATES_PATH, formatDuplicate, loadNotDuplicates, possibleDuplicates, type NotDuplicates } from "./lib/duplicates.ts";
 import { FRESHNESS_PATH, FreshnessSchema } from "./lib/freshness.ts";
 import { AdminUnitsSchema, GEO_PATH, GeoCacheSchema, PlacesListSchema } from "./lib/geo.ts";
@@ -79,6 +80,7 @@ for (const file of readdirSync(RACES_DIR).filter((f) => f.endsWith(".json")).sor
   for (const site of new Set(race.registrations.map((r) => r.site))) {
     if (siteKeys.size > 0 && !siteKeys.has(site)) errors.push(`${path}: registration site "${site}" is not in ${SITES_PATH}`);
   }
+  for (const problem of impossibleTimes(race)) errors.push(`${path}: ${problem}`);
   // prices[].site is always copied from one of the race's own sources.
   const sourceSites = new Set(race.sources.map((s) => s.site));
   for (const site of new Set(race.prices.map((p) => p.site))) {

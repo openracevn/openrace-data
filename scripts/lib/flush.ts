@@ -8,7 +8,9 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } fro
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { CANONICAL_FIELDS, INDEX_PATH, IndexSchema, type CanonicalField } from "./schema.ts";
+import { archiveProblems } from "./archive-facts.ts";
+import { normalizeDistance } from "./extraction.ts";
+import { CANONICAL_FIELDS, INDEX_PATH, IndexSchema, RACES_DIR, RaceSchema, upgradeRace, type CanonicalField } from "./schema.ts";
 import { isWaybackUrl, siteForUrl, siteKeyForUrl, type SitesConfig } from "./sites.ts";
 import { canonicalSourceUrl } from "./slug.ts";
 import type { Bundle, Op } from "./staging.ts";
@@ -43,9 +45,12 @@ async function planOp(store: RaceStore, op: Op, config: SitesConfig, now: string
     if (site && site.recipe !== "none" && !isWaybackUrl(reference)) {
       throw new Error(`${reference} is on ${site.key}, which is read automatically; use npm run check -- --race <url>`);
     }
+    const problems = archiveProblems(op.fields, normalizeDistance);
+    if (problems.length) throw new Error(`add ${reference}: ${problems.join("; ")}`);
+    const index = IndexSchema.parse(JSON.parse((await store.read(INDEX_PATH)) ?? "[]"));
+    await refuseLosingFacts(store, index, op.attachTo, reference, op.fields);
     let matchId: string | undefined;
     if (op.attachTo) {
-      const index = IndexSchema.parse(JSON.parse((await store.read(INDEX_PATH)) ?? "[]"));
       const target = index.find((e) => e.id === op.attachTo || e.slug === op.attachTo);
       if (!target) throw new Error(`attachTo "${op.attachTo}" matches no race`);
       matchId = target.id;
@@ -71,6 +76,27 @@ async function planOp(store: RaceStore, op: Op, config: SitesConfig, now: string
   }
   const { input } = op;
   return planSync(store, [{ ...input, url: canonicalSourceUrl(input.url) }], config, now);
+}
+
+/**
+ * An add replaces what the same page said before. Staging winners from an article that
+ * already gave the race its participant count would drop the count, so the new facts must
+ * repeat (or null) every fact the page's earlier read holds.
+ */
+async function refuseLosingFacts(store: RaceStore, index: readonly { id: string; slug: string; file: string; sourceUrls: string[] }[], attachTo: string | undefined, url: string, fields: Record<string, unknown>): Promise<void> {
+  for (const entry of index) {
+    if (!entry.sourceUrls.includes(url) || (attachTo && attachTo !== entry.id && attachTo !== entry.slug)) continue;
+    const text = await store.read(`${RACES_DIR}/${entry.file}`);
+    if (text === null) continue;
+    const race = RaceSchema.parse(upgradeRace(JSON.parse(text)));
+    for (const source of race.sources) {
+      if (source.url !== url || source.role !== "reference") continue;
+      const before = (source.extracted as { facts?: Record<string, unknown> }).facts ?? {};
+      const empty = (v: unknown) => v === null || v === undefined || (Array.isArray(v) && v.length === 0);
+      const lost = Object.keys(before).filter((k) => k !== "note" && !empty(before[k]) && !Object.hasOwn(fields, k));
+      if (lost.length) throw new Error(`add ${url} is already a source of ${entry.slug} and would drop its ${lost.join(", ")}; repeat them in fields (or set them to null on purpose)`);
+    }
+  }
 }
 
 async function geoValue(value: unknown): Promise<unknown> {

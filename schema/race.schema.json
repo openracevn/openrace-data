@@ -735,6 +735,345 @@
         }
       ]
     },
+    "winners": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "distance": {
+            "type": "string"
+          },
+          "division": {
+            "type": "string",
+            "enum": [
+              "men",
+              "women",
+              "overall",
+              "mixed",
+              "team"
+            ]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "time": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^\\d{1,3}:[0-5]\\d:[0-5]\\d$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "nationality": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sourceUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          }
+        },
+        "required": [
+          "distance",
+          "division",
+          "name",
+          "time",
+          "nationality",
+          "sourceUrl"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "turnout": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "distance": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "starters": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "finishers": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sourceUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          }
+        },
+        "required": [
+          "distance",
+          "starters",
+          "finishers",
+          "sourceUrl"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "courseRecords": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "distance": {
+            "type": "string"
+          },
+          "division": {
+            "type": "string",
+            "enum": [
+              "men",
+              "women",
+              "overall",
+              "mixed",
+              "team"
+            ]
+          },
+          "time": {
+            "type": "string",
+            "pattern": "^\\d{1,3}:[0-5]\\d:[0-5]\\d$"
+          },
+          "holder": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "year": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sourceUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          }
+        },
+        "required": [
+          "distance",
+          "division",
+          "time",
+          "holder",
+          "year",
+          "sourceUrl"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "cutoffs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "distance": {
+            "type": "string"
+          },
+          "minutes": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "sourceUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          }
+        },
+        "required": [
+          "distance",
+          "minutes",
+          "sourceUrl"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "prizes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "distance": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "division": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "men",
+                  "women",
+                  "overall",
+                  "mixed",
+                  "team"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "place": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "amount": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "currency": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "sourceUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          }
+        },
+        "required": [
+          "distance",
+          "division",
+          "place",
+          "amount",
+          "currency",
+          "sourceUrl"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "weather": {
+      "type": "object",
+      "properties": {
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "fromHour": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 23
+        },
+        "toHour": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 23
+        },
+        "temperatureMinC": {
+          "type": "number"
+        },
+        "temperatureMaxC": {
+          "type": "number"
+        },
+        "humidityAvgPercent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "rainMm": {
+          "type": "number",
+          "minimum": 0
+        },
+        "windMaxKmh": {
+          "type": "number",
+          "minimum": 0
+        },
+        "service": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceUrl": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "date",
+        "fromHour",
+        "toHour",
+        "temperatureMinC",
+        "temperatureMaxC",
+        "humidityAvgPercent",
+        "rainMm",
+        "windMaxKmh",
+        "service",
+        "sourceUrl"
+      ],
+      "additionalProperties": false
+    },
     "flags": {
       "type": "array",
       "items": {
@@ -770,7 +1109,13 @@
           "statusSource",
           "registrations",
           "links",
-          "participants"
+          "participants",
+          "winners",
+          "turnout",
+          "courseRecords",
+          "cutoffs",
+          "prizes",
+          "weather"
         ]
       },
       "additionalProperties": {

@@ -55,6 +55,12 @@ export function raceChecklist(r: Race, today: string): RaceChecklist {
     else if (r.participants.confidence === "low") items.push(gap("participants", `low confidence (${r.participants.count}); needs a quoted source`));
     else items.push(ok("participants", `${r.participants.count} (${r.participants.confidence})`));
   }
+  if (past) {
+    // Plan 034: worth finding, but not counted as gaps (many were never published).
+    const listed: [string, readonly { distance: string | null }[] | undefined][] = [["winners", r.winners], ["starters/finishers", r.turnout], ["course records", r.courseRecords], ["cut-offs", r.cutoffs], ["prize money", r.prizes]];
+    for (const [field, entries] of listed) items.push(entries?.length ? ok(field, [...new Set(entries.map((e) => e.distance ?? "all"))].join(", ")) : info(field, "none on record"));
+    items.push(r.weather ? ok("weather") : info("weather", "none on record"));
+  }
   if (!past) {
     const open = r.registrations.length > 0 || r.links.some((l) => l.kind === "seller");
     items.push(open ? ok("registration link") : gap("registration link", "no registration or seller link"));

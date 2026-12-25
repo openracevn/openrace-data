@@ -1,0 +1,348 @@
+# Plan 034: progress
+
+What comes next is the first unit not marked done or dead end. Plan: [034-2026-12-25-past-editions-archive.md](034-2026-12-25-past-editions-archive.md).
+
+- **Status** is one of: to do, done, dead end. Work staged but not flushed stays "to do" (it is in `.staging/`).
+- Counts are from 2026-12-25, before batch 1. "Missing" is the highest edition number known, less the races on record.
+- A series with only upcoming races still gets a look for past editions.
+
+## Batch 1
+
+| Series | On record | Missing | No edition number | No participants | No courses | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| `vpbank-hanoi-international-marathon` | 4 | 3 | 2 | 2 | 0 | to do |
+| `danang-international-marathon` | 11 | 3 | 5 | 2 | 0 | to do |
+| `trang-an-marathon` | 3 | 3 | 2 | 3 | 2 | to do |
+| `vnexpress-marathon-ha-noi` | 1 | 5 | 0 | 1 | 0 | to do |
+| `ultra-trail-cao-bang` | 2 | 3 | 1 | 2 | 1 | to do |
+| `giai-marathon-ca-mau-cup-petrovietnam` | 2 | 4 | 1 | 2 | 1 | to do |
+| `dalat-ultra-trail` | 4 | 0 | 4 | 3 | 3 | to do |
+| `vietnam-trail-marathon` | 8 | 1 | 4 | 1 | 5 | to do |
+| `can-tho-heritage-marathon` | 3 | 0 | 3 | 3 | 2 | to do |
+| `vietnam-international-half-marathon` | 3 | 0 | 2 | 3 | 3 | to do |
+
+## Batch 2
+
+| Series | On record | Missing | No edition number | No participants | No courses | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| `hcmc-marathon` | 13 | 14 | 3 | 3 | 0 | to do |
+| `halong-bay-heritage-marathon` | 11 | 0 | 10 | 4 | 0 | to do |
+| `aqua-warriors-halong-bay` | 4 | 0 | 3 | 3 | 3 | to do |
+| `aqua-warriors-van-don` | 3 | 0 | 3 | 3 | 3 | to do |
+| `cat-tien-jungle-paths` | 3 | 0 | 3 | 3 | 3 | to do |
+| `gemadept-run` | 3 | 2 | 2 | 3 | 2 | to do |
+| `tay-ho-half-marathon` | 3 | 0 | 3 | 3 | 3 | to do |
+| `ultra-trail-angkor` | 3 | 0 | 3 | 3 | 3 | to do |
+| `andros-the-lakes-race` | 8 | 0 | 1 | 5 | 2 | to do |
+| `prenn-trail-summit` | 3 | 0 | 3 | 3 | 2 | to do |
+
+## Batch 3
+
+| Series | On record | Missing | No edition number | No participants | No courses | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| `vietnam-festrival` | 3 | 2 | 2 | 2 | 2 | to do |
+| `bac-ninh-legacy-marathon` | 3 | 0 | 3 | 2 | 2 | to do |
+| `ironkids-viet-nam-in-da-nang` | 3 | 0 | 3 | 2 | 2 | to do |
+| `sunrise-sprint-viet-nam-in-phu-quoc` | 3 | 0 | 3 | 3 | 1 | to do |
+| `tet-run-mien-nam` | 3 | 0 | 3 | 2 | 2 | to do |
+| `brah-yang-trail-summit` | 2 | 0 | 2 | 2 | 2 | to do |
+| `dalat-music-night-run` | 2 | 0 | 2 | 2 | 2 | to do |
+| `ironkids-viet-nam-in-phu-quoc` | 3 | 0 | 2 | 3 | 1 | to do |
+| `ly-son-half-marathon` | 3 | 0 | 3 | 3 | 0 | to do |
+| `minh-dam-discovery-marathon` | 2 | 0 | 2 | 2 | 2 | to do |
+
+## Batch 4
+
+| Series | On record | Missing | No edition number | No participants | No courses | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| `mucangchai-ultra-trail` | 2 | 0 | 2 | 2 | 2 | to do |
+| `quang-binh-international-marathon` | 2 | 0 | 2 | 2 | 2 | to do |
+| `save-turtles-run` | 2 | 0 | 2 | 2 | 2 | to do |
+| `sedona-skyrun` | 2 | 0 | 2 | 2 | 2 | to do |
+| `skechers-friendship-walk` | 2 | 0 | 2 | 2 | 2 | to do |
+| `song-hong-half-marathon` | 2 | 0 | 2 | 2 | 2 | to do |
+| `sunrise-sprint-viet-nam-in-da-nang` | 3 | 0 | 2 | 2 | 2 | to do |
+| `vnexpress-marathon-nha-trang` | 5 | 0 | 1 | 0 | 5 | to do |
+| `vtv-lpbank-international-marathon` | 2 | 0 | 2 | 2 | 2 | to do |
+| `yen-tu-mountain-hiking` | 2 | 0 | 2 | 2 | 2 | to do |
+
+## Batch 5
+
+| Series | On record | Missing | No edition number | No participants | No courses | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| `lamdong-trail` | 5 | 0 | 1 | 4 | 0 | to do |
+| `standard-chartered-hanoi-marathon-heritage-race` | 2 | 1 | 1 | 2 | 1 | to do |
+| `yen-tu-heritage-marathon` | 2 | 0 | 2 | 2 | 1 | to do |
+| `cuc-phuong-jungle-paths` | 2 | 0 | 2 | 1 | 1 | to do |
+| `vnexpress-marathon-ho-chi-minh` | 4 | 0 | 0 | 4 | 0 | to do |
+| `vnexpress-marathon-quy-nhon` | 7 | 0 | 0 | 3 | 1 | to do |
+| `hai-phong-legacy-marathon` | 2 | 0 | 1 | 1 | 1 | to do |
+| `mang-den-lala-trail` | 2 | 0 | 1 | 1 | 1 | to do |
+| `vnexpress-marathon-all-star` | 1 | 0 | 1 | 1 | 1 | to do |
+| `vnexpress-marathon-da-nang` | 1 | 0 | 1 | 1 | 1 | to do |
+
+## Batch 6
+
+| Series | On record | Missing | No edition number | No participants | No courses | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| `vnexpress-marathon-galaxy-run` | 1 | 0 | 1 | 1 | 1 | to do |
+| `vnexpress-marathon-hai-phong` | 1 | 3 | 0 | 0 | 0 | to do |
+| `vnexpress-marathon-long-chau-can-tho` | 1 | 0 | 1 | 1 | 1 | to do |
+| `vnexpress-marathon-long-chau-thanh-hoa` | 1 | 3 | 0 | 0 | 0 | to do |
+| `mang-den-ultra-trail` | 3 | 0 | 0 | 2 | 0 | to do |
+| `nghe-an-legacy-marathon` | 1 | 0 | 1 | 1 | 0 | to do |
+| `run-to-live` | 3 | 0 | 0 | 2 | 0 | to do |
+| `tien-phong-marathon` | 9 | 58 | 1 | 0 | 1 | to do |
+| `vietnam-highlands-trail` | 2 | 0 | 1 | 1 | 0 | to do |
+| `vnexpress-marathon-can-gio` | 1 | 0 | 0 | 1 | 1 | to do |
+
+## Batch 7
+
+| Series | On record | Missing | No edition number | No participants | No courses | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| `vnexpress-marathon-can-tho` | 1 | 0 | 0 | 1 | 1 | to do |
+| `vnexpress-marathon-galaxy-run-2` | 1 | 0 | 1 | 1 | 0 | to do |
+| `vnexpress-marathon-hue` | 1 | 0 | 1 | 1 | 0 | to do |
+| `vnexpress-marathon-long-chau` | 1 | 0 | 1 | 1 | 0 | to do |
+| `deep-c-run-royale` | 2 | 0 | 0 | 1 | 0 | to do |
+| `fv-run` | 1 | 0 | 0 | 1 | 0 | to do |
+| `gia-lai-city-trail-giac-mo-dai-ngan` | 4 | 0 | 0 | 1 | 0 | to do |
+| `ironkids-viet-nam-in-ha-long-bay` | 1 | 0 | 1 | 0 | 0 | to do |
+| `pocari-sweat-run-viet-nam` | 6 | 0 | 1 | 0 | 0 | to do |
+| `sunrise-sprint-viet-nam-in-ha-long-bay` | 1 | 0 | 1 | 0 | 0 | to do |
+
+## Batch 8
+
+| Series | On record | Missing | No edition number | No participants | No courses | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| `techcombank-ho-chi-minh-city-international-marathon` | 9 | 0 | 0 | 1 | 0 | to do |
+| `thap-sang-song-han` | 2 | 0 | 0 | 1 | 0 | to do |
+| `vnexpress-marathon-nghe-an` | 1 | 0 | 0 | 1 | 0 | to do |
+| `vnexpress-marathon-vung-tau` | 1 | 0 | 0 | 1 | 0 | to do |
+| `vpbank-dat-sen-hong-music-marathon` | 5 | 0 | 0 | 1 | 0 | to do |
+| `hanh-trinh-tiep-suc` | 3 | 0 | 0 | 0 | 0 | to do |
+| `ly-son-cross-island` | 4 | 0 | 0 | 0 | 0 | to do |
+| `viettel-marathon` | 3 | 0 | 0 | 0 | 0 | to do |
+
+## Batch 9
+
+| Race | Date | No participants | No courses | Status |
+| --- | --- | --- | --- | --- |
+| `soho-jingle-run-2026` | 2026-12-19 | ✗ |  | to do |
+| `tra-co-half-marathon-sai-buoc-noi-dia-dau-to-quoc` | 2026-12-19 | ✗ |  | to do |
+| `nha-trang-night-run-sanest-sanvinest-bkh-2026` | 2026-12-12 | ✗ |  | to do |
+| `carlympic-family-run-2026` | 2026-12-06 | ✗ |  | to do |
+| `run-for-the-heart-2026` | 2026-12-06 |  |  | to do |
+| `dong-nai-marathon-truong-tuoi-group-cup-bao-va-phat-thanh-truyen-hinh-dong-nai` | 2026-11-29 | ✗ |  | to do |
+| `giai-chay-bao-ve-moi-truong` | 2026-11-29 | ✗ |  | to do |
+| `vung-tau-city-trail` | 2026-11-29 | ✗ |  | to do |
+| `2026-international-run-for-a-green-da-lat` | 2026-11-22 | ✗ |  | to do |
+| `quang-truc-half-marathon-2026-noi-nhip-bien-cuong` | 2026-11-14 |  |  | to do |
+| `salonpas-run-2026` | 2026-11-07 | ✗ |  | to do |
+| `giai-chay-hong-pink-run-2026` | 2026-11-01 | ✗ |  | to do |
+| `lao-cai-marathon-2026-dong-chay-bien-cuong` | 2026-10-18 | ✗ |  | to do |
+| `global-gate-halong-esg-marathon-2026` | 2026-10-11 | ✗ |  | to do |
+| `gemadept-run-hai-phong-city-2026` | 2026-10-10 | ✗ |  | to do |
+| `mini-game-kun-fun-run-dong-thap-2026` | 2026-10-09 | ✗ | ✗ | to do |
+| `the-5th-edition-of-the-techcombank-hanoi-international-marathon` | 2026-10-04 | ✗ |  | to do |
+| `test-run-2026-speed-your-pr` | 2026-09-27 | ✗ |  | to do |
+| `aeon-tan-an-tay-ninh-aeon-ekiden-2026-september` | 2026-09-20 | ✗ | ✗ | to do |
+| `hdbank-green-marathon-2026` | 2026-09-19 | ✗ | ✗ | to do |
+
+## Batch 10
+
+| Race | Date | No participants | No courses | Status |
+| --- | --- | --- | --- | --- |
+| `hue-amazing-marathon-2026` | 2026-08-30 | ✗ | ✗ | to do |
+| `aqua-warriors-hue-2026` | 2026-08-29 | ✗ | ✗ | to do |
+| `hoi-an-heritage-half-marathon-2026` | 2026-08-29 | ✗ | ✗ | to do |
+| `viet-nam-toi-do-my-vietnam-2026` | 2026-08-21 | ✗ | ✗ | to do |
+| `yen-tu-ultra-trail-2026` | 2026-08-21 | ✗ | ✗ | to do |
+| `dak-lak-ultra-vietnam-backyard-2026` | 2026-08-14 | ✗ |  | to do |
+| `sedona-sky-run-2026` | 2026-08-09 | ✗ | ✗ | to do |
+| `quang-tri-amazing-marathon-2026` | 2026-08-02 | ✗ | ✗ | to do |
+| `vpbank-ho-chi-minh-city-music-half-marathon` | 2026-08-02 | ✗ | ✗ | to do |
+| `aqua-warriors-quang-tri-2026` | 2026-08-01 | ✗ | ✗ | to do |
+| `danang-mountain-trail-2026` | 2026-07-25 | ✗ | ✗ | to do |
+| `giai-marathon-nghe-an-2026-cua-lo-bien-xanh-vay-goi` | 2026-07-24 | ✗ | ✗ | to do |
+| `aeon-hue-hue-aeon-ekiden-2026-july` | 2026-07-19 | ✗ | ✗ | to do |
+| `nha-trang-city-trail-2026` | 2026-07-18 | ✗ | ✗ | to do |
+| `mekong-delta-cross-country-marathon-2026` | 2026-07-05 | ✗ | ✗ | to do |
+| `giai-chay-bao-xay-dung-running-2026-vung-buoc-kien-tao-tuong-lai` | 2026-06-28 | ✗ | ✗ | to do |
+| `phu-thuan-open-trail-running-race-2026` | 2026-06-27 | ✗ | ✗ | to do |
+| `seastar-nha-trang-bay-2026` | 2026-06-26 | ✗ | ✗ | to do |
+| `skechers-friendship-walk-and-run-2026` | 2026-06-26 | ✗ | ✗ | to do |
+| `aeon-hai-phong-hai-phong-aeon-ekiden-2026-june` | 2026-06-21 | ✗ | ✗ | to do |
+
+## Batch 11
+
+| Race | Date | No participants | No courses | Status |
+| --- | --- | --- | --- | --- |
+| `buon-ma-thuot-robusta-half-marathon-2026-chay-giua-thu-phu-ca-phe` | 2026-06-21 | ✗ | ✗ | to do |
+| `da-lat-music-night-run-2026` | 2026-06-05 | ✗ | ✗ | to do |
+| `phong-nha-wild-trail-2026` | 2026-05-28 | ✗ | ✗ | to do |
+| `rang-ham-mat-smile-run-2026` | 2026-05-23 | ✗ | ✗ | to do |
+| `hanh-trinh-theo-chan-bac-vi-an-ninh-to-quoc-2026` | 2026-05-02 | ✗ | ✗ | to do |
+| `air-asia-redrun-da-nang-champion21` | 2026-04-26 | ✗ | ✗ | to do |
+| `hanoi-mountain-trail-2026` | 2026-04-18 | ✗ | ✗ | to do |
+| `via-life-run-marathon-sam-son-bien-xanh-2026` | 2026-04-04 | ✗ | ✗ | to do |
+| `ha-giang-discovery-marathon-2026` | 2026-04-03 | ✗ | ✗ | to do |
+| `kon-ka-kinh-jungle-paths-2026` | 2026-03-22 | ✗ | ✗ | to do |
+| `kapy-wings-dash-splash-2026` | 2026-03-21 | ✗ | ✗ | to do |
+| `pho-hien-marathon-2026` | 2026-03-21 | ✗ | ✗ | to do |
+| `giai-chay-viet-da-dak-lak-2026` | 2026-03-20 | ✗ | ✗ | to do |
+| `vietnam-ultra-marathon-2026` | 2026-03-14 | ✗ | ✗ | to do |
+| `con-son-kiep-bac-half-marathon-2026` | 2026-03-07 | ✗ | ✗ | to do |
+| `ma-da-ride-run-the-legacy-trail` | 2026-01-24 | ✗ | ✗ | to do |
+| `2030-entrepreneurs-sports-festival-olympic-2030-9th-edition-2025-entrepreneurs-archery-event-seazen` | 2026-01-04 | ✗ | ✗ | to do |
+| `lang-son-geopark-ultra-trail-2025` | 2025-12-27 | ✗ | ✗ | to do |
+| `cu-chi-tunnel-historic-trail-2025` | 2025-12-20 | ✗ | ✗ | to do |
+| `vietnam-ultra-run-beyond-limits-2025` | 2025-12-19 | ✗ | ✗ | to do |
+
+## Batch 12
+
+| Race | Date | No participants | No courses | Status |
+| --- | --- | --- | --- | --- |
+| `amata-happy-run-2025` | 2025-12-14 | ✗ | ✗ | to do |
+| `tien-phong-half-marathon-2025` | 2025-12-14 |  |  | to do |
+| `son-la-ultra-trail-2025` | 2025-12-05 | ✗ | ✗ | to do |
+| `giai-marathon-lai-chau-lan-thu-ii-nam-2025-loi-goi-dai-ngan-buoc-chan-khat-vong` | 2025-11-30 | ✗ | ✗ | to do |
+| `meandpet-run-2025` | 2025-11-22 | ✗ | ✗ | to do |
+| `ta-nang-ultra-trail-2025` | 2025-11-21 | ✗ | ✗ | to do |
+| `lien-minh-buoc-chay-gia-dinh-2025` | 2025-11-09 | ✗ | ✗ | to do |
+| `hcmc-skyrun-2025` | 2025-10-26 | ✗ | ✗ | to do |
+| `vietnam-women-run-2025` | 2025-10-18 | ✗ | ✗ | to do |
+| `kun-fun-run-dong-thap-2025` | 2025-10-10 | ✗ | ✗ | to do |
+| `color-run-ecolakes-2025` | 2025-10-05 | ✗ | ✗ | to do |
+| `run-for-the-heart-chay-vi-trai-tim-2025` | 2025-09-28 | ✗ | ✗ | to do |
+| `green-can-gio-marathon-hdbank-2025` | 2025-09-26 | ✗ | ✗ | to do |
+| `aeon-binh-tan-ho-chi-minh-aeon-ekiden-2025-september` | 2025-09-14 | ✗ | ✗ | to do |
+| `tmg-hoi-an-heritage-half-marathon-2025` | 2025-09-13 | ✗ | ✗ | to do |
+| `ninh-binh-heritage-half-marathon-2025` | 2025-08-30 | ✗ | ✗ | to do |
+| `hanh-trinh-80-nam-vi-an-ninh-to-quoc` | 2025-08-24 | ✗ | ✗ | to do |
+| `viet-nam-toi-do-2025` | 2025-08-24 | ✗ | ✗ | to do |
+| `social-run-buoc-chan-gan-ket` | 2025-08-16 | ✗ | ✗ | to do |
+| `viet-nam-tri-factor-hcmc-triathlon-championship-2025` | 2025-08-15 | ✗ | ✗ | to do |
+
+## Batch 13
+
+| Race | Date | No participants | No courses | Status |
+| --- | --- | --- | --- | --- |
+| `revive-water-run-2025-danang` | 2025-08-09 | ✗ | ✗ | to do |
+| `aqua-warriors-quang-binh-2025` | 2025-08-02 | ✗ | ✗ | to do |
+| `ba-den-mountain-international-marathon-2025` | 2025-08-02 | ✗ | ✗ | to do |
+| `con-chim-half-marathon-2025` | 2025-08-02 | ✗ | ✗ | to do |
+| `aeon-hue-aeon-ekiden-2025-july` | 2025-07-20 | ✗ | ✗ | to do |
+| `mekong-delta-marathon-hau-giang-2025` | 2025-07-05 | ✗ | ✗ | to do |
+| `suunto-run` | 2025-06-28 | ✗ |  | to do |
+| `giai-boi-seastar-nha-trang-bay-lan-ii-2025` | 2025-06-20 | ✗ | ✗ | to do |
+| `aeon-ha-noi-ha-dong-aeon-ekiden-2025-june` | 2025-06-15 | ✗ | ✗ | to do |
+| `the-proud-of-my-beloved-city-walk-and-run-agribank-cup-2025` | 2025-06-14 | ✗ | ✗ | to do |
+| `con-dao-run-challenge-2025` | 2025-06-06 | ✗ | ✗ | to do |
+| `kun-fun-run-da-lat-music-night-run-2025` | 2025-06-06 | ✗ | ✗ | to do |
+| `ta-nang-half-marathon-2025` | 2025-06-01 | ✗ | ✗ | to do |
+| `dak-nong-marathon-2025` | 2025-05-31 | ✗ | ✗ | to do |
+| `dak-lak-ultra-marathon-2025` | 2025-05-24 | ✗ | ✗ | to do |
+| `mong-cai-half-marathon-2025` | 2025-05-18 | ✗ | ✗ | to do |
+| `ho-chi-minh-city-night-run-2025` | 2025-05-17 | ✗ | ✗ | to do |
+| `an-lao-trail-2025` | 2025-05-02 | ✗ | ✗ | to do |
+| `binh-duong-new-city-half-marathon-2025` | 2025-04-26 | ✗ | ✗ | to do |
+| `phu-dong-marathon-2025` | 2025-04-26 | ✗ | ✗ | to do |
+
+## Batch 14
+
+| Race | Date | No participants | No courses | Status |
+| --- | --- | --- | --- | --- |
+| `aikya-tra-vinh-cross-country-marathon-2025` | 2025-04-12 | ✗ | ✗ | to do |
+| `giai-half-marathon-tu-hao-to-quoc-toi-2025-lan2` | 2025-04-12 | ✗ | ✗ | to do |
+| `phu-quoc-marathon-2025` | 2025-04-06 | ✗ | ✗ | to do |
+| `vrun-2024` | 2025-03-29 | ✗ | ✗ | to do |
+| `tam-ky-marathon-2025` | 2025-03-16 | ✗ | ✗ | to do |
+| `thien-cam-half-marathon-2025` | 2025-03-16 | ✗ | ✗ | to do |
+| `quang-binh-discovery-marathon-2025` | 2025-03-08 | ✗ | ✗ | to do |
+| `fleur-de-lys-bu-gia-map-jungle-path-2025` | 2025-03-01 | ✗ | ✗ | to do |
+| `sufferfest` | 2025-03-01 | ✗ | ✗ | to do |
+| `vlu-run-2025` | 2025-03-01 | ✗ | ✗ | to do |
+| `mitsubishi-motors-tam-dao-city-trail-2025` | 2025-02-23 | ✗ | ✗ | to do |
+| `dogathon-vietnam` | 2025-02-22 | ✗ | ✗ | to do |
+| `mau-son-mounts-paths-2025` | 2025-02-15 | ✗ | ✗ | to do |
+| `tri-ton-marathon-2025` | 2025-01-04 | ✗ | ✗ | to do |
+| `tuong-ky-mountain-run-challenge` | 2024-12-29 | ✗ | ✗ | to do |
+| `my-tho-sunset-run-2024` | 2024-12-27 | ✗ | ✗ | to do |
+| `vung-tau-discovery-night-run-2024` | 2024-12-15 | ✗ | ✗ | to do |
+| `cathay-run-2024` | 2024-12-07 | ✗ | ✗ | to do |
+| `ultra-walk-ta-pao-da-mi-2024` | 2024-11-30 | ✗ | ✗ | to do |
+| `buoc-chan-hoa-nhap-2024` | 2024-11-24 | ✗ | ✗ | to do |
+
+## Batch 15
+
+| Race | Date | No participants | No courses | Status |
+| --- | --- | --- | --- | --- |
+| `laan-ultra-trail-2024` | 2024-11-20 | ✗ | ✗ | to do |
+| `color-run-for-smiles-2024` | 2024-11-17 | ✗ | ✗ | to do |
+| `giai-chay-marathon-quoc-te-strong-viet-nam-vung-tau-2024` | 2024-11-17 | ✗ | ✗ | to do |
+| `run-to-a-land-2024-marathon` | 2024-11-17 | ✗ | ✗ | to do |
+| `vietnam-morse-run-2024` | 2024-11-17 | ✗ | ✗ | to do |
+| `phan-thiet-marathon-2024` | 2024-11-16 | ✗ | ✗ | to do |
+| `danh-thuc-vung-que-chu-pah` | 2024-11-09 | ✗ | ✗ | to do |
+| `giai-standard-chartered-marathon-di-san-ha-noi` | 2024-11-03 | ✗ | ✗ | to do |
+| `bidv-run-2025` | 2024-11-02 | ✗ | ✗ | to do |
+| `together-we-step-step-for-kindness` | 2024-10-20 | ✗ | ✗ | to do |
+| `viet-nam-tri-factor-kids-2024-vo-dich-tphcm` | 2024-10-19 | ✗ | ✗ | to do |
+| `viet-nam-women-run-2024` | 2024-10-19 | ✗ | ✗ | to do |
+| `vtv-lpbank-international-marathon-cat-ba-sunset-2024` | 2024-10-19 | ✗ | ✗ | to do |
+| `district1-midnight-run-2024` | 2024-10-11 | ✗ | ✗ | to do |
+| `kien-giang-wanderlust-marathon-2024` | 2024-09-22 | ✗ | ✗ | to do |
+| `tmg-hoi-an-heritage-marathon` | 2024-09-15 | ✗ | ✗ | to do |
+| `giai-ha-noi-marathon-techcombank-mua-thu-3` | 2024-09-14 | ✗ | ✗ | to do |
+| `green-can-gio-marathon-2024` | 2024-09-07 | ✗ | ✗ | to do |
+| `plaskidz-2024` | 2024-09-07 | ✗ | ✗ | to do |
+| `la-vuong-ultra-trail-2024` | 2024-09-01 | ✗ | ✗ | to do |
+
+## Batch 16
+
+| Race | Date | No participants | No courses | Status |
+| --- | --- | --- | --- | --- |
+| `yok-don-national-park-trail` | 2024-09-01 | ✗ | ✗ | to do |
+| `giai-chay-quoc-te-komono-than-uyen-2024` | 2024-08-31 | ✗ | ✗ | to do |
+| `hai-duong-half-marathon-2024` | 2024-08-25 | ✗ | ✗ | to do |
+| `coteccons-greenup-long-an-half-marathon-2024` | 2024-08-24 | ✗ | ✗ | to do |
+| `giai-boi-seastar-nha-trang-bay-lan-i-2024` | 2024-08-24 | ✗ | ✗ | to do |
+| `me-and-pet-run-2024` | 2024-08-24 | ✗ | ✗ | to do |
+| `kiddie-race-2024` | 2024-08-11 | ✗ | ✗ | to do |
+| `run-for-em-2024-season-2-charity-marathon` | 2024-08-11 | ✗ | ✗ | to do |
+| `bikini-run-phan-thiet-2024` | 2024-08-03 | ✗ | ✗ | to do |
+| `run-to-heart-2024` | 2024-07-28 | ✗ | ✗ | to do |
+| `ta-nang-mini-trail` | 2024-07-27 | ✗ | ✗ | to do |
+| `ttc-agris-power-racing-2024` | 2024-07-20 | ✗ | ✗ | to do |
+| `mekong-delta-marathon-2024` | 2024-07-06 | ✗ | ✗ | to do |
+| `quang-tri-marathon-2024` | 2024-06-16 | ✗ | ✗ | to do |
+| `unique-nha-trang-h-marathon-2024` | 2024-06-16 | ✗ | ✗ | to do |
+| `hanh-trinh-ve-lang-sen-marathon-2024` | 2024-06-09 | ✗ | ✗ | to do |
+| `quang-nam-marathon-2024` | 2024-06-02 | ✗ | ✗ | to do |
+| `backyard-ultra-vietnam` | 2024-06-01 | ✗ | ✗ | to do |
+| `ho-chi-minh-city-night-run-exim-bank-2024` | 2024-05-18 | ✗ | ✗ | to do |
+| `stop-and-run-marathon-binh-thuan-2024` | 2024-05-18 | ✗ | ✗ | to do |
+
+## Batch 17
+
+| Race | Date | No participants | No courses | Status |
+| --- | --- | --- | --- | --- |
+| `sunrise-walk-in-tram-chim` | 2024-05-18 | ✗ | ✗ | to do |
+| `sunrise-sprint-da-nang-viet-nam-2024` | 2024-05-11 | ✗ | ✗ | to do |
+| `umc-run-vuon-tam-khat-vong` | 2024-04-21 | ✗ | ✗ | to do |
+| `giai-half-marathon-tu-hao-to-quoc-toi-2024` | 2024-04-20 | ✗ | ✗ | to do |
+| `da-lat-fresh-night` | 2024-04-19 | ✗ | ✗ | to do |
+| `giai-chay-ban-marathon-thanh-pho-moi-binh-duong-2024` | 2024-04-14 | ✗ | ✗ | to do |
+| `kids-run-the-earth-2024` | 2024-04-13 | ✗ | ✗ | to do |
+| `vpbank-can-tho-music-night-run` | 2024-04-12 | ✗ | ✗ | to do |
+| `den-hung-spirituality-marathon-2024-ve-nguon` | 2024-04-07 | ✗ | ✗ | to do |
+| `ultra-walk-nha-trang-da-lat-2024-vuot-deo-khanh-le` | 2024-03-30 | ✗ | ✗ | to do |
+| `spring-fun-run-2024` | 2024-03-24 | ✗ | ✗ | to do |
+| `brah-yang-trail-2024` | 2024-03-23 | ✗ | ✗ | to do |
+| `chay-vi-trai-tim-2024` | 2024-03-23 | ✗ | ✗ | to do |
+| `hoa-binh-marathon-2024` | 2024-03-03 | ✗ | ✗ | to do |
+| `ta-nang-trail-challenge-2024` | 2024-03-01 | ✗ | ✗ | to do |
+| `ky-son-win-vietnam-mountain` | 2024-02-17 | ✗ | ✗ | to do |
+| `tay-loc-discovery-run` | 2024-01-21 | ✗ | ✗ | to do |
+| `chay-vi-giao-duc` | 2024-01-06 | ✗ | ✗ | to do |

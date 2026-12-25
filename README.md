@@ -124,4 +124,4 @@ GitHub Actions:
 
 ## License
 
-The data in `data/` is [CC BY 4.0](LICENSE-DATA): credit "OpenRace by Perxel". The code is [MIT](LICENSE). People reach the data through the OpenRace MCP server (`https://openrace-mcp.bmp.workers.dev/mcp`; about and how to connect: `/llms.txt`).
+The data in `data/` is [CC BY 4.0](LICENSE-DATA): credit "OpenRace by Perxel". Race-day weather (`weather` in a race file) is from [Open-Meteo](https://open-meteo.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), summarized over the race's hours. The code is [MIT](LICENSE). People reach the data through the OpenRace MCP server (`https://openrace-mcp.bmp.workers.dev/mcp`; about and how to connect: `/llms.txt`).

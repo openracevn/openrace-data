@@ -12,7 +12,6 @@
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
-import { MIN_RACE_YEAR } from "./lib/schema.ts";
 import type { FxCache } from "./lib/fx.ts";
 import { FX_CACHE_PATH } from "./lib/fx.ts";
 
@@ -24,7 +23,7 @@ const CURRENCY_WB_CODE: Record<string, string> = {
 };
 
 const INDICATOR = "PA.NUS.FCRF"; // Official exchange rate, LCU per US$, period average
-const START_YEAR = MIN_RACE_YEAR;
+const START_YEAR = 2015;
 const END_YEAR = new Date().getUTCFullYear();
 
 type WbObservation = { date: string; value: number | null };

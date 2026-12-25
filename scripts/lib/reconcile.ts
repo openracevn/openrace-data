@@ -1,3 +1,4 @@
+import { archiveFlags, mergeArchive } from "./archive-facts.ts";
 import { guessCityFromText } from "./geo.ts";
 import { canonicalSourceUrl } from "./slug.ts";
 import { vndRate } from "./fx.ts";
@@ -94,6 +95,8 @@ export function reconcile(sources: readonly RaceSource[], config: SitesConfig): 
   const rawPrices: PriceTier[] = usable.flatMap(({ source, facts }) => convertTiers(source, facts, primary.facts.date, fxFlags));
   const { registrations, links } = relatedUrls(ranked, config);
 
+  const archive = mergeArchive(usable.map(({ source, facts }) => ({ site: source.site, url: source.url, facts: facts.archive })));
+
   const fields: CanonicalRace = {
     name: primary.facts.name,
     types: first((f) => f.types, (t) => t.join() === "other") ?? primary.facts.types,
@@ -127,9 +130,10 @@ export function reconcile(sources: readonly RaceSource[], config: SitesConfig): 
     registrations,
     links,
     participants: pickParticipants(usable),
+    ...archive.fields,
   };
 
-  const flags: string[] = [...fxFlags];
+  const flags: string[] = [...fxFlags, ...archive.flags];
   const offBy = usable.filter(({ facts }) => facts.registrationStatus === "cancelled").map(({ source }) => source.site);
   if (offBy.length) flags.push(`${offBy.join(", ")}: says the race is cancelled or postponed; set status (postponed/cancelled) with statusSource`);
   for (const tier of fields.prices) {
@@ -347,10 +351,11 @@ const MAX_EVENT_DAYS = 7;
  * listed as upcoming long after race day.
  */
 export function fieldFlags(fields: CanonicalRace): string[] {
-  if (!fields.endDate) return [];
+  const flags = archiveFlags(fields);
+  if (!fields.endDate) return flags;
   const days = (Date.parse(fields.endDate) - Date.parse(fields.date)) / 86_400_000;
-  if (days > MAX_EVENT_DAYS) return [`race spans ${days} days (${fields.date} to ${fields.endDate}); endDate may be the registration close`];
-  return [];
+  if (days > MAX_EVENT_DAYS) flags.push(`race spans ${days} days (${fields.date} to ${fields.endDate}); endDate may be the registration close`);
+  return flags;
 }
 
 /** The race's served fields: derived from the sources, then OpenRace overrides on top. */

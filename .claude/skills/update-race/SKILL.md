@@ -106,6 +106,8 @@ Rules that never bend (roadmap trust principles):
 - **`renormalize`** keeps every stored source on the race that holds it (plan 032; before, a source whose stored date disagreed with its race came back as a new race). Use it after a normalization change or a new `state/geo.json`: dry run first, and commit only when it lists `~` lines you understand (no `+`).
 - Field details, value shapes and per-field rules: `refs/check-race/REFERENCE.md` (overrides, prices, location, geo), `refs/backfill-field/REFERENCE.md` (participants: what counts, quote and verify), `refs/check-organizer/REFERENCE.md` (organizer splits, links).
 
+**Past editions** (winners, starters and finishers, course records, cut-offs, prize money, weather; plan 034): field shapes, sources and rules are in `refs/past-editions/REFERENCE.md`. Read it before working a race that has already taken place.
+
 ## 4. Stage, never commit
 
 Write the unit's results as a bundle, `.staging/<unit>.json` (in the main checkout):

@@ -9,6 +9,7 @@
 import { createHash } from "node:crypto";
 import { MAX_PRICE, MAX_YEARS_AHEAD, MIN_RACE_YEAR, RACE_TYPES, REGISTRATION_STATUSES, courseMeters, isDistance } from "./schema.ts";
 import type { Audience, Course, RaceType, RegistrationStatus, TierKind } from "./schema.ts";
+import { ARCHIVE_LISTS, normalizeArchiveList, type ArchiveFacts } from "./archive-facts.ts";
 import { foldVietnamese, str } from "./text.ts";
 
 /** sport = an endurance sports event; non_sport = concert, tour, hotel, conference; none = login, error or empty page. */
@@ -222,6 +223,8 @@ export type SourceFacts = {
   prices: Tier[];
   // `sourceUrl` null = the page this was read from (reconcile fills it in).
   participants: { count: number; sourceUrl: string | null; quote: string | null } | null;
+  // Winners, turnout, records, cut-offs, prizes (plan 034), from `facts` only.
+  archive: ArchiveFacts;
 };
 
 export type NormalizeResult = { ok: true; facts: SourceFacts } | { ok: false; reason: string };
@@ -312,6 +315,7 @@ export function normalizeExtraction(raw: SourceExtraction | Record<string, unkno
       registrationStatus: REGISTRATION_STATUSES.includes(status as RegistrationStatus) ? (status as RegistrationStatus) : null,
       prices,
       participants: first((l) => normalizeParticipants(l.participants)),
+      archive: Object.fromEntries(ARCHIVE_LISTS.map((k) => [k, normalizeArchiveList(k, facts[k], normalizeDistance)])) as ArchiveFacts,
     },
   };
 }

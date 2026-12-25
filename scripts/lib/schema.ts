@@ -24,7 +24,8 @@ export const MAX_PRICE = 100_000_000; // VND
 // A real entry fee is never this low (it's either 0/free, or a real fee starting
 // around here); a raw VND tier under this is an extraction mistake, not a price.
 export const MIN_PRICE = 10_000; // VND
-export const MIN_RACE_YEAR = 2015;
+// Past editions are recorded back to when races first had web pages (plan 034; was 2015).
+export const MIN_RACE_YEAR = 2005;
 export const MAX_YEARS_AHEAD = 3;
 
 /** "10km", "750m", "100mi", a bare number ("56.5"), or a named multisport format ("Sprint", "70.3"). */
@@ -204,6 +205,71 @@ export const ParticipantsSchema = z.object({
   confidence: z.enum(PARTICIPANTS_CONFIDENCE),
 });
 
+// Who a result is for. `overall`: the source gives one winner, not split by gender.
+export const DIVISIONS = ["men", "women", "overall", "mixed", "team"] as const;
+
+// What happened at an edition (plan 034). Optional lists: absent = nobody looked or no
+// source says; never 0. Each entry carries the page it came from, and a verbatim quote
+// when the page has a sentence to quote. Rules: scripts/lib/archive-facts.ts.
+const stated = { sourceUrl: z.url(), quote: z.string().min(1).max(300).optional() };
+const distanceLabel = z.string().refine(isDistance, "not a distance");
+const raceTime = z.string().regex(/^\d{1,3}:[0-5]\d:[0-5]\d$/, "expected H:MM:SS");
+
+/** First place per distance and division. Gun or chip time, as the source gives it. Winners only, never children's races. */
+export const WinnerSchema = z.object({
+  distance: distanceLabel,
+  division: z.enum(DIVISIONS),
+  name: z.string().min(1).max(120),
+  time: raceTime.nullable(),
+  nationality: z.string().min(1).nullable(),
+  ...stated,
+});
+
+/** Starters and finishers, for the whole edition (distance null) or one distance. Never the same thing as `participants`. */
+export const TurnoutSchema = z.object({
+  distance: distanceLabel.nullable(),
+  starters: z.number().int().min(1).nullable(),
+  finishers: z.number().int().min(1).nullable(),
+  ...stated,
+});
+
+/** The course record as the source states it at the time of this edition. */
+export const CourseRecordSchema = z.object({
+  distance: distanceLabel,
+  division: z.enum(DIVISIONS),
+  time: raceTime,
+  holder: z.string().min(1).max(120).nullable(),
+  year: z.number().int().nullable(),
+  ...stated,
+});
+
+/** Time limit per distance. */
+export const CutoffSchema = z.object({ distance: distanceLabel, minutes: z.number().int().min(1).max(10_000), ...stated });
+
+/** Prize money as the organizer states it. */
+export const PrizeSchema = z.object({
+  distance: distanceLabel.nullable(),
+  division: z.enum(DIVISIONS).nullable(),
+  place: z.number().int().min(1).max(100),
+  amount: z.number().positive(),
+  currency: z.string().regex(/^[A-Z]{3}$/),
+  ...stated,
+});
+
+/** Weather at the race's point over the hours given (Vietnam time, both included), from a weather service's model, not a page about the race. */
+export const WeatherSchema = z.object({
+  date: isoDate,
+  fromHour: z.number().int().min(0).max(23),
+  toHour: z.number().int().min(0).max(23),
+  temperatureMinC: z.number(),
+  temperatureMaxC: z.number(),
+  humidityAvgPercent: z.number().min(0).max(100),
+  rainMm: z.number().min(0),
+  windMaxKmh: z.number().min(0),
+  service: z.string().min(1),
+  sourceUrl: z.url(),
+});
+
 export const GeoSchema = z.object({
   lat: z.number().min(8).max(24),
   lng: z.number().min(102).max(110),
@@ -271,6 +337,12 @@ export const CANONICAL_FIELDS = [
   "registrations",
   "links",
   "participants",
+  "winners",
+  "turnout",
+  "courseRecords",
+  "cutoffs",
+  "prizes",
+  "weather",
 ] as const;
 
 export const SourceSchema = z.object({
@@ -342,6 +414,13 @@ export const RaceSchema = z
     links: z.array(LinkSchema),
     // `null` = unknown (recaps come after the event), never 0.
     participants: ParticipantsSchema.nullable(),
+    // Past editions (plan 034). Absent in most files: consumers ignore unknown fields.
+    winners: z.array(WinnerSchema).optional(),
+    turnout: z.array(TurnoutSchema).optional(),
+    courseRecords: z.array(CourseRecordSchema).optional(),
+    cutoffs: z.array(CutoffSchema).optional(),
+    prizes: z.array(PrizeSchema).optional(),
+    weather: WeatherSchema.optional(),
     // Things someone should look at (sources disagree, no prices close to race day, ...).
     // Derived on every write; shown on Discord.
     flags: z.array(z.string().min(1)),
@@ -509,6 +588,13 @@ export type LinkKind = (typeof LINK_KINDS)[number];
 export type SourceRole = (typeof SOURCE_ROLES)[number];
 export type PriceTier = z.infer<typeof PriceTierSchema>;
 export type Course = z.infer<typeof CourseSchema>;
+export type Division = (typeof DIVISIONS)[number];
+export type Winner = z.infer<typeof WinnerSchema>;
+export type Turnout = z.infer<typeof TurnoutSchema>;
+export type CourseRecord = z.infer<typeof CourseRecordSchema>;
+export type Cutoff = z.infer<typeof CutoffSchema>;
+export type Prize = z.infer<typeof PrizeSchema>;
+export type Weather = z.infer<typeof WeatherSchema>;
 export type Geo = z.infer<typeof GeoSchema>;
 export type Registration = z.infer<typeof RegistrationSchema>;
 export type Link = z.infer<typeof LinkSchema>;
