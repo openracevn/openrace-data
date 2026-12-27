@@ -135,6 +135,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "actiup",
@@ -183,7 +188,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/2027-sunrise-sprint-viet-nam-in-ha-long-bay",
-      "lastCheckedAt": "2026-11-04T21:02:18.518Z",
+      "lastCheckedAt": "2026-12-27T21:03:00.278Z",
       "lastChangedAt": "2026-11-04T21:01:08.931Z",
       "extracted": {
         "facts": {
@@ -206,7 +211,7 @@
               "name": "SUNRISE SPRINT Việt Nam",
               "date": "2027-11-21",
               "endDate": "2027-11-22",
-              "mainDate": "2027-11-21",
+              "mainDate": "",
               "distances": [
                 "750m",
                 "20km",
@@ -229,17 +234,17 @@
                   "elevationGain": 0
                 }
               ],
-              "edition": 1,
-              "editionQuote": "Sự kiện SUNRISE SPRINT Việt Nam",
-              "mapsUrl": "https://maps.google.com/?q=Hạ+Long+Bay",
-              "venue": "Bãi biển Hạ Long",
-              "city": "HẠ LONG BAY",
-              "organizer": "Sunrise Events",
-              "currency": "VND",
-              "registrationStatus": "open",
+              "edition": 0,
+              "editionQuote": "",
+              "mapsUrl": "",
+              "venue": "",
+              "city": "Hạ Long",
+              "organizer": "",
+              "currency": "",
+              "registrationStatus": "not_open",
               "participants": {
                 "count": 0,
-                "quote": "Số người tham gia chưa được cập nhật"
+                "quote": ""
               },
               "prices": []
             }

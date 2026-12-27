@@ -5,11 +5,12 @@
   "types": [
     "road_run",
     "triathlon",
+    "duathlon",
     "other"
   ],
   "date": "2027-04-09",
   "endDate": "2027-04-11",
-  "mainDate": "2027-04-09",
+  "mainDate": null,
   "seriesId": null,
   "organizerId": "cong-ty-tnhh-dau-tu-thuong-mai-dich-vu-unique",
   "organizer": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE",
@@ -342,7 +343,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/unique-vietnam-sea-sportival-2027",
-      "lastCheckedAt": "2026-12-20T21:04:43.551Z",
+      "lastCheckedAt": "2026-12-27T21:03:30.352Z",
       "lastChangedAt": "2026-11-16T21:01:06.360Z",
       "extracted": {
         "facts": {
@@ -362,13 +363,14 @@
               "pageKind": "sport",
               "types": [
                 "triathlon",
+                "duathlon",
                 "road_run",
                 "other"
               ],
               "name": "Unique Vietnam Sea Sportival 2027",
               "date": "2027-04-09",
               "endDate": "2027-04-11",
-              "mainDate": "2027-04-09",
+              "mainDate": "",
               "distances": [
                 "21KM",
                 "10KM",
@@ -394,15 +396,20 @@
                   "distance": "Unique 111",
                   "type": "triathlon",
                   "elevationGain": 0
+                },
+                {
+                  "distance": "Unique 111",
+                  "type": "duathlon",
+                  "elevationGain": 0
                 }
               ],
               "edition": 2027,
               "editionQuote": "Unique Vietnam Sea Sportival 2027",
-              "mapsUrl": "https://drive.google.com/file/d/1TohKpl9Z233Trb77ttSV6h72MRMRIB9Q/view?usp=drive_link",
+              "mapsUrl": "",
               "venue": "Khu tổ hợp nghỉ dưỡng Cara World",
               "city": "Cam Ranh, Khánh Hòa",
               "organizer": "Unique Events & Media",
-              "currency": "VND",
+              "currency": "",
               "registrationStatus": "not_open",
               "participants": {
                 "count": 0,
@@ -581,5 +588,5 @@
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-11-16T21:01:42.381Z",
-  "updatedAt": "2026-12-20T21:11:00.843Z"
+  "updatedAt": "2026-12-27T21:07:06.844Z"
 }

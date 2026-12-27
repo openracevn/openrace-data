@@ -7,7 +7,7 @@
   ],
   "date": "2027-03-19",
   "endDate": "2027-03-21",
-  "mainDate": "2027-03-19",
+  "mainDate": "2027-03-21",
   "seriesId": "dalat-ultra-trail",
   "organizerId": "vietnam-mtb-series",
   "organizer": "Vietnam MTB Series",
@@ -886,6 +886,11 @@
   ],
   "currency": "VND",
   "registrationStatus": "open",
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "irace",
@@ -966,7 +971,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/dalat-ultra-trail-2027",
-      "lastCheckedAt": "2026-10-25T21:03:52.102Z",
+      "lastCheckedAt": "2026-12-27T21:02:48.606Z",
       "lastChangedAt": "2026-10-12T17:47:13.983Z",
       "extracted": {
         "facts": {
@@ -990,20 +995,34 @@
               "name": "Giải siêu marathon địa hình Dalat Ultra Trail 2027",
               "date": "2027-11-21",
               "endDate": "2027-11-22",
-              "mainDate": "2027-11-21",
-              "distances": [],
-              "courses": [],
-              "edition": 1,
+              "mainDate": "",
+              "distances": [
+                "110KM",
+                "160KM"
+              ],
+              "courses": [
+                {
+                  "distance": "110KM",
+                  "type": "trail_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "160KM",
+                  "type": "trail_run",
+                  "elevationGain": 0
+                }
+              ],
+              "edition": 2027,
               "editionQuote": "Giải siêu marathon địa hình Dalat Ultra Trail 2027",
-              "mapsUrl": "https://vietnammtbseries.com/vi/event/dalat-ultra-trail-2027",
-              "venue": "TBU",
-              "city": "Dalat",
-              "organizer": "ActiUp",
+              "mapsUrl": "",
+              "venue": "",
+              "city": "",
+              "organizer": "",
               "currency": "VND",
               "registrationStatus": "open",
               "participants": {
                 "count": 0,
-                "quote": "Đang mở đăng ký"
+                "quote": ""
               },
               "prices": []
             }
@@ -1313,7 +1332,7 @@
       "site": "irace",
       "role": "seller",
       "url": "https://ticket.irace.vn/dalat-ultra-trail-2027",
-      "lastCheckedAt": "2026-11-13T21:01:37.358Z",
+      "lastCheckedAt": "2026-12-27T21:05:41.781Z",
       "lastChangedAt": "2026-10-15T20:26:45.347Z",
       "extracted": {
         "facts": {
@@ -1565,9 +1584,13 @@
               "name": "Giải siêu marathon địa hình Dalat Ultra Trail 2027",
               "date": "2027-03-19",
               "endDate": "2027-03-21",
-              "mainDate": "2027-03-19",
+              "mainDate": "2027-03-21",
               "distances": [
-                "5km",
+                "5km Family (1 người lớn + 1 trẻ em)",
+                "5km Family (1 người lớn + 2 trẻ em)",
+                "5km Family (2 người lớn + 1 trẻ em)",
+                "5km Family (2 người lớn + 2 trẻ em)",
+                "5km Cá nhân",
                 "15km",
                 "21km",
                 "50km",
@@ -1577,7 +1600,27 @@
               ],
               "courses": [
                 {
-                  "distance": "5km",
+                  "distance": "5km Family (1 người lớn + 1 trẻ em)",
+                  "type": "trail_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "5km Family (1 người lớn + 2 trẻ em)",
+                  "type": "trail_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "5km Family (2 người lớn + 1 trẻ em)",
+                  "type": "trail_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "5km Family (2 người lớn + 2 trẻ em)",
+                  "type": "trail_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "5km Cá nhân",
                   "type": "trail_run",
                   "elevationGain": 0
                 },
@@ -1612,10 +1655,10 @@
                   "elevationGain": 0
                 }
               ],
-              "edition": 1,
+              "edition": 2027,
               "editionQuote": "Giải siêu marathon địa hình Dalat Ultra Trail 2027",
-              "mapsUrl": "https://www.google.com/maps?q=3,5,7+đường+Mai+Anh+Đào,+Phường+Lâm+Viên+-+Đà+Lạt,+tỉnh+Lâm+Đồng",
-              "venue": "Thung Lũng Tình Yêu",
+              "mapsUrl": "",
+              "venue": "Thung Lũng Tình Yêu, 3, 5, 7 đường Mai Anh Đào, Phường Lâm Viên - Đà Lạt, tỉnh Lâm Đồng",
               "city": "Đà Lạt",
               "organizer": "",
               "currency": "VND",
@@ -1626,7 +1669,7 @@
               },
               "prices": [
                 {
-                  "distance": "5km",
+                  "distance": "5km Family (1 người lớn + 1 trẻ em)",
                   "tier": "Early Bird",
                   "audience": "",
                   "from": "06/10",
@@ -1634,23 +1677,7 @@
                   "price": 1400000
                 },
                 {
-                  "distance": "5km",
-                  "tier": "Regular",
-                  "audience": "",
-                  "from": "14/11",
-                  "to": "31/01",
-                  "price": 1400000
-                },
-                {
-                  "distance": "5km",
-                  "tier": "Late",
-                  "audience": "",
-                  "from": "01/02",
-                  "to": "28/02",
-                  "price": 1400000
-                },
-                {
-                  "distance": "5km",
+                  "distance": "5km Family (1 người lớn + 2 trẻ em)",
                   "tier": "Early Bird",
                   "audience": "",
                   "from": "06/10",
@@ -1658,23 +1685,7 @@
                   "price": 2100000
                 },
                 {
-                  "distance": "5km",
-                  "tier": "Regular",
-                  "audience": "",
-                  "from": "14/11",
-                  "to": "31/01",
-                  "price": 2100000
-                },
-                {
-                  "distance": "5km",
-                  "tier": "Late",
-                  "audience": "",
-                  "from": "01/02",
-                  "to": "28/02",
-                  "price": 2100000
-                },
-                {
-                  "distance": "5km",
+                  "distance": "5km Family (2 người lớn + 1 trẻ em)",
                   "tier": "Early Bird",
                   "audience": "",
                   "from": "06/10",
@@ -1682,23 +1693,7 @@
                   "price": 2200000
                 },
                 {
-                  "distance": "5km",
-                  "tier": "Regular",
-                  "audience": "",
-                  "from": "14/11",
-                  "to": "31/01",
-                  "price": 2200000
-                },
-                {
-                  "distance": "5km",
-                  "tier": "Late",
-                  "audience": "",
-                  "from": "01/02",
-                  "to": "28/02",
-                  "price": 2200000
-                },
-                {
-                  "distance": "5km",
+                  "distance": "5km Family (2 người lớn + 2 trẻ em)",
                   "tier": "Early Bird",
                   "audience": "",
                   "from": "06/10",
@@ -1706,44 +1701,12 @@
                   "price": 2700000
                 },
                 {
-                  "distance": "5km",
-                  "tier": "Regular",
-                  "audience": "",
-                  "from": "14/11",
-                  "to": "31/01",
-                  "price": 2700000
-                },
-                {
-                  "distance": "5km",
-                  "tier": "Late",
-                  "audience": "",
-                  "from": "01/02",
-                  "to": "28/02",
-                  "price": 2700000
-                },
-                {
-                  "distance": "5km",
+                  "distance": "5km Cá nhân",
                   "tier": "Early Bird",
                   "audience": "",
                   "from": "06/10",
                   "to": "13/11",
                   "price": 800000
-                },
-                {
-                  "distance": "5km",
-                  "tier": "Regular",
-                  "audience": "",
-                  "from": "14/11",
-                  "to": "31/01",
-                  "price": 1250000
-                },
-                {
-                  "distance": "5km",
-                  "tier": "Late",
-                  "audience": "",
-                  "from": "01/02",
-                  "to": "28/02",
-                  "price": 1460000
                 },
                 {
                   "distance": "15km",
@@ -1754,22 +1717,6 @@
                   "price": 1000000
                 },
                 {
-                  "distance": "15km",
-                  "tier": "Regular",
-                  "audience": "",
-                  "from": "14/11",
-                  "to": "31/01",
-                  "price": 1450000
-                },
-                {
-                  "distance": "15km",
-                  "tier": "Late",
-                  "audience": "",
-                  "from": "01/02",
-                  "to": "28/02",
-                  "price": 1900000
-                },
-                {
                   "distance": "21km",
                   "tier": "Early Bird",
                   "audience": "",
@@ -1778,44 +1725,12 @@
                   "price": 1700000
                 },
                 {
-                  "distance": "21km",
-                  "tier": "Regular",
-                  "audience": "",
-                  "from": "14/11",
-                  "to": "31/01",
-                  "price": 2150000
-                },
-                {
-                  "distance": "21km",
-                  "tier": "Late",
-                  "audience": "",
-                  "from": "01/02",
-                  "to": "28/02",
-                  "price": 2600000
-                },
-                {
                   "distance": "50km",
                   "tier": "Early Bird",
                   "audience": "",
                   "from": "06/10",
                   "to": "13/11",
                   "price": 2150000
-                },
-                {
-                  "distance": "50km",
-                  "tier": "Regular",
-                  "audience": "",
-                  "from": "14/11",
-                  "to": "31/01",
-                  "price": 2600000
-                },
-                {
-                  "distance": "50km",
-                  "tier": "Late",
-                  "audience": "",
-                  "from": "01/02",
-                  "to": "28/02",
-                  "price": 3050000
                 },
                 {
                   "distance": "75km",
@@ -1826,22 +1741,6 @@
                   "price": 2700000
                 },
                 {
-                  "distance": "75km",
-                  "tier": "Regular",
-                  "audience": "",
-                  "from": "14/11",
-                  "to": "31/01",
-                  "price": 3150000
-                },
-                {
-                  "distance": "75km",
-                  "tier": "Late",
-                  "audience": "",
-                  "from": "01/02",
-                  "to": "28/02",
-                  "price": 3600000
-                },
-                {
                   "distance": "110km",
                   "tier": "Early Bird",
                   "audience": "",
@@ -1850,44 +1749,12 @@
                   "price": 3800000
                 },
                 {
-                  "distance": "110km",
-                  "tier": "Regular",
-                  "audience": "",
-                  "from": "14/11",
-                  "to": "31/01",
-                  "price": 4250000
-                },
-                {
-                  "distance": "110km",
-                  "tier": "Late",
-                  "audience": "",
-                  "from": "01/02",
-                  "to": "28/02",
-                  "price": 4700000
-                },
-                {
                   "distance": "160km",
                   "tier": "Early Bird",
                   "audience": "",
                   "from": "06/10",
                   "to": "13/11",
                   "price": 5950000
-                },
-                {
-                  "distance": "160km",
-                  "tier": "Regular",
-                  "audience": "",
-                  "from": "14/11",
-                  "to": "31/01",
-                  "price": 6400000
-                },
-                {
-                  "distance": "160km",
-                  "tier": "Late",
-                  "audience": "",
-                  "from": "01/02",
-                  "to": "28/02",
-                  "price": 6850000
                 }
               ]
             }
@@ -1959,6 +1826,10 @@
             "text": "phu kien"
           },
           {
+            "url": "https://id.irace.vn/login?callback_url=https%3A%2F%2Fticket.irace.vn%2Fdalat-ultra-trail-2027",
+            "text": "dang nhap"
+          },
+          {
             "url": "https://www.facebook.com/sharer/sharer.php?u=https://ticket.irace.vn/dalat-ultra-trail-2027",
             "text": "chia se tren facebook"
           },
@@ -2024,5 +1895,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-10-12T17:48:31.011Z",
-  "updatedAt": "2026-11-13T21:01:41.822Z"
+  "updatedAt": "2026-12-27T21:07:06.844Z"
 }
