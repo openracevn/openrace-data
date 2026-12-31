@@ -6,7 +6,7 @@
     "road_run"
   ],
   "date": "2027-04-11",
-  "endDate": "2027-11-22",
+  "endDate": null,
   "mainDate": null,
   "seriesId": "run-to-live",
   "organizerId": "miracle-entertainment-group",
@@ -302,7 +302,7 @@
   "currency": "VND",
   "registrationStatus": "closed",
   "registrationOpens": null,
-  "registrationCloses": null,
+  "registrationCloses": "2026-12-27",
   "status": "scheduled",
   "postponedTo": null,
   "statusSource": null,
@@ -335,9 +335,7 @@
     }
   ],
   "participants": null,
-  "flags": [
-    "race spans 225 days (2027-04-11 to 2027-11-22); endDate may be the registration close"
-  ],
+  "flags": [],
   "overrides": {
     "edition": {
       "value": 3,
@@ -637,6 +635,16 @@
       "value": "Miracle Entertainment Group",
       "reason": "Venue: ActiUp API place 'Công viên bờ sông Sài Gòn' (api.actiup.net/v2/content/events/slug/run-to-live-2027, read 2026-10-17), ActiUp key visual 'RACEDAY 11.04 2027 CÔNG VIÊN BỜ SÔNG SÀI GÒN', and runtolive.vn 2026/06 banners 'RUN TO LV.03 ... 04.2027 CÔNG VIÊN BỜ SÔNG SG'. 'Metropole Thủ Thiêm' on runtolive.vn is the 2024/2025 venue (2024 FAQ, 2025 news teasers). Geo set by hand from the point already stored for 'cong vien bo song sai gon' in state/geo.json (nominatim, venue precision). Prices: the only tier ('21km Elite 1.400.000đ, 03/05-06/05') is the hidden 'update Elite 1.400.000đ 699.000đ -50%' racekit upgrade from the 2024/2025 template (dates are 03-06 May 2024), not a 2027 entry fee; runtolive.vn sells nothing yet (EAR/REG/LATE 'SẮP BÁN'); the 2027 tiers are on ActiUp (duplicate record run-to-live-2027). Participants: 'Gần 7.000 vận động viên' is the 2024 season-1 recap teaser ('7049 VDV- SEASON 1'), not a 2027 count; race is upcoming. Organizer: ActiUp merchant 'Miracle Entertainment Group' and runtolive.vn footer 'CÔNG TY CỔ PHẦN MIRACLE ENTERTAINMENT GROUP'.",
       "at": "2026-10-17T13:14:46.772Z"
+    },
+    "endDate": {
+      "value": null,
+      "reason": "Read 2026-12-31. No page states an end in November: ActiUp's event data (api.actiup.net/v2/content/events/slug/run-to-live-2027) has start_date and end_date 2027-04-11; pace8.vn/su-kien/run-to-live-2027 states 'Race day: 11/04/2027'; runtolive.vn banners say 11.04. Registration: the same ActiUp data has close_registration_date 2026-12-27 23:59 (selling_type sold_out), and Pace8 shows 'Hết vé' for 5, 10 and 21 km. The 28/02/2027 date is the price table's last window, not proof that tickets are on sale.",
+      "at": "2026-12-31T04:38:25.901Z"
+    },
+    "registrationCloses": {
+      "value": "2026-12-27",
+      "reason": "Read 2026-12-31. No page states an end in November: ActiUp's event data (api.actiup.net/v2/content/events/slug/run-to-live-2027) has start_date and end_date 2027-04-11; pace8.vn/su-kien/run-to-live-2027 states 'Race day: 11/04/2027'; runtolive.vn banners say 11.04. Registration: the same ActiUp data has close_registration_date 2026-12-27 23:59 (selling_type sold_out), and Pace8 shows 'Hết vé' for 5, 10 and 21 km. The 28/02/2027 date is the price table's last window, not proof that tickets are on sale.",
+      "at": "2026-12-31T04:38:25.901Z"
     }
   },
   "sources": [
@@ -994,5 +1002,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-10-13T07:09:05.682Z",
-  "updatedAt": "2026-12-28T21:01:27.173Z"
+  "updatedAt": "2026-12-31T04:38:25.901Z"
 }

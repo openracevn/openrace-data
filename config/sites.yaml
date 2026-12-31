@@ -54,6 +54,12 @@ sites:
     recipe: irace
     trusted: true # price table parsed from HTML, fixtures in test/recipes.test.ts
 
+  - key: tikpik
+    name: TikPik
+    kind: seller
+    url: https://tikpik.vn/
+    recipe: none
+
   - key: ticketbox
     name: TicketBox
     kind: seller
