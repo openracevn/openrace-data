@@ -3,16 +3,48 @@
   "slug": "brah-yang-trail-summit-2027",
   "name": "BRĂH YÀNG TRAIL SUMMIT 2027",
   "types": [
-    "other"
+    "trail_run",
+    "aquathlon"
   ],
   "date": "2027-04-23",
   "endDate": "2027-04-25",
-  "mainDate": null,
+  "mainDate": "2027-04-23",
   "seriesId": "brah-yang-trail-summit",
   "organizerId": "cong-ty-tnhh-dau-tu-thuong-mai-dich-vu-unique",
   "organizer": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE",
-  "edition": null,
-  "courses": [],
+  "edition": 3,
+  "courses": [
+    {
+      "label": "2km",
+      "meters": 2000,
+      "type": null,
+      "elevationGain": null
+    },
+    {
+      "label": "12km",
+      "meters": 12000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "30km",
+      "meters": 30000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "50km",
+      "meters": 50000,
+      "type": "trail_run",
+      "elevationGain": null
+    },
+    {
+      "label": "70km",
+      "meters": 70000,
+      "type": "trail_run",
+      "elevationGain": null
+    }
+  ],
   "location": {
     "venue": "Di Linh, Lâm Đồng",
     "city": null
@@ -113,7 +145,272 @@
       }
     }
   },
-  "prices": [],
+  "prices": [
+    {
+      "distance": "12km",
+      "tier": "Super Early",
+      "kind": "super_early",
+      "audience": null,
+      "price": 850000,
+      "from": "2026-12-24",
+      "to": "2026-12-28",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "12km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 950000,
+      "from": "2026-12-28",
+      "to": "2027-01-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "12km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 1150000,
+      "from": "2027-02-01",
+      "to": "2027-03-28",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "12km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 1390000,
+      "from": "2027-03-29",
+      "to": "2027-04-11",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "30km",
+      "tier": "Super Early",
+      "kind": "super_early",
+      "audience": null,
+      "price": 1350000,
+      "from": "2026-12-24",
+      "to": "2026-12-28",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "30km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 1550000,
+      "from": "2026-12-28",
+      "to": "2027-01-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "30km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 1850000,
+      "from": "2027-02-01",
+      "to": "2027-03-28",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "30km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 2290000,
+      "from": "2027-03-29",
+      "to": "2027-04-11",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "50km",
+      "tier": "Super Early",
+      "kind": "super_early",
+      "audience": null,
+      "price": 1750000,
+      "from": "2026-12-24",
+      "to": "2026-12-28",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "50km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 2190000,
+      "from": "2026-12-28",
+      "to": "2027-01-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "50km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 2590000,
+      "from": "2027-02-01",
+      "to": "2027-03-28",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "50km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 2990000,
+      "from": "2027-03-29",
+      "to": "2027-04-11",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "70km",
+      "tier": "Super Early",
+      "kind": "super_early",
+      "audience": null,
+      "price": 2250000,
+      "from": "2026-12-24",
+      "to": "2026-12-28",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "70km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 2750000,
+      "from": "2026-12-28",
+      "to": "2027-01-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "70km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 3290000,
+      "from": "2027-02-01",
+      "to": "2027-03-28",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "70km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 3790000,
+      "from": "2027-03-29",
+      "to": "2027-04-11",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "2km",
+      "tier": "Super Early",
+      "kind": "super_early",
+      "audience": null,
+      "price": 1599000,
+      "from": "2026-12-24",
+      "to": "2026-12-28",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "2km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 1950000,
+      "from": "2026-12-28",
+      "to": "2027-01-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "2km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 2350000,
+      "from": "2027-02-01",
+      "to": "2027-03-28",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "2km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 2750000,
+      "from": "2027-03-29",
+      "to": "2027-04-11",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "2km",
+      "tier": "Super Early",
+      "kind": "super_early",
+      "audience": null,
+      "price": 2249000,
+      "from": "2026-12-24",
+      "to": "2026-12-28",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "2km",
+      "tier": "Early Bird",
+      "kind": "early",
+      "audience": null,
+      "price": 2799000,
+      "from": "2026-12-28",
+      "to": "2027-01-31",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "2km",
+      "tier": "Regular",
+      "kind": "regular",
+      "audience": null,
+      "price": 3199000,
+      "from": "2027-02-01",
+      "to": "2027-03-28",
+      "inferred": [],
+      "site": "actiup"
+    },
+    {
+      "distance": "2km",
+      "tier": "Late",
+      "kind": "late",
+      "audience": null,
+      "price": 3699000,
+      "from": "2027-03-29",
+      "to": "2027-04-11",
+      "inferred": [],
+      "site": "actiup"
+    }
+  ],
   "currency": "VND",
   "registrationStatus": null,
   "registrationOpens": null,
@@ -142,7 +439,7 @@
       "site": "actiup",
       "role": "seller",
       "url": "https://actiup.net/vi/event/brah-yang-trail-summit-2027",
-      "lastCheckedAt": "2026-12-31T21:01:09.594Z",
+      "lastCheckedAt": "2026-12-31T21:02:05.359Z",
       "lastChangedAt": "2026-12-31T21:01:09.594Z",
       "extracted": {
         "facts": {
@@ -154,6 +451,63 @@
           "currency": "VND",
           "fromPrice": 950000
         },
+        "pages": [
+          {
+            "url": "https://actiup.net/vi/event/brah-yang-trail-summit-2027",
+            "json": {
+              "pageKind": "sport",
+              "types": [
+                "trail_run",
+                "aquathlon"
+              ],
+              "name": "Brăh Yàng Trail Summit 2027",
+              "date": "2027-04-23",
+              "endDate": "2027-04-25",
+              "mainDate": "2027-04-23",
+              "distances": [
+                "12km",
+                "30km",
+                "50km",
+                "70km"
+              ],
+              "courses": [
+                {
+                  "distance": "12km",
+                  "type": "trail_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "30km",
+                  "type": "trail_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "50km",
+                  "type": "trail_run",
+                  "elevationGain": 0
+                },
+                {
+                  "distance": "70km",
+                  "type": "trail_run",
+                  "elevationGain": 0
+                }
+              ],
+              "edition": 3,
+              "editionQuote": "mùa thứ 3",
+              "mapsUrl": "",
+              "venue": "",
+              "city": "",
+              "organizer": "",
+              "currency": "",
+              "registrationStatus": "not_open",
+              "participants": {
+                "count": 0,
+                "quote": ""
+              },
+              "prices": []
+            }
+          }
+        ],
         "links": [
           {
             "url": "https://drive.google.com/file/d/1gMlJ4cG_XSPTZmpVfl0f4UR9j7xQcDN7/view?usp=drive_link",
@@ -163,11 +517,231 @@
         "organizer": {
           "id": "cong-ty-tnhh-dau-tu-thuong-mai-dich-vu-unique",
           "name": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ UNIQUE"
-        }
+        },
+        "images": [
+          {
+            "url": "https://pix.actiup.net/2026/12/28/1798455649884886/BANGGIA.jpg",
+            "json": {
+              "prices": [
+                {
+                  "distance": "12KM",
+                  "tier": "Super Early",
+                  "audience": "",
+                  "from": "24/12",
+                  "to": "28/12",
+                  "price": 850000
+                },
+                {
+                  "distance": "12KM",
+                  "tier": "Early Bird",
+                  "audience": "",
+                  "from": "28/12/2026",
+                  "to": "31/1/2027",
+                  "price": 950000
+                },
+                {
+                  "distance": "12KM",
+                  "tier": "Regular",
+                  "audience": "",
+                  "from": "1/2",
+                  "to": "28/3",
+                  "price": 1150000
+                },
+                {
+                  "distance": "12KM",
+                  "tier": "Late",
+                  "audience": "",
+                  "from": "29/3",
+                  "to": "11/4",
+                  "price": 1390000
+                },
+                {
+                  "distance": "30KM",
+                  "tier": "Super Early",
+                  "audience": "",
+                  "from": "24/12",
+                  "to": "28/12",
+                  "price": 1350000
+                },
+                {
+                  "distance": "30KM",
+                  "tier": "Early Bird",
+                  "audience": "",
+                  "from": "28/12/2026",
+                  "to": "31/1/2027",
+                  "price": 1550000
+                },
+                {
+                  "distance": "30KM",
+                  "tier": "Regular",
+                  "audience": "",
+                  "from": "1/2",
+                  "to": "28/3",
+                  "price": 1850000
+                },
+                {
+                  "distance": "30KM",
+                  "tier": "Late",
+                  "audience": "",
+                  "from": "29/3",
+                  "to": "11/4",
+                  "price": 2290000
+                },
+                {
+                  "distance": "50KM",
+                  "tier": "Super Early",
+                  "audience": "",
+                  "from": "24/12",
+                  "to": "28/12",
+                  "price": 1750000
+                },
+                {
+                  "distance": "50KM",
+                  "tier": "Early Bird",
+                  "audience": "",
+                  "from": "28/12/2026",
+                  "to": "31/1/2027",
+                  "price": 2190000
+                },
+                {
+                  "distance": "50KM",
+                  "tier": "Regular",
+                  "audience": "",
+                  "from": "1/2",
+                  "to": "28/3",
+                  "price": 2590000
+                },
+                {
+                  "distance": "50KM",
+                  "tier": "Late",
+                  "audience": "",
+                  "from": "29/3",
+                  "to": "11/4",
+                  "price": 2990000
+                },
+                {
+                  "distance": "70KM",
+                  "tier": "Super Early",
+                  "audience": "",
+                  "from": "24/12",
+                  "to": "28/12",
+                  "price": 2250000
+                },
+                {
+                  "distance": "70KM",
+                  "tier": "Early Bird",
+                  "audience": "",
+                  "from": "28/12/2026",
+                  "to": "31/1/2027",
+                  "price": 2750000
+                },
+                {
+                  "distance": "70KM",
+                  "tier": "Regular",
+                  "audience": "",
+                  "from": "1/2",
+                  "to": "28/3",
+                  "price": 3290000
+                },
+                {
+                  "distance": "70KM",
+                  "tier": "Late",
+                  "audience": "",
+                  "from": "29/3",
+                  "to": "11/4",
+                  "price": 3790000
+                },
+                {
+                  "distance": "Aqua Trail (Swim 2km + Run 12km)",
+                  "tier": "Super Early",
+                  "audience": "",
+                  "from": "24/12",
+                  "to": "28/12",
+                  "price": 1599000
+                },
+                {
+                  "distance": "Aqua Trail (Swim 2km + Run 12km)",
+                  "tier": "Early Bird",
+                  "audience": "",
+                  "from": "28/12/2026",
+                  "to": "31/1/2027",
+                  "price": 1950000
+                },
+                {
+                  "distance": "Aqua Trail (Swim 2km + Run 12km)",
+                  "tier": "Regular",
+                  "audience": "",
+                  "from": "1/2",
+                  "to": "28/3",
+                  "price": 2350000
+                },
+                {
+                  "distance": "Aqua Trail (Swim 2km + Run 12km)",
+                  "tier": "Late",
+                  "audience": "",
+                  "from": "29/3",
+                  "to": "11/4",
+                  "price": 2750000
+                },
+                {
+                  "distance": "Aqua Trail Mixed Relay (Swim 2km + Run 12km)",
+                  "tier": "Super Early",
+                  "audience": "",
+                  "from": "24/12",
+                  "to": "28/12",
+                  "price": 2249000
+                },
+                {
+                  "distance": "Aqua Trail Mixed Relay (Swim 2km + Run 12km)",
+                  "tier": "Early Bird",
+                  "audience": "",
+                  "from": "28/12/2026",
+                  "to": "31/1/2027",
+                  "price": 2799000
+                },
+                {
+                  "distance": "Aqua Trail Mixed Relay (Swim 2km + Run 12km)",
+                  "tier": "Regular",
+                  "audience": "",
+                  "from": "1/2",
+                  "to": "28/3",
+                  "price": 3199000
+                },
+                {
+                  "distance": "Aqua Trail Mixed Relay (Swim 2km + Run 12km)",
+                  "tier": "Late",
+                  "audience": "",
+                  "from": "29/3",
+                  "to": "11/4",
+                  "price": 3699000
+                }
+              ],
+              "distances": [
+                "12KM",
+                "30KM",
+                "50KM",
+                "70KM",
+                "Aqua Trail (Swim 2km + Run 12km)",
+                "Aqua Trail Mixed Relay (Swim 2km + Run 12km)"
+              ],
+              "date": "",
+              "currency": "VND"
+            }
+          },
+          {
+            "url": "https://pix.actiup.net/2026/12/28/1798457179116807/UUDAI.jpg",
+            "json": {
+              "prices": [],
+              "distances": [],
+              "date": "",
+              "currency": ""
+            }
+          }
+        ]
       }
     }
   ],
   "confidence": "single-sourced",
   "createdAt": "2026-12-31T21:01:26.696Z",
-  "updatedAt": "2026-12-31T21:01:26.696Z"
+  "updatedAt": "2026-12-31T21:02:41.715Z"
 }
