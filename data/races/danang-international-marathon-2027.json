@@ -5,17 +5,29 @@
   "types": [
     "road_run"
   ],
-  "date": "2027-03-21",
-  "endDate": null,
-  "mainDate": null,
+  "date": "2027-03-20",
+  "endDate": "2027-03-21",
+  "mainDate": "2027-03-21",
   "seriesId": "danang-international-marathon",
   "organizerId": "pulse-active",
   "organizer": "Pulse Active",
   "edition": 14,
   "courses": [
     {
+      "label": "500m",
+      "meters": 500,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
       "label": "1.5km",
       "meters": 1500,
+      "type": "road_run",
+      "elevationGain": null
+    },
+    {
+      "label": "5km",
+      "meters": 5000,
       "type": "road_run",
       "elevationGain": null
     },
@@ -34,12 +46,6 @@
     {
       "label": "42km",
       "meters": 42195,
-      "type": "road_run",
-      "elevationGain": null
-    },
-    {
-      "label": "500m",
-      "meters": 500,
       "type": "road_run",
       "elevationGain": null
     }
@@ -196,7 +202,7 @@
       "audience": "resident",
       "price": 1100000,
       "from": "2026-09-25",
-      "to": "2026-12-18",
+      "to": "2027-01-18",
       "inferred": [],
       "site": "rundanang-com"
     },
@@ -207,7 +213,7 @@
       "audience": "non_resident",
       "price": 2105000,
       "from": "2026-09-25",
-      "to": "2026-12-18",
+      "to": "2027-01-18",
       "inferred": [],
       "site": "rundanang-com"
     },
@@ -217,8 +223,8 @@
       "kind": "late",
       "audience": "resident",
       "price": 1485000,
-      "from": "2026-12-19",
-      "to": "2027-01-31",
+      "from": "2027-01-19",
+      "to": "2027-03-05",
       "inferred": [],
       "site": "rundanang-com"
     },
@@ -228,8 +234,8 @@
       "kind": "late",
       "audience": "non_resident",
       "price": 2315000,
-      "from": "2026-12-19",
-      "to": "2027-01-31",
+      "from": "2027-01-19",
+      "to": "2027-03-05",
       "inferred": [],
       "site": "rundanang-com"
     },
@@ -284,7 +290,7 @@
       "audience": "resident",
       "price": 968000,
       "from": "2026-09-25",
-      "to": "2026-12-18",
+      "to": "2027-01-18",
       "inferred": [],
       "site": "rundanang-com"
     },
@@ -295,7 +301,7 @@
       "audience": "non_resident",
       "price": 1868000,
       "from": "2026-09-25",
-      "to": "2026-12-18",
+      "to": "2027-01-18",
       "inferred": [],
       "site": "rundanang-com"
     },
@@ -305,8 +311,8 @@
       "kind": "late",
       "audience": "resident",
       "price": 1210000,
-      "from": "2026-12-19",
-      "to": "2027-01-31",
+      "from": "2027-01-19",
+      "to": "2027-03-05",
       "inferred": [],
       "site": "rundanang-com"
     },
@@ -316,8 +322,8 @@
       "kind": "late",
       "audience": "non_resident",
       "price": 2105000,
-      "from": "2026-12-19",
-      "to": "2027-01-31",
+      "from": "2027-01-19",
+      "to": "2027-03-05",
       "inferred": [],
       "site": "rundanang-com"
     },
@@ -372,7 +378,7 @@
       "audience": "resident",
       "price": 800000,
       "from": "2026-09-25",
-      "to": "2026-12-18",
+      "to": "2027-01-18",
       "inferred": [],
       "site": "rundanang-com"
     },
@@ -383,7 +389,7 @@
       "audience": "non_resident",
       "price": 1185000,
       "from": "2026-09-25",
-      "to": "2026-12-18",
+      "to": "2027-01-18",
       "inferred": [],
       "site": "rundanang-com"
     },
@@ -393,8 +399,8 @@
       "kind": "late",
       "audience": "resident",
       "price": 900000,
-      "from": "2026-12-19",
-      "to": "2027-01-31",
+      "from": "2027-01-19",
+      "to": "2027-03-05",
       "inferred": [],
       "site": "rundanang-com"
     },
@@ -404,8 +410,8 @@
       "kind": "late",
       "audience": "non_resident",
       "price": 1315000,
-      "from": "2026-12-19",
-      "to": "2027-01-31",
+      "from": "2027-01-19",
+      "to": "2027-03-05",
       "inferred": [],
       "site": "rundanang-com"
     },
@@ -450,12 +456,83 @@
       "price": 450000,
       "from": "2026-12-01",
       "to": "2027-02-20",
+      "inferred": [],
+      "site": "rundanang-com"
+    },
+    {
+      "distance": "5km",
+      "tier": "Super Early Bird - Resident",
+      "kind": "super_early",
+      "audience": "resident",
+      "price": 300000,
+      "from": "2026-12-11",
+      "to": "2026-12-21",
+      "inferred": [],
+      "site": "rundanang-com"
+    },
+    {
+      "distance": "5km",
+      "tier": "Super Early Bird - Non-Resident",
+      "kind": "super_early",
+      "audience": "non_resident",
+      "price": 450000,
+      "from": "2026-12-11",
+      "to": "2026-12-21",
+      "inferred": [],
+      "site": "rundanang-com"
+    },
+    {
+      "distance": "5km",
+      "tier": "Early Bird - Resident",
+      "kind": "early",
+      "audience": "resident",
+      "price": 400000,
+      "from": "2026-12-22",
+      "to": "2027-01-18",
+      "inferred": [],
+      "site": "rundanang-com"
+    },
+    {
+      "distance": "5km",
+      "tier": "Early Bird - Non-Resident",
+      "kind": "early",
+      "audience": "non_resident",
+      "price": 550000,
+      "from": "2026-12-22",
+      "to": "2027-01-18",
+      "inferred": [],
+      "site": "rundanang-com"
+    },
+    {
+      "distance": "5km",
+      "tier": "Regular (Normal) - Resident",
+      "kind": "regular",
+      "audience": "resident",
+      "price": 500000,
+      "from": "2027-01-19",
+      "to": "2027-03-05",
+      "inferred": [],
+      "site": "rundanang-com"
+    },
+    {
+      "distance": "5km",
+      "tier": "Regular (Normal) - Non-Resident",
+      "kind": "regular",
+      "audience": "non_resident",
+      "price": 650000,
+      "from": "2027-01-19",
+      "to": "2027-03-05",
       "inferred": [],
       "site": "rundanang-com"
     }
   ],
   "currency": "VND",
   "registrationStatus": null,
+  "registrationOpens": null,
+  "registrationCloses": null,
+  "status": "scheduled",
+  "postponedTo": null,
+  "statusSource": null,
   "registrations": [
     {
       "site": "rundanang-com",
@@ -498,6 +575,443 @@
       ],
       "reason": "Organizer's own booking page, checked live 2026-11-19 (plan 031, organizers-new-series unit)",
       "at": "2026-11-19T10:20:34.970Z"
+    },
+    "date": {
+      "value": "2027-03-20",
+      "reason": "rundanang.com/en/{5km,10km,21km,42km}, read 2026-12-31. 5 km: Saturday 20/03, table wp-content/uploads/2026/12/HM27-FEE_VN_42KM-2-1.png (11-21/12, 22/12-18/01, 19/01-05/03). 10/21/42 km: Sunday 21/03, the December tables DNIM27-10KM-EN.png, DNIM27-21KM-EN-1.png, DNIM27-42KM-EN.png keep the prices and move Normal to 25/09-18/01 and Late to 19/01-05/03 (the June tables ended 18/12 and 31/01). Kids' 500 m and 1.5 km (20/03, /en/ronny-dash-kid-run) still end 20/02.",
+      "at": "2026-12-31T04:48:15.413Z"
+    },
+    "endDate": {
+      "value": "2027-03-21",
+      "reason": "rundanang.com/en/{5km,10km,21km,42km}, read 2026-12-31. 5 km: Saturday 20/03, table wp-content/uploads/2026/12/HM27-FEE_VN_42KM-2-1.png (11-21/12, 22/12-18/01, 19/01-05/03). 10/21/42 km: Sunday 21/03, the December tables DNIM27-10KM-EN.png, DNIM27-21KM-EN-1.png, DNIM27-42KM-EN.png keep the prices and move Normal to 25/09-18/01 and Late to 19/01-05/03 (the June tables ended 18/12 and 31/01). Kids' 500 m and 1.5 km (20/03, /en/ronny-dash-kid-run) still end 20/02.",
+      "at": "2026-12-31T04:48:15.413Z"
+    },
+    "mainDate": {
+      "value": "2027-03-21",
+      "reason": "rundanang.com/en/{5km,10km,21km,42km}, read 2026-12-31. 5 km: Saturday 20/03, table wp-content/uploads/2026/12/HM27-FEE_VN_42KM-2-1.png (11-21/12, 22/12-18/01, 19/01-05/03). 10/21/42 km: Sunday 21/03, the December tables DNIM27-10KM-EN.png, DNIM27-21KM-EN-1.png, DNIM27-42KM-EN.png keep the prices and move Normal to 25/09-18/01 and Late to 19/01-05/03 (the June tables ended 18/12 and 31/01). Kids' 500 m and 1.5 km (20/03, /en/ronny-dash-kid-run) still end 20/02.",
+      "at": "2026-12-31T04:48:15.413Z"
+    },
+    "courses": {
+      "value": [
+        {
+          "label": "500m",
+          "meters": 500,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "1.5km",
+          "meters": 1500,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "5km",
+          "meters": 5000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "10km",
+          "meters": 10000,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "21km",
+          "meters": 21097,
+          "type": "road_run",
+          "elevationGain": null
+        },
+        {
+          "label": "42km",
+          "meters": 42195,
+          "type": "road_run",
+          "elevationGain": null
+        }
+      ],
+      "reason": "rundanang.com/en/{5km,10km,21km,42km}, read 2026-12-31. 5 km: Saturday 20/03, table wp-content/uploads/2026/12/HM27-FEE_VN_42KM-2-1.png (11-21/12, 22/12-18/01, 19/01-05/03). 10/21/42 km: Sunday 21/03, the December tables DNIM27-10KM-EN.png, DNIM27-21KM-EN-1.png, DNIM27-42KM-EN.png keep the prices and move Normal to 25/09-18/01 and Late to 19/01-05/03 (the June tables ended 18/12 and 31/01). Kids' 500 m and 1.5 km (20/03, /en/ronny-dash-kid-run) still end 20/02.",
+      "at": "2026-12-31T04:48:15.413Z"
+    },
+    "prices": {
+      "value": [
+        {
+          "distance": "42km",
+          "tier": "Super Early Bird - Resident",
+          "kind": "super_early",
+          "audience": "resident",
+          "price": 750000,
+          "from": "2026-07-08",
+          "to": "2026-07-15",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "42km",
+          "tier": "Super Early Bird - Non-Resident",
+          "kind": "super_early",
+          "audience": "non_resident",
+          "price": 1289000,
+          "from": "2026-07-08",
+          "to": "2026-07-15",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "42km",
+          "tier": "Early Bird - Resident",
+          "kind": "early",
+          "audience": "resident",
+          "price": 900000,
+          "from": "2026-07-16",
+          "to": "2026-09-24",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "42km",
+          "tier": "Early Bird - Non-Resident",
+          "kind": "early",
+          "audience": "non_resident",
+          "price": 1735000,
+          "from": "2026-07-16",
+          "to": "2026-09-24",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "42km",
+          "tier": "Regular (Normal) - Resident",
+          "kind": "regular",
+          "audience": "resident",
+          "price": 1100000,
+          "from": "2026-09-25",
+          "to": "2027-01-18",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "42km",
+          "tier": "Regular (Normal) - Non-Resident",
+          "kind": "regular",
+          "audience": "non_resident",
+          "price": 2105000,
+          "from": "2026-09-25",
+          "to": "2027-01-18",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "42km",
+          "tier": "Late - Resident",
+          "kind": "late",
+          "audience": "resident",
+          "price": 1485000,
+          "from": "2027-01-19",
+          "to": "2027-03-05",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "42km",
+          "tier": "Late - Non-Resident",
+          "kind": "late",
+          "audience": "non_resident",
+          "price": 2315000,
+          "from": "2027-01-19",
+          "to": "2027-03-05",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "21km",
+          "tier": "Super Early Bird - Resident",
+          "kind": "super_early",
+          "audience": "resident",
+          "price": 670000,
+          "from": "2026-07-08",
+          "to": "2026-07-15",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "21km",
+          "tier": "Super Early Bird - Non-Resident",
+          "kind": "super_early",
+          "audience": "non_resident",
+          "price": 1105000,
+          "from": "2026-07-08",
+          "to": "2026-07-15",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "21km",
+          "tier": "Early Bird - Resident",
+          "kind": "early",
+          "audience": "resident",
+          "price": 845000,
+          "from": "2026-07-16",
+          "to": "2026-09-24",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "21km",
+          "tier": "Early Bird - Non-Resident",
+          "kind": "early",
+          "audience": "non_resident",
+          "price": 1368000,
+          "from": "2026-07-16",
+          "to": "2026-09-24",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "21km",
+          "tier": "Regular (Normal) - Resident",
+          "kind": "regular",
+          "audience": "resident",
+          "price": 968000,
+          "from": "2026-09-25",
+          "to": "2027-01-18",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "21km",
+          "tier": "Regular (Normal) - Non-Resident",
+          "kind": "regular",
+          "audience": "non_resident",
+          "price": 1868000,
+          "from": "2026-09-25",
+          "to": "2027-01-18",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "21km",
+          "tier": "Late - Resident",
+          "kind": "late",
+          "audience": "resident",
+          "price": 1210000,
+          "from": "2027-01-19",
+          "to": "2027-03-05",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "21km",
+          "tier": "Late - Non-Resident",
+          "kind": "late",
+          "audience": "non_resident",
+          "price": 2105000,
+          "from": "2027-01-19",
+          "to": "2027-03-05",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "10km",
+          "tier": "Super Early Bird - Resident",
+          "kind": "super_early",
+          "audience": "resident",
+          "price": 500000,
+          "from": "2026-07-08",
+          "to": "2026-07-15",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "10km",
+          "tier": "Super Early Bird - Non-Resident",
+          "kind": "super_early",
+          "audience": "non_resident",
+          "price": 789000,
+          "from": "2026-07-08",
+          "to": "2026-07-15",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "10km",
+          "tier": "Early Bird - Resident",
+          "kind": "early",
+          "audience": "resident",
+          "price": 650000,
+          "from": "2026-07-16",
+          "to": "2026-09-24",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "10km",
+          "tier": "Early Bird - Non-Resident",
+          "kind": "early",
+          "audience": "non_resident",
+          "price": 1052000,
+          "from": "2026-07-16",
+          "to": "2026-09-24",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "10km",
+          "tier": "Regular (Normal) - Resident",
+          "kind": "regular",
+          "audience": "resident",
+          "price": 800000,
+          "from": "2026-09-25",
+          "to": "2027-01-18",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "10km",
+          "tier": "Regular (Normal) - Non-Resident",
+          "kind": "regular",
+          "audience": "non_resident",
+          "price": 1185000,
+          "from": "2026-09-25",
+          "to": "2027-01-18",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "10km",
+          "tier": "Late - Resident",
+          "kind": "late",
+          "audience": "resident",
+          "price": 900000,
+          "from": "2027-01-19",
+          "to": "2027-03-05",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "10km",
+          "tier": "Late - Non-Resident",
+          "kind": "late",
+          "audience": "non_resident",
+          "price": 1315000,
+          "from": "2027-01-19",
+          "to": "2027-03-05",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "500m",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 300000,
+          "from": "2026-10-09",
+          "to": "2026-11-30",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "500m",
+          "tier": "Regular",
+          "kind": "regular",
+          "audience": null,
+          "price": 450000,
+          "from": "2026-12-01",
+          "to": "2027-02-20",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "1.5km",
+          "tier": "Early Bird",
+          "kind": "early",
+          "audience": null,
+          "price": 300000,
+          "from": "2026-10-09",
+          "to": "2026-11-30",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "1.5km",
+          "tier": "Regular",
+          "kind": "regular",
+          "audience": null,
+          "price": 450000,
+          "from": "2026-12-01",
+          "to": "2027-02-20",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "5km",
+          "tier": "Super Early Bird - Resident",
+          "kind": "super_early",
+          "audience": "resident",
+          "price": 300000,
+          "from": "2026-12-11",
+          "to": "2026-12-21",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "5km",
+          "tier": "Super Early Bird - Non-Resident",
+          "kind": "super_early",
+          "audience": "non_resident",
+          "price": 450000,
+          "from": "2026-12-11",
+          "to": "2026-12-21",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "5km",
+          "tier": "Early Bird - Resident",
+          "kind": "early",
+          "audience": "resident",
+          "price": 400000,
+          "from": "2026-12-22",
+          "to": "2027-01-18",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "5km",
+          "tier": "Early Bird - Non-Resident",
+          "kind": "early",
+          "audience": "non_resident",
+          "price": 550000,
+          "from": "2026-12-22",
+          "to": "2027-01-18",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "5km",
+          "tier": "Regular (Normal) - Resident",
+          "kind": "regular",
+          "audience": "resident",
+          "price": 500000,
+          "from": "2027-01-19",
+          "to": "2027-03-05",
+          "inferred": [],
+          "site": "rundanang-com"
+        },
+        {
+          "distance": "5km",
+          "tier": "Regular (Normal) - Non-Resident",
+          "kind": "regular",
+          "audience": "non_resident",
+          "price": 650000,
+          "from": "2027-01-19",
+          "to": "2027-03-05",
+          "inferred": [],
+          "site": "rundanang-com"
+        }
+      ],
+      "reason": "rundanang.com/en/{5km,10km,21km,42km}, read 2026-12-31. 5 km: Saturday 20/03, table wp-content/uploads/2026/12/HM27-FEE_VN_42KM-2-1.png (11-21/12, 22/12-18/01, 19/01-05/03). 10/21/42 km: Sunday 21/03, the December tables DNIM27-10KM-EN.png, DNIM27-21KM-EN-1.png, DNIM27-42KM-EN.png keep the prices and move Normal to 25/09-18/01 and Late to 19/01-05/03 (the June tables ended 18/12 and 31/01). Kids' 500 m and 1.5 km (20/03, /en/ronny-dash-kid-run) still end 20/02.",
+      "at": "2026-12-31T04:48:15.413Z"
     }
   },
   "sources": [
@@ -749,5 +1263,5 @@
   ],
   "confidence": "multi-sourced",
   "createdAt": "2026-11-19T09:46:59.225Z",
-  "updatedAt": "2026-12-07T03:59:00.888Z"
+  "updatedAt": "2026-12-31T04:48:15.413Z"
 }
